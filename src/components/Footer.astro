@@ -1,0 +1,27 @@
+---
+import Logo from './Logo.astro';
+import { NAV } from '@/lib/nav';
+import { url } from '@/lib/pictures';
+import { SITE } from '@/site.config';
+import { settings } from '@/lib/data';
+import { date } from '@/lib/format';
+const groups = [NAV.slice(0, 4), NAV.slice(4)];
+---
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <Logo />
+      <p>{SITE.tagline}. Free, independent and not paid for by any brand. Prices are in AED and were last checked on {date(settings.checked, { day: 'numeric', month: 'long', year: 'numeric' })}. Always ask the dealer before you decide.</p>
+      <p class="small">Your answers, saved cars and quotes stay in this browser. We do not collect them.</p>
+    </div>
+    {groups.map((g, i) => <nav aria-label={i ? 'Reading' : 'Tools'}>{g.map((n) => <a href={url(n.path)}>{n.label}</a>)}{i === 1 && <a href={url('/credits/')}>Photo credits</a>}{i === 1 && <a href={SITE.repo}>Source on GitHub</a>}</nav>)}
+  </div>
+</footer>
+<style>
+  .site-foot { margin-top: var(--s-9); padding: 48px 0 120px; border-top: 1px solid var(--line); }
+  .wrap { display: grid; grid-template-columns: 1.7fr 1fr 1fr; gap: 32px; }
+  p { color: var(--ink-2); max-width: 32rem; margin-top: 12px; }
+  nav a { display: flex; align-items: center; min-height: 44px; text-decoration: none; }
+  nav a:hover { text-decoration: underline; }
+  @media (max-width: 760px) { .wrap { grid-template-columns: 1fr 1fr; } .wrap > div { grid-column: 1 / -1; } }
+</style>

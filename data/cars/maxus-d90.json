@@ -1,0 +1,143 @@
+{
+ "id": "maxus-d90",
+ "brand": "maxus",
+ "name": "Maxus D90 Max",
+ "url": "https://maxus.ae/SUV/D90",
+ "body": "Off-roader",
+ "size": "Full-size",
+ "powertrain": "ICE",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-02",
+ "price_aed": {
+  "from": 118000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": false,
+  "source": "https://maxus.ae/SUV/D90",
+  "note": "This is the dealer's starting price with VAT added by us."
+ },
+ "trims": [
+  "Executive Luxury 4x4"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 75,
+ "fuel_l100": 9.4,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 247,
+ "torque_nm": 410,
+ "accel_0_100": null,
+ "drive": "AWD",
+ "dims": {
+  "l": 5046,
+  "w": 2016,
+  "h": 1876,
+  "wb": 2950
+ },
+ "boot_l": 1350,
+ "frunk_l": 0,
+ "ground_mm": 246,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "8 speakers",
+  "awd": true,
+  "diff_lock": true,
+  "offroad_modes": null
+ },
+ "note": "The dealer's own pages disagree on the engine power, so have the engine written on your order. The same car is sold in Australia and New Zealand as the LDV D90.",
+ "sources": [
+  "https://maxus.ae/SUV/D90",
+  "https://maxus.ae/Static/pdf/D90-Specsheet.pdf",
+  "https://www.ancap.com.au/safety-ratings/ldv/d90/015f74",
+  "https://www.ancap.com.au/safety-ratings/ldv/d90/e20855",
+  "https://www.khaleejtimes.com/kt-network/maxus-unveils-four-all-new-models-at-al-naboodah-mobility-fest-2025",
+  "https://ldv.co.nz/media/4nwpyu0f/ldv-d90-range-spec-sheet-mar-26.pdf",
+  "https://www.ldvautomotive.com.au/vehicles/ldv-d90-suv/"
+ ],
+ "variants": [
+  {
+   "name": "Executive Luxury 4x4",
+   "price": 118000,
+   "vat_incl": false,
+   "price_source": "https://maxus.ae/SUV/D90",
+   "adds": [],
+   "note": "This is the only trim in the UAE sheet. It has 20-inch wheels, and the cooled seat is listed for the front passenger."
+  }
+ ],
+ "warranty": {
+  "years": 5,
+  "km": null,
+  "text": "5 years. Ask about the km limit"
+ },
+ "refs": {
+  "uae_launch": {
+   "url": "https://www.khaleejtimes.com/kt-network/maxus-unveils-four-all-new-models-at-al-naboodah-mobility-fest-2025",
+   "note": "The date is for this generation. The older D90 arrived in November 2019."
+  },
+  "boot_l": {
+   "url": "https://www.ldvautomotive.com.au/vehicles/ldv-d90-suv/",
+   "note": "This is with the third row folded and measured to the roof, from Australian figures for the same car."
+  },
+  "boot_l_third": {
+   "url": "https://www.ldvautomotive.com.au/vehicles/ldv-d90-suv/",
+   "note": "This is the space behind the third row, from Australian figures for the same car."
+  },
+  "ground_mm": {
+   "url": "https://ldv.co.nz/media/4nwpyu0f/ldv-d90-range-spec-sheet-mar-26.pdf",
+   "note": "This is from the official New Zealand sheet for the same car."
+  },
+  "fuel_tank_l": {
+   "url": "https://ldv.co.nz/media/4nwpyu0f/ldv-d90-range-spec-sheet-mar-26.pdf",
+   "note": "This is from the official New Zealand sheet for the same car."
+  },
+  "fuel_l100": {
+   "url": "https://ldv.co.nz/media/4nwpyu0f/ldv-d90-range-spec-sheet-mar-26.pdf",
+   "note": "This is from the official New Zealand sheet for the same car with four-wheel drive."
+  },
+  "warranty": {
+   "url": "https://maxus.ae/SUV/D90",
+   "note": "The km limit is not published."
+  }
+ },
+ "boot_l_third": 343,
+ "summary": "A seven-seat petrol off-roader for families who camp in the desert and want comfort for a modest price. It pairs three locking differentials with front massage seats for AED 123,900. The MG Rakan has the same body size for AED 110,662 with a longer warranty, so compare both before you sign.",
+ "good": [
+  "Three locking differentials and four-wheel drive",
+  "High ground clearance of 246 mm",
+  "Massage for the driver and front passenger",
+  "Six service centres in the UAE",
+  "Big boot with the third row folded"
+ ],
+ "bad": [
+  "No current crash test found",
+  "Km limit of the warranty not published",
+  "The D90 had cooling problems abroad",
+  "Thirsty, about 9.4 litres per 100 km",
+  "Towing weight not confirmed"
+ ]
+}

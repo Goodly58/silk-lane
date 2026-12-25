@@ -1,0 +1,134 @@
+{
+ "id": "hongqi",
+ "name": "Hongqi",
+ "group": "China FAW Group, a carmaker owned by China's central government",
+ "ownership": "state",
+ "founded": 1958,
+ "global_sales_2025": 460063,
+ "sales_2026_ytd": "Hongqi sold 137,800 cars in the first half of 2026, about 39% fewer than a year earlier. By the end of September, sales were about 42.5% lower than a year earlier.",
+ "countries": null,
+ "markets_note": "China is its main market. It also sells in the Gulf, Iraq, Norway, Poland, Czechia, Slovakia, Singapore, Thailand and, since August 2026, Indonesia, and it aims for more than 100 countries.",
+ "financial_health": [
+  "2026-10: Sales from January to September were about 42.5% lower than a year earlier, and September alone was 55% lower, at 17,917 cars.",
+  "2026-09: China's government is reorganising its carmakers: FAW is to take a stake in GAC, and GAC is to take over FAW's joint venture with Toyota.",
+  "2026-07: Hongqi sold 137,800 cars in the first half, about 39% fewer than a year earlier by our own sum, against a target of 550,000 for the year.",
+  "2026-01: Hongqi sold a record 460,063 cars in 2025, up 11.7%, and its owner FAW had revenue of more than 541.5 billion yuan.",
+  "2025: Its sales of electric and plug-in cars rose 29.8% to about 149,000, which was about 32% of all its sales.",
+  "2025: FAW bought 5% of Leapmotor for 3.74 billion yuan, and a range-extender Hongqi based on Leapmotor technology was planned for the second half of 2026."
+ ],
+ "exit_risk": 3,
+ "exit_risk_why": [
+  "It is the flagship brand of state-owned FAW, so the brand itself looks safe.",
+  "Its sales in China have fallen by about 40% in 2026.",
+  "Its UAE network is small and centred on Abu Dhabi.",
+  "The brand came to the UAE in 2018, but its dealer changed in 2023, and promised branches in Dubai and Sharjah never opened.",
+  "The planned reorganisation of FAW and GAC adds uncertainty."
+ ],
+ "uae": {
+  "distributor": "AlTawkilat Universal Motors, the only official dealer, owned by a Saudi group. It took over from OneRoad Automotive of Dubai",
+  "since": "2023-02",
+  "showrooms": 2,
+  "service_centres": 1,
+  "emirates": [
+   "Abu Dhabi",
+   "Fujairah"
+  ],
+  "warranty_vehicle": {
+   "years": 5,
+   "km": 150000,
+   "text": "5 years or 150,000 km on the electric E-HS9. The other Hongqi models are covered for 7 years, however far you drive."
+  },
+  "warranty_battery": {
+   "years": 8,
+   "km": 160000,
+   "text": "8 years or 160,000 km on the E-HS9, whichever comes first."
+  },
+  "service_plan": null,
+  "roadside": "7 years of roadside help from the first registration, with a free helpline at any hour.",
+  "home_charger": null,
+  "offers": "In October 2026 the dealer listed the 2023 E-HS9 from AED 190,900 and the 2024 Luxury trim at AED 269,900, with VAT. Other websites showed AED 322,900 or more, and we found no end date.",
+  "ota_updates": "no",
+  "ota_note": "The UAE manual of the E-HS9 says the dealer installs updates from a USB stick, and Arabic is missing from its list of menu languages.",
+  "carplay": "some",
+  "android_auto": "some",
+  "arabic_ui": "no",
+  "app": "No phone app for the UAE that we could find.",
+  "website": "https://www.hongqi-ae.com/en"
+ },
+ "resale_evidence": [
+  "2026-12: E-HS9 cars from 2022 to 2024, built for the Gulf, were advertised at AED 145,000 to AED 165,000, 48% to 59% below their original price.",
+  "2026-12: Compared with today's reduced prices for new ones, those used cars cost 23% to 46% less.",
+  "2026-12: New 2025 Flagships imported from China and Europe were advertised at AED 178,000 to AED 195,000, which holds used prices down.",
+  "2026-12: An imported 2021 E-HS9 with 15,000 km was advertised at AED 89,000, more than 70% below its original price.",
+  "2026-10: The dealer offered an approved used 2025 H6 Flagship with 19,903 km at AED 99,900, while new ones started at AED 129,900.",
+  "We found no promise from the dealer to buy cars back."
+ ],
+ "reliability_evidence": [
+  "2026-10: The car guide DriveArabia says the quality does not match its rivals, but it lists no known problems.",
+  "2026-10: A quick search found no official recall of the E-HS9, but it did not cover everything.",
+  "2025-09: A Norwegian motoring magazine reported repeated failures of the E-HS9's front air suspension in summer heat, and months of waiting for repairs.",
+  "2025-04: One Russian-speaking owner reported 10 repairs to an E-HS9 in two years, mostly to the main battery.",
+  "2025-03: Euro NCAP found a torn airbag in its crash test of the E-HS9, and Hongqi then tightened its quality checks.",
+  "Norwegian E-HS9 owners took joint legal action over slow winter charging and an overstated range, according to Wikipedia."
+ ],
+ "pros": [
+  "Flagship brand of state-owned FAW",
+  "Full-size electric SUV with six or seven seats",
+  "Five stars in the European crash test",
+  "Big official discounts",
+  "Seven years of roadside help"
+ ],
+ "cons": [
+  "Small dealer network in the UAE",
+  "No official showroom in Dubai",
+  "Sales fell sharply in 2026",
+  "The E-HS9 dates from 2020",
+  "Used cars sell for low prices",
+  "Only one electric or plug-in model here"
+ ],
+ "sources": [
+  "https://www.hongqi-ae.com/en",
+  "https://www.hongqi-ae.com/en/location",
+  "https://www.hongqi-ae.com/en/warranty",
+  "https://www.hongqi-ae.com/en/rsa",
+  "https://www.hongqi-ae.com/en/about",
+  "https://www.hongqi-ae.com/en/preowned",
+  "https://www.drivearabia.com/carprices/uae/hongqi/",
+  "https://gulfnews.com/business/retail/saudi-arabias-altawkilat-launches-uae-dealership-for-luxury-chinese-auto-brand-hongqi-1.1675828107479",
+  "https://www.thenationalnews.com/lifestyle/motoring/2023/02/09/hongqi-showcases-car-range-in-abu-dhabi",
+  "https://gulfnews.com/business/corporate-news/hongqi-motors-flagship-showroom-in-dubai-is-now-officially-open-1.1633362369853",
+  "https://www.oneroadgroup.com/en/news-en/group-information/407/",
+  "https://hongqiuae.com/",
+  "https://uae.icartea.com/en/dealers/dubai/hongqi-one-road-automotive-llc-87712",
+  "https://www.hyp-mobility.com/dealer-showrooms/hongqi",
+  "https://autonews.gasgoo.com/articles/news/faw-hongqi-2025-sales-reach-460063-vehicles-up-117-year-on-year-2007836925610430465",
+  "https://autonews.gasgoo.com/articles/news/faws-hongqi-targets-550000-vehicle-annual-sales-in-2026-2014171040806969345",
+  "https://autonews.gasgoo.com/articles/news/faw-middle-east-ships-1600-hongqi-vehicles-to-iraq-2109586668264054785",
+  "https://autonews.gasgoo.com/articles/news/hongqi-opens-first-showroom-in-indonesia-secures-88-orders-since-market-entry-2108192739203436545",
+  "https://www.chinaservicesinfo.com/s/202507/03/WS6865e3b3498edec913cdd1fa/chinas-hongqi-accelerates-global-expansion-h1-sales-up-11-8.html",
+  "https://carnewschina.com/2026/04/28/faws-hongqi-unveils-first-global-suv-potentially-with-leapmotor-technology/",
+  "https://carnewschina.com/2026/09/14/beijing-initiates-soe-automaker-consolidation-faw-and-gac-lead-the-way/",
+  "https://uae.yallamotor.com/new-cars/hongqi/e-hs9",
+  "https://www.dubicars.com/uae/new/hongqi",
+  "https://www.euroncap.com/en/results/hongqi/e-hs9/54344",
+  "https://www.mrjjxw.com/articles/2026-07-14/4470662.html",
+  "https://bestsellingcarsblog.com/2026/10/china-new-models-september-2026-hongqi-g919-vw-id-aura-t6-and-hyundai-ioniq-v-arrive/",
+  "https://data.carnewschina.com/database/hongqi",
+  "https://www.dubicars.com/2023-hongqi-ehs9-2023-hongqi-e-hs9-flagship-gcc-specs-luxury-electric-suv-under-warranty-full-service-history-1051936.html",
+  "https://www.dubicars.com/2025-hongqi-ehs9-1044144.html",
+  "https://www.dubicars.com/2021-hongqi-ehs9-electric-suv-low-mileage-16000-km-1042885.html",
+  "https://www.hongqi-ae.com/assets/ownermanual/EHS9/en.pdf",
+  "https://www.hongqi-ae.com/en/locations",
+  "https://www.motor.no/aktuelt/na-skal-hongqi-tale-norsk-sommervarme/329235"
+ ],
+ "calib": {
+  "flagship": "hongqi-ehs9",
+  "group_short": "FAW, China's oldest state carmaker",
+  "dealer_short": "AlTawkilat Universal Motors",
+  "resale": 3.0,
+  "resale_why": "Used E-HS9 cars cost 48% to 59% less than their original price, and new 2025 imports cost only AED 178,000 to AED 195,000.",
+  "reliability": 3.5,
+  "reliability_why": "Norwegian reports say the E-HS9's front air suspension fails in heat, and the only official service centre is in Abu Dhabi.",
+  "bottom_line": "Good for buyers who want a large luxury car from a state-owned brand at a reduced price. The main worry is poor reports about quality, along with few places for service and sales that fell about 40% in China."
+ }
+}

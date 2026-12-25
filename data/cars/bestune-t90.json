@@ -1,0 +1,162 @@
+{
+ "id": "bestune-t90",
+ "brand": "bestune",
+ "name": "Bestune T90",
+ "url": "https://bestuneae.com/t90/",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-11",
+ "price_aed": {
+  "from": 79500,
+  "to": 105000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://bestuneae.com/t90-financial-calculator/",
+  "note": "The dealer lists prices by trim without always naming the engine, so make sure the quote says 1.5 or 2.0 litre."
+ },
+ "trims": [
+  "1.5T Limousine",
+  "1.5T Premium",
+  "2.0T Limousine",
+  "2.0T Flago"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 60,
+ "fuel_l100": 7.2,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 166,
+ "torque_nm": 258,
+ "accel_0_100": 9.3,
+ "drive": "FWD",
+ "dims": {
+  "l": 4675,
+  "w": 1870,
+  "h": 1690,
+  "wb": 2772
+ },
+ "boot_l": 560,
+ "frunk_l": 0,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": null,
+  "massage": false,
+  "vent_seats": null,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": null,
+  "cam360": null,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": null,
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "Ask for the equipment list of the exact car you are buying, because only the 2.0T Limousine has a sheet we could check.",
+ "sources": [
+  "https://bestuneae.com/t90/",
+  "https://bestuneae.com/wp-content/uploads/2024/12/Bestune-T90-2.0-Limousine_Specs-1.pdf",
+  "https://bestuneae.com/t90-financial-calculator/",
+  "https://bestuneae.com/blog/best-suv-under-100000-aed-in-uae/",
+  "https://bestuneae.com/blog/chinese-car-prices-in-uae/",
+  "https://bestuneae.com/",
+  "https://bestuneae.com/wp-content/uploads/2026/04/Copy-of-T90-1080-x-1080-ENG-1024x1024.png",
+  "https://www.drivearabia.com/carprices/uae/bestune/bestune-t90/2026/",
+  "https://bestuneae.com/blog/new-segment-killer-suv-confirmed/",
+  "https://bestune-sa.com/wp-content/uploads/2025/08/Bestune-T90-single-page.pdf"
+ ],
+ "variants": [
+  {
+   "name": "1.5T Limousine",
+   "price": 79500,
+   "vat_incl": null,
+   "price_source": "https://bestuneae.com/t90-financial-calculator/",
+   "f": {},
+   "adds": [],
+   "note": "The dealer does not name the engine at this price. A listing site suggests it is the 1.5 litre, so check first."
+  },
+  {
+   "name": "1.5T Premium",
+   "price": 85000,
+   "vat_incl": null,
+   "price_source": "https://bestuneae.com/t90-financial-calculator/",
+   "f": {},
+   "adds": [],
+   "note": "We could not find what the extra AED 5,500 over the 1.5T Limousine buys, so ask the dealer."
+  },
+  {
+   "name": "2.0T Limousine",
+   "price": 101000,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/bestune/bestune-t90/2026/",
+   "power_hp": 225,
+   "torque_nm": 380,
+   "accel_0_100": 7.8,
+   "f": {
+    "hud": true,
+    "pano_roof": true,
+    "cam360": true
+   },
+   "adds": [
+    "Larger 2.0 litre engine",
+    "Eight-speed automatic gearbox",
+    "Head-up display",
+    "360 degree camera",
+    "Adaptive cruise control",
+    "Panoramic roof"
+   ],
+   "note": "This is the trim we know most about. Its price comes from a listing site."
+  },
+  {
+   "name": "2.0T Flago",
+   "price": 105000,
+   "vat_incl": null,
+   "price_source": "https://bestuneae.com/t90-financial-calculator/",
+   "power_hp": 225,
+   "torque_nm": 380,
+   "accel_0_100": 7.8,
+   "f": {},
+   "adds": [],
+   "note": "It has the same 2.0 litre engine and eight-speed gearbox. What it adds over the 2.0T Limousine is unclear."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/bestune/bestune-t90/2026/"
+  }
+ },
+ "summary": "A mid-size petrol SUV from a little-known brand, for buyers who want a big boot and a long warranty. The boot holds 560 litres, but there is no crash test and much of the equipment is not published. The Haval Jolion Max is cheaper than the 2.0 litre trims and easier to resell.",
+ "good": [
+  "Boot of 560 litres, larger than most rivals",
+  "Warranty of six years or 200,000 km",
+  "About 710 km on a tank",
+  "Head-up display on the 2.0T Limousine"
+ ],
+ "bad": [
+  "No crash test found",
+  "Only one service centre in the UAE",
+  "Apple CarPlay and Android Auto not confirmed",
+  "Equipment of the 1.5 litre trims is not published",
+  "Used Bestunes lose value quickly"
+ ]
+}

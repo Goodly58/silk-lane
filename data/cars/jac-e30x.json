@@ -1,0 +1,158 @@
+{
+ "id": "jac-e30x",
+ "brand": "jac",
+ "name": "JAC E30X",
+ "url": "https://jacuae.com/e30x/",
+ "body": "Hatch",
+ "size": "Compact",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-07",
+ "price_aed": {
+  "from": 69900,
+  "to": 107300,
+  "as_of": "2026-12",
+  "vat_incl": false,
+  "source": "https://jacuae.com/en/offers_lp/dsf26-e30x/",
+  "note": "The Comfort price was advertised without VAT, so we added it, and the Flagship price comes from the press and does not mention VAT."
+ },
+ "trims": [
+  "Comfort",
+  "Flagship"
+ ],
+ "battery_kwh": [
+  51.5
+ ],
+ "range_km": {
+  "value": 400,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 67,
+ "v800": false,
+ "ac_kw": 6.6,
+ "power_hp": 134,
+ "torque_nm": 175,
+ "accel_0_100": 7.8,
+ "drive": "FWD",
+ "dims": {
+  "l": 4025,
+  "w": 1770,
+  "h": 1560,
+  "wb": 2620
+ },
+ "boot_l": 250,
+ "frunk_l": null,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2023,
+  "note": "Chinese Yiwei 3 505 km Pro+ scored 86.6%, published January 2024. UAE Comfort omits side airbags, curtains and AEB.",
+  "tested": "China tested a better-equipped car with side airbags and automatic emergency braking."
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "4 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "An MG4 with the 64 kWh battery costs about AED 3,400 more than the Flagship, goes about 40 km further in summer and did better in crash tests. A 2024 report gave 8 years of battery cover, so confirm that with the dealer.",
+ "sources": [
+  "https://jacuae.com/e30x/",
+  "https://jacuae.com/e30x/documents/J01822-AHM-TF-JAC-E30X-Brochure-V3.pdf",
+  "https://jacuae.com/en/offers_lp/dsf26-e30x/",
+  "https://jacuae.com/en/al-habtoor-motors-introduces-jac-motors-first-electric-vehicle-jac-e30x-in-the-uae-2/",
+  "https://jacuae.com/",
+  "https://carswitch.com/uae/new-cars/jac/e30x",
+  "https://carprices.ae/brands/jac/2026/e30-x",
+  "https://www.drivearabia.com/news/2024/09/11/new-electric-vehicles-under-aed-200000-in-the-uae/",
+  "https://www.c-ncap.org.cn/evaluation/d1fa1485fc276a73aabf99db4cc2e3ff",
+  "https://www.autotimes.com.cn/news/202401/1724998.html",
+  "https://jacen.jac.com.cn/spec-e30x/"
+ ],
+ "variants": [
+  {
+   "name": "Comfort",
+   "price": 69900,
+   "vat_incl": false,
+   "price_source": "https://jacuae.com/en/offers_lp/dsf26-e30x/",
+   "f": {},
+   "adds": [],
+   "note": "It has front airbags only, a reversing camera, 16-inch wheels and a 12.8-inch screen.",
+   "ncap": {
+    "body": "none",
+    "stars": null,
+    "tested": "The stars of the E30X belong to a better-equipped car. The Comfort has no side airbags and no automatic emergency braking."
+   }
+  },
+  {
+   "name": "Flagship",
+   "price": 107300,
+   "vat_incl": "unclear",
+   "price_source": "https://carswitch.com/uae/new-cars/jac/e30x",
+   "f": {
+    "vent_seats": true,
+    "v2l": true,
+    "pano_roof": true,
+    "cam360": true,
+    "audio": "8 speakers"
+   },
+   "adds": [
+    "Side and curtain airbags",
+    "Automatic emergency braking",
+    "Adaptive cruise control",
+    "Panoramic roof and 360 degree camera",
+    "Cooled driver's seat",
+    "Power outlet from the battery"
+   ],
+   "note": "It also has a larger 15.6-inch screen and a charging box. The price comes only from the press, so ask the dealer."
+  }
+ ],
+ "warranty": {
+  "years": 5,
+  "km": 150000,
+  "text": "5 years or 150,000 km, whichever comes first"
+ },
+ "refs": {
+  "warranty": {
+   "url": "https://jacuae.com/en/offers_lp/dsf26-e30x/"
+  }
+ },
+ "summary": "A small electric hatchback for people who mostly drive in the city and can charge at home. It covers about 320 km in summer, and JAC has seven service centres here. The cheap Comfort lacks curtain airbags and automatic emergency braking, so we would only consider the Flagship.",
+ "good": [
+  "Comfort trim is cheap for an electric car",
+  "Seven service centres across the UAE",
+  "Wireless Apple CarPlay and Android Auto",
+  "Short at 4.03 metres, so easy to park",
+  "Flagship can power appliances from its battery"
+ ],
+ "bad": [
+  "No emergency braking or curtain airbags on Comfort",
+  "Boot of only 250 litres",
+  "Only about 320 km of range in summer",
+  "Crash test is Chinese, not Euro NCAP",
+  "Home charging limited to 6.6 kW"
+ ]
+}

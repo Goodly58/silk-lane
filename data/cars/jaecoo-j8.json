@@ -1,0 +1,194 @@
+{
+ "id": "jaecoo-j8",
+ "brand": "omoda-jaecoo",
+ "name": "Jaecoo J8 SHS",
+ "url": "https://omodajaecoo-dubai.ae/en/product/jaecoo/j8-shs/",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "PHEV",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-02",
+ "price_aed": {
+  "from": 144900,
+  "to": 169900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://omodajaecoo-dubai.ae/ar/product/jaecoo/j8-shs/",
+  "note": "Older pages show lower prices, so get the full price in writing."
+ },
+ "trims": [
+  "Luxury FWD 19.43 kWh - AED 144,900",
+  "Performance AWD 34.46 kWh - AED 169,900"
+ ],
+ "battery_kwh": [
+  19.43,
+  34.46
+ ],
+ "range_km": {
+  "value": 169,
+  "cycle": "NEDC"
+ },
+ "ev_range_km": 169,
+ "ev_cycle": "NEDC",
+ "total_range_km": 1300,
+ "fuel_tank_l": 70,
+ "fuel_l100": 6.8,
+ "dc_kw": 70,
+ "v800": false,
+ "ac_kw": 6.6,
+ "power_hp": 428,
+ "torque_nm": 580,
+ "accel_0_100": 5.8,
+ "drive": "FWD/AWD",
+ "dims": {
+  "l": 4820,
+  "w": 1930,
+  "h": 1710,
+  "wb": 2820
+ },
+ "boot_l": 738,
+ "frunk_l": null,
+ "ground_mm": 162,
+ "tow_kg": 1600,
+ "ncap": {
+  "body": "Euro NCAP",
+  "stars": 5,
+  "year": 2026,
+  "note": "Jaecoo 8 PHEV, published 16 Dec 2026; rating covers the European 4x4 plug-in trims"
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": "some",
+  "massage": "some",
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": null,
+  "audio": "Sony, 12 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "The five stars are for the European four-wheel-drive car. The Luxury here has front-wheel drive and six airbags, against ten in the Performance. The launch claim of 600 hp adds up the peak of each motor, while the whole car makes 428 hp.",
+ "sources": [
+  "https://omodajaecoo-dubai.ae/ar/product/jaecoo/j8-shs/",
+  "https://omodajaecoo-dubai.ae/wp-content/uploads/2026/05/JAECOO-J8-SHS-Catalogue-Autorun-compressed.pdf",
+  "https://omodajaecoo-dubai.ae/en/product/jaecoo/j8-shs/",
+  "https://www.zigwheels.ae/car-news/jaecoo-j8-shs-powertrain-explained-two-super-hybrid-choices-up-to-169-km-on-electric-power-alone",
+  "https://www.drivearabia.com/carprices/uae/jaecoo/jaecoo-j8/2026/",
+  "https://www.apnnews.com/omodajaecoo-uae-launches-flagship-jaecoo-j8-shs-at-super-hybrid-night-in-dubai/",
+  "https://www.carexpert.com.au/car-reviews/2026-jaecoo-j8-shs-review",
+  "https://jaecoo.co.uk/jaecoo-8/",
+  "https://www.euroncap.com/assessments/jaecoo/8/1277/",
+  "https://www.omodajaecoo.com.au/sites/default/files/2026-07/230_25_Jaecoo_J8_Spec_Sheet_AU_SHS%20UPDATES_v0.2.pdf"
+ ],
+ "added": "2026-12",
+ "variants": [
+  {
+   "name": "SHS Luxury",
+   "price": 144900,
+   "vat_incl": true,
+   "price_source": "https://omodajaecoo-dubai.ae/en/installment-calculator/",
+   "battery_kwh": 19.43,
+   "range_km": {
+    "value": 90,
+    "cycle": "NEDC"
+   },
+   "ev_range_km": 90,
+   "ev_cycle": "NEDC",
+   "dc_kw": 28,
+   "ac_kw": 6.6,
+   "power_hp": 306,
+   "torque_nm": 450,
+   "accel_0_100": 9.0,
+   "drive": "FWD",
+   "f": {
+    "hud": false,
+    "massage": false,
+    "audio": "Sony, 12 speakers",
+    "awd": false,
+    "offroad_modes": false
+   },
+   "note": "Front-wheel drive with six airbags, leather seats and heated and cooled front seats. Fast charging from 30 to 80 percent takes 25 minutes.",
+   "adds": [],
+   "fuel_l100": 5.4
+  },
+  {
+   "name": "SHS Performance",
+   "price": 169900,
+   "vat_incl": true,
+   "price_source": "https://omodajaecoo-dubai.ae/en/installment-calculator/",
+   "battery_kwh": 34.46,
+   "range_km": {
+    "value": 169,
+    "cycle": "NEDC"
+   },
+   "ev_range_km": 169,
+   "ev_cycle": "NEDC",
+   "dc_kw": 70,
+   "ac_kw": 6.6,
+   "power_hp": 428,
+   "torque_nm": 580,
+   "accel_0_100": 5.8,
+   "drive": "AWD",
+   "f": {
+    "hud": true,
+    "massage": true,
+    "audio": "Sony, 14 speakers",
+    "awd": true,
+    "offroad_modes": true
+   },
+   "adds": [
+    "Four-wheel drive and off-road modes",
+    "Larger 34.46 kWh battery",
+    "70 kW fast charging",
+    "Suspension that adjusts itself",
+    "Head-up display and front massage seats",
+    "Ten airbags instead of six"
+   ],
+   "note": "The second row also gets heated and cooled seats. Fast charging from 30 to 80 percent takes 20 minutes."
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://www.omodajaecoo.com.au/sites/default/files/2026-07/230_25_Jaecoo_J8_Spec_Sheet_AU_SHS%20UPDATES_v0.2.pdf"
+  },
+  "boot_l_third": {
+   "url": "https://www.omodajaecoo.com.au/sites/default/files/2026-07/230_25_Jaecoo_J8_Spec_Sheet_AU_SHS%20UPDATES_v0.2.pdf",
+   "note": "This comes from the official Australian sheet for the same car."
+  },
+  "ncap": {
+   "url": "https://www.euroncap.com/assessments/jaecoo/8/1277/"
+  },
+  "ground_mm": {
+   "url": "https://jaecoo.co.uk/jaecoo-8/",
+   "note": "This comes from the official UK page for the four-wheel-drive car, and a Polish table says it is measured with the car loaded."
+  }
+ },
+ "boot_l_third": 200,
+ "summary": "A seven-seat plug-in hybrid SUV for families who can charge at home. It has five stars from Euro NCAP, and the Performance trim does about 116 km on electricity in summer and reaches 100 km/h in 5.8 seconds for AED 169,900. Accept a boot of only 200 litres when all seven seats are in use.",
+ "good": [
+  "Five stars from Euro NCAP in 2026",
+  "About 116 km electric in summer on Performance",
+  "Boot of 738 litres with the third row folded",
+  "Performance has four-wheel drive and 428 hp",
+  "Cooled front seats and panoramic roof on both trims"
+ ],
+ "bad": [
+  "Only 200 litres of boot behind the third row",
+  "Luxury manages about 62 km on electricity",
+  "Luxury fast charging tops out at 28 kW",
+  "Sits lower than average, at 162 mm",
+  "No used prices yet to judge resale"
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "id": "voyah-dream",
+ "brand": "voyah",
+ "name": "Voyah Dream",
+ "url": "https://voyahuae.com/models/voyah-dream",
+ "body": "MPV",
+ "size": "Full",
+ "powertrain": "PHEV",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-05",
+ "price_aed": {
+  "from": 280000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://voyahuae.com/models/voyah-dream",
+  "note": "The official site does not say if VAT is included, and DriveArabia lists about AED 265,000, so ask for the full price in writing."
+ },
+ "trims": [
+  "N4 (43 kWh) AED 280,000"
+ ],
+ "battery_kwh": [
+  43
+ ],
+ "range_km": {
+  "value": 185,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": 185,
+ "total_range_km": 915,
+ "fuel_tank_l": 51,
+ "fuel_l100": 6.7,
+ "dc_kw": 80,
+ "v800": false,
+ "ac_kw": 6.6,
+ "power_hp": 416,
+ "torque_nm": 620,
+ "accel_0_100": 5.9,
+ "drive": "AWD",
+ "dims": {
+  "l": 5315,
+  "w": 1985,
+  "h": 1800,
+  "wb": 3200
+ },
+ "boot_l": 2700,
+ "frunk_l": null,
+ "ground_mm": 133,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2023,
+  "note": "86.3% overall under the 2021 protocol, tested as the Chinese Dreamer"
+ },
+ "f": {
+  "carplay": "no",
+  "aa": null,
+  "hud": null,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": true,
+  "lidar": null,
+  "noa": false,
+  "v2l": null,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": null,
+  "audio": "Dynaudio, 10 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The seats are laid out as two, two and three. The brochure claims 185 km on electricity and 915 km in total, but expect less in a UAE summer.",
+ "sources": [
+  "https://voyahuae.com/models/voyah-dream",
+  "https://voyahwebstorageaccount.blob.core.windows.net/media/documents/Dream_Brochure_GCC_2026_EN.pdf",
+  "https://www.drivearabia.com/carprices/uae/voyah/voyah-dream/2026/",
+  "https://www.yallamotor.com/en/news/voyah-launches-luxury-electric-vehicles-in-the-uae-53588",
+  "https://www.chinaservicesinfo.com/s/202511/13/WS6939121b498e368550338b26/voyah-dream-surpasses-150-000-deliveries.html",
+  "https://carnewschina.com/2024/09/20/new-voyah-dreamer-with-huawei-tech-entered-market-starting-at-46700-usd/",
+  "https://www.contactcars.com/en/new-cars/voyah-dream/90f8b8a71928",
+  "https://www.zigwheels.ae/new-cars/voyah/dream",
+  "https://www.c-ncap.org.cn/evaluation/9c7f4c7c1d2edf5be94a34ff1cfa7a37"
+ ],
+ "variants": [
+  {
+   "name": "N4",
+   "price": 280000,
+   "price_source": "https://voyahuae.com/models/voyah-dream",
+   "range_km": {
+    "value": 185,
+    "cycle": "WLTC"
+   },
+   "ev_range_km": 185,
+   "ev_cycle": "WLTC",
+   "total_range_km": 915,
+   "note": "The only trim sold here. Fast charging from 20 to 80 percent takes 30 minutes.",
+   "adds": []
+  }
+ ],
+ "warranty": {
+  "years": 5,
+  "km": 100000,
+  "text": "5 years or 100,000 km, whichever comes first"
+ },
+ "warranty_battery": {
+  "years": 8,
+  "km": 160000,
+  "text": "8 years or 160,000 km, whichever comes first"
+ },
+ "refs": {
+  "boot_l": {
+   "url": "https://carnewschina.com/2024/09/20/new-voyah-dreamer-with-huawei-tech-entered-market-starting-at-46700-usd/",
+   "note": "This Chinese figure is measured up to the roof, so do not compare it with boots measured below the windows."
+  },
+  "boot_l_third": {
+   "url": "https://www.contactcars.com/en/new-cars/voyah-dream/90f8b8a71928"
+  },
+  "fuel_tank_l": {
+   "url": "https://www.zigwheels.ae/new-cars/voyah/dream",
+   "note": "The UAE brochure gives no tank size, and the 2026 Chinese car has 65 litres."
+  },
+  "ncap": {
+   "url": "https://www.c-ncap.org.cn/evaluation/9c7f4c7c1d2edf5be94a34ff1cfa7a37"
+  }
+ },
+ "boot_l_third": 348,
+ "summary": "A plush seven-seat van for large families and chauffeur-driven owners, running on electricity or petrol. The second row has cooled massage seats, and it does about 148 km on electricity in summer. It has no Apple CarPlay, and the plug-in hybrid Forthing V9 costs AED 110,100 less.",
+ "good": [
+  "Cooled, heated massage seats in the first two rows",
+  "About 148 km on electricity in summer",
+  "Air suspension and electric sliding doors",
+  "Strong 416 hp with four-wheel drive",
+  "Five stars in the Chinese crash test"
+ ],
+ "bad": [
+  "No Apple CarPlay",
+  "Car warranty stops at 100,000 km",
+  "Low to the ground at 133 mm",
+  "Costs far more than the average people carrier",
+  "Resale value in the UAE is uncertain"
+ ]
+}

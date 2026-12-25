@@ -1,0 +1,150 @@
+{
+ "id": "soueast-s06",
+ "brand": "soueast",
+ "name": "Soueast S06 (petrol)",
+ "url": "https://soueastuae.com/s06",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025",
+ "price_aed": {
+  "from": 79900,
+  "to": 99000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/soueast/soueast-s06/2027/",
+  "note": "These are starting prices from a UAE car site for the 2027 model year."
+ },
+ "trims": [
+  "Comfort",
+  "Luxury"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 57,
+ "fuel_l100": 7.3,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 154,
+ "torque_nm": 230,
+ "accel_0_100": 9,
+ "drive": "FWD",
+ "dims": {
+  "l": 4616,
+  "w": 1908,
+  "h": 1685,
+  "wb": 2720
+ },
+ "boot_l": null,
+ "frunk_l": null,
+ "ground_mm": 190,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "4 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The fuel use and the acceleration time are for the Comfort. No figures were found for the stronger Luxury.",
+ "sources": [
+  "https://soueastuae.com/s06",
+  "https://soueastuae.com/front-asset/brochure/Brochure-S06.pdf",
+  "https://soueastuae.com/blog/elite-group-holding-unveils-soueast-motor-in-the-uae-redefining-the-future-of-mobility",
+  "https://www.drivearabia.com/carprices/uae/soueast/soueast-s06/2027/",
+  "https://www.yallamotor.com/news/soueast-s06-price-in-uae-specs-and-review-53934"
+ ],
+ "variants": [
+  {
+   "name": "Comfort",
+   "price": 79900,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/soueast/soueast-s06/2027/",
+   "f": {},
+   "adds": [],
+   "note": "It has a 1.5-litre turbo engine, a six-speed automatic gearbox with two clutches and 18-inch wheels."
+  },
+  {
+   "name": "Luxury",
+   "price": 99000,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/soueast/soueast-s06/2027/",
+   "power_hp": 194,
+   "torque_nm": 290,
+   "dims": {
+    "l": 4616,
+    "w": 1908,
+    "h": 1690,
+    "wb": 2720
+   },
+   "f": {
+    "vent_seats": true,
+    "cam360": true,
+    "pano_roof": true,
+    "audio": "Sony, 8 speakers"
+   },
+   "adds": [
+    "194 hp engine instead of 154 hp",
+    "Cooled seats",
+    "Panoramic roof",
+    "Camera view all round the car",
+    "Adaptive cruise control",
+    "15.6-inch screen"
+   ],
+   "note": "It has a 1.6-litre turbo engine, a seven-speed automatic gearbox with two clutches and 20-inch wheels.",
+   "unknown": [
+    "accel_0_100",
+    "fuel_l100"
+   ]
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/soueast/soueast-s06/2027/",
+   "note": "This is for the 1.5-litre Comfort, and the car site does not name the test."
+  },
+  "uae_launch": {
+   "url": "https://www.yallamotor.com/news/soueast-s06-price-in-uae-specs-and-review-53934",
+   "note": "The exact month is not published, but the petrol S06 was on Soueast's UAE website by July 2025."
+  }
+ },
+ "summary": "A petrol family SUV with five seats, for buyers who cannot plug in and want plenty of equipment. The Luxury trim has cooled seats, a panoramic roof and a Sony sound system for AED 99,000. The Haval Jolion Max costs AED 83,895 and has a stronger dealer network, but less equipment than the Luxury.",
+ "good": [
+  "Apple CarPlay and Android Auto on both trims",
+  "Voice control in Arabic",
+  "Cooled seats and panoramic roof on the Luxury",
+  "Air vents for the rear seats"
+ ],
+ "bad": [
+  "No crash test found",
+  "Boot size is not published",
+  "Surround camera only on the Luxury",
+  "Comfort seats are adjusted by hand",
+  "Warranty terms for this model are unconfirmed"
+ ]
+}

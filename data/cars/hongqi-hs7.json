@@ -1,0 +1,181 @@
+{
+ "id": "hongqi-hs7",
+ "brand": "hongqi",
+ "name": "Hongqi HS7",
+ "url": "https://www.hongqi-ae.com/en/car/hs7-fl",
+ "body": "SUV",
+ "size": "Large",
+ "powertrain": "ICE",
+ "seats": [
+  6,
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-03",
+ "price_aed": {
+  "from": 149900,
+  "to": 169900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.hongqi-ae.com/en/car/hs7-fl",
+  "note": "These are Hongqi's UAE prices for the 2025 model, with VAT."
+ },
+ "trims": [
+  "2.0T Comfortable 2WD 6 Seats",
+  "2.0T Luxury 4WD 7 Seats",
+  "2.0T Deluxe 4WD 7 Seats"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 69,
+ "fuel_l100": 7.7,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 248,
+ "torque_nm": 380,
+ "accel_0_100": 8.5,
+ "drive": "FWD",
+ "dims": {
+  "l": 4995,
+  "w": 1960,
+  "h": 1760,
+  "wb": 2920
+ },
+ "boot_l": null,
+ "frunk_l": 0,
+ "ground_mm": 160,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "Dynaudio, 10 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "Hongqi does not publish the boot size with the third row folded. The full UAE fuel table shows higher use than the short price cards.",
+ "sources": [
+  "https://www.hongqi-ae.com/en/car/hs7-fl",
+  "https://www.hongqi-ae.com/assets/hs7-fl/HS7-catalogue-UAE-EN-v2.pdf",
+  "https://www.aetoswire.com/en/news/hongqi20032025",
+  "https://www.bitauto.com/global/hongqi/hs7/config/",
+  "https://www.ciasi.org.cn/uploads/files/%E7%BA%A2%E6%97%97HS7.pdf",
+  "https://hongqi.ru/models/novyi-hs7",
+  "https://www.hongqi-ae.com/en/warranty"
+ ],
+ "variants": [
+  {
+   "name": "2.0T Comfortable 2WD 6 Seats",
+   "price": 149900,
+   "vat_incl": true,
+   "price_source": "https://www.hongqi-ae.com/en/car/hs7-fl",
+   "seats": [
+    6
+   ],
+   "f": {},
+   "adds": [],
+   "note": "It has six seats and two-wheel drive. The six-seat layout is not listed with four-wheel drive."
+  },
+  {
+   "name": "2.0T Luxury 4WD 7 Seats",
+   "price": 154900,
+   "vat_incl": true,
+   "price_source": "https://www.hongqi-ae.com/en/car/hs7-fl",
+   "drive": "AWD",
+   "accel_0_100": 8.8,
+   "fuel_l100": 8.18,
+   "seats": [
+    7
+   ],
+   "f": {
+    "awd": true,
+    "offroad_modes": true
+   },
+   "adds": [
+    "Four-wheel drive",
+    "A seventh seat",
+    "Off-road mode"
+   ],
+   "note": "It costs only AED 5,000 more than the six-seat car."
+  },
+  {
+   "name": "2.0T Deluxe 4WD 7 Seats",
+   "price": 169900,
+   "vat_incl": true,
+   "price_source": "https://www.hongqi-ae.com/en/car/hs7-fl",
+   "drive": "AWD",
+   "accel_0_100": 8.8,
+   "fuel_l100": 8.18,
+   "seats": [
+    7
+   ],
+   "f": {
+    "awd": true,
+    "offroad_modes": true,
+    "hud": true,
+    "audio": "Dynaudio, 12 speakers"
+   },
+   "adds": [
+    "Head-up display",
+    "Suspension that adapts to the road",
+    "12 speakers instead of 10",
+    "Memory for the driver's seat"
+   ]
+  }
+ ],
+ "boot_l_third": 210,
+ "refs": {
+  "boot_l_third": {
+   "url": "https://hongqi.ru/models/novyi-hs7",
+   "note": "This is with all seven seats in use, and the space behind the second row is not published."
+  },
+  "warranty": {
+   "url": "https://www.hongqi-ae.com/en/warranty"
+  }
+ },
+ "warranty": {
+  "years": 7,
+  "km": null,
+  "text": "7 years with unlimited km",
+  "unlimited": true
+ },
+ "warranty_battery": {
+  "years": null,
+  "km": null,
+  "text": ""
+ },
+ "summary": "A six or seven-seat petrol SUV for larger families who want plenty of equipment. It has adaptive cruise control and Dynaudio sound as standard. We would look first at the Chery Tiggo 9, which costs less, is better equipped and comes from a stronger brand here.",
+ "good": [
+  "Choice of six or seven seats",
+  "Cooled seats and 360 degree camera included",
+  "Dynaudio sound with at least 10 speakers",
+  "Adaptive cruise control on the cheapest trim",
+  "Warranty of 7 years with no km limit"
+ ],
+ "bad": [
+  "Slow, at 8.5 seconds or more to 100 km/h",
+  "Only one service centre, in Abu Dhabi",
+  "No star-rated crash test found",
+  "Hongqi cars lose value fast",
+  "Only 210 litres of boot behind the third row"
+ ]
+}

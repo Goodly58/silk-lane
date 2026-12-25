@@ -1,0 +1,219 @@
+{
+ "id": "jetour-g700-topfire",
+ "brand": "jetour",
+ "name": "Jetour G700 TopFire",
+ "url": "https://www.jetouruae.com/en/new-models/jetour-g700topfire/",
+ "body": "Off-roader",
+ "size": "Full",
+ "powertrain": "PHEV",
+ "seats": [
+  5,
+  6
+ ],
+ "uae_status": "pre-order",
+ "uae_launch": "2026-09",
+ "price_aed": {
+  "from": 229000,
+  "to": 259000,
+  "as_of": "2026-12",
+  "vat_incl": false,
+  "source": "https://www.yallamotor.com/news/jetour-g700-topfire-launched-uae-price-specs-55671",
+  "note": "These are pre-order prices quoted without VAT, which we added, and Jetour's own site shows none yet."
+ },
+ "trims": [
+  "TopFire"
+ ],
+ "battery_kwh": [
+  34.13
+ ],
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 100,
+ "fuel_l100": 8.2,
+ "dc_kw": 170,
+ "v800": null,
+ "ac_kw": null,
+ "power_hp": 892,
+ "torque_nm": 1135,
+ "accel_0_100": 5.4,
+ "drive": "AWD",
+ "dims": {
+  "l": 5272,
+  "w": 2150,
+  "h": 2043,
+  "wb": 2870
+ },
+ "boot_l": 966,
+ "frunk_l": 0,
+ "ground_mm": 230,
+ "tow_kg": null,
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "Not tested"
+ },
+ "f": {
+  "carplay": "listed",
+  "aa": "listed",
+  "hud": false,
+  "massage": null,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": null,
+  "audio": "12 speakers, or Lexicon with 18 on the Flagship",
+  "awd": true,
+  "diff_lock": true,
+  "offroad_modes": true
+ },
+ "note": "Deliveries are expected by March 2027. Folding the Flagship's third row gives 719 litres of boot, against 224 with every seat up.",
+ "sources": [
+  "https://www.jetouruae.com/en/new-models/jetour-g700topfire/",
+  "https://www.yallamotor.com/news/jetour-g700-topfire-launched-uae-price-specs-55671",
+  "https://www.drivearabia.com/carprices/uae/jetour/jetour-g700/2027/",
+  "https://www.jetouruae.com/static/pdfs/g700-topfire-final-brochure.pdf"
+ ],
+ "variants": [
+  {
+   "name": "Comfort",
+   "price": 229000,
+   "vat_incl": false,
+   "price_source": "https://www.dubicars.com/news/jetour-g700-topfire-launched-uae-price-specs.html",
+   "battery_kwh": 34.13,
+   "dc_kw": 170,
+   "accel_0_100": 5.4,
+   "seats": [
+    5
+   ],
+   "boot_l": 966,
+   "ground_mm": 230,
+   "tow_kg": 2500,
+   "f": {
+    "carplay": "listed",
+    "aa": "listed",
+    "hud": false,
+    "massage": false,
+    "vent_seats": true,
+    "air_susp": false,
+    "v2l": true,
+    "fridge": false,
+    "pano_roof": true,
+    "rear_screen": false,
+    "audio": "12 speakers",
+    "diff_lock": true
+   },
+   "note": "It has five seats and a 966-litre boot. The locking axles, all-terrain tyres and special shock absorbers are all standard.",
+   "adds": []
+  },
+  {
+   "name": "Flagship",
+   "price": 259000,
+   "vat_incl": false,
+   "price_source": "https://www.dubicars.com/news/jetour-g700-topfire-launched-uae-price-specs.html",
+   "battery_kwh": 34.13,
+   "dc_kw": 170,
+   "accel_0_100": 5.4,
+   "seats": [
+    6
+   ],
+   "boot_l": 719,
+   "ground_mm": 230,
+   "tow_kg": 2500,
+   "f": {
+    "carplay": "listed",
+    "aa": "listed",
+    "hud": false,
+    "massage": true,
+    "vent_seats": true,
+    "air_susp": false,
+    "v2l": true,
+    "fridge": true,
+    "pano_roof": true,
+    "rear_screen": true,
+    "audio": "Lexicon, 18 speakers",
+    "diff_lock": true
+   },
+   "adds": [
+    "Six electric seats in three rows",
+    "Driver assistance and a knee airbag",
+    "Lexicon sound with 18 speakers",
+    "17.3-inch rear screen and a fridge",
+    "Leather seats",
+    "Massage in the first two rows"
+   ],
+   "note": "It has the same engine and off-road parts as the Comfort, so you pay for the cabin.",
+   "boot_l_third": 224
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://www.jetouruae.com/static/pdfs/g700-topfire-final-brochure.pdf",
+   "note": "This is the five-seat Comfort, while the six-seat Flagship has 224 litres, or 719 with the third row folded."
+  },
+  "boot_l_third": {
+   "url": "https://www.jetouruae.com/static/pdfs/g700-topfire-final-brochure.pdf"
+  },
+  "ground_mm": {
+   "url": "https://www.jetouruae.com/static/pdfs/g700-topfire-final-brochure.pdf",
+   "note": "The UAE and Qatar brochures say 230 mm, though Jetour's Saudi site says 320 mm."
+  },
+  "accel_0_100": {
+   "url": "https://www.jetouruae.com/static/pdfs/g700-topfire-final-brochure.pdf"
+  },
+  "seats": {
+   "url": "https://www.jetouruae.com/static/pdfs/g700-topfire-final-brochure.pdf"
+  },
+  "dims": {
+   "url": "https://www.jetouruae.com/static/pdfs/g700-topfire-final-brochure.pdf"
+  },
+  "fuel_tank_l": {
+   "url": "https://www.jetouruae.com/static/pdfs/g700-topfire-final-brochure.pdf"
+  },
+  "fuel_l100": {
+   "url": "https://www.jetouruae.com/static/pdfs/g700-topfire-final-brochure.pdf",
+   "note": "This is the fuel use once the battery is empty."
+  },
+  "battery_kwh": {
+   "url": "https://www.jetouruae.com/static/pdfs/g700-topfire-final-brochure.pdf"
+  },
+  "dc_kw": {
+   "url": "https://www.jetouruae.com/static/pdfs/g700-topfire-final-brochure.pdf"
+  },
+  "f.hud": {
+   "url": "https://www.jetouruae.com/static/pdfs/g700-topfire-final-brochure.pdf",
+   "note": "The full UAE equipment table does not list one."
+  }
+ },
+ "boot_l_third": 224,
+ "warranty": {
+  "years": 8,
+  "km": 300000,
+  "text": "8 years or 300,000 km, whichever comes first"
+ },
+ "summary": "A tougher factory-built G700 for people who truly drive in deep sand and over rocks. It adds locking axles on every trim, all-terrain tyres and special shock absorbers. It is still a pre-order, and the normal G700 Luxury already has locking axles for AED 31,500 less.",
+ "good": [
+  "Locking front and rear axles on both trims",
+  "Adjustable shock absorbers and all-terrain tyres",
+  "Can drive through 950 mm of water",
+  "Warranty of 8 years or 300,000 km",
+  "892 hp, about double the average off-roader"
+ ],
+ "bad": [
+  "Pre-order only for now",
+  "No crash test found",
+  "Electric range is not published",
+  "Costs well above the normal G700",
+  "Weighs over 3.3 tonnes"
+ ]
+}

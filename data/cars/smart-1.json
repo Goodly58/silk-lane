@@ -1,0 +1,238 @@
+{
+ "id": "smart-1",
+ "brand": "smart",
+ "name": "smart #1",
+ "url": "https://uae.smart.com/en/models/smart-1",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-10",
+ "price_aed": {
+  "from": 99900,
+  "to": 148900,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://uae.smart.com/en/models/smart-1",
+  "note": null
+ },
+ "trims": [
+  "Pro+",
+  "Premium",
+  "Premium SPL",
+  "BRABUS",
+  "BRABUS SPL"
+ ],
+ "battery_kwh": [
+  66
+ ],
+ "range_km": {
+  "value": 440,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 150,
+ "v800": false,
+ "ac_kw": 22,
+ "power_hp": 422,
+ "torque_nm": 543,
+ "accel_0_100": 3.9,
+ "drive": "RWD/AWD",
+ "dims": {
+  "l": 4270,
+  "w": 1822,
+  "h": 1636,
+  "wb": 2750
+ },
+ "boot_l": 313,
+ "frunk_l": 15,
+ "ground_mm": 182,
+ "tow_kg": null,
+ "ncap": {
+  "body": "Euro NCAP",
+  "stars": 5,
+  "year": 2022,
+  "note": null
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": true,
+  "massage": null,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": null,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "Beats, 13 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The battery holds 66 kWh, of which 62 kWh can be used. It can charge at up to 22 kW on a suitable normal charging point.",
+ "sources": [
+  "https://uae.smart.com/en/models/smart-1",
+  "https://www.drivearabia.com/carprices/uae/smart/"
+ ],
+ "variants": [
+  {
+   "name": "Pro+",
+   "price": 99900,
+   "price_source": "https://uae.smart.com/en/models/smart-1",
+   "battery_kwh": [
+    66
+   ],
+   "range_km": {
+    "value": 420,
+    "cycle": "WLTP"
+   },
+   "power_hp": 268,
+   "torque_nm": 343,
+   "accel_0_100": 6.7,
+   "drive": "RWD",
+   "f": {
+    "vent_seats": false,
+    "awd": false,
+    "audio": "5 speakers",
+    "pano_roof": false
+   },
+   "note": "It has heated electric front seats and 19-inch wheels, but no panoramic roof and no automatic parking.",
+   "adds": []
+  },
+  {
+   "name": "Premium",
+   "price": 114900,
+   "price_source": "https://uae.smart.com/en/models/smart-1",
+   "battery_kwh": [
+    66
+   ],
+   "range_km": {
+    "value": 440,
+    "cycle": "WLTP"
+   },
+   "power_hp": 268,
+   "torque_nm": 343,
+   "accel_0_100": 6.7,
+   "drive": "RWD",
+   "f": {
+    "vent_seats": false,
+    "awd": false,
+    "audio": "Beats, 13 speakers",
+    "pano_roof": true
+   },
+   "adds": [
+    "Beats sound system",
+    "Panoramic roof",
+    "Automatic parking",
+    "Duo-leather seats"
+   ]
+  },
+  {
+   "name": "Premium SPL Edition",
+   "price": 116900,
+   "price_source": "https://uae.smart.com/en/models/smart-1",
+   "battery_kwh": [
+    66
+   ],
+   "range_km": {
+    "value": 440,
+    "cycle": "WLTP"
+   },
+   "power_hp": 268,
+   "torque_nm": 343,
+   "accel_0_100": 6.7,
+   "drive": "RWD",
+   "f": {
+    "vent_seats": false,
+    "awd": false,
+    "audio": "Beats, 13 speakers",
+    "pano_roof": true
+   },
+   "adds": [
+    "Special styling",
+    "Headlights that adapt their high beam"
+   ],
+   "note": "Apart from these, its sheet matches the Premium."
+  },
+  {
+   "name": "BRABUS",
+   "price": 139900,
+   "price_source": "https://uae.smart.com/en/models/smart-1",
+   "battery_kwh": [
+    66
+   ],
+   "range_km": {
+    "value": 400,
+    "cycle": "WLTP"
+   },
+   "power_hp": 422,
+   "torque_nm": 543,
+   "accel_0_100": 3.9,
+   "drive": "AWD",
+   "f": {
+    "vent_seats": true,
+    "awd": true,
+    "audio": "Beats, 13 speakers",
+    "pano_roof": true
+   },
+   "adds": [
+    "Four-wheel drive and 422 hp",
+    "Cooled front seats",
+    "Suede-like microfibre seats",
+    "BRABUS 19-inch wheels"
+   ],
+   "note": "Its summer range is about 30 km shorter than the Premium."
+  },
+  {
+   "name": "BRABUS SPL Edition",
+   "price": 148900,
+   "price_source": "https://uae.smart.com/en/models/smart-1",
+   "battery_kwh": [
+    66
+   ],
+   "range_km": {
+    "value": 400,
+    "cycle": "WLTP"
+   },
+   "power_hp": 422,
+   "torque_nm": 543,
+   "accel_0_100": 3.9,
+   "drive": "AWD",
+   "f": {
+    "vent_seats": true,
+    "awd": true,
+    "audio": "Beats, 13 speakers",
+    "pano_roof": true
+   },
+   "adds": [
+    "Special styling"
+   ],
+   "note": "Its sheet matches the BRABUS, so the extra money buys looks."
+  }
+ ],
+ "summary": "A small electric SUV for city drivers and couples who can charge at home. The Pro+ costs AED 99,900 and still brings five Euro NCAP stars, a head-up display and a surround camera. The boot holds only 313 litres, so families should look at something larger.",
+ "good": [
+  "Five Euro NCAP stars in 2022",
+  "Head-up display and surround camera on every trim",
+  "Wireless Apple CarPlay and Android Auto",
+  "About 350 km in summer for the Premium",
+  "BRABUS reaches 100 km/h in 3.9 seconds"
+ ],
+ "bad": [
+  "Boot of only 313 litres",
+  "Cooled seats only on the BRABUS trims",
+  "Only two service centres in the UAE",
+  "Updates over the air are not confirmed"
+ ]
+}

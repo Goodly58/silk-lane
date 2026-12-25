@@ -1,0 +1,183 @@
+---
+import '@/features/brands/brand.css';
+import { ArrowLeft, ArrowRight, Check, Minus } from 'lucide-react';
+import { CardActions } from '@/components/Actions';
+import { CarCard, priceText } from '@/components/CarCard';
+import { CarPic, pickPic, shapeOf } from '@/components/Pictures';
+import { Pot } from '@/components/Score';
+import { StrengthMark } from '@/features/brands/Mark';
+import { familyOf, shareNote } from '@/features/brands/families';
+import { longDate, newsOf, questions, RISK_TEXT, salesText, serviceFacts, source, sourceList, summary } from '@/features/brands/facts';
+import { LineUp } from '@/features/brands/LineUp';
+import { phrase, plain, sentence, timeline } from '@/features/brands/plain';
+import { bestCar, brandRow, carsOf, EMIRATES } from '@/features/brands/rows';
+import Page from '@/layouts/Page.astro';
+import { brandById, brands, defaultScores, market, photos } from '@/lib/data';
+import { partWord } from '@/lib/engine';
+import { num, plural } from '@/lib/format';
+import { PAINT, type Paint } from '@/lib/paint';
+import { brandUrl, carPics, carUrl, url } from '@/lib/pictures';
+
+export const getStaticPaths = () => brands.map((b) => ({ params: { id: b.id } }));
+const b = brandById[Astro.params.id!], u = b.uae, row = brandRow(b), cars = carsOf(b.id), best = bestCar(b.id);
+const pics = Object.fromEntries(cars.map((c) => [c.id, carPics(photos[c.id])])), bestPics = pics[best.id];
+const paint = (pickPic(bestPics)?.paint ?? bestPics.photo?.paint ?? PAINT.mist) as Paint;
+const all = brands.map(brandRow), rank = all.filter((x) => x.strength > row.strength).length + 1;
+const ordinal = (n: number) => `${n}${['th', 'st', 'nd', 'rd'][n % 100 > 10 && n % 100 < 14 ? 0 : n % 10] ?? 'th'}`;
+const short = b.name.replace(/\s*\(.*\)$/, ''), risk = row.official ? RISK_TEXT[row.risk] ?? RISK_TEXT[3] : { title: 'Not officially here yet', text: 'Nobody in the UAE has to honour a factory warranty or keep parts for it. The steps show how we judge the company itself.' };
+const health = timeline(b.financial_health), family = familyOf(b), sisters = all.filter((x) => x.id !== b.id && x.family === family.id && family.id !== 'own');
+const facts = serviceFacts(b), ask = questions(b, cars), latest = newsOf(b.id, cars).slice(0, 4), sources = sourceList(b.sources ?? []);
+const seen = new Set<string>(), links = sources.filter((s) => { const k = s.url ?? s.label; if (seen.has(k)) return false; seen.add(k); return true; });
+const site = u.website ? source(u.website) : null;
+const middle = (list: (number | null)[]) => { const s = list.filter((x): x is number => x != null).sort((x, y) => x - y); return s[Math.floor(s.length / 2)]; };
+const covers = [
+  { label: 'Whole car', years: row.warranty, km: row.warrantyKm, text: sentence(u.warranty_vehicle?.text), usual: middle(all.map((x) => x.warranty)) },
+  ...(cars.some((c) => c.pt !== 'ICE') ? [{ label: 'Main battery', years: row.battery, km: num(u.warranty_battery?.km) != null ? `${num(u.warranty_battery!.km)!.toLocaleString('en-US')} km` : /no km limit|unlimited/i.test(u.warranty_battery?.text ?? '') ? 'no km limit' : '', text: sentence(u.warranty_battery?.text), usual: middle(all.map((x) => x.battery)) }] : []),
+];
+const reports = [
+  { title: 'Reliability', s: num(b.calib?.reliability) ?? 5, why: sentence(b.calib?.reliability_why), notes: timeline(b.reliability_evidence) },
+  { title: 'Resale value', s: row.resale, why: sentence(b.calib?.resale_why), notes: timeline(b.resale_evidence) },
+];
+const priced = cars.filter((c) => market.models[c.id]);
+const lead = summary(b);
+const crumbs = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Brands', item: new URL(url('/brands/'), Astro.site).href }, { '@type': 'ListItem', position: 2, name: b.name }] };
+---
+<Page title={`${short} in the UAE: cars, prices, dealer and warranty`} page="brands" image={`/og/brand-${b.id}.jpg`} paint={paint} jsonLd={crumbs} description={`${short} in the UAE. ${lead} ${plural(row.cars, 'car')}, brand strength ${row.strength.toFixed(1)} out of 10.`.slice(0, 200)}>
+  <div slot="hero" class="br-hero">
+    <div class="br-words">
+      <a class="link back" href={url('/brands/')}><ArrowLeft className="icon" aria-hidden />All brands</a>
+      <h1>{b.name}</h1>
+      <p class="lead">{lead}</p>
+      <div class="br-mark on-ground"><StrengthMark v={row.strength} word={row.word} /><p>Brand strength, {rank === 1 ? 'the best' : ordinal(rank)} of {all.length}</p></div>
+    </div>
+    <div class="br-best">
+      <CarPic pics={bestPics} name={best.name} shape={shapeOf(best)} eager large />
+      <a class="br-chip" href={carUrl(best.id)}><Pot v={defaultScores[best.id].total} /><span><strong>{best.name}</strong><small>{cars.filter((c) => c.status === 'sale').length > 1 ? 'Its highest score' : 'Its score'}. {priceText(best)}</small></span><ArrowRight className="icon" aria-hidden /></a>
+    </div>
+  </div>
+
+  <div class="wrap">
+    {cars.length > 1 && (
+      <section class="section">
+        <div class="section-head"><h2>{plural(row.cars, 'car')}, side by side</h2><p>From the shortest to the longest.</p></div>
+        <LineUp cars={cars} pics={pics} />
+      </section>
+    )}
+
+    <section class="section">
+      <h2>Will it stay?</h2>
+      <div class="br-stay">
+        <div>
+          <div class="br-steps" role="img" aria-label={`Step ${row.risk} of 5`}>{[1, 2, 3, 4, 5].map((n) => <i class:list={[n <= row.risk && 'on', row.risk >= 4 && 'high']}></i>)}</div>
+          <p class="br-verdict">{risk.title}</p>
+          <p>{risk.text}</p>
+          <p class="small quiet">This is our own judgement on a scale of five steps. It is no forecast.</p>
+        </div>
+        <div>
+          <h3>Why we think so</h3>
+          <ul class="br-why">{(b.exit_risk_why ?? []).map((x) => <li>{sentence(x)}</li>)}</ul>
+        </div>
+      </div>
+      {health.length > 0 && (
+        <div class="br-health">
+          <div><h3>How the company is doing</h3><p class="small quiet">{plain(b.group).replace(/\.?$/, '.')}</p>{salesText(b) && <p class="small quiet">{salesText(b)}</p>}</div>
+          <div>
+            <ol class="br-time">{health.slice(0, 5).map((h) => <li><time>{h.when}</time><p>{h.text}</p></li>)}</ol>
+            {health.length > 5 && <details class="br-more"><summary>Show {health.length - 5} older</summary><ol class="br-time">{health.slice(5).map((h) => <li><time>{h.when}</time><p>{h.text}</p></li>)}</ol></details>}
+          </div>
+        </div>
+      )}
+    </section>
+
+    <section class="section">
+      <h2>Dealer and service in the UAE</h2>
+      <div class="br-dealer">
+        <div>
+          <p class="br-verdict">{row.official ? row.dealer : 'No official dealer'}</p>
+          <p>{u.distributor ? sentence(u.distributor) : 'Nobody in the UAE is authorised to sell or repair it. The cars you see here are private imports.'}{u.since && ` In the UAE since ${longDate(u.since)}.`}</p>
+          <div class="br-counts">
+            <p><strong>{row.showrooms ?? '?'}</strong>{row.showrooms === 1 ? 'showroom' : 'showrooms'}</p>
+            <p><strong>{row.centres ?? '?'}</strong>{row.centres == null ? 'service centres, not published' : row.centres === 1 ? 'service centre' : 'service centres'}</p>
+          </div>
+          <ul class="br-emirates" aria-label="Where it is sold">{EMIRATES.map((e) => { const on = row.emirates.includes(e); return <li class:list={[on && 'on']}>{on ? <Check size={18} aria-hidden /> : <Minus size={18} aria-hidden />}{e}<span class="sr">{on ? ', yes' : ', not that we know'}</span></li>; })}</ul>
+          {site && <p class="small">Website: {site.url ? <a href={site.url} rel="noopener nofollow">{site.label}</a> : <><span>{site.label}</span>. We do not link to it, because it showed spam when we last looked.</>}</p>}
+        </div>
+        <dl class="br-facts">{facts.map((f) => <div><dt>{f.label}</dt><dd class:list={[f.missing && 'quiet']} data-until={f.until} data-after={f.after}>{f.value}</dd></div>)}</dl>
+      </div>
+      <aside class="br-ask">
+        <h3>Ask the dealer</h3>
+        <p>The gaps in our own notes about {short}, and what is worth asking anywhere.</p>
+        <ul>{ask.map((q) => <li>{q}</li>)}</ul>
+        <a class="link" href={url('/guide/talk-to-the-dealer/')}>The full list of questions <ArrowRight className="icon" aria-hidden /></a>
+      </aside>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><h2>Warranty</h2><p>Cover ends at the years or the km, whichever comes first. The mark shows what is usual for the brands here.</p></div>
+      <div class="br-cover">
+        {covers.map((c) => (
+          <div>
+            <h3>{c.label}</h3>
+            <p class="br-years">{c.years == null ? 'Not published' : plural(c.years, 'year')}{c.years != null && <small>{c.km ? (c.km.startsWith('no') ? `, ${c.km}` : ` or ${c.km}`) : ', km limit not published'}</small>}</p>
+            <div class="br-bar" style={`--v:${Math.min(10, c.years ?? 0) * 10};--u:${c.usual * 10}`}><i></i><b></b></div>
+            <p class="br-scale"><span>0</span><span style={`left:${c.usual * 10}%`}>usual {c.usual}</span><span>10<span class="yrs"> years</span></span></p>
+            <p class="small quiet">{c.text}</p>
+          </div>
+        ))}
+      </div>
+      <p><a class="link" href={url('/guide/warranty/')}>What a warranty really covers <ArrowRight className="icon" aria-hidden /></a></p>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><h2>What owners and sellers report</h2><p>Notes from owners, recalls, surveys and used car ads. Ads show asking prices, so the final sale can be lower.</p></div>
+      <div class="br-reports">
+        {reports.map((r) => (
+          <div>
+            <h3>{r.title}</h3>
+            <p><StrengthMark v={r.s} word={partWord(r.s)} what={r.title.toLowerCase()} /></p>
+            <p>{r.why}</p>
+            <ul class="br-notes">{r.notes.slice(0, 4).map((n) => <li>{n.when && <time>{n.when}</time>}{n.text}</li>)}</ul>
+            {r.notes.length > 4 && <details class="br-more"><summary>Show {r.notes.length - 4} more</summary><ul class="br-notes">{r.notes.slice(4).map((n) => <li>{n.when && <time>{n.when}</time>}{n.text}</li>)}</ul></details>}
+          </div>
+        ))}
+      </div>
+      {priced.length > 0 && <p><a class="link" href={url('/price-check/')}>Check a {short} price against used car ads <ArrowRight className="icon" aria-hidden /></a></p>}
+    </section>
+
+    <section class="section br-sides">
+      <div><h2>Good</h2><ul>{(b.pros ?? []).map((x) => <li><span class="yes"><Check size={18} aria-hidden /></span>{phrase(x)}</li>)}</ul></div>
+      <div><h2>Not so good</h2><ul>{(b.cons ?? []).map((x) => <li><span class="no"><Minus size={18} aria-hidden /></span>{phrase(x)}</li>)}</ul></div>
+    </section>
+
+    {latest.length > 0 && (
+      <section class="section">
+        <div class="section-head"><h2>Latest news</h2></div>
+        <ol class="br-time wide">{latest.map((n) => <li data-until={n.kind !== 'soon' && n.until}><time datetime={n.date}>{longDate(n.date)}</time><p><strong>{n.car ? <a href={carUrl(n.car)}>{n.title}</a> : n.title}</strong>{n.text && ` ${n.text}`}</p></li>)}</ol>
+        <p><a class="link" href={url('/new/')}>All news <ArrowRight className="icon" aria-hidden /></a></p>
+      </section>
+    )}
+
+    <section class="section" id="cars">
+      <div class="section-head"><h2>{cars.length === 1 ? 'Its only car here' : 'All its cars'}</h2><p>Scores are for a buyer who has not told us anything yet. <a href={url('/find/')}>Answer a few questions</a> and they change to fit you.</p></div>
+      <div class="cards">{cars.map((c) => <CarCard car={c} pics={pics[c.id]} total={defaultScores[c.id].total}><CardActions client:visible id={c.id} name={c.name} /></CarCard>)}</div>
+    </section>
+
+    {sisters.length > 0 && (
+      <section class="section">
+        <div class="section-head"><h2>{family.name === 'Seres' ? 'The other Seres brand' : `The rest of the ${family.name}`}</h2><p>{family.about}</p></div>
+        <ul class="br-sisters">
+          {sisters.map((s) => <li class="paint" style={(() => { const p = pickPic(s.pics)?.paint ?? s.pics.photo?.paint ?? PAINT.mist; return `--h:${p[0]};--c:${p[1]}`; })()}><span class="ground"></span><CarPic pics={s.pics} name={s.carName} shape={s.shape} sameSize decorative /><a href={brandUrl(s.id)}><strong>{s.name}</strong><small>{shareNote(s.id) ?? `${s.word}, ${s.strength.toFixed(1)} out of 10`}</small></a></li>)}
+        </ul>
+      </section>
+    )}
+
+    <section class="section br-sources">
+      <h2>Sources</h2>
+      <p class="quiet">We read these pages to write this one. Some of them are in Chinese.</p>
+      <details class="br-more"><summary>Show {plural(new Set(b.sources ?? []).size, 'page')}</summary>
+        <ul>{links.map((s) => <li>{s.url ? <a href={s.url} rel="noopener nofollow">{s.label}</a> : <span>{s.label}</span>}{s.detail && <span class="quiet"> {s.detail}</span>}</li>)}</ul>
+      </details>
+    </section>
+  </div>
+</Page>
+<script>import { expire } from '@/lib/expiry'; expire();</script>

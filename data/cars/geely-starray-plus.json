@@ -1,0 +1,118 @@
+{
+ "id": "geely-starray-plus",
+ "brand": "geely",
+ "name": "Geely Starray Plus",
+ "url": "https://www.geely.ae/en/car/starray_plus",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-11",
+ "price_aed": {
+  "from": 115000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/geely/geely-starray-plus/2027/",
+  "note": "A UAE review site estimates AED 115,000 to AED 120,000 and does not say whether VAT is included."
+ },
+ "trims": [
+  "Starray+ 4WD"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": 8.7,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 241,
+ "torque_nm": 380,
+ "accel_0_100": 7.9,
+ "drive": "AWD",
+ "dims": {
+  "l": 4706,
+  "w": 1900,
+  "h": 1705,
+  "wb": 2777
+ },
+ "boot_l": 650,
+ "frunk_l": 0,
+ "ground_mm": 211,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": true,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "Flyme Sound, 16 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "Fuel use, ground clearance and acceleration come from a matching car sold in Kazakhstan. A UAE review site gives a slower 8.2 seconds to 100 km/h.",
+ "sources": [
+  "https://www.geely.ae/en/car/starray_plus",
+  "https://www.geely.ae/en/offers/starray-plus-offer",
+  "https://www.drivearabia.com/carprices/uae/geely/geely-starray-plus/2027/",
+  "https://www.zigwheels.ae/car-news/geely-starray-in-the-uae-everything-buyers-need-to-know-about-the-245-hp-midsize-crossover",
+  "https://www.cars24.ae/news/en/car-news/2026-geely-starray-plus-launched-in-uae-specs-features-performance/",
+  "https://geelyksa.com/wp-content/uploads/2026/08/StarrayBrochure-ENG-LOW.pdf",
+  "https://geely.kz/userdata/cars/cars_57/file_ru.pdf"
+ ],
+ "variants": [
+  {
+   "name": "Starray+ 4WD",
+   "price": 115000,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/geely/geely-starray-plus/2027/",
+   "adds": [],
+   "note": "This is the only UAE trim we found. It has a 2.0-litre turbo engine, an eight-speed automatic, six drive modes and a 15.4-inch screen."
+  }
+ ],
+ "warranty": {
+  "years": 7,
+  "km": 250000,
+  "text": "7 years or 250,000 km, whichever comes first"
+ },
+ "refs": {
+  "warranty": {
+   "url": "https://www.geely.ae/en/offers/starray-plus-offer",
+   "note": "Geely's UAE warranty page gives the same cover for its petrol cars."
+  }
+ },
+ "summary": "A five-seat petrol family SUV with four-wheel drive and a very large boot. The 650 litres of space and long equipment list come for about AED 115,000, though that price is an estimate. No crash test was found, so ask the dealer about safety first.",
+ "good": [
+  "Boot of 650 litres, well above average",
+  "Four-wheel drive with an off-road mode",
+  "High ground clearance of 211 mm",
+  "Cooled front seats and 16 speakers",
+  "Head-up display and 360 degree camera"
+ ],
+ "bad": [
+  "No crash test found",
+  "Price is an estimate, not a dealer quote",
+  "Less power than the average Chinese SUV",
+  "Expect a quick drop in value",
+  "No low gears for serious off-road driving"
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "id": "geely-monjaro-emi",
+ "brand": "geely",
+ "name": "Geely Monjaro EM-i",
+ "url": "https://nev.geely.ae/en/models/monjaro-em-i",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "PHEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-10",
+ "price_aed": {
+  "from": 133200,
+  "to": 151300,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://nev.geely.ae/en/finance-calculator",
+  "note": "These are the dealer's list prices from December 2026, which do not say if VAT is included."
+ },
+ "trims": [
+  "Max FWD 18.4 kWh - AED 130,900",
+  "Ultra AWD 29.8 kWh - AED 146,900",
+  "Ultra Plus AWD - AED 148,900",
+  "Special Edition AWD - AED 149,900"
+ ],
+ "battery_kwh": [
+  18.4,
+  29.8
+ ],
+ "range_km": {
+  "value": 116,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": 116,
+ "ev_cycle": "WLTP",
+ "total_range_km": 922,
+ "fuel_tank_l": 60,
+ "fuel_l100": 6.2,
+ "dc_kw": 78,
+ "v800": false,
+ "ac_kw": 6.6,
+ "power_hp": 330,
+ "torque_nm": 667,
+ "accel_0_100": 5.8,
+ "drive": "FWD/AWD",
+ "dims": {
+  "l": 4800,
+  "w": 1895,
+  "h": 1700,
+  "wb": 2845
+ },
+ "boot_l": 633,
+ "frunk_l": null,
+ "ground_mm": 189,
+ "tow_kg": 1500,
+ "ncap": {
+  "body": "Euro NCAP",
+  "stars": 5,
+  "year": 2026,
+  "note": "Pro 4x2 LHD tested (Dec 2026): Safe Driving 78%, Crash Avoidance 73%, Crash Protection 91%, Post-Crash 93%"
+ },
+ "f": {
+  "carplay": "listed",
+  "aa": "listed",
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": null,
+  "audio": "8 speakers on the Max, 16 on the others",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "Adverts mention up to 410 hp, but that simply adds the engine and motors together. The true combined figure for the Ultra is about 330 hp.",
+ "sources": [
+  "https://www.dubicars.com/news/geely-monjaro-em-i-uae-launch.html",
+  "https://paultan.org/2026/09/02/geely-monjaro-em-i-in-egypt-1-5t-phev-with-optional-awd-up-to-340-ps-667-nm-0-100-km-h-5-8-secs/",
+  "https://nev.geely.ae/en/models/monjaro-em-i",
+  "https://www.geely.ae/en/offers/monjaro-emi-launch",
+  "https://www.arabwheels.ae/blog/geely-monjaro-emi-uae-launch-price-specs/",
+  "https://www.zigwheels.ae/car-news/geely-monjaro-em-i-launched-in-uae-from-aed-130900-330-hp-116-km-electric-range-and-922-km-total-range",
+  "https://www.geelyauto.eu/posts/geely-monjaro-em-i-celebrates-its-european-premiere-at-the-2026-paris-motor-show",
+  "https://www.euroncap.com/assessments/geely/monjaro+em-i/1271/",
+  "https://www.autoexpress.co.uk/geely/371184/new-geely-monjaro-em-i-2027-review-phev-suv-talented-all-rounder",
+  "https://cdn.sanity.io/files/0egkzew6/production/22f646180733bf0eac6a3ce986c2a07fd7979804.pdf"
+ ],
+ "added": "2026-12",
+ "variants": [
+  {
+   "name": "Max",
+   "price": 133200,
+   "price_source": "https://nev.geely.ae/en/finance-calculator",
+   "battery_kwh": 18.4,
+   "range_km": {
+    "value": 92,
+    "cycle": "NEDC"
+   },
+   "ev_range_km": 92,
+   "ev_cycle": "NEDC",
+   "total_range_km": 1200,
+   "dc_kw": 38,
+   "power_hp": 273,
+   "torque_nm": 544,
+   "accel_0_100": 7.7,
+   "drive": "FWD",
+   "f": {
+    "pano_roof": true,
+    "audio": "8 speakers",
+    "awd": false,
+    "offroad_modes": false
+   },
+   "note": "It has front-wheel drive, 273 hp and the small 18.4 kWh battery. Its power and charging speed come from the Egyptian car.",
+   "adds": []
+  },
+  {
+   "name": "Ultra",
+   "price": 149300,
+   "price_source": "https://nev.geely.ae/en/finance-calculator",
+   "battery_kwh": 29.8,
+   "range_km": {
+    "value": 130,
+    "cycle": "NEDC"
+   },
+   "ev_range_km": 130,
+   "ev_cycle": "NEDC",
+   "total_range_km": 1095,
+   "dc_kw": 78,
+   "power_hp": 330,
+   "torque_nm": 667,
+   "accel_0_100": 5.83,
+   "drive": "AWD",
+   "f": {
+    "pano_roof": true,
+    "audio": "Flyme Sound, 16 speakers",
+    "awd": true,
+    "offroad_modes": true
+   },
+   "adds": [
+    "Four-wheel drive",
+    "Bigger 29.8 kWh battery",
+    "Faster charging, 30% to 80% in 15 minutes",
+    "Suspension that adapts to the road",
+    "Off-road and sand modes",
+    "Massage for the front passenger"
+   ],
+   "note": "Worth the extra AED 16,100 if you charge at home or drive on sand."
+  },
+  {
+   "name": "Ultra+",
+   "price": 151300,
+   "price_source": "https://nev.geely.ae/en/finance-calculator",
+   "battery_kwh": 29.8,
+   "range_km": {
+    "value": 130,
+    "cycle": "NEDC"
+   },
+   "ev_range_km": 130,
+   "ev_cycle": "NEDC",
+   "total_range_km": 1095,
+   "dc_kw": 78,
+   "power_hp": 330,
+   "torque_nm": 667,
+   "accel_0_100": 5.83,
+   "drive": "AWD",
+   "f": {
+    "pano_roof": true,
+    "audio": "Flyme Sound, 16 speakers",
+    "awd": true,
+    "offroad_modes": true
+   },
+   "adds": [],
+   "note": "The dealer does not say what it adds for AED 2,000 more. A brown interior costs another AED 1,000."
+  }
+ ],
+ "refs": {
+  "ground_mm": {
+   "url": "https://www.autoexpress.co.uk/geely/371184/new-geely-monjaro-em-i-2027-review-phev-suv-talented-all-rounder",
+   "note": "This comes from a test of the four-wheel-drive export car, while an Egyptian listing says 164 mm."
+  },
+  "fuel_tank_l": {
+   "url": "https://cdn.sanity.io/files/0egkzew6/production/22f646180733bf0eac6a3ce986c2a07fd7979804.pdf"
+  }
+ },
+ "summary": "A comfortable plug-in hybrid SUV for five, and a strong choice if crash safety comes first. It earned five stars from Euro NCAP in 2026 and has a large 633 litre boot. The Ultra at AED 149,300 adds four-wheel drive and a bigger battery, good for about 89 km in summer.",
+ "good": [
+  "Five stars from Euro NCAP, 2026",
+  "Boot of 633 litres, large for its class",
+  "Massage and cooled seats on every trim",
+  "About 850 km or more with a full tank",
+  "Four-wheel drive and 330 hp on the Ultra"
+ ],
+ "bad": [
+  "Max manages only 63 km electric in summer",
+  "Max charges slowly at fast chargers, only 38 kW",
+  "Geely cars lose value fast",
+  "What the Ultra+ adds is not published"
+ ]
+}

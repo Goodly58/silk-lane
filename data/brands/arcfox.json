@@ -1,0 +1,114 @@
+{
+ "id": "arcfox",
+ "name": "Arcfox",
+ "group": "BAIC BluePark, a listed company within the state-owned BAIC Group. It builds the Alpha S together with the manufacturer Magna",
+ "ownership": "state",
+ "founded": 2016,
+ "global_sales_2025": 163000,
+ "sales_2026_ytd": "Arcfox sold 200,304 cars from January to November 2026, 46.6% more than a year earlier. In November alone it sold 38,504, which was 51.6% more.",
+ "countries": 13,
+ "markets_note": "In 2025 the parent company exported to 13 countries and territories, including the UAE, Egypt, Myanmar, Nigeria and Armenia. China is not counted in that number.",
+ "financial_health": [
+  "2026-12: Arcfox sold more than 200,000 cars in the first eleven months, more than in the whole of 2025.",
+  "2026-10: Its parent company BluePark lost 2.86 billion yuan in the first nine months, including 922 million yuan in the third quarter.",
+  "2026-10: In those nine months BluePark's daily business used up 6.77 billion yuan more cash than it brought in.",
+  "2026-04: BluePark lost 4.56 billion yuan in 2025, less than the 6.95 billion yuan it lost in 2024.",
+  "2026-01: BAIC reported sales of 163,000 Arcfox cars in 2025, about twice as many as the year before."
+ ],
+ "exit_risk": 3,
+ "exit_risk_why": [
+  "Its parent company BluePark still loses money.",
+  "Only one model is confirmed on sale in the UAE.",
+  "There is a single service location, in Dubai.",
+  "The state-owned BAIC Group backs it and sales are growing."
+ ],
+ "uae": {
+  "distributor": "Next Generation Mobility, part of the Al Khoory Group",
+  "since": "2025-02",
+  "showrooms": 1,
+  "service_centres": 1,
+  "emirates": [
+   "Dubai"
+  ],
+  "warranty_vehicle": {
+   "years": 6,
+   "km": 150000,
+   "text": "MotorClash, a car website, lists six years or 150,000 km for the Max trim. The dealer's own page gives a term only for the battery, so ask for the cover of the car in writing."
+  },
+  "warranty_battery": {
+   "years": 10,
+   "km": 200000,
+   "text": "Up to ten years or 200,000 km, under certain conditions."
+  },
+  "service_plan": "A service plan called Arcfox Care is available, but its price, its length and the visits it includes are not stated.",
+  "roadside": "The dealer lists help with tyres, jump starts and towing, but does not say how long this lasts.",
+  "home_charger": "A free home charger comes with the car, but what the installation includes is not stated.",
+  "offers": null,
+  "ota_updates": "unknown",
+  "ota_note": "We found no record of software updates in the UAE. The brochure for the Max trim lists its screens in English.",
+  "carplay": "yes",
+  "android_auto": "yes",
+  "arabic_ui": "unknown",
+  "app": null,
+  "website": "https://arcfoxuae.com/"
+ },
+ "resale_evidence": [
+  "DriveArabia gives the 2026 Alpha S 3 out of 5 for resale value, and there are very few cars with real mileage for sale.",
+  "A 2025 Max made for the Gulf, with 100 km, was advertised on Dubizzle at AED 110,000 and described as new.",
+  "Such almost unused cars compete with used ones and say little about how much value is really lost.",
+  "MotorClash lists AED 124,900 for a new 2025 car and DriveArabia AED 179,900 for a 2026 one, so it is hard to estimate resale values."
+ ],
+ "reliability_evidence": [
+  "2024-07: China recalled 3,418 Alpha S and Alpha T cars because clips on the brake hoses could break and lead to wear or leaks.",
+  "2024-07: The recalled cars were built from November 2021 to June 2022, before Arcfox came to the UAE.",
+  "The only place for service and parts in the UAE is in Al Quoz in Dubai.",
+  "DriveArabia gives no reliability rating, and we found no long-term figures on faults in the UAE."
+ ],
+ "pros": [
+  "Backed by the state-owned BAIC Group",
+  "Sales are growing fast",
+  "Battery warranty of up to ten years",
+  "Home charger included",
+  "CarPlay and Android Auto"
+ ],
+ "cons": [
+  "The parent company loses money",
+  "Service only in Dubai",
+  "Resale value is hard to predict",
+  "Range known only from the generous Chinese test",
+  "Top charging speed is not published"
+ ],
+ "sources": [
+  "https://arcfoxuae.com/",
+  "https://arcfoxuae.com/about-arcfox/",
+  "https://arcfoxuae.com/contact/",
+  "https://arcfoxuae.com/maintenance/",
+  "https://arcfoxuae.com/charge/",
+  "https://arcfoxuae.com/alpha-s/",
+  "https://arcfoxuae.com/alpha-t5/",
+  "https://arcfoxuae.com/wp-content/uploads/2026/07/Arcfox-Brochure-Low-Resolation-1.pdf",
+  "https://ngmuae.com/2025/02/27/next-generation-mobility-introduces-arcfoxs-advanced-evs-to-the-uae-market/",
+  "https://www.drivearabia.com/carprices/uae/arcfox/arcfox-alpha-s/2026/",
+  "https://motorclash.com/cars/arcfox-alpha-s/",
+  "https://uae.dubizzle.com/motors/used-cars/arcfox/alpha-s/2026/10/01/2025-arcfox-alpha-s-max-gcc-2-269---f3501657527346d4afa79def6132f335/",
+  "https://www.baicglobal.com/about/history",
+  "https://carnewschina.com/2016/08/04/beijing-auto-bjev-launches-the-arcfox-brand-in-china/",
+  "https://www.baicglobal.com/news/newsRelease/detail/293",
+  "https://www.baicgroup.com.cn/baicgroup/News/NewsShort/2026/1/I1464293603709812736.html",
+  "https://autonews.gasgoo.com/articles/news/baic-self-owned-passenger-vehicle-sales-approach-80000-in-november-2128110554660921344",
+  "https://auto.sina.com.cn/news/2026-12-01/detail-inkaqzyn9780794.shtml",
+  "https://static.cninfo.com.cn/finalpage/2026-04-24/1225165304.PDF",
+  "https://static.cninfo.com.cn/finalpage/2026-10-31/1225648992.PDF",
+  "https://www.samr.gov.cn/zlfzj/qxcpzh/zhdt/art/2024/art_0537d789b34642f3af03ea441d25dba8.html"
+ ],
+ "calib": {
+  "flagship": "arcfox-alpha-s",
+  "group_short": "BAIC Group, owned by Beijing city",
+  "dealer_short": "Next Generation Mobility",
+  "resale": 3.0,
+  "resale_why": "There are very few truly used cars, and almost new ones are much cheaper than new, so resale is hard to predict.",
+  "reliability": 5.0,
+  "reliability_why": "A brake hose recall affected earlier cars in China, the brand is new here and service is only in Dubai.",
+  "bottom_line": "Good for buyers who want a comfortable electric car with a large battery. The main worry is that advertised prices differ sharply, so check the model year, the warranty and the final price."
+ }
+}

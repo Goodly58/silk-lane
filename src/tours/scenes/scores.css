@@ -1,0 +1,82 @@
+.t-scores .cam { position: absolute; inset: 0; }
+/* A phone with a low screen gets a lower stage. Everything gets a little smaller then, so nothing is cut off. */
+[data-shape='tall'] .t-scores.film { --u: min(2.05cqw, 1.724cqh); }
+[data-shape='tall'] .t-scores .cam { left: 50%; right: auto; width: calc(var(--u) * 48.78); margin-left: calc(var(--u) * -24.39); }
+.t-scores .lid { position: absolute; inset: 0; }
+
+/* The twelve columns. Their sizes come from the script, because the same twelve are a pot, a floor and a picture. */
+.t-scores .board, .t-scores .ask { position: absolute; }
+.t-scores .ask { display: grid; place-items: center; font: 700 calc(var(--u) * 13) / 1 var(--font-display); }
+.t-scores .tile { --hot: 0%; --say: 0%; position: absolute; top: 0; bottom: 0; overflow: hidden; background: color-mix(in oklab, var(--accent) var(--hot), var(--soft)); }
+.t-scores .fill { position: absolute; inset: auto 0 0; background: color-mix(in oklab, var(--accent) var(--hot), var(--fill)); }
+.t-scores .lab { position: absolute; left: 0; right: 0; bottom: calc(var(--u) * 1.1); width: fit-content; margin: auto; writing-mode: vertical-rl; rotate: 180deg; font: 600 calc(var(--u) * 2.3) / 1 var(--font-body); white-space: nowrap; color: color-mix(in oklab, var(--on-accent) var(--say), var(--ink)); }
+.t-scores .mark { position: absolute; left: -1em; right: -1em; text-align: center; font: 700 calc(var(--u) * 3.1) / 1.1 var(--font-display); letter-spacing: -0.03em; color: color-mix(in oklab, var(--on-accent) var(--say), var(--ink)); }
+[data-shape='tall'] .t-scores .ask { font-size: calc(var(--u) * 12.5); }
+[data-shape='tall'] .t-scores .lab { font-size: calc(var(--u) * 2.2); bottom: calc(var(--u) * 0.8); }
+[data-shape='tall'] .t-scores .mark { font-size: calc(var(--u) * 2.25); letter-spacing: -0.05em; }
+.t-scores .hole { position: absolute; inset: 0; display: grid; place-items: start center; padding-top: calc(var(--u) * 3); border: calc(var(--u) * 0.45) dashed var(--ink-2); border-radius: inherit; }
+.t-scores .hole b { font: 700 calc(var(--u) * 13) / 1 var(--font-display); }
+[data-shape='tall'] .t-scores .hole b { font-size: calc(var(--u) * 9); }
+
+.t-scores .actor img { rotate: var(--lean); transform-origin: var(--low) 100%; }
+
+/* Big words above the columns. Each line rolls through its own slot. */
+.t-scores .slate { position: absolute; left: calc(var(--u) * 6); bottom: calc(100% - var(--u) * 20); width: calc(var(--u) * 38); }
+[data-shape='tall'] .t-scores .slate { left: calc(var(--u) * 2.8); bottom: calc(100% - var(--u) * 19.5); width: calc(var(--u) * 44); }
+.t-scores .sl { position: absolute; left: 0; bottom: 0; font: 700 calc(var(--u) * 5.8) / 1.04 var(--font-display); letter-spacing: -0.025em; white-space: nowrap; }
+.t-scores .sl span { display: block; overflow: hidden; padding-bottom: 0.14em; margin-bottom: -0.14em; }
+.t-scores .sl b, .t-scores .nobody b { display: block; font-weight: inherit; }
+.t-scores .s-twelve { display: flex; align-items: baseline; gap: calc(var(--u) * 1.6); }
+.t-scores .s-twelve .twelve { width: 1.06em; text-align: right; font-size: calc(var(--u) * 13); line-height: 0.95; font-variant-numeric: tabular-nums; }
+[data-shape='tall'] .t-scores .s-twelve .twelve { text-align: left; }
+
+/* The score, and the pots of the last scene */
+.t-scores :is(.total, .rowpot) { position: absolute; width: calc(var(--u) * var(--s)); height: calc(var(--u) * var(--s)); }
+.t-scores :is(.total, .rowpot) .pot { width: 100%; height: 100%; padding-bottom: calc(var(--u) * var(--s) * 0.15); border-radius: calc(var(--u) * var(--s) * 0.32); font-size: calc(var(--u) * var(--s) * 0.46); }
+.t-scores :is(.total, .rowpot) .f-pot { display: block; height: 100%; }
+
+/* One row of the page: the slider in front, and what we found out on the back */
+.t-scores .flip { position: absolute; left: calc(var(--u) * 6); top: calc(var(--u) * 5.2); width: calc(var(--u) * 36); height: calc(var(--u) * 15.4); }
+[data-shape='tall'] .t-scores .flip { left: calc(var(--u) * 2.4); top: calc(var(--u) * 3.4); width: calc(var(--u) * 44); height: calc(var(--u) * 16.4); }
+.t-scores .face { position: absolute; inset: 0; padding: calc(var(--u) * 2.4) calc(var(--u) * 2.6); }
+.t-scores .front { display: grid; align-content: space-between; }
+.t-scores .top { display: flex; align-items: baseline; justify-content: space-between; }
+.t-scores .top strong { font-size: calc(var(--u) * 2.8); white-space: nowrap; }
+.t-scores .counts { font-size: calc(var(--u) * 1.8); color: var(--ink-2); white-space: nowrap; }
+.t-scores .counts b { display: inline-block; margin-left: calc(var(--u) * 0.6); min-width: 1.75em; text-align: right; font: 700 calc(var(--u) * 3) / 1 var(--font-display); color: var(--ink); font-variant-numeric: tabular-nums; }
+.t-scores .rail { position: relative; height: calc(var(--u) * 5); }
+.t-scores .rail::before, .t-scores .run { content: ''; position: absolute; left: 0; top: 50%; height: calc(var(--u) * 2); margin-top: calc(var(--u) * -1); border-radius: calc(var(--u) * 1); background: var(--soft); }
+.t-scores .rail::before { right: 0; }
+.t-scores .run { background: var(--fill); }
+.t-scores .thumb { position: absolute; top: 0; width: calc(var(--u) * 5); height: calc(var(--u) * 5); border-radius: calc(var(--u) * 1.9); border: calc(var(--u) * 0.6) solid var(--surface); background: var(--accent); }
+.t-scores .back { display: flex; align-items: center; gap: calc(var(--u) * 2.2); }
+.t-scores .got .pot { width: calc(var(--u) * 8); height: calc(var(--u) * 8); border-radius: calc(var(--u) * 2.6); padding-bottom: calc(var(--u) * 1.2); font-size: calc(var(--u) * 3.5); }
+.t-scores .back small { display: block; margin-bottom: calc(var(--u) * 0.5); font-size: calc(var(--u) * 1.9); color: var(--ink-2); white-space: nowrap; }
+[data-shape='tall'] .t-scores .top strong { font-size: calc(var(--u) * 3.6); }
+[data-shape='tall'] .t-scores .counts { font-size: calc(var(--u) * 2.3); }
+[data-shape='tall'] .t-scores .counts b { font-size: calc(var(--u) * 3.6); }
+[data-shape='tall'] .t-scores .back small { font-size: calc(var(--u) * 2.2); }
+.t-scores .found { position: relative; isolation: isolate; display: flex; flex-wrap: wrap; gap: 0 0.24em; width: calc(var(--u) * 20); font: 700 calc(var(--u) * 3.3) / 1.12 var(--font-display); letter-spacing: -0.02em; }
+[data-shape='tall'] .t-scores .found { width: calc(var(--u) * 28); font-size: calc(var(--u) * 4); }
+.t-scores .found span { display: inline-block; }
+.t-scores .under { position: absolute; z-index: -1; left: -0.12em; width: 6em; top: 0.8em; height: 0.32em; border-radius: 0.2em; background: var(--fill); transform-origin: left; }
+.t-scores .wait { position: absolute; left: calc(var(--u) * 12.8); top: calc(var(--u) * 6.9); width: calc(var(--u) * 18); height: calc(var(--u) * 2); border-radius: calc(var(--u) * 1); background: var(--soft); }
+.t-scores .wait.short { top: calc(var(--u) * 10.4); width: calc(var(--u) * 10); }
+[data-shape='tall'] .t-scores .wait { top: calc(var(--u) * 7); width: calc(var(--u) * 24); height: calc(var(--u) * 2.4); }
+[data-shape='tall'] .t-scores .wait.short { top: calc(var(--u) * 11.2); width: calc(var(--u) * 13); }
+.t-scores .lens { position: absolute; left: 0; top: 0; width: 0; height: 0; color: var(--accent); }
+.t-scores .lens svg { position: absolute; left: calc(var(--u) * -5.5); top: calc(var(--u) * -5.5); width: calc(var(--u) * 13); height: calc(var(--u) * 13); max-width: none; }
+[data-shape='tall'] .t-scores .lens svg { left: calc(var(--u) * -4); top: calc(var(--u) * -4); width: calc(var(--u) * 9.6); height: calc(var(--u) * 9.6); }
+.t-scores .lens circle { fill: color-mix(in oklab, var(--surface) 45%, transparent); }
+
+/* The last scene */
+.t-scores .nobody { position: absolute; left: 0; right: 0; top: calc(var(--u) * 8); display: flex; justify-content: center; gap: 0 0.25em; font-size: calc(var(--u) * 7.2); }
+.t-scores .nobody span { overflow: hidden; padding-bottom: 0.16em; }
+[data-shape='tall'] .t-scores .nobody { top: calc(var(--u) * 3); left: calc(var(--u) * 2.8); flex-wrap: wrap; justify-content: flex-start; font-size: calc(var(--u) * 6); }
+.t-scores .nm { position: absolute; text-align: center; }
+[data-shape='tall'] .t-scores .nm { display: grid; align-items: center; height: calc(var(--u) * 11.8); text-align: left; line-height: 1.15; }
+.t-scores .shelf { position: absolute; left: calc(var(--u) * 2.4); width: calc(var(--u) * 44); height: calc(var(--u) * 11.8); border-radius: calc(var(--u) * 2.4); background: var(--surface); }
+.t-scores .coin { position: absolute; left: 0; top: 0; display: grid; place-items: center; width: calc(var(--u) * 5.4); height: calc(var(--u) * 5.4); border-radius: 50%; background: color-mix(in oklab, var(--warn) 45%, var(--warn-bg)); border: calc(var(--u) * 0.5) solid color-mix(in oklab, var(--warn) 70%, var(--warn-bg)); }
+.t-scores .coin b { font: 700 calc(var(--u) * 1.8) / 1 var(--font-display); color: var(--surface); }
+[data-shape='tall'] .t-scores .coin { width: calc(var(--u) * 5.4); height: calc(var(--u) * 5.4); }
+[data-shape='tall'] .t-scores .coin b { font-size: calc(var(--u) * 2.2); }

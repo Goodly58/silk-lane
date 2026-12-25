@@ -1,0 +1,220 @@
+{
+ "id": "geely-ex5-emi",
+ "brand": "geely",
+ "name": "Geely EX5 EM-i",
+ "url": "https://www.geely.ae/en/car/geely-ex5-emi",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "PHEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-02",
+ "price_aed": {
+  "from": 102900,
+  "to": 129000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://nev.geely.ae/en/finance-calculator",
+  "note": "These are the dealer's list prices from December 2026, which do not say if VAT is included."
+ },
+ "trims": [
+  "Pro AED 89,900",
+  "Max AED 109,900",
+  "Max Plus AED 115,900"
+ ],
+ "battery_kwh": [
+  18.4,
+  29.8
+ ],
+ "range_km": {
+  "value": 170,
+  "cycle": "NEDC"
+ },
+ "ev_range_km": 170,
+ "total_range_km": 1065,
+ "fuel_tank_l": 51,
+ "fuel_l100": 4.4,
+ "dc_kw": 60,
+ "v800": false,
+ "ac_kw": 6.6,
+ "power_hp": 317,
+ "torque_nm": 262,
+ "accel_0_100": 8.2,
+ "drive": "FWD",
+ "dims": {
+  "l": 4740,
+  "w": 1905,
+  "h": 1685,
+  "wb": 2755
+ },
+ "boot_l": 428,
+ "frunk_l": null,
+ "ground_mm": 172,
+ "tow_kg": null,
+ "ncap": {
+  "body": "ANCAP",
+  "stars": 5,
+  "year": 2025,
+  "note": "Tested as Starray EM-i (same P145 series): AOP 90%, COP 87%, VRU 86%, SA 82%; Euro NCAP 2025 also 5 stars",
+  "tested": "Tested in Australia, where the car is called Starray EM-i."
+ },
+ "f": {
+  "carplay": "listed",
+  "aa": "listed",
+  "hud": true,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "6 speakers on the Pro, 16 on the others",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "It is sold as the Galaxy Starship 7 in China and the Starray in Australia, where it was crash tested. About 100 of the 528 litres in the boot are under the floor.",
+ "sources": [
+  "https://www.geely.ae/en/car/geely-ex5-emi",
+  "https://www.geely.ae/en/offers/ex5-emi",
+  "https://tbreak.com/geely-ex5-emi-uae-price/",
+  "https://www.cars24.ae/news/en/car-news/geely-ex5-em-i-hybrid-suv-launched-in-the-uae-at-aed-89900-details",
+  "https://www.ancap.com.au/safety-ratings/geely/starray-em-i/84fe06",
+  "https://en.wikipedia.org/wiki/Geely_Galaxy_Starship_7",
+  "https://www.zigwheels.ae/new-cars/geely/ex5-em-i/specifications",
+  "https://www.arabwheels.ae/blog/is-the-2026-geely-ex5-em-i-the-best-hybrid-suv-in-uae/",
+  "https://nev.geely.ae/en/compare-models"
+ ],
+ "variants": [
+  {
+   "name": "Pro",
+   "price": 102900,
+   "price_source": "https://nev.geely.ae/en/finance-calculator",
+   "battery_kwh": 18.4,
+   "range_km": {
+    "value": 105,
+    "cycle": "NEDC"
+   },
+   "ev_range_km": 105,
+   "ev_cycle": "NEDC",
+   "total_range_km": 1000,
+   "accel_0_100": 8.0,
+   "boot_l": 528,
+   "f": {
+    "carplay": "listed",
+    "aa": "listed",
+    "hud": false,
+    "massage": false,
+    "vent_seats": false,
+    "pano_roof": false,
+    "cam360": false,
+    "audio": "6 speakers"
+   },
+   "note": "It has manual seats and no head-up display. The battery is the small 18.4 kWh one.",
+   "adds": []
+  },
+  {
+   "name": "Max+",
+   "price": 123000,
+   "price_source": "https://nev.geely.ae/en/finance-calculator",
+   "battery_kwh": 18.4,
+   "range_km": {
+    "value": 105,
+    "cycle": "NEDC"
+   },
+   "ev_range_km": 105,
+   "ev_cycle": "NEDC",
+   "total_range_km": 1000,
+   "accel_0_100": 8.0,
+   "boot_l": 528,
+   "f": {
+    "carplay": "listed",
+    "aa": "listed",
+    "hud": true,
+    "massage": false,
+    "vent_seats": true,
+    "pano_roof": true,
+    "cam360": true,
+    "audio": "Flyme Sound, 16 speakers"
+   },
+   "adds": [
+    "Cooled electric front seats",
+    "360 degree camera",
+    "Blind-spot detection",
+    "Head-up display",
+    "Panoramic roof",
+    "Power tailgate"
+   ],
+   "note": "The dealer's comparison page shows the bigger battery under this name, so check which one you are buying."
+  },
+  {
+   "name": "Max+ Extended Battery",
+   "price": 129000,
+   "price_source": "https://nev.geely.ae/en/finance-calculator",
+   "battery_kwh": 29.8,
+   "range_km": {
+    "value": 170,
+    "cycle": "NEDC"
+   },
+   "ev_range_km": 170,
+   "ev_cycle": "NEDC",
+   "total_range_km": 1065,
+   "accel_0_100": 8.2,
+   "boot_l": 528,
+   "f": {
+    "carplay": "listed",
+    "aa": "listed",
+    "hud": true,
+    "massage": false,
+    "vent_seats": true,
+    "pano_roof": true,
+    "cam360": true,
+    "audio": "Flyme Sound, 16 speakers"
+   },
+   "adds": [
+    "Bigger 29.8 kWh battery",
+    "About 45 km more electric driving",
+    "Faster charging, 30% to 80% in 16 minutes"
+   ],
+   "note": "The one to buy if you can charge at home, for AED 6,000 more."
+  }
+ ],
+ "refs": {
+  "ground_mm": {
+   "url": "https://www.zigwheels.ae/new-cars/geely/ex5-em-i/specifications",
+   "note": "An Australian site gives the same figure, while UAE launch stories say 180 mm."
+  },
+  "dc_kw": {
+   "url": "https://www.geely.ae/en/car/geely-ex5-emi",
+   "note": "This is for the Extended Battery trim."
+  },
+  "ac_kw": {
+   "url": "https://www.arabwheels.ae/blog/is-the-2026-geely-ex5-em-i-the-best-hybrid-suv-in-uae/",
+   "note": "This comes from a UAE article, and an Australian site gives the same figure."
+  },
+  "battery_kwh": {
+   "url": "https://nev.geely.ae/en/compare-models"
+  }
+ },
+ "summary": "A plug-in hybrid SUV for families who want electric commutes and petrol for long trips. The Extended Battery trim drives about 117 km on electricity in summer and costs AED 129,000. The Pro at AED 102,900 is much plainer, with no cooled seats, 360 degree camera or blind-spot detection.",
+ "good": [
+  "Up to 117 km of electric driving in summer",
+  "Five stars in the Australian crash test, 2025",
+  "Main battery covered for 8 years",
+  "Boot of 528 litres, slightly larger than average",
+  "Can power appliances from its battery"
+ ],
+ "bad": [
+  "Pro has no blind-spot detection or cooled seats",
+  "Cheaper trims manage only 72 km in summer",
+  "No four-wheel drive",
+  "Geely cars lose value fast"
+ ]
+}

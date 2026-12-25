@@ -1,0 +1,48 @@
+---
+import Page from '@/layouts/Page.astro';
+import Find from '@/features/find/Find';
+import { shapeFor, standOf, type Seed } from '@/features/find/seed';
+import { cars, defaultEvaluation, photos, settings } from '@/lib/data';
+import { keptAfter3 } from '@/lib/cost';
+import { BODIES, DEFAULT_ANSWERS, evaluate, weightsFor } from '@/lib/engine';
+import { carPics, url } from '@/lib/pictures';
+import type { Car } from '@/lib/types';
+import '@/features/find/find.css';
+
+const pics = (id: string) => carPics(photos[id]), main = (c: Car) => c.base ?? c;
+const middle = (list: (number | null | undefined | false)[]) => { const l = list.filter((x): x is number => !!x).sort((a, b) => a - b); return l[Math.floor(l.length / 2)] ?? 0; };
+const everything = evaluate(cars, { ...DEFAULT_ANSWERS, nolimit: true, onSale: false }, weightsFor(DEFAULT_ANSWERS)).fits.map((r) => main(r.car));
+
+const seed: Seed = {
+  all: cars.length,
+  count: defaultEvaluation.fits.length,
+  rows: defaultEvaluation.fits.slice(0, 5).map((r) => standOf(r, pics(main(r.car).id))),
+  prices: cars.filter((c) => c.status === 'sale').map((c) => c.priceFrom).filter((p): p is number => p != null).sort((a, b) => a - b),
+  typical: {
+    kwh: middle(cars.map((c) => c.pt === 'BEV' && c.battery && c.wltp && (c.battery / c.wltp) * 115)),
+    hybrid: middle(cars.map((c) => c.pt === 'HEV' && c.l100)),
+    petrol: middle(cars.map((c) => c.pt === 'ICE' && c.l100)),
+    electricKm: middle(cars.map((c) => c.pt === 'BEV' && c.real)),
+    plugKm: middle(cars.map((c) => c.pt === 'PHEV' && c.real)),
+    kept: middle(cars.map(keptAfter3)),
+  },
+  // The best car of each shape that has a picture from the side, then any picture, then its outline.
+  bodies: BODIES.map((body) => {
+    const list = everything.filter((c) => c.body === body), c = list.find((x) => pics(x.id).side) ?? list.find((x) => pics(x.id).hero) ?? list[0] ?? cars.find((x) => x.body === body)!;
+    return { body, pics: pics(c.id), shape: shapeFor(c) };
+  }),
+  costs: Object.fromEntries(Object.entries(settings.costs).filter((e): e is [string, number] => typeof e[1] === 'number')),
+};
+const lead = seed.rows[0]?.pics, paint = lead?.hero?.paint ?? lead?.side?.paint ?? lead?.photo?.paint;
+---
+<Page title="Find my car" page="find" paint={paint} tray={false} description={`Answer eight short questions and see which of ${cars.length} Chinese cars fits you best in the UAE, and why.`}>
+  <Fragment slot="head">
+    <link rel="preload" as="fetch" crossorigin="anonymous" href={url('/data/index.json')} />
+    <script is:inline>
+      // Someone who opens a shared link, or comes back to a later question, should not see the first question flash by.
+      if (/^#(shape|fuel|driving|sand|years|must|first|result)$/.test(location.hash) || /[?&](budget|seats|shape|fuel)=/.test(location.search)) { document.documentElement.dataset.findLater = ''; setTimeout(() => delete document.documentElement.dataset.findLater, 4000); }
+    </script>
+  </Fragment>
+  <Fragment slot="no-js">These questions need JavaScript, which is off. You can still <a href={url('/cars/')}>look through every car</a>.</Fragment>
+  <Find client:load seed={seed} />
+</Page>

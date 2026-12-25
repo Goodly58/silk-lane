@@ -1,0 +1,142 @@
+{
+ "id": "exeed-rx-petrol",
+ "brand": "exeed",
+ "name": "Exeed RX (petrol)",
+ "url": "https://exeed-uae.com/en/models/rx",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2023-08",
+ "price_aed": {
+  "from": 119999,
+  "to": 149999,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://exeed-uae.com/en/models/rx",
+  "note": "These are the dealer's cash prices, and matte paint adds AED 5,000."
+ },
+ "trims": [
+  "2.0TGDI Comfort",
+  "2.0TGDI Prestige"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 65,
+ "fuel_l100": 7.6,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 245,
+ "torque_nm": 385,
+ "accel_0_100": 10,
+ "drive": "FWD",
+ "dims": {
+  "l": 4775,
+  "w": 1920,
+  "h": 1671,
+  "wb": 2800
+ },
+ "boot_l": 500,
+ "frunk_l": 0,
+ "ground_mm": 187,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": "wireless",
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "8 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The dealer advertises a higher power figure than its own technical sheet. We use the lower one, 245 hp.",
+ "sources": [
+  "https://exeed-uae.com/en/models/rx",
+  "https://development.al-ghurair.com/dx/api/dam/v1/collections/2b4bf986-6453-43a6-9cd9-345dbc398976/items/d7e8426a-c92e-4adc-97d8-e9473c780c2b/renditions/0d0f502e-3854-4688-bb84-07a46933b60b?binary=true",
+  "https://exeed-uae.com/en/models",
+  "https://al-ghurair.com/en/newsroom-hub/newsdetail/Exeed%2BMotors%2BMakes%2BGrand%2BEntry%2BInto%2BThe%2BRegion%2BWith%2BLaunch%2BOf%2BNew%2BRx%2BModel",
+  "https://www.autohome.com.cn/info/202403/1294564.html",
+  "https://www.dubicars.com/new-cars/exeed/rx/comfort",
+  "https://www.dubicars.com/new-cars/exeed/rx/prestige-20t",
+  "https://exeed-uae.com/en/finance-calculator",
+  "https://www.bitauto.com/en-sa/exeed/rx/config-1021/"
+ ],
+ "variants": [
+  {
+   "name": "2.0TGDI Comfort",
+   "price": 119999,
+   "vat_incl": null,
+   "price_source": "https://exeed-uae.com/en/models/rx",
+   "f": {},
+   "adds": [],
+   "note": "It has front-wheel drive and a seven-speed dual-clutch gearbox. A listing site gives 10 seconds to 100 km/h."
+  },
+  {
+   "name": "2.0TGDI Prestige",
+   "price": 149999,
+   "vat_incl": null,
+   "price_source": "https://exeed-uae.com/en/models/rx",
+   "drive": "AWD",
+   "accel_0_100": 8.8,
+   "f": {
+    "awd": true,
+    "offroad_modes": true,
+    "massage": true,
+    "hud": true,
+    "audio": "14 speakers"
+   },
+   "adds": [
+    "Four-wheel drive with off-road modes",
+    "Eight-speed automatic",
+    "Head-up display",
+    "Driver's massage seat",
+    "Suspension that adapts to the road"
+   ],
+   "note": "The boot is smaller, at 400 litres against 500 in the Comfort.",
+   "boot_l": 400,
+   "fuel_l100": 8.5
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.bitauto.com/en-sa/exeed/rx/config-1021/",
+   "note": "This is a Chinese figure for the front-wheel-drive car, and a Russian dealer gives 8.5 for the four-wheel-drive one."
+  }
+ },
+ "summary": "A comfortable five-seat petrol SUV for people who cannot charge at home and like a long warranty. Cooled seats and a panoramic roof are included from AED 119,999. Before signing, compare the Geely Starray Plus, which costs less and has a 650-litre boot.",
+ "good": [
+  "Car warranty of seven years or 200,000 km",
+  "Cooled seats and panoramic roof on both trims",
+  "About 727 km on a tank",
+  "Arabic menus, Apple CarPlay and Android Auto"
+ ],
+ "bad": [
+  "Boot of 400 to 500 litres, below the SUV average",
+  "Comfort is slower than its rivals, 10 seconds to 100 km/h",
+  "Four-wheel drive only on the dearer trim",
+  "No star rating from a crash test found",
+  "Software updates need a workshop visit"
+ ]
+}

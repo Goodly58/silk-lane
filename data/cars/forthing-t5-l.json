@@ -1,0 +1,152 @@
+{
+ "id": "forthing-t5-l",
+ "brand": "forthing",
+ "name": "Forthing T5 L",
+ "url": "https://www.forthing-uae.com/en/forthing_t5-l.html",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-01",
+ "price_aed": {
+  "from": 79900,
+  "to": 89900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.forthing-uae.com/",
+  "note": "The Luxury price includes VAT, but the Exclusive price comes from a listing site and needs confirming."
+ },
+ "trims": [
+  "Luxury",
+  "Exclusive"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 55,
+ "fuel_l100": 7.5,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 188,
+ "torque_nm": 280,
+ "accel_0_100": null,
+ "drive": "FWD",
+ "dims": {
+  "l": 4785,
+  "w": 1872,
+  "h": 1775,
+  "wb": 2753
+ },
+ "boot_l": 1600,
+ "frunk_l": null,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": null,
+  "vent_seats": null,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": "some",
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": null,
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The advertised 1,600-litre boot is measured to the roof with the rear seats folded, so do not compare it with other cars. Ask for the engine power in writing.",
+ "sources": [
+  "https://www.forthing-uae.com/en/forthing_t5-l.html",
+  "https://www.forthing-uae.com/",
+  "https://motorclash.com/offer/pre-sale-starting-from-aed-79900-with-4-complimentary-services/",
+  "https://www.drivearabia.com/carprices/uae/forthing/forthing-t5-l/2026/",
+  "https://www.forthingmotor.com/uploads/T5L.pdf",
+  "https://www.suparide.ae/Forthing/T5L",
+  "https://www.facebook.com/forthinguae/videos/big-on-space-bigger-on-momentsintroducing-the-t5-l-a-7-seater-suv-built-for-fami/1202238364915144/",
+  "https://forthingindumotora.cl/content/dam/forthing/general/fichas-tecnicas/Ficha%20T%C3%A9cnica%20-%20Forthing%20X5.pdf",
+  "https://uae.icartea.com/en/newcars/forthing/t5l/specifications-comparison?source=1",
+  "https://cache4.arabwheels.ae/system/brochures/456/original/T5_L_Brochure_2026.pdf"
+ ],
+ "variants": [
+  {
+   "name": "Luxury",
+   "price": 79900,
+   "vat_incl": true,
+   "price_source": "https://www.forthing-uae.com/",
+   "f": {},
+   "adds": [],
+   "note": "It has seven seats and a seven-speed dual-clutch gearbox. Do not expect the 360 degree camera shown in the advertising."
+  },
+  {
+   "name": "Exclusive",
+   "price": 89900,
+   "vat_incl": "unclear",
+   "price_source": "https://www.suparide.ae/Forthing/T5L",
+   "f": {},
+   "adds": [
+    "360 degree camera",
+    "Power tailgate",
+    "Electric passenger seat",
+    "Lane departure warning"
+   ],
+   "note": "One marketplace says eight seats, but the UAE and factory pages say seven."
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://www.facebook.com/forthinguae/videos/big-on-space-bigger-on-momentsintroducing-the-t5-l-a-7-seater-suv-built-for-fami/1202238364915144/",
+   "note": "It was on the dealer's site at AED 79,900 by 12 February 2026."
+  },
+  "boot_l": {
+   "url": "https://cache4.arabwheels.ae/system/brochures/456/original/T5_L_Brochure_2026.pdf",
+   "note": "This UAE figure must be measured to the roof, so do not compare it with ordinary boot figures."
+  },
+  "boot_l_third": {
+   "url": "https://cache4.arabwheels.ae/system/brochures/456/original/T5_L_Brochure_2026.pdf",
+   "note": "This comes from the 2026 UAE brochure."
+  },
+  "fuel_l100": {
+   "url": "https://forthingindumotora.cl/content/dam/forthing/general/fichas-tecnicas/Ficha%20T%C3%A9cnica%20-%20Forthing%20X5.pdf",
+   "note": "This is worked out from an official sheet in Chile, which does not name the test."
+  },
+  "f.cam360": {
+   "url": "https://uae.icartea.com/en/newcars/forthing/t5l/specifications-comparison?source=1",
+   "note": "Only the Exclusive has it, although the UAE page does not name the trim."
+  },
+  "f.pano_roof": {
+   "url": "https://www.forthing-uae.com/en/forthing_t5-l.html"
+  }
+ },
+ "boot_l_third": 240,
+ "summary": "A simple seven-seat petrol SUV for big families who want to spend under AED 80,000. With all seven seats in use, only 240 litres of boot are left. No crash test was found, and the Jetour X70 costs AED 900 less with a stronger warranty.",
+ "good": [
+  "Seven seats from AED 79,900",
+  "Panoramic roof, Apple CarPlay and Android Auto",
+  "Three service centres in the UAE",
+  "Arabic menus"
+ ],
+ "bad": [
+  "No crash test found",
+  "Engine power differs between sources",
+  "Only 240 litres of boot behind row three",
+  "Warranty terms for this car not confirmed",
+  "In the UAE only since 2023, little resale history"
+ ]
+}

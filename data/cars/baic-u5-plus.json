@@ -1,0 +1,147 @@
+{
+ "id": "baic-u5-plus",
+ "brand": "baic",
+ "name": "BAIC U5 Plus",
+ "url": "https://baicuae.com/model/U5%20PLUS",
+ "body": "Sedan",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024",
+ "price_aed": {
+  "from": 52000,
+  "to": 56000,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://carswitch.com/uae/new-cars/baic/u5-plus",
+  "note": "The price of the Honor may be before VAT, because another UAE car site lists AED 58,800, exactly 5% more."
+ },
+ "trims": [
+  "Luxury CVT",
+  "Honor CVT"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 48,
+ "fuel_l100": 6.5,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 111,
+ "torque_nm": 142,
+ "accel_0_100": 13,
+ "drive": "FWD",
+ "dims": {
+  "l": 4660,
+  "w": 1820,
+  "h": 1480,
+  "wb": 2670
+ },
+ "boot_l": 430,
+ "frunk_l": 0,
+ "ground_mm": 155,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": null,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The size and engine figures come from BAIC's international site, because the UAE table repeats the numbers of another model.",
+ "sources": [
+  "https://baicuae.com/model/U5%20PLUS",
+  "https://baicserver.baicuae.com/model",
+  "https://baicuae.com/_nuxt/BB2OTR2A.js",
+  "https://carswitch.com/uae/new-cars/baic/u5-plus",
+  "https://www.drivearabia.com/carprices/uae/baic/baic-u5-plus/2026/",
+  "https://uae.yallamotor.com/new-cars/baic/prices",
+  "https://www.baicglobal.com/models/17",
+  "https://uae.autotraders.ae/blog/details/2024-baic-u5-plus-review-price-specs-features-in-dubai/4176"
+ ],
+ "variants": [
+  {
+   "name": "Luxury CVT",
+   "price": 52000,
+   "vat_incl": null,
+   "price_source": "https://carswitch.com/uae/new-cars/baic/u5-plus",
+   "adds": [],
+   "note": "It has a reversing camera, rear parking sensors and cruise control, but only simple halogen headlights."
+  },
+  {
+   "name": "Honor CVT",
+   "price": 56000,
+   "vat_incl": "unclear",
+   "price_source": "https://carswitch.com/uae/new-cars/baic/u5-plus",
+   "f": {
+    "cam360": true
+   },
+   "adds": [
+    "360 degree camera",
+    "Front side airbags",
+    "Blind spot warning",
+    "LED headlights",
+    "Powered sunroof"
+   ],
+   "note": "The extra airbags alone make it the better choice. The driver's seat is still adjusted by hand."
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://uae.autotraders.ae/blog/details/2024-baic-u5-plus-review-price-specs-features-in-dubai/4176",
+   "note": "The month is not published. The car was not yet on the dealer's home page in February 2024."
+  },
+  "accel_0_100": {
+   "url": "https://www.drivearabia.com/carprices/uae/baic/baic-u5-plus/2026/"
+  },
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/baic/baic-u5-plus/2026/",
+   "note": "The test is not named, and a second UAE car site gives the same figure."
+  },
+  "f.carplay": {
+   "url": "https://uae.autotraders.ae/blog/details/2024-baic-u5-plus-review-price-specs-features-in-dubai/4176"
+  },
+  "f.aa": {
+   "url": "https://uae.autotraders.ae/blog/details/2024-baic-u5-plus-review-price-specs-features-in-dubai/4176"
+  },
+  "price_vat": {
+   "url": "https://uae.yallamotor.com/new-cars/baic/prices",
+   "note": "This is for the AED 52,000 price only. The Honor price looks like the figure before VAT."
+  }
+ },
+ "summary": "A cheap petrol sedan for simple daily driving, with Apple CarPlay and a boot of 430 litres. It starts at AED 52,000 and comes from a dealer with four service centres. It is very slow and has no crash test, while the Dongfeng Shine costs less and scored five stars in China in 2020.",
+ "good": [
+  "Among the cheapest new sedans here",
+  "Apple CarPlay and Android Auto on both trims",
+  "Four service centres in the UAE",
+  "360 degree camera on the Honor"
+ ],
+ "bad": [
+  "No crash test found",
+  "Very slow, 13 seconds to 100 km/h",
+  "Only two airbags on the Luxury",
+  "No cooled seats"
+ ]
+}

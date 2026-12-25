@@ -1,0 +1,141 @@
+{
+ "id": "roewe-d5x",
+ "brand": "roewe",
+ "name": "ROEWE D5X",
+ "url": "https://roewe.ae/vehicles/roewe-d5x",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "PHEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-02",
+ "price_aed": {
+  "from": 105000,
+  "to": 109100,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.arabwheels.ae/new-cars/roewe/d5x/",
+  "note": "The trim prices come from a UAE car site, while the dealer advertises a lower starting price without naming the trim, and VAT is unclear."
+ },
+ "trims": [
+  "1.5T Comfort",
+  "1.5T Grand Deluxe"
+ ],
+ "battery_kwh": [
+  21.4
+ ],
+ "range_km": {
+  "value": 120,
+  "cycle": "UAE-claimed"
+ },
+ "ev_range_km": 120,
+ "total_range_km": 1300,
+ "fuel_tank_l": 55,
+ "fuel_l100": 4.2,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 322,
+ "torque_nm": null,
+ "accel_0_100": 6.9,
+ "drive": "FWD",
+ "dims": {
+  "l": 4700,
+  "w": 1890,
+  "h": 1664,
+  "wb": 2765
+ },
+ "boot_l": 507,
+ "frunk_l": 0,
+ "ground_mm": 180,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": null,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The 322 hp adds the engine and the electric motor together, and Roewe publishes no combined figure. The UAE papers also disagree on whether the car warranty ends at 150,000 or 200,000 km, so check your contract.",
+ "sources": [
+  "https://roewe.ae/vehicles/roewe-d5x",
+  "https://api.roewe.ae/storage/media/AoOJadFBp5fkNecNW6dQMQOuK0TNvtTXuTpOzuRF.pdf",
+  "https://roewe.ae/roewed5x",
+  "https://roewe.ae/vehicles",
+  "https://www.arabwheels.ae/new-cars/roewe/d5x/",
+  "https://www.drivearabia.com/carprices/uae/roewe/roewe-d5x/2026/",
+  "https://autozone-mag.com/news/11379/%D8%B1%D9%88%D9%8A-oewe-5-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B5%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9",
+  "https://motorclash.com/offer/starting-from-aed-79000-with-monthly-instalments-from-aed-1200/"
+ ],
+ "variants": [
+  {
+   "name": "1.5T Comfort",
+   "price": 105000,
+   "vat_incl": null,
+   "price_source": "https://www.arabwheels.ae/new-cars/roewe/d5x/",
+   "adds": [],
+   "note": "It has fabric seats, 18-inch alloy wheels, cruise control and a reversing camera."
+  },
+  {
+   "name": "1.5T Grand Deluxe",
+   "price": 109100,
+   "vat_incl": null,
+   "price_source": "https://www.arabwheels.ae/new-cars/roewe/d5x/",
+   "f": {
+    "cam360": true,
+    "pano_roof": true,
+    "audio": "8 speakers"
+   },
+   "adds": [
+    "Automatic emergency braking",
+    "Adaptive cruise control",
+    "Curtain airbags",
+    "Camera view all round the car",
+    "Panoramic roof",
+    "Leather and heated seats"
+   ],
+   "note": "It also adds a powered tailgate, 19-inch wheels, a memory for the driver's seat and two-zone air conditioning."
+  }
+ ],
+ "ev_cycle": "UAE-claimed",
+ "refs": {
+  "fuel_l100": {
+   "url": "https://api.roewe.ae/storage/media/AoOJadFBp5fkNecNW6dQMQOuK0TNvtTXuTpOzuRF.pdf",
+   "note": "The test is not named, but the figure fits driving on petrol with an empty battery."
+  },
+  "power_hp": {
+   "url": "https://www.drivearabia.com/carprices/uae/roewe/roewe-d5x/2026/",
+   "note": "This is the 141 hp engine plus the 181 hp motor, as Roewe UAE prints no combined figure."
+  }
+ },
+ "summary": "A plug-in hybrid SUV for commuters who can charge at home and want petrol for longer trips. It covers about 80 km on electricity in summer. Take the Grand Deluxe, because only that trim has automatic emergency braking, and look first at the WEY 03, which costs less and is better equipped.",
+ "good": [
+  "About 80 km on electricity in summer",
+  "About 990 km with battery and tank full",
+  "Advertised battery cover of 8 years or 200,000 km",
+  "Apple CarPlay and Android Auto on both trims"
+ ],
+ "bad": [
+  "No crash test found",
+  "Automatic emergency braking only on the Grand Deluxe",
+  "Charging speed is not published",
+  "New brand here with two service centres",
+  "Likely to lose value quickly"
+ ]
+}

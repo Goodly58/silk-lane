@@ -1,0 +1,198 @@
+{
+ "id": "chery-tiggo-9-csh",
+ "brand": "chery",
+ "name": "Chery Tiggo 9 Super Hybrid",
+ "url": "https://www.cheryuae.com/en/models/tiggo-9-hybrid",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "PHEV",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-08",
+ "price_aed": {
+  "from": 129900,
+  "to": 165500,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://carsofarabia.com/chery-tiggo-9-phev-fwd-review-a-quiet-quick-family-sized-surprise/",
+  "note": "The Premium's price is from the dealer's own website. The dealer gives none for the Luxury, which car sites put at AED 129,900 to AED 134,900, so get a written quote."
+ },
+ "trims": [
+  "1.5T Luxury 2WD",
+  "1.5T Premium AWD"
+ ],
+ "battery_kwh": [
+  19.43,
+  34.46
+ ],
+ "range_km": {
+  "value": 70,
+  "cycle": "UAE-claimed"
+ },
+ "ev_range_km": 70,
+ "ev_cycle": "UAE-claimed",
+ "total_range_km": 1200,
+ "fuel_tank_l": 70,
+ "fuel_l100": 6.2,
+ "dc_kw": null,
+ "v800": null,
+ "ac_kw": 6.6,
+ "power_hp": 355,
+ "torque_nm": 530,
+ "accel_0_100": 7.5,
+ "drive": "FWD",
+ "dims": {
+  "l": 4810,
+  "w": 1925,
+  "h": 1741,
+  "wb": 2800
+ },
+ "boot_l": 819,
+ "frunk_l": null,
+ "ground_mm": 183,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": null,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "Sony, 8 speakers, or 14 on the Premium",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The Luxury has a much smaller battery than the Premium. No fuel use figure was found for the Luxury, so the distance on a full tank applies to the Premium.",
+ "sources": [
+  "https://cheryuae.com/en/configurator/tiggo-9-hybrid",
+  "https://www.cheryuae.com/en/models/tiggo-9-hybrid",
+  "https://hotwheels-chery.awrdigital.io/content/Brochure_Tiggo_9_CSH_159ee99c67/Brochure_Tiggo_9_CSH_159ee99c67.pdf",
+  "https://www.cheryuae.com/en/fleet",
+  "https://www.cheryuae.com/en/compare-model",
+  "https://www.marklines.com/en/news/334254?sitesearchKey=Chery+Automobile",
+  "https://carsofarabia.com/chery-tiggo-9-phev-fwd-review-a-quiet-quick-family-sized-surprise/",
+  "https://www.suparide.ae/Chery/Tiggo-9",
+  "https://cherymotor.ee/wp-content/uploads/2026/02/Chery_Tiggo-9-PHEV_EE_ENG_WEB.pdf",
+  "https://www.cheryabc.com/wp-content/uploads/2026/03/Chery-Tiggo-9-Spec-Sheet-ARU.pdf",
+  "https://www.zigwheels.ae/car-news/chery-uae-introduces-advanced-plug-in-hybrid-models-across-emirates",
+  "https://tbreak.com/chery-tiggo-9-arrizo-8-phev-uae-launch/",
+  "https://www.cherycar.co.uk/models/tiggo-9-csh",
+  "https://www.chery.com.co/wp-content/uploads/2026/12/FICHATECNICA_TIGGO9_CSH-v20261214.pdf",
+  "https://dhteemohy7ejo.cloudfront.net/web/modelos/new-tiggo-9-csh/productos/fichaTecnica/55176-newTiggo9CSH_02112026.pdf",
+  "https://cherymotor.com.au/sites/default/files/2026-05/271_25_Tiggo_9_PHEV_Spec_Sheet_v104.pdf",
+  "https://motorclash.com/cars/chery-tiggo-9-super-hybrid/",
+  "https://www.drivearabia.com/carprices/uae/chery/chery-tiggo-9/2026/"
+ ],
+ "variants": [
+  {
+   "name": "1.5T Luxury 2WD",
+   "price": 129900,
+   "vat_incl": null,
+   "price_source": "https://carsofarabia.com/chery-tiggo-9-phev-fwd-review-a-quiet-quick-family-sized-surprise/",
+   "f": {
+    "audio": "Sony, 8 speakers"
+   },
+   "adds": [],
+   "note": "It has two-wheel drive and six airbags. A local road test reported over 1,200 km on a full tank and battery.",
+   "unknown": [
+    "fuel_l100",
+    "total_range_km"
+   ],
+   "battery_kwh": 19.43
+  },
+  {
+   "name": "1.5T Premium AWD",
+   "price": 165500,
+   "vat_incl": null,
+   "price_source": "https://cheryuae.com/en/configurator/tiggo-9-hybrid",
+   "drive": "AWD",
+   "power_hp": 610,
+   "torque_nm": 920,
+   "battery_kwh": 34.46,
+   "ev_range_km": 170,
+   "range_km": {
+    "value": 170,
+    "cycle": "UAE-claimed"
+   },
+   "accel_0_100": 5.7,
+   "f": {
+    "awd": true,
+    "hud": true,
+    "massage": true,
+    "audio": "Sony, 14 speakers"
+   },
+   "adds": [
+    "Four-wheel drive and 610 hp",
+    "Much longer electric distance",
+    "Ten airbags",
+    "Automatic parking",
+    "Massage for the front passenger",
+    "Head-up display"
+   ],
+   "note": "A UAE road test confirms the 5.7 seconds to 100 km/h. The fast charging speed comes from the car sold in Estonia.",
+   "fuel_tank_l": 70,
+   "ac_kw": 6.7,
+   "dc_kw": 71,
+   "boot_l": 717,
+   "unknown": [
+    "total_range_km"
+   ]
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://dhteemohy7ejo.cloudfront.net/web/modelos/new-tiggo-9-csh/productos/fichaTecnica/55176-newTiggo9CSH_02112026.pdf",
+   "note": "This is the space behind the second row, probably measured to the roof, and Chery South Africa gives only 448 litres."
+  },
+  "boot_l_third": {
+   "url": "https://dhteemohy7ejo.cloudfront.net/web/modelos/new-tiggo-9-csh/productos/fichaTecnica/55176-newTiggo9CSH_02112026.pdf",
+   "note": "This is the space with all seven seats in use."
+  },
+  "ground_mm": {
+   "url": "https://www.chery.com.co/wp-content/uploads/2026/12/FICHATECNICA_TIGGO9_CSH-v20261214.pdf",
+   "note": "This comes from Chery's sheet for Colombia for the four-wheel drive car, because no UAE figure is published."
+  },
+  "fuel_tank_l": {
+   "url": "https://cherymotor.com.au/sites/default/files/2026-05/271_25_Tiggo_9_PHEV_Spec_Sheet_v104.pdf",
+   "note": "This comes from Chery's sheet for Australia, while the one for Peru says 60 litres. No UAE figure is published."
+  },
+  "ac_kw": {
+   "url": "https://motorclash.com/cars/chery-tiggo-9-super-hybrid/"
+  },
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/chery/chery-tiggo-9/2026/",
+   "note": "This is for the Premium with a nearly empty battery, and no figure was found for the Luxury."
+  },
+  "battery_kwh": {
+   "url": "https://hotwheels-chery.awrdigital.io/content/Brochure_Tiggo_9_CSH_159ee99c67/Brochure_Tiggo_9_CSH_159ee99c67.pdf"
+  }
+ },
+ "boot_l_third": 143,
+ "summary": "A powerful seven-seat plug-in hybrid for large families who can charge at home. Choose the Premium, which has four-wheel drive, 610 hp and about 116 km of electric driving in summer, against 48 km in the Luxury. No crash test was found, while the similar Jaecoo J8 SHS has five stars from Euro NCAP.",
+ "good": [
+  "Premium drives about 116 km on electricity",
+  "Premium reaches 100 km/h in 5.7 seconds",
+  "Seven seats with cooled front seats",
+  "Four-wheel drive and ten airbags on the Premium",
+  "Dealer advertises 8 years on the battery"
+ ],
+ "bad": [
+  "No crash test found",
+  "Dealer publishes no price for the Luxury",
+  "Luxury drives only about 48 km on electricity",
+  "Boot of 143 litres with all seats up",
+  "Fast charging not confirmed for the UAE"
+ ]
+}

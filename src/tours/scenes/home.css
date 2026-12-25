@@ -1,0 +1,109 @@
+/* A phone with a low screen gets a lower stage. Everything gets a little smaller then, so nothing is cut off. */
+[data-shape='tall'] .t-home.film { --u: min(2.05cqw, 1.64cqh); }
+.t-home .set { position: absolute; inset: 0; }
+[data-shape='tall'] .t-home .set { left: 50%; right: auto; width: calc(var(--u) * 48.78); height: calc(var(--u) * 60.97); margin-left: calc(var(--u) * -24.39); }
+
+/* ---------- the land, and the lane. Their shapes come from the script ---------- */
+.t-home .land { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; overflow: visible; }
+.t-home .dune { fill: var(--floor); }
+.t-home .dune.far { fill: color-mix(in oklab, var(--floor) 45%, var(--ground)); }
+/* the sun keeps its own colour, whatever the land does */
+.t-home .sun { --h: 68; --c: 0.08; --L-fill: 0.8; fill: var(--fill); }
+[data-theme='dark'] .t-home .sun { --L-fill: 0.74; }
+.t-home .road { fill: var(--surface); }
+.t-home .marks { fill: var(--fill); }
+.t-home .rope { fill: none; stroke: var(--ink); stroke-width: 0.35; stroke-linecap: round; }
+
+/* ---------- 1: the name ---------- */
+.t-home .name { position: absolute; z-index: 2; left: 0; right: 0; top: calc(var(--u) * 6.4); text-align: center; font-size: calc(var(--u) * 12.4); line-height: 1; white-space: nowrap; }
+.t-home .name span { display: inline-block; }
+.t-home .name .base { display: inline-block; width: 0; height: 0; }
+.t-home .tag { position: absolute; left: 0; right: 0; top: calc(var(--u) * 20.6); display: flex; justify-content: center; gap: 0 0.28em; font-size: calc(var(--u) * 3.7); }
+.t-home .roll { display: block; overflow: hidden; padding: 0.16em 0.04em; margin: -0.16em 0; }
+.t-home .roll b { display: block; font-weight: inherit; transform-origin: 0 100%; }
+
+/* ---------- 2: the sentence, and the cars ---------- */
+.t-home .ask { position: absolute; left: calc(var(--u) * 6); display: flex; align-items: center; gap: calc(var(--u) * 1.1); font-size: calc(var(--u) * 3.4); line-height: 1; white-space: nowrap; }
+.t-home .q0 { top: calc(var(--u) * 4.2); }
+.t-home .q1 { top: calc(var(--u) * 11.6); }
+.t-home .pill { position: relative; display: inline-flex; align-items: center; gap: calc(var(--u) * 0.8); height: calc(var(--u) * 6.2); padding: 0 calc(var(--u) * 1.7) 0 calc(var(--u) * 2); border-radius: calc(var(--u) * 2.1); background: var(--surface); font-weight: 700; }
+.t-home .pill .i { width: 0.95em; height: 0.95em; }
+.t-home .pill .focus { position: absolute; inset: calc(var(--u) * -0.45); border: calc(var(--u) * 0.45) solid var(--accent); border-radius: calc(var(--u) * 2.5); opacity: 0; }
+.t-home .win { display: block; height: 1.7em; overflow: hidden; }
+.t-home .drum { display: grid; justify-items: start; }
+.t-home .drum b { display: block; width: max-content; height: 1.7em; line-height: 1.7; font-weight: inherit; }
+.t-home .go { position: absolute; left: calc(var(--u) * 6); top: calc(var(--u) * 19.2); height: calc(var(--u) * 5.8); gap: 0.32em; padding: 0 calc(var(--u) * 2.3); border-radius: calc(var(--u) * 1.9); font-size: calc(var(--u) * 2.3); }
+.t-home .go .i { margin-left: 0.3em; }
+.t-home .go .count { display: inline-block; text-align: center; font-variant-numeric: tabular-nums; }
+.t-home .crew { left: 0; top: 0; transform-origin: 50% 100%; }
+.t-home .crew img { display: block; rotate: var(--lean); transform-origin: var(--low) 100%; }
+.t-home .place { position: absolute; z-index: 12; padding: calc(var(--u) * 0.6) calc(var(--u) * 1.4); border-radius: calc(var(--u) * 1.3); background: var(--surface); font-size: calc(var(--u) * 2.1); line-height: 1.2; white-space: nowrap; }
+.t-home .best { position: absolute; z-index: 13; display: flex; align-items: center; gap: calc(var(--u) * 1.4); padding: calc(var(--u) * 1) calc(var(--u) * 1.7) calc(var(--u) * 1) calc(var(--u) * 1); border-radius: calc(var(--u) * 2.2); white-space: nowrap; }
+.t-home .best strong { display: block; font-size: calc(var(--u) * 2.9); line-height: 1.15; }
+.t-home .best small { display: block; font-size: calc(var(--u) * 1.9); line-height: 1.3; }
+.t-home .best .i { margin-left: calc(var(--u) * 0.4); font-size: calc(var(--u) * 2.1); }
+.t-home .best .pot { width: calc(var(--u) * 5.6); height: calc(var(--u) * 5.6); padding-bottom: calc(var(--u) * 0.85); border-radius: calc(var(--u) * 1.8); font-size: calc(var(--u) * 2.5); }
+
+/* ---------- 3 and 4: the search. Sizes and places come from the script ---------- */
+.t-home .box { position: absolute; z-index: 16; display: flex; align-items: center; border-radius: calc(var(--u) * 2.2); background: var(--surface); font: 600 calc(var(--u) * 3.9) / 1 var(--font-display); white-space: nowrap; }
+.t-home .box .i { position: absolute; left: calc(var(--u) * 1.8); width: calc(var(--u) * 3.4); height: calc(var(--u) * 3.4); }
+.t-home .box .hint { position: absolute; left: calc(var(--u) * 6.4); font-family: var(--font-body); font-weight: 400; color: var(--ink-2); }
+.t-home .box .typed { position: absolute; left: calc(var(--u) * 6.4); }
+.t-home .box .caret { position: absolute; left: calc(var(--u) * 6.4); width: calc(var(--u) * 0.32); height: calc(var(--u) * 4.2); border-radius: 9px; background: var(--ink); }
+.t-home .hit { position: absolute; z-index: 15; border-radius: calc(var(--u) * 2.4); background: var(--surface); }
+.t-home .hit .tile { position: absolute; overflow: hidden; border-radius: calc(var(--u) * 1.7); background: var(--ground); }
+.t-home .hit .f-car { left: 0; top: 0; width: calc(var(--u) * 17); }
+.t-home .hit .f-car img { display: block; }
+.t-home .hit :is(.nm, .from, .amount) { position: absolute; font-size: calc(var(--u) * var(--s)); line-height: 1.3; white-space: nowrap; }
+.t-home .hit .nm { font-weight: 650; font-family: var(--font-display); }
+.t-home .hit .from { color: var(--ink-2); }
+.t-home .hit .amount { color: var(--ink-2); font-family: var(--font-display); font-weight: 600; font-variant-numeric: tabular-nums; }
+.t-home .hit .aed { position: relative; display: inline-block; margin-right: 0.08em; isolation: isolate; font-weight: inherit; }
+.t-home .hit .aed i { position: absolute; z-index: -1; left: -0.14em; right: -0.14em; top: 0.1em; bottom: 0.1em; border-radius: 0.28em; background: var(--fill); }
+.t-home .hp { position: absolute; left: 0; top: 0; width: calc(var(--u) * var(--s)); height: calc(var(--u) * var(--s)); }
+.t-home .hp .pot { width: calc(var(--u) * var(--s)); height: calc(var(--u) * var(--s)); padding-bottom: calc(var(--u) * var(--s) * 0.15); border-radius: calc(var(--u) * var(--s) * 0.32); font-size: calc(var(--u) * var(--s) * 0.46); }
+
+.t-home .hit :is(.of, .verdict) { position: absolute; left: calc(var(--u) * 13.8); top: calc(var(--u) * 19.7); font-size: calc(var(--u) * 2.2); line-height: 1.2; }
+.t-home .hit .verdict { top: calc(var(--u) * 20.8); font-size: calc(var(--u) * 2.5); }
+
+/* ---------- 5: the car from every angle ---------- */
+.t-home .cover { position: absolute; z-index: 18; background: var(--ground); }
+.t-home .view { left: 0; top: 0; transform-origin: 50% 100%; }
+.t-home .view img { display: block; }
+.t-home .title { position: absolute; left: calc(var(--u) * 6); top: calc(var(--u) * 4.6); font-size: calc(var(--u) * 8.4); }
+.t-home .walk { position: absolute; right: calc(var(--u) * 6); top: calc(var(--u) * 3.4); display: flex; align-items: center; gap: calc(var(--u) * 1.4); }
+.t-home .map { width: calc(var(--u) * 17); height: auto; max-width: none; overflow: visible; }
+.t-home .map .body { fill: var(--surface); }
+.t-home .map .glass { fill: var(--fill); }
+.t-home .map .eye { fill: var(--accent); }
+.t-home .map .cone { fill: var(--accent); opacity: 0.22; }
+.t-home .map .spot { fill: var(--ink); opacity: 0.32; }
+.t-home .words { position: relative; align-self: flex-start; width: calc(var(--u) * 22); height: calc(var(--u) * 9); margin-top: calc(var(--u) * 3.6); }
+.t-home .words p { position: absolute; left: 0; top: 0; }
+.t-home .words strong { display: block; font-size: calc(var(--u) * 4); line-height: 1.2; white-space: nowrap; }
+.t-home .words small { display: block; margin-top: calc(var(--u) * 0.3); font-size: calc(var(--u) * 1.95); line-height: 1.3; color: var(--ink-2); text-wrap: balance; }
+.t-home .f-cursor { z-index: 60; }
+
+/* ---------- a phone ---------- */
+[data-shape='tall'] .t-home .name { top: calc(var(--u) * 5.2); font-size: calc(var(--u) * 9.8); }
+[data-shape='tall'] .t-home .tag { top: calc(var(--u) * 17); flex-wrap: wrap; font-size: calc(var(--u) * 3.6); padding: 0 calc(var(--u) * 3); }
+[data-shape='tall'] .t-home .ask { left: calc(var(--u) * 2.8); gap: calc(var(--u) * 0.9); font-size: calc(var(--u) * 2.72); }
+[data-shape='tall'] .t-home .q0 { top: calc(var(--u) * 3); }
+[data-shape='tall'] .t-home .q1 { top: calc(var(--u) * 9); }
+[data-shape='tall'] .t-home .q2 { top: calc(var(--u) * 15); }
+[data-shape='tall'] .t-home .pill { height: calc(var(--u) * 5.2); padding: 0 calc(var(--u) * 1.3) 0 calc(var(--u) * 1.5); border-radius: calc(var(--u) * 1.8); }
+[data-shape='tall'] .t-home .go { left: calc(var(--u) * 2.4); top: calc(var(--u) * 21.4); width: calc(var(--u) * 44); height: calc(var(--u) * 5.3); font-size: calc(var(--u) * 2.4); }
+[data-shape='tall'] .t-home .place { font-size: calc(var(--u) * 2.2); }
+[data-shape='tall'] .t-home .best { gap: calc(var(--u) * 1); padding: calc(var(--u) * 0.9) calc(var(--u) * 1.4) calc(var(--u) * 0.9) calc(var(--u) * 0.9); white-space: normal; }
+[data-shape='tall'] .t-home .best .i { display: none; }
+[data-shape='tall'] .t-home .best .pot { width: calc(var(--u) * 5); height: calc(var(--u) * 5); border-radius: calc(var(--u) * 1.6); }
+[data-shape='tall'] .t-home .best strong { font-size: calc(var(--u) * 2.5); }
+[data-shape='tall'] .t-home .best small { font-size: calc(var(--u) * 2.2); }
+[data-shape='tall'] .t-home .box { font-size: calc(var(--u) * 3.5); }
+[data-shape='tall'] .t-home .title { left: calc(var(--u) * 2.8); top: calc(var(--u) * 2.4); font-size: calc(var(--u) * 6.4); }
+[data-shape='tall'] .t-home .walk { left: calc(var(--u) * 2.8); right: calc(var(--u) * 2.4); top: calc(var(--u) * 2.4); display: block; }
+/* on a low phone the button that closes the film lies over the top right corner */
+[data-shape='tall'] .t-home .map { position: absolute; right: calc(var(--u) * 4.6); top: calc(var(--u) * 0.4); width: calc(var(--u) * 16.4); }
+[data-shape='tall'] .t-home .words { position: absolute; left: 0; top: calc(var(--u) * 8.2); width: calc(var(--u) * 24); margin: 0; }
+[data-shape='tall'] .t-home .words strong { font-size: calc(var(--u) * 3.5); }
+[data-shape='tall'] .t-home .words small { font-size: calc(var(--u) * 2.2); }

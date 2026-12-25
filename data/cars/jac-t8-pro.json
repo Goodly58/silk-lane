@@ -1,0 +1,149 @@
+{
+ "id": "jac-t8-pro",
+ "brand": "jac",
+ "name": "JAC T8 Pro",
+ "url": "https://jacuae.com/T8Pro.html",
+ "body": "Pickup",
+ "size": "Large",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024",
+ "price_aed": {
+  "from": null,
+  "to": 85880,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.dubicars.com/news/jac-t8-pro-js6-pro-rf8-launched-in-uae.html",
+  "note": "Only the diesel has a price, and it comes from a listing site."
+ },
+ "trims": [
+  "2.0 TGDI petrol 4x2 AT",
+  "2.0 CTI diesel 4x4 8AT"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 76,
+ "fuel_l100": null,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 228,
+ "torque_nm": 380,
+ "accel_0_100": null,
+ "drive": "RWD",
+ "dims": {
+  "l": 5325,
+  "w": 1880,
+  "h": 1830,
+  "wb": 3090
+ },
+ "boot_l": null,
+ "frunk_l": 0,
+ "ground_mm": 210,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "4 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The Great Wall Poer costs only a little more and should hold its value better. JAC quotes slightly different power figures in different places.",
+ "sources": [
+  "https://jacuae.com/T8Pro.html",
+  "https://jacuae.com/en/wp-content/uploads/2025/12/T8-Pro-Spec-Sheet_4X2.jpg",
+  "https://jacuae.com/en/wp-content/uploads/2024/10/t8pro.pdf",
+  "https://jacuae.com/en/al-habtoor-motors-propels-jac-to-new-heights-in-the-uae-with-launch-of-three-next-generation-models/",
+  "https://jacuae.com/en/offers_lp/dsf26-t8-pro/",
+  "https://www.dubaiweek.ae/al-habtoor-motors-expands-jac-line-up-in-the-uae-with-three-new-vehicle-launches/",
+  "https://www.dubicars.com/news/jac-t8-pro-js6-pro-rf8-launched-in-uae.html",
+  "https://www.yallamotor.com/news/jac-t8-pro-js6-pro-rf8-launch-uae-54881",
+  "https://www.madena.ae/cars/jac/t8-pro",
+  "https://jacen.jac.com.cn/spec-t8pro/",
+  "https://web.archive.org/web/20241108170032/https://jacuae.com/"
+ ],
+ "variants": [
+  {
+   "name": "2.0 TGDI petrol 4x2 AT",
+   "price": null,
+   "vat_incl": null,
+   "price_source": null,
+   "f": {},
+   "adds": [],
+   "note": "It has 228 hp and drives two wheels only. The AED 61,900 seen in launch reports is for a manual pickup, not this one."
+  },
+  {
+   "name": "2.0 CTI diesel 4x4 8AT",
+   "price": 85880,
+   "vat_incl": null,
+   "price_source": "https://www.dubicars.com/news/jac-t8-pro-js6-pro-rf8-launched-in-uae.html",
+   "power_hp": 168,
+   "torque_nm": 410,
+   "drive": "AWD",
+   "f": {
+    "awd": true,
+    "audio": "6 speakers",
+    "diff_lock": null
+   },
+   "adds": [
+    "Four-wheel drive",
+    "Eight-speed automatic",
+    "Speed control for steep descents",
+    "Reversing camera",
+    "Six speakers instead of four"
+   ],
+   "note": "The diesel has 168 hp, less than the petrol."
+  }
+ ],
+ "warranty": {
+  "years": 5,
+  "km": 200000,
+  "text": "5 years or 200,000 km, whichever comes first"
+ },
+ "refs": {
+  "uae_launch": {
+   "url": "https://web.archive.org/web/20241108170032/https://jacuae.com/"
+  },
+  "warranty": {
+   "url": "https://jacuae.com/en/offers_lp/dsf26-t8-pro/",
+   "note": "The dealer's December 2026 page gives 200,000 km, while an older page said unlimited, so get it in writing."
+  }
+ },
+ "summary": "The JAC pickup to choose if you want an automatic gearbox and Apple CarPlay. The diesel costs AED 85,880 with four-wheel drive and JAC's wide service network. Neither trim has side airbags or a crash test, and the petrol one has no published price.",
+ "good": [
+  "Automatic gearbox on both trims",
+  "Diesel has four-wheel drive for AED 85,880",
+  "Apple CarPlay and Android Auto included",
+  "Carries up to 900 kg",
+  "Seven service centres across the UAE"
+ ],
+ "bad": [
+  "No side airbags",
+  "No crash test found",
+  "No published price for the petrol",
+  "No published towing limit",
+  "Fuel use is not published"
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "id": "tank-700",
+ "brand": "gwm",
+ "name": "Tank 700",
+ "url": "https://gwmuae.com/Tank/Tank700",
+ "body": "Off-roader",
+ "size": "Full-size",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-12",
+ "price_aed": {
+  "from": 234900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://alnaboodah.com/en/Media/gwm-accelerates-uae-growth-with-expanding-suv-and-off-road-line-up-with-al-naboodah-group",
+  "note": "The dealer's article says VAT is included, but the brand's own page showed it as extra."
+ },
+ "trims": [
+  "3.0L Twin Turbo V6 4WD"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 80,
+ "fuel_l100": 10.0,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 355,
+ "torque_nm": 560,
+ "accel_0_100": 8,
+ "drive": "AWD",
+ "dims": {
+  "l": 5105,
+  "w": 2061,
+  "h": 1952,
+  "wb": 3000
+ },
+ "boot_l": 490,
+ "frunk_l": 0,
+ "ground_mm": 239,
+ "tow_kg": 2500,
+ "ncap": null,
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": null,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": null,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": true,
+  "heat_pump": false,
+  "audio": "Harman Kardon, 16 speakers",
+  "awd": true,
+  "diff_lock": true,
+  "offroad_modes": true
+ },
+ "note": "It is not clear if the UAE car has air suspension, so ask before you pay. The tank size and surround camera come from a Gulf listing, not from the dealer.",
+ "sources": [
+  "https://gwmuae.com/Tank/Tank700",
+  "https://www.alnaboodah.com/Media/al-naboodah-group-and-gwm-unveil-the-all-new-tank-700-in-the-uae",
+  "https://alnaboodah.com/en/Media/gwm-accelerates-uae-growth-with-expanding-suv-and-off-road-line-up-with-al-naboodah-group",
+  "https://gulfnews.com/auto/tank-700-luxury-that-conquers-1.500382661",
+  "https://www.drivearabia.com/news/2025/12/16/gwm-unveils-all-new-tank-700-in-the-middle-east/",
+  "https://www.drivearabia.com/carprices/uae/tank/tank-700/2027/",
+  "https://www.yallamotor.com/news/jetour-g700-vs-tank-700-uae-comparison-56009",
+  "https://uae.yallamotor.com/new-cars/tank/700/2026/inventory/new-tank-700-2026-dubai-2141909",
+  "https://tank.ru/models/tank-700/technical-specifications/",
+  "https://web.archive.org/web/20260516023231/https://gwmuae.com/Tank/Tank700"
+ ],
+ "variants": [
+  {
+   "name": "3.0L Twin Turbo V6 4WD",
+   "price": 234900,
+   "vat_incl": true,
+   "price_source": "https://alnaboodah.com/en/Media/gwm-accelerates-uae-growth-with-expanding-suv-and-off-road-line-up-with-al-naboodah-group",
+   "adds": [],
+   "note": "The only trim sold here. The rear screen controls the climate and the seats."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/tank/tank-700/2027/",
+   "note": "This is the same figure as for the lighter Tank 500 with this engine, so treat it as optimistic."
+  },
+  "boot_l": {
+   "url": "https://tank.ru/models/tank-700/technical-specifications/",
+   "note": "This comes from Russia for the same petrol engine."
+  },
+  "price_vat": {
+   "url": "https://web.archive.org/web/20260516023231/https://gwmuae.com/Tank/Tank700",
+   "note": "The dealer's article says VAT is included, but the brand's own page printed VAT as extra."
+  }
+ },
+ "summary": "A big, plush five-seat petrol off-roader for desert drivers who want luxury in both rows. It wades through 900 mm of water, tows 2,500 kg, and has cooled massage seats front and back. It costs AED 234,900 and we found no crash test, while the Denza B5 costs less, is quicker and has five stars.",
+ "good": [
+  "Cooled and massage seats in both rows",
+  "239 mm off the ground, above average",
+  "Drives through 900 mm of water",
+  "Engine and gearbox covered for 10 years",
+  "Voice control in Arabic"
+ ],
+ "bad": [
+  "No crash test found",
+  "Boot of 490 litres, small for its size",
+  "Fuel figure looks too low to trust",
+  "Costs more than the average off-roader",
+  "Only five seats despite its size"
+ ]
+}

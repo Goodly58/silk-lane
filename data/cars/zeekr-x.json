@@ -1,0 +1,177 @@
+{
+ "id": "zeekr-x",
+ "brand": "zeekr",
+ "name": "Zeekr X",
+ "url": "https://www.zeekrlife.com/en-ae/models/x",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-03",
+ "price_aed": {
+  "from": 170900,
+  "to": 185900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.zeekrlife.com/en-ae/offers",
+  "note": "These are Zeekr's own list prices with VAT, and a home charger is included."
+ },
+ "trims": [
+  "Premium RWD - AED 170,900",
+  "Flagship AWD - AED 185,900",
+  "Standard RWD (on model page, not in configurator)"
+ ],
+ "battery_kwh": [
+  66
+ ],
+ "range_km": {
+  "value": 440,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 150,
+ "v800": false,
+ "ac_kw": 22,
+ "power_hp": 428,
+ "torque_nm": 543,
+ "accel_0_100": 3.8,
+ "drive": "RWD/AWD",
+ "dims": {
+  "l": 4432,
+  "w": 1836,
+  "h": 1566,
+  "wb": 2750
+ },
+ "boot_l": 362,
+ "frunk_l": null,
+ "ground_mm": 191,
+ "tow_kg": null,
+ "ncap": {
+  "body": "Euro NCAP",
+  "stars": 5,
+  "year": 2024,
+  "note": "AOP 91%, COP 90%, VRU 84%, SA 83%; Best in Class"
+ },
+ "f": {
+  "carplay": "standard",
+  "aa": "standard",
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "Yamaha, 13 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "China got an updated car in November 2025, while the UAE sells the 2026 export model. A cheaper car can appear for a short time, so ask about offers.",
+ "sources": [
+  "https://www.zeekrlife.com/en-ae/models/x",
+  "https://www.datocms-assets.com/144541/1783412322-zeekr-x-product-brochure_my26.pdf",
+  "https://www.zeekrlife.com/en-ae/offers",
+  "https://www.euroncap.com/assessments/zeekr/x/1038/"
+ ],
+ "promo": "Promo from AED 119,900 (10 cars)",
+ "variants": [
+  {
+   "name": "Premium RWD",
+   "price": 170900,
+   "vat_incl": true,
+   "price_source": "https://conf.zeekrlife.com/en-ae/?linkCode=3",
+   "range_km": {
+    "value": 440,
+    "cycle": "WLTP"
+   },
+   "ac_kw": 11,
+   "power_hp": 272,
+   "torque_nm": 343,
+   "accel_0_100": 5.6,
+   "drive": "RWD",
+   "f": {
+    "hud": true,
+    "massage": false,
+    "audio": "Yamaha, 13 speakers",
+    "awd": false
+   },
+   "note": "It is the sensible one, with a head-up display and 19-inch wheels.",
+   "adds": []
+  },
+  {
+   "name": "Flagship AWD",
+   "price": 185900,
+   "vat_incl": true,
+   "price_source": "https://conf.zeekrlife.com/en-ae/?linkCode=3",
+   "range_km": {
+    "value": 420,
+    "cycle": "WLTP"
+   },
+   "ac_kw": 22,
+   "power_hp": 428,
+   "torque_nm": 543,
+   "accel_0_100": 3.8,
+   "drive": "AWD",
+   "f": {
+    "hud": true,
+    "massage": true,
+    "audio": "Yamaha, 13 speakers",
+    "awd": true
+   },
+   "adds": [
+    "Four-wheel drive and 428 hp",
+    "3.8 seconds to 100 km/h",
+    "Massage front seats",
+    "Faster charging at home",
+    "Forged 20-inch wheels"
+   ],
+   "note": "It costs AED 15,000 more and goes slightly less far."
+  },
+  {
+   "name": "Standard RWD",
+   "range_km": {
+    "value": 430,
+    "cycle": "WLTP"
+   },
+   "ac_kw": 11,
+   "power_hp": 272,
+   "torque_nm": 343,
+   "accel_0_100": 5.6,
+   "drive": "RWD",
+   "f": {
+    "hud": false,
+    "massage": false,
+    "audio": "7 speakers",
+    "awd": false
+   },
+   "note": "The website and brochure mention it, but you cannot order it online and it has no price. Only the driver's seat is cooled, and it has no head-up display.",
+   "adds": []
+  }
+ ],
+ "summary": "A small, quick electric SUV for singles and couples who drive mostly in the city. It has five Euro NCAP stars and covers about 350 km in summer. The boot is small and the car loses value fast. A BYD Sealion 7 gives a family far more room for less money.",
+ "good": [
+  "Five stars from Euro NCAP, 2024",
+  "Quick, even with rear-wheel drive",
+  "Cooled seats and surround camera",
+  "Apple CarPlay and Android Auto",
+  "Yamaha sound system on the two main trims"
+ ],
+ "bad": [
+  "Boot of 362 litres, small for the price",
+  "Less range than similar electric SUVs",
+  "Used ones lose value very quickly",
+  "Slower charging than the Zeekr 7X"
+ ]
+}

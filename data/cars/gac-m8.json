@@ -1,0 +1,163 @@
+{
+ "id": "gac-m8",
+ "brand": "gac",
+ "name": "GAC M8",
+ "url": "https://www.gargashgacmotor.com/new-vehicles/m8/",
+ "body": "MPV",
+ "size": "Full-size",
+ "powertrain": "ICE",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-06",
+ "price_aed": {
+  "from": 159900,
+  "to": 180000,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.gargashgacmotor.com/new-vehicles/m8/",
+  "note": "The GT price is the dealer's starting price, while the GL and GX prices come from a UAE car site."
+ },
+ "trims": [
+  "2.0T GT",
+  "2.0T GL",
+  "2.0T GX"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 65,
+ "fuel_l100": 9.0,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 248,
+ "torque_nm": 400,
+ "accel_0_100": 10.1,
+ "drive": "FWD",
+ "dims": {
+  "l": 5212,
+  "w": 1893,
+  "h": 1823,
+  "wb": 3070
+ },
+ "boot_l": 1586,
+ "frunk_l": 0,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "8 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The dealer gives full details only for the GX trim. What we list for the GT and GL comes from car listing sites and Gulf brochures, so check the equipment on the actual car.",
+ "sources": [
+  "https://www.gargashgacmotor.com/new-vehicles/m8/",
+  "https://www.gargashgacmotor.com/static/pdf/m8-middle-east-version-catalogue.pdf",
+  "https://www.gargashgacmotor.com/static/pdf/m8-specification-sheet.pdf",
+  "https://www.gargashgacmotor.com/news/m8-launch/",
+  "https://www.gacgroup.com/en-ae/mpv/gac-m8",
+  "https://www.zigwheels.ae/new-cars/gac/m8",
+  "https://www.zigwheels.ae/new-cars/gac/m8/gt",
+  "https://www.drivearabia.com/carprices/uae/gac/gac-m8/2027/",
+  "https://ar.gacmotorsaudi.com/pdfs/m8-specification.pdf",
+  "https://gackuwait.com/uploads/specs/M8.pdf",
+  "https://uae.yallamotor.com/new-cars/gac/prices",
+  "https://gacmotorvn.com.vn/san-pham/all-new-m8/"
+ ],
+ "variants": [
+  {
+   "name": "2.0T GT",
+   "price": 159900,
+   "vat_incl": null,
+   "price_source": "https://www.zigwheels.ae/new-cars/gac/m8/gt",
+   "f": {},
+   "adds": [],
+   "note": "A listing site matches the dealer's starting price to this trim. It reports a double sunroof, eight speakers and massage in the second row."
+  },
+  {
+   "name": "2.0T GL",
+   "price": 160000,
+   "vat_incl": "unclear",
+   "price_source": "https://www.drivearabia.com/carprices/uae/gac/gac-m8/2027/",
+   "f": {
+    "cam360": false,
+    "pano_roof": null,
+    "audio": null
+   },
+   "adds": [],
+   "note": "It costs about the same as the GT, but a Saudi sheet shows fewer cameras. The UAE equipment is not clear, so compare the two side by side."
+  },
+  {
+   "name": "2.0T GX",
+   "price": 180000,
+   "vat_incl": "unclear",
+   "price_source": "https://www.drivearabia.com/carprices/uae/gac/gac-m8/2027/",
+   "f": {},
+   "adds": [
+    "Starlight roof",
+    "Automatic parking",
+    "Airbag at the rear windscreen"
+   ],
+   "note": "The only trim the dealer describes in full. It confirms cooled front seats and massage in the second row."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/gac/gac-m8/2027/",
+   "note": "The site that gives this figure does not name the test."
+  },
+  "f.hud": {
+   "url": "https://www.gargashgacmotor.com/static/pdf/m8-specification-sheet.pdf",
+   "note": "We take it as missing because the list for the top trim does not mention one."
+  },
+  "price_vat": {
+   "url": "https://uae.yallamotor.com/new-cars/gac/prices",
+   "note": "A UAE car site says its GAC prices include VAT, but it does not say so for the M8 itself."
+  },
+  "boot_l": {
+   "url": "https://gacmotorvn.com.vn/san-pham/all-new-m8/",
+   "note": "This comes from GAC Vietnam and GAC Russia for the same car, and was probably measured up to the roof."
+  },
+  "boot_l_third": {
+   "url": "https://gacmotorvn.com.vn/san-pham/all-new-m8/",
+   "note": "GAC Vietnam and GAC Russia agree on this figure, while UAE listing sites say 355 litres without a source."
+  }
+ },
+ "boot_l_third": 516,
+ "summary": "A big petrol people carrier for seven, best for families or drivers who carry guests in the back. The second row has captain's chairs with massage, behind power sliding doors. We found no crash test, and the JAC RF8 also seats seven for about AED 11,000 less.",
+ "good": [
+  "Second-row captain's chairs with massage",
+  "Power sliding doors",
+  "516 litres of boot with all seats up",
+  "Apple CarPlay and Android Auto"
+ ],
+ "bad": [
+  "No crash test found",
+  "Loses value fast",
+  "Slow, 0 to 100 km/h in 10.1 seconds",
+  "Over 5.2 metres long to park",
+  "Equipment on the GL trim is unclear"
+ ]
+}

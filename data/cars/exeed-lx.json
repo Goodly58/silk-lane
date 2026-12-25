@@ -1,0 +1,147 @@
+{
+ "id": "exeed-lx",
+ "brand": "exeed",
+ "name": "Exeed LX",
+ "url": "https://exeed-uae.com/en/models/lx",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2023-06",
+ "price_aed": {
+  "from": 79999,
+  "to": 89999,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://exeed-uae.com/en/models/lx",
+  "note": "This is the dealer's list price, and it does not say whether VAT is included."
+ },
+ "trims": [
+  "1.5T Comfort",
+  "1.6TCI Luxury FL"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 51,
+ "fuel_l100": 6.9,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 145,
+ "torque_nm": 230,
+ "accel_0_100": 12.0,
+ "drive": "FWD",
+ "dims": {
+  "l": 4533,
+  "w": 1848,
+  "h": 1700,
+  "wb": 2670
+ },
+ "boot_l": 400,
+ "frunk_l": 0,
+ "ground_mm": 200,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The tank size comes from a listing site, and so does the 12 seconds, which is for the Comfort only. Ask which gearbox the Comfort has, because the brochure shows two.",
+ "sources": [
+  "https://exeed-uae.com/en/models/lx",
+  "https://development.al-ghurair.com/dx/api/dam/v1/collections/75a72273-14e9-46ee-b02b-5685a52bf69a/items/34be7fd4-9e03-459c-b4a3-7651e5621c99/renditions/ccf3f420-c7ff-4482-885e-3864ac2a7430?binary=true",
+  "https://exeed-uae.com/en/models",
+  "https://autocatalogarchive.com/wp-content/uploads/2023/12/Exeed-LX-2023-UAE.pdf",
+  "https://www.dubicars.com/new-cars/exeed/lx/15t-comfort-2",
+  "https://www.dubicars.com/new-cars/exeed/lx",
+  "https://al-ghurair.com/en/newsroom-hub/newsdetailen/Al%2BGhurair%2BLaunches%2BUnique%2BPop-up%2BShowroom%2BConcept%2BFor%2BExeed%2BUAE%2BDebut",
+  "https://www.khaleejtimes.com/kt-network/exeed-unveils-impressive-line-up-of-premium-suv-models-in-the-uae",
+  "https://www.drivearabia.com/carprices/uae/exeed/exeed-lx/2026/"
+ ],
+ "variants": [
+  {
+   "name": "1.5T Comfort",
+   "price": 79999,
+   "vat_incl": null,
+   "price_source": "https://exeed-uae.com/en/models/lx",
+   "f": {},
+   "adds": [],
+   "note": "It has 145 hp and none of the comfort extras. The brochure lists both a stepless automatic and a six-speed dual-clutch gearbox."
+  },
+  {
+   "name": "1.6TCI Luxury FL",
+   "price": 89999,
+   "vat_incl": null,
+   "price_source": "https://exeed-uae.com/en/models/lx",
+   "power_hp": 184,
+   "torque_nm": 290,
+   "f": {
+    "carplay": "wireless",
+    "aa": "wireless",
+    "vent_seats": true,
+    "pano_roof": true,
+    "cam360": true,
+    "audio": "Sony, 8 speakers"
+   },
+   "adds": [
+    "184 hp instead of 145 hp",
+    "Cooled seats",
+    "Panoramic roof",
+    "360 degree camera",
+    "19-inch wheels",
+    "Faster 50 W wireless phone charging"
+   ],
+   "note": "It uses a seven-speed dual-clutch gearbox. The dealer's own pages name the engine in two different ways.",
+   "unknown": [
+    "accel_0_100",
+    "ground_mm"
+   ],
+   "fuel_l100": 7.4
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/exeed/exeed-lx/2026/",
+   "note": "This is for the 1.5-litre engine, the 1.6 is listed at 7.4, and real use may be higher because the test is not named."
+  }
+ },
+ "summary": "A small petrol SUV with a long warranty for city drivers on a tight budget. The car is covered for seven years or 200,000 km, and prices start at AED 79,999. The Comfort is slow at about 12 seconds to 100 km/h, and the Jaecoo J7 offers more boot space for similar money.",
+ "good": [
+  "Car warranty of seven years or 200,000 km",
+  "Starts at AED 79,999",
+  "Arabic menus, Apple CarPlay and Android Auto",
+  "Cooled seats and panoramic roof on the Luxury"
+ ],
+ "bad": [
+  "Comfort is slow, about 12 seconds to 100 km/h",
+  "Boot of 400 litres, small for an SUV",
+  "No crash test found",
+  "Owners report long waits for body parts",
+  "Software updates need a workshop visit"
+ ]
+}

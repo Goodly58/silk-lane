@@ -1,0 +1,100 @@
+{
+ "id": "byd-han",
+ "brand": "byd",
+ "name": "BYD Han EV",
+ "url": "https://www.byduae.ae/en/new-cars/byd-han/",
+ "body": "Sedan",
+ "size": "Large",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "discontinued",
+ "uae_launch": null,
+ "price_aed": {
+  "from": 231900,
+  "to": 231900,
+  "as_of": "2026-10",
+  "vat_incl": true,
+  "source": "https://www.byduae.ae/en/new-cars/byd-han/",
+  "note": "AED 231,900 was the price of the only trim sold here, the four-wheel-drive Platinum."
+ },
+ "trims": [
+  "Platinum AWD 231,900"
+ ],
+ "battery_kwh": [
+  85.4
+ ],
+ "range_km": {
+  "value": 521,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 120,
+ "v800": false,
+ "ac_kw": 11,
+ "power_hp": 510,
+ "torque_nm": 700,
+ "accel_0_100": 3.9,
+ "drive": "AWD",
+ "dims": {
+  "l": 4995,
+  "w": 1910,
+  "h": 1495,
+  "wb": 2920
+ },
+ "boot_l": 430,
+ "frunk_l": null,
+ "ground_mm": 125,
+ "tow_kg": null,
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "No Euro NCAP/ANCAP rating found for Han"
+ },
+ "f": {
+  "carplay": "listed",
+  "aa": "listed",
+  "hud": true,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": true,
+  "heat_pump": true,
+  "audio": "Dynaudio, 12 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "This is the older Han. China got a new one in October 2026, and nothing has been announced for the UAE.",
+ "sources": [
+  "https://www.byduae.ae/en/new-cars/byd-han/",
+  "https://dam.alfuttaim.com/wps/wcm/connect/b9976f91-3cd1-41d6-b039-0e589ff89582/2113211498+BYD+Leaflet+Enhancement+Brief+for+Web+%26+Showroom+Integration+HAN+21x29.7cm+E.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-b9976f91-3cd1-41d6-b039-0e589ff89582-pNi5WWo",
+  "https://www.byduae.ae/en/offers/"
+ ],
+ "summary": "A fast, well-equipped electric sedan that has left the UAE line-up, so only leftover stock remains. It has 510 hp and reaches 100 km/h in 3.9 seconds. Han owners have lost almost half the price in about two and a half years, so pay well below AED 231,900.",
+ "good": [
+  "Reaches 100 km/h in 3.9 seconds",
+  "Four-wheel drive with 510 hp",
+  "Cooled seats in the front and back",
+  "Brembo front brakes and adaptive suspension",
+  "BYD has four service centres in the UAE"
+ ],
+ "bad": [
+  "No longer sold new by BYD here",
+  "No crash test found",
+  "Lost almost half its value in 2.5 years",
+  "Boot of 430 litres, small for its length",
+  "Sits low, 125 mm off the ground"
+ ]
+}

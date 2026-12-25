@@ -1,0 +1,119 @@
+{
+ "id": "deepal",
+ "name": "Deepal",
+ "group": "Changan, a carmaker controlled by the Chinese state, holds 51%",
+ "ownership": "state",
+ "founded": 2022,
+ "global_sales_2025": 333117,
+ "sales_2026_ytd": "Deepal sold 219,854 cars from March to September 2026, 16% more than in the same months of 2025. The numbers for January and February were not published, but the news site Gasgoo reported 17% lower sales for the first quarter.",
+ "countries": null,
+ "markets_note": "Deepal said in December 2025 that it was present in about 100 countries and regions, including the Middle East, Southeast Asia, Australia and New Zealand. It has a factory in Thailand and was expanding in Europe in 2026.",
+ "financial_health": [
+  "2026-11: Deepal sold 30,088 cars in November, 9% fewer than a year earlier and about the number it needs each month to break even.",
+  "2026-09: Sales from March to September rose 16%, while sales of the whole Changan group fell about 18%.",
+  "2026-06: The news site Gasgoo reported a loss of 899 million yuan for 2025 and more than 8 billion yuan over four years.",
+  "2026-04: The parent company Changan reported 44% less profit for 2025, and 74% less for the first quarter of 2026.",
+  "2025-12: Deepal raised 6.12 billion yuan from investors, and Changan kept its 51% stake.",
+  "2025: Deepal sold 333,117 cars, 37% more than the year before but far below its target of 500,000."
+ ],
+ "exit_risk": 3,
+ "exit_risk_why": [
+  "Deepal loses money: 899 million yuan in 2025.",
+  "Monthly sales slipped below the year before in autumn 2026.",
+  "State-owned Changan holds 51% of the company.",
+  "Investors put in 6.12 billion yuan in December 2025.",
+  "Al Tayer is a large dealer with a long history in the UAE."
+ ],
+ "uae": {
+  "distributor": "Al Tayer Motors, the exclusive importer. Premier Motors sells the brand in Abu Dhabi",
+  "since": "2025-02",
+  "showrooms": 4,
+  "service_centres": 1,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah"
+  ],
+  "warranty_vehicle": {
+   "years": 6,
+   "km": 150000,
+   "text": "Six years or 150,000 km, whichever comes first."
+  },
+  "warranty_battery": {
+   "years": 8,
+   "km": 150000,
+   "text": "Eight years or 150,000 km. A press release for the G318 also mentions a lifetime battery warranty, but its terms are unclear."
+  },
+  "service_plan": null,
+  "roadside": "The dealer lists roadside help among its services but does not publish the terms.",
+  "home_charger": null,
+  "offers": "In October 2026 the dealer's website named deals on the G318 and S07 without giving the terms. We do not know if they still run.",
+  "ota_updates": "yes",
+  "ota_note": "The dealer's press release for the S05 and its brochure for the S07 mention updates over the air, but what they include in the UAE is unclear.",
+  "carplay": "yes",
+  "android_auto": "yes",
+  "arabic_ui": "unknown",
+  "app": "The Deepal Connect app controls some functions of the car remotely. The Al Tayer Motors app is for buying a car and for service.",
+  "website": "https://www.altayermotors.com/deepal/"
+ },
+ "resale_evidence": [
+  "2026-10: Only three used Deepals were advertised on Dubizzle in the whole UAE.",
+  "2026-10: A 2026 G318 High made for the Gulf, with 19,827 km, was advertised at AED 129,900, against AED 154,900 for a new 2027 car.",
+  "2026-10: Almost unused electric 2024 S07 cars, brought from China outside the official dealer, were advertised at AED 86,000 to AED 95,000, against AED 149,900 from the dealer.",
+  "We found no promise from the dealer to buy cars back at a set price."
+ ],
+ "reliability_evidence": [
+  "2026-02: In China a voice command could switch off the lights while driving on several brands, including Deepal, until a software update fixed it.",
+  "We could not finish our search for recalls in the UAE, Australia and China, so ask the dealer about them.",
+  "Deepal has been in the UAE only since 2025, so there is little long-term evidence here."
+ ],
+ "pros": [
+  "Six-year warranty up to 150,000 km",
+  "Large, long-standing UAE dealer",
+  "Range of 850 to 950 km with range extender",
+  "The G318 has real off-road equipment",
+  "Wireless CarPlay and Android Auto"
+ ],
+ "cons": [
+  "Small network in the UAE",
+  "Only one service centre of its own",
+  "Too few used cars to judge prices",
+  "Private imports cost less than dealer cars",
+  "Slow at fast charging stations"
+ ],
+ "sources": [
+  "https://www.altayermotors.com/deepal/",
+  "https://www.altayermotors.com/deepal/locations/",
+  "https://www.altayermotors.com/deepal/aftersales/warranty/",
+  "https://www.altayermotors.com/deepal/offers/",
+  "https://www.altayermotors.com/stock/deepal/",
+  "https://www.altayermotors.com/deepal/news-events/al-tayer-motors-unveils-deepal-electric-vehicles-in-the-uae/",
+  "https://www.altayermotors.com/deepal/news-events/al-tayer-motors-powers-deepals-rapid-expansion-in-the-uae/",
+  "https://www.altayermotors.com/deepal/news-events/al-tayer-motors-brings-super-hybrid-power-to-sharjah-with-a-new-deepal-showroom/",
+  "https://www.altayermotors.com/news-events/al-tayer-motors-signs-new-electric-vehicle-brand-deepal/",
+  "https://autonews.gasgoo.com/articles/market-industry/deepal-partners-with-al-tayer-motors-to-enter-uae-market-70034339",
+  "https://www.yallamotor.com/news/deepal-g318-s07-s05-launch-uae-47388",
+  "https://www.zawya.com/en/press-release/companies-news/al-tayer-motors-brings-super-hybrid-power-to-sharjah-with-a-new-deepal-showroom-394328",
+  "https://cnevpost.com/tag/deepal/",
+  "https://cnevpost.com/changan/",
+  "https://cnevpost.com/2025/12/25/changan-deepal-secures-series-c-funding/",
+  "https://cnevpost.com/2026/10/08/changan-deepal-to-launch-2027-l06-oct-9/",
+  "https://cnevpost.com/2024/12/30/deepal-400000th-car-roll-off-line/",
+  "https://cnevpost.com/2025/11/24/changan-takes-over-hyundai-china-plant-deepal-cars/",
+  "https://cnevpost.com/2026/02/27/voice-command-glitch-plunging-evs-into-darkness/",
+  "https://en.wikipedia.org/wiki/Changan_Automobile",
+  "https://uae.dubizzle.com/motors/used-cars/deepal/",
+  "https://autonews.gasgoo.com/articles/news/deepal-back-to-life-2066505641211052033",
+  "https://autonews.gasgoo.com/articles/market-industry/changan-automobile-2025-revenue-rises-267-underlying-net-profit-grows-803-2044306598648786944"
+ ],
+ "calib": {
+  "flagship": "deepal-s07",
+  "group_short": "Changan, a Chinese state carmaker, holds 51%",
+  "dealer_short": "Al Tayer Motors",
+  "resale": 4.0,
+  "resale_why": "Few used cars are for sale, a G318 lost about 16% in a year, and imported S07 cars sell far below dealer prices.",
+  "reliability": 5.5,
+  "reliability_why": "The S07 and S05 won their classes in China's J.D. Power quality studies, and the S07 has five stars in Australian crash tests.",
+  "bottom_line": "Good for buyers who want a low-priced car with a range extender from a large local dealer. The main worries are that there is only one service centre and that the brand still loses money."
+ }
+}

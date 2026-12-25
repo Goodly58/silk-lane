@@ -1,0 +1,223 @@
+{
+ "id": "avatr-06",
+ "brand": "avatr",
+ "name": "Avatr 06",
+ "url": null,
+ "body": "Sedan",
+ "size": "Mid",
+ "powertrain": "EREV",
+ "seats": [
+  5
+ ],
+ "uae_status": "grey only",
+ "uae_launch": null,
+ "price_aed": {
+  "from": 180000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.dubicars.com/uae/used/avatr/11",
+  "note": "This is one importer's asking price for an unused car, not an official price. We found no advert with a price for the electric Ultra."
+ },
+ "trims": [
+  "China-spec grey units (mostly REEV)"
+ ],
+ "battery_kwh": [
+  31.7
+ ],
+ "range_km": {
+  "value": 1190,
+  "cycle": "CLTC"
+ },
+ "ev_range_km": 230,
+ "total_range_km": null,
+ "fuel_tank_l": 45,
+ "fuel_l100": 5.4,
+ "dc_kw": null,
+ "v800": null,
+ "ac_kw": null,
+ "power_hp": 310,
+ "torque_nm": 367,
+ "accel_0_100": 6.6,
+ "drive": "RWD",
+ "dims": {
+  "l": 4855,
+  "w": 1960,
+  "h": 1467,
+  "wb": 2940
+ },
+ "boot_l": 416,
+ "frunk_l": null,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2025,
+  "note": "90.6%, 2024 protocol; tested as the Max battery version (China car)",
+  "tested": "China tested the electric Avatr 06, not the one with a petrol generator.",
+  "other": true
+ },
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": false,
+  "massage": null,
+  "vent_seats": true,
+  "air_susp": null,
+  "lidar": null,
+  "noa": false,
+  "v2l": null,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": null,
+  "audio": "Meridian, in the Chinese car",
+  "awd": null,
+  "diff_lock": false,
+  "offroad_modes": null
+ },
+ "note": "The official dealer does not sell this car. Imports arrive with Chinese software, so check the language, the maps and the phone connection before you pay.",
+ "sources": [
+  "https://www.dubicars.com/uae/used/avatr/11",
+  "https://cnevpost.com/2026/10/15/avatr-launches-2026-avatr-06/",
+  "https://www.zigwheels.ae/new-cars/avatr",
+  "https://auto.ifeng.com/c/8phFQYi1WNg",
+  "https://www.avatr.com/en/configuration?car=06",
+  "https://data.carnewschina.com/database/avatr/avita-06/2025/params",
+  "https://www.autohome.com.cn/config/series/7752.html",
+  "https://www.autohome.com.cn/config/spec/79477.html",
+  "https://data.carnewschina.com/database/avatr/avita-06/2026/params",
+  "https://www.c-ncap.org.cn/evaluation/d65e5a21a0eb666231ea8dcfcbeddb3a"
+ ],
+ "variants": [
+  {
+   "name": "Max REEV",
+   "price_source": "https://www.dubicars.com/uae/new/avatr/06",
+   "battery_kwh": 31.7,
+   "range_km": {
+    "value": 1190,
+    "cycle": "CLTC"
+   },
+   "ev_range_km": 230,
+   "ev_cycle": "CLTC",
+   "total_range_km": 1190,
+   "power_hp": 310,
+   "torque_nm": 367,
+   "accel_0_100": 6.6,
+   "drive": "RWD",
+   "f": {
+    "awd": false
+   },
+   "note": "It has a small 31.7 kWh battery and a petrol generator. China also sells one with a 45 kWh battery, so check which one you are offered.",
+   "adds": []
+  },
+  {
+   "name": "Ultra EV AWD",
+   "price_source": "https://www.dubicars.com/2026-avatr-06-1041715.html",
+   "battery_kwh": 72.88,
+   "range_km": {
+    "value": 600,
+    "cycle": "CLTC"
+   },
+   "ev_range_km": 600,
+   "ev_cycle": "CLTC",
+   "total_range_km": 600,
+   "power_hp": 590,
+   "torque_nm": 645,
+   "accel_0_100": 3.9,
+   "drive": "AWD",
+   "f": {
+    "awd": true
+   },
+   "adds": [
+    "Electric only, 72.9 kWh battery",
+    "Four-wheel drive and 590 hp",
+    "3.9 seconds to 100 km/h"
+   ],
+   "note": "Most of the adverts we found for this trim are for export and show no price.",
+   "powertrain": "BEV",
+   "price": null
+  }
+ ],
+ "warranty": {
+  "years": 0,
+  "km": null,
+  "text": "None from the maker for an imported car. Any cover comes from the seller"
+ },
+ "warranty_battery": {
+  "years": 0,
+  "km": null,
+  "text": "None from the maker for an imported car. Any cover comes from the seller"
+ },
+ "refs": {
+  "accel_0_100": {
+   "url": "https://www.avatr.com/en/configuration?car=06",
+   "note": "Figure for the Chinese Max car with the petrol generator."
+  },
+  "torque_nm": {
+   "url": "https://www.avatr.com/en/configuration?car=06",
+   "note": "Figure for the Chinese Max car with the petrol generator."
+  },
+  "power_hp": {
+   "url": "https://data.carnewschina.com/database/avatr/avita-06/2025/params",
+   "note": "Figure for the Chinese Max car with the petrol generator."
+  },
+  "boot_l": {
+   "url": "https://data.carnewschina.com/database/avatr/avita-06/2025/params",
+   "note": "Figure for the Chinese Max car with the petrol generator."
+  },
+  "fuel_tank_l": {
+   "url": "https://data.carnewschina.com/database/avatr/avita-06/2025/params",
+   "note": "Figure for the Chinese Max car with the petrol generator."
+  },
+  "ev_range_km": {
+   "url": "https://www.avatr.com/en/configuration?car=06",
+   "note": "Chinese test for the Max car. A stricter Chinese test gives 170 km."
+  },
+  "range_km": {
+   "url": "https://www.avatr.com/en/configuration?car=06",
+   "note": "Chinese figure for the Max car with battery and tank full."
+  },
+  "fuel_l100": {
+   "url": "https://www.autohome.com.cn/config/series/7752.html",
+   "note": "Chinese test with an empty battery."
+  },
+  "f.vent_seats": {
+   "url": "https://www.autohome.com.cn/config/spec/79477.html",
+   "note": "Taken from the Chinese Max car."
+  },
+  "f.cam360": {
+   "url": "https://www.autohome.com.cn/config/series/7752.html",
+   "note": "Taken from the Chinese Max car, and one source lists only a rear camera for 2025."
+  },
+  "f.pano_roof": {
+   "url": "https://data.carnewschina.com/database/avatr/avita-06/2026/params",
+   "note": "Taken from the 2026 Chinese Max car."
+  },
+  "f.hud": {
+   "url": "https://data.carnewschina.com/database/avatr/avita-06/2026/params",
+   "note": "Taken from the 2026 Chinese Max car."
+  },
+  "ncap": {
+   "url": "https://www.c-ncap.org.cn/evaluation/d65e5a21a0eb666231ea8dcfcbeddb3a",
+   "note": "The test was done on the electric car sold in China, not the one with the petrol generator."
+  }
+ },
+ "ev_cycle": "CLTC",
+ "summary": "A sporty sedan for buyers who accept a private import, sold as an electric car or with a petrol generator. The electric one is very quick, at 3.9 seconds to 100 km/h, and scored five stars in China. There is no maker's warranty here, so the BYD Seal or Xpeng P7+ is a safer purchase for less money.",
+ "good": [
+  "Very quick as an electric car, 3.9 seconds",
+  "Five stars in the Chinese crash test, 2025",
+  "Cooled seats and panoramic roof",
+  "About 370 km in summer as an electric car"
+ ],
+ "bad": [
+  "No warranty from the maker in the UAE",
+  "Software and menus made for China",
+  "The brand may not last here",
+  "Boot of 416 litres, smaller than average",
+  "Fast charging speed not known"
+ ]
+}

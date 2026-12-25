@@ -1,0 +1,113 @@
+{
+ "id": "deepal-s09",
+ "brand": "deepal",
+ "name": "Deepal S09",
+ "url": "https://www.altayermotors.com/deepal/campaign/deepal-s09/",
+ "body": "SUV",
+ "size": "Full",
+ "powertrain": "EREV",
+ "seats": [
+  6
+ ],
+ "uae_status": "announced",
+ "uae_launch": null,
+ "price_aed": {
+  "from": null,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.altayermotors.com/deepal/campaign/deepal-s09/",
+  "note": "The dealer only takes enquiries for now, and the Saudi price is SAR 199,999 including VAT."
+ },
+ "trims": [],
+ "battery_kwh": [
+  40.18
+ ],
+ "range_km": {
+  "value": 171,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": 171,
+ "ev_cycle": "WLTP",
+ "total_range_km": 883,
+ "fuel_tank_l": 50,
+ "fuel_l100": null,
+ "dc_kw": 117,
+ "v800": null,
+ "ac_kw": 6.6,
+ "power_hp": 485,
+ "torque_nm": 637,
+ "accel_0_100": 5.9,
+ "drive": "AWD",
+ "dims": {
+  "l": 5205,
+  "w": 1996,
+  "h": 1800,
+  "wb": 3105
+ },
+ "boot_l": 1392,
+ "frunk_l": null,
+ "ground_mm": 172,
+ "tow_kg": null,
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "No NCAP rating found (2026-12)"
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": true,
+  "lidar": null,
+  "noa": null,
+  "v2l": true,
+  "fridge": true,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": true,
+  "heat_pump": null,
+  "audio": "20 speakers on the Saudi car",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": null
+ },
+ "note": "The dealer's page confirms the power, six seats and four-wheel drive. The battery, charging, fridge and phone features come from the Saudi car, so check them on the UAE car.",
+ "sources": [
+  "https://www.altayermotors.com/deepal/campaign/deepal-s09/",
+  "https://syarah.com/carsguide/en/2027-deepal-s09/",
+  "https://data.carnewschina.com/database/deepal/dark-blue-s09/2026/params",
+  "https://www.zigwheels.ae/new-cars/deepal/s09",
+  "https://www.yiche.com/zhai/2374432/"
+ ],
+ "added": "2026-12",
+ "refs": {
+  "boot_l": {
+   "url": "https://www.yiche.com/zhai/2374432/",
+   "note": "This is the Chinese figure, probably measured to the roof, and the car exported to Russia is listed at only 650 litres."
+  },
+  "boot_l_third": {
+   "url": "https://www.yiche.com/zhai/2374432/",
+   "note": "This is the Chinese figure, and the six-seat car exported to Russia is listed at 267 litres."
+  }
+ },
+ "boot_l_third": 427,
+ "summary": "A big, luxurious six-seat SUV for families who want electric commutes and a petrol engine for long trips. It pairs massage seats and air suspension with about 137 km of summer electric range. There is no UAE price or launch date yet, and the brand has one service centre here.",
+ "good": [
+  "About 137 km on electricity in summer",
+  "Air suspension, massage seats and cooled seats",
+  "Rear screen and fridge for passengers",
+  "485 hp with four-wheel drive",
+  "Eight-year battery warranty, up to 150,000 km"
+ ],
+ "bad": [
+  "No UAE price or launch date",
+  "No crash test found",
+  "Only one service centre in the UAE",
+  "Boot figure varies widely between countries",
+  "Few used Deepal cars to judge resale by"
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "id": "vgv-bolden-s9",
+ "brand": "vgv",
+ "name": "Sinotruk Bolden S9 Off-Road",
+ "url": "https://www.vgvuae.com/yyx.html",
+ "body": "Pickup",
+ "size": "Large",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-10",
+ "price_aed": {
+  "from": 120000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://autolevel.ae/search/sinotruk/",
+  "note": "This is an asking price from the seller AutoLevel for new 2025 trucks made for the Gulf, so check what is left."
+ },
+ "trims": [
+  "Profession 4WD"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 80,
+ "fuel_l100": null,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 188,
+ "torque_nm": 420,
+ "accel_0_100": null,
+ "drive": "AWD",
+ "dims": {
+  "l": 5400,
+  "w": 1965,
+  "h": 1898,
+  "wb": 3230
+ },
+ "boot_l": null,
+ "frunk_l": null,
+ "ground_mm": 220,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "8 speakers",
+  "awd": true,
+  "diff_lock": true,
+  "offroad_modes": true
+ },
+ "note": "Papers from Abu Dhabi and Dubai disagree on the size and on whether the front winch is included. Get the equipment list in writing before you pay.",
+ "sources": [
+  "https://www.vgvuae.com/yyx.html",
+  "https://www.mysinotruk.ae/models/bolden-s9-off-road",
+  "https://www.mysinotruk.ae/assets/brochure/bolden-off-road-spec.pdf",
+  "https://www.mysinotruk.ae/assets/brochure/bolden-off-road-brochure.pdf",
+  "https://autolevel.ae/search/sinotruk/",
+  "https://autolevel.ae/listing/brand-new-2025-bolden-s9-off-road/",
+  "https://truckandfleetme.com/magazines/sinotruk-enters-uae-lcv-and-car-market-via-vgv/"
+ ],
+ "variants": [
+  {
+   "name": "Profession 4WD",
+   "price": 120000,
+   "vat_incl": null,
+   "price_source": "https://autolevel.ae/listing/brand-new-2025-bolden-s9-off-road/",
+   "f": {},
+   "adds": [],
+   "note": "The equipment follows the Abu Dhabi sheet, so a truck sold in Dubai may differ."
+  }
+ ],
+ "warranty": {
+  "years": 5,
+  "km": null,
+  "text": "5 years, with 5 more on some terms. The distance limit is not published, so get the terms in writing."
+ },
+ "refs": {
+  "uae_launch": {
+   "url": "https://truckandfleetme.com/magazines/sinotruk-enters-uae-lcv-and-car-market-via-vgv/",
+   "note": "The date is not exact, but the UAE dealer's site showed this pickup by 10 November 2024."
+  }
+ },
+ "summary": "A diesel off-road pickup for desert drivers who can accept a little-known brand. It comes with three differential locks and a snorkel at AED 120,000. The engine makes only 188 hp, and the Dongfeng Z9 costs about the same from a brand more likely to stay.",
+ "good": [
+  "Three differential locks for hard off-road driving",
+  "Snorkel and all-terrain tyres",
+  "Seven driving modes for different ground",
+  "Cooled seats and surround camera",
+  "Eight-speed automatic gearbox"
+ ],
+ "bad": [
+  "High risk of the brand leaving the UAE",
+  "No crash test found",
+  "Only 188 hp, below the average pickup",
+  "Costs well above the average pickup",
+  "Fuel use and CarPlay not confirmed"
+ ],
+ "diesel": true
+}

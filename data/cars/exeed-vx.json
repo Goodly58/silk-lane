@@ -1,0 +1,136 @@
+{
+ "id": "exeed-vx",
+ "brand": "exeed",
+ "name": "Exeed VX PHEV",
+ "url": "https://exeed-uae.com/en/models/vx-hybrid",
+ "body": "SUV",
+ "size": "Large",
+ "powertrain": "PHEV",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": null,
+ "price_aed": {
+  "from": 169999,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://exeed-uae.com/en/finance-calculator?model=vx&variant=vx-hybrid&from=vx-hybrid",
+  "note": "One box on the dealer's page shows a price AED 5,000 lower than the rest of the site, and VAT is not mentioned."
+ },
+ "trims": [
+  "1.5T Flagship AWD - AED 169,999"
+ ],
+ "battery_kwh": [
+  34.46
+ ],
+ "range_km": {
+  "value": 160,
+  "cycle": "NEDC"
+ },
+ "ev_range_km": 160,
+ "ev_cycle": "NEDC",
+ "total_range_km": 1190,
+ "fuel_tank_l": 70,
+ "fuel_l100": 6.88,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 596,
+ "torque_nm": 920,
+ "accel_0_100": 5.8,
+ "drive": "AWD",
+ "dims": {
+  "l": 5010,
+  "w": 1940,
+  "h": 1800,
+  "wb": 2900
+ },
+ "boot_l": null,
+ "frunk_l": null,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2021,
+  "note": "Petrol VX (Lanyue), 92.4% under 2018 protocol; PHEV not tested separately; cited on UAE page",
+  "tested": "China tested the petrol VX before its update, not this plug-in hybrid.",
+  "other": true
+ },
+ "f": {
+  "carplay": "wired + wireless",
+  "aa": null,
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": null,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": null,
+  "audio": "iFLYTEK, 23 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "The five stars come from a 2021 Chinese test, which is easier than the European one. The dealer's site still asks buyers to register interest, so check that cars are in stock.",
+ "sources": [
+  "https://exeed-uae.com/en/models/vx-hybrid",
+  "https://development.al-ghurair.com/dx/api/dam/v1/collections/31a25266-b170-4865-9f47-d8e55992036c/items/af5079a5-73c6-43d2-86c1-d9fc6adbca82/renditions/2d6078f4-1823-4ab1-9233-97bbc1b2d3e4?binary=true",
+  "https://exeed-uae.com/en/finance-calculator?model=vx&variant=vx-hybrid&from=vx-hybrid",
+  "https://www.dubicars.com/news/exeed-ramadan-offers-2026-uae.html",
+  "https://gulfnews.com/auto/al-ghurair-mobility-opens-sixth-exeed-showroom-in-sharjah-as-part-of-uae-expansion-1.500587787",
+  "https://www.chinaevpro.com/models/exeed-vx-c-dm",
+  "https://carnewschina.com/2024/10/16/chery-made-exeed-vx-7-seat-phev-suv-with-610-hp-and-143-km-range/",
+  "https://www.gccbusinessnews.com/zero-competition-exeed-vx-earns-5-star-ratings-at-2021-c-ncap-tests/"
+ ],
+ "added": "2026-12",
+ "variants": [
+  {
+   "name": "1.5T Flagship AWD",
+   "price": 169999,
+   "price_source": "https://exeed-uae.com/en/finance-calculator?model=vx&variant=vx-hybrid&from=vx-hybrid",
+   "battery_kwh": 34.46,
+   "range_km": {
+    "value": 160,
+    "cycle": "NEDC"
+   },
+   "ev_range_km": 160,
+   "ev_cycle": "NEDC",
+   "total_range_km": 1190,
+   "power_hp": 596,
+   "torque_nm": 920,
+   "accel_0_100": 5.8,
+   "drive": "AWD",
+   "seats": [
+    7
+   ],
+   "f": {
+    "air_susp": false
+   },
+   "note": "This is the only trim. Massage front seats, cooled first and second rows, sand modes and a tow bar are included.",
+   "adds": []
+  }
+ ],
+ "summary": "A seven-seat plug-in hybrid SUV with four-wheel drive, for big families who mostly drive in town. It covers about 110 km on electricity in summer and about 921 km in all. Check the boot in person, because its size is not published, and the BYD Atto 8 has 960 litres.",
+ "good": [
+  "Seven seats with four-wheel drive",
+  "About 110 km on electricity in summer",
+  "0 to 100 km/h in 5.8 seconds",
+  "Massage front seats and head-up display included",
+  "Battery warranty of eight years or 160,000 km"
+ ],
+ "bad": [
+  "Boot size is not published",
+  "No crash test of the plug-in hybrid itself",
+  "Android Auto is not listed in the brochure",
+  "Fast-charging speed is not published",
+  "Used petrol VX cars lose value fast"
+ ]
+}

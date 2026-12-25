@@ -1,0 +1,163 @@
+{
+ "id": "greatwall-wingle-7",
+ "brand": "gwm",
+ "name": "Great Wall Wingle 7",
+ "url": "https://gwmuae.com/Wingle/Wingle7",
+ "body": "Pickup",
+ "size": "Large",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": null,
+ "price_aed": {
+  "from": 62895,
+  "to": 70245,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.zigwheels.ae/new-cars/gwm/wingle-7",
+  "note": "Two UAE car sites agree on these prices, but neither says if VAT is included."
+ },
+ "trims": [
+  "Double Cabin 2.4L Petrol 4x2",
+  "Luxury Double Cabin 2.4L Petrol 4x4",
+  "Luxury Double Cabin 2.0L Diesel 4x4"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 70,
+ "fuel_l100": 8.7,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 148,
+ "torque_nm": 220,
+ "accel_0_100": 16,
+ "drive": "RWD",
+ "dims": {
+  "l": 5395,
+  "w": 1800,
+  "h": 1760,
+  "wb": 3350
+ },
+ "boot_l": null,
+ "frunk_l": 0,
+ "ground_mm": 212,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": false,
+  "aa": false,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "4 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The published warranty names Haval and Tank, so ask for the pickup's cover in writing. The sprint times come from a UAE car site and are only a guide.",
+ "sources": [
+  "https://gwmuae.com/Wingle/Wingle7",
+  "https://gwmuae.com/Static/pdf/wingle7_dc_4x2_Petrol.pdf",
+  "https://gwmuae.com/Static/pdf/wingle7_dc_4x4_Diesel.pdf",
+  "https://gwmuae.com/Static/pdf/wingle7_dc_4x4_Petrol.pdf",
+  "https://www.zigwheels.ae/new-cars/gwm/wingle-7",
+  "https://www.drivearabia.com/carprices/uae/great-wall/great-wall-wingle-7/2026/",
+  "https://satelitalautomotriz.com/dercocenter/wp-content/uploads/2024/04/2020-12-29-Catalogo-Great-Wall-Wingle-7.pdf"
+ ],
+ "variants": [
+  {
+   "name": "Double Cabin 2.4L Petrol 4x2",
+   "price": 62895,
+   "vat_incl": null,
+   "price_source": "https://www.zigwheels.ae/new-cars/gwm/wingle-7",
+   "adds": [],
+   "note": "Five-speed manual with rear-view camera and cruise control. It is the only trim without four-wheel drive."
+  },
+  {
+   "name": "Luxury Double Cabin 2.4L Petrol 4x4",
+   "price": 70245,
+   "vat_incl": null,
+   "price_source": "https://www.zigwheels.ae/new-cars/gwm/wingle-7",
+   "drive": "AWD",
+   "f": {
+    "awd": true,
+    "diff_lock": null
+   },
+   "adds": [
+    "Four-wheel drive you can switch on"
+   ],
+   "note": "A listing site mentions a locking differential, but the UAE sheet does not confirm it."
+  },
+  {
+   "name": "Luxury Double Cabin 2.0L Diesel 4x4",
+   "price": 70245,
+   "vat_incl": null,
+   "price_source": "https://www.zigwheels.ae/new-cars/gwm/wingle-7",
+   "drive": "AWD",
+   "torque_nm": 315,
+   "accel_0_100": 20,
+   "f": {
+    "awd": true,
+    "diff_lock": true,
+    "audio": "6 speakers"
+   },
+   "adds": [
+    "Diesel engine with 315 Nm",
+    "Six-speed manual gearbox",
+    "Locking rear differential",
+    "Tie-down hooks in the bed"
+   ],
+   "note": "It uses less fuel, 7.6 litres per 100 km, but takes 20 seconds to reach 100 km/h.",
+   "fuel_l100": 7.6
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/great-wall/great-wall-wingle-7/2026/",
+   "note": "This is for the petrol trims, the diesel uses 7.6 litres, and the test is not named."
+  }
+ },
+ "summary": "A cheap, basic double-cab pickup for work, with a manual gearbox on every trim. It costs AED 62,895 with two-wheel drive or AED 70,245 with four-wheel drive, from a brand with six service centres here. Accept two airbags, no Apple CarPlay and a very slow engine.",
+ "good": [
+  "Among the cheapest pickups here",
+  "Lined bed 1.68 metres long",
+  "Diesel option with four-wheel drive",
+  "Six service centres in the UAE",
+  "Reversing camera and cruise control"
+ ],
+ "bad": [
+  "No crash test found",
+  "Only two airbags",
+  "No Apple CarPlay or Android Auto",
+  "Very slow, 16 to 20 seconds to 100 km/h",
+  "Manual gearbox only"
+ ],
+ "warranty": {
+  "years": null,
+  "km": null,
+  "text": "The published warranty names only Haval and Tank. Ask what the pickups get"
+ },
+ "calib": {
+  "reliability": 5.0,
+  "reliability_why": "We found little about how Great Wall pickups last here. The good reports are about Tank, which has the same maker.",
+  "resale": 4.5,
+  "resale_why": "We found few used prices for Great Wall pickups. YallaMotor says Chinese brands keep about 50% to 55% of their value after three years."
+ }
+}

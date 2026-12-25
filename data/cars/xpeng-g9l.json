@@ -1,0 +1,143 @@
+{
+ "id": "xpeng-g9l",
+ "brand": "xpeng",
+ "name": "Xpeng G9L",
+ "url": "https://www.xpeng.com/model/G9L",
+ "body": "SUV",
+ "size": "Large",
+ "powertrain": "EREV",
+ "seats": [
+  6,
+  7
+ ],
+ "uae_status": "pre-order",
+ "uae_launch": "2026-11",
+ "price_aed": {
+  "from": 259000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.xpeng.com/news/01a1e94d2fb8a1e838d68a02a21100a5",
+  "note": "This is the starting price for pre-orders, and Xpeng did not say if it includes VAT."
+ },
+ "trims": [
+  "Pre-sale from AED 259,000 (trim list not announced)"
+ ],
+ "battery_kwh": [
+  63.3
+ ],
+ "range_km": {
+  "value": 310,
+  "cycle": "NEDC"
+ },
+ "ev_range_km": 310,
+ "ev_cycle": "NEDC",
+ "total_range_km": 1210,
+ "fuel_tank_l": 60,
+ "fuel_l100": 7.8,
+ "dc_kw": "~250",
+ "v800": true,
+ "ac_kw": null,
+ "power_hp": 496,
+ "torque_nm": 695,
+ "accel_0_100": 5.4,
+ "drive": "AWD",
+ "dims": {
+  "l": 5120,
+  "w": 1999,
+  "h": 1782,
+  "wb": 3100
+ },
+ "boot_l": 935,
+ "frunk_l": null,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "No crash rating yet; C-EVFI fire-safety 5 stars (China, Oct 2026) only"
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": true,
+  "lidar": null,
+  "noa": null,
+  "v2l": null,
+  "fridge": true,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": true,
+  "heat_pump": null,
+  "audio": "23 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": null
+ },
+ "note": "The equipment comes from the UAE manual, but it is not known which trims get what. The similar Xpeng GX starts lower and has a much larger boot.",
+ "sources": [
+  "https://www.xpeng.com/model/G9L",
+  "https://www.xpeng.com/news/01a1e94d2fb8a1e838d68a02a21100a5",
+  "https://www.dubicars.com/news/xpeng-gx-g9l-uae-launch-price-specs.html",
+  "https://tbreak.com/xpeng-gx-g9l-uae-price/",
+  "https://cnevpost.com/2026/09/17/xpeng-launches-g9l-china/",
+  "https://en.wikipedia.org/wiki/XPeng_G9L",
+  "https://xpeng.guru/lineup/xpeng-g9l-china/",
+  "https://www.xpeng.com/user-manual/UM2609010_en/DOC26091501733_en?country=AE&model=GBJH",
+  "https://www.xpeng.com/user-manual/UM2609010_en/DOC26091501732_en?country=AE&model=GBJH",
+  "https://www.xpeng.com/user-manual/UM2609010_en/DOC26091502007_en?country=AE&model=GBJH",
+  "https://www.xpeng.com/user-manual/UM2609010_en/DOC26091501854_en?country=AE&model=GBJH",
+  "https://www.xpeng.com/user-manual/UM2609010_en/DOC26110900054_en?country=AE&model=GBJH",
+  "https://store.xpeng.com/gb/configurator/G9L_R"
+ ],
+ "added": "2026-12",
+ "refs": {
+  "f.carplay": {
+   "url": "https://www.xpeng.com/user-manual/UM2609010_en/DOC26091501733_en?country=AE&model=GBJH",
+   "note": "The UAE manual lists it, but the UAE trims are not announced yet."
+  },
+  "f.aa": {
+   "url": "https://www.xpeng.com/user-manual/UM2609010_en/DOC26091501732_en?country=AE&model=GBJH",
+   "note": "The UAE manual lists it, but the UAE trims are not announced yet."
+  },
+  "f.cam360": {
+   "url": "https://www.xpeng.com/user-manual/UM2609010_en/DOC26091502007_en?country=AE&model=GBJH",
+   "note": "The UAE manual lists it, but the UAE trims are not announced yet."
+  },
+  "f.pano_roof": {
+   "url": "https://www.xpeng.com/user-manual/UM2609010_en/DOC26091501854_en?country=AE&model=GBJH",
+   "note": "The UAE manual lists it, but the UAE trims are not announced yet."
+  },
+  "fuel_l100": {
+   "url": "https://www.xpeng.com/user-manual/UM2609010_en/DOC26110900054_en?country=AE&model=GBJH",
+   "note": "This comes from Xpeng's own UAE manual for this car."
+  },
+  "boot_l": {
+   "url": "https://store.xpeng.com/gb/configurator/G9L_R",
+   "note": "This is for the seven-seat car, measured on the British electric model, while the six-seater has 1,330 litres."
+  },
+  "boot_l_third": {
+   "url": "https://store.xpeng.com/gb/configurator/G9L_R",
+   "note": "This was measured on the British electric model."
+  }
+ },
+ "boot_l_third": 259,
+ "summary": "A six or seven-seat SUV for big families who want electric school runs and petrol for long trips. We expect about 210 km on electricity in summer, against about 120 km for the Lynk & Co 900. It is still a pre-order, with no delivery date, trim list or warranty announced.",
+ "good": [
+  "About 210 km on electricity in summer",
+  "About 940 km with battery and tank full",
+  "Choice of six or seven seats",
+  "Rear wheels steer for tight turns",
+  "Air suspension, fridge and large rear screen"
+ ],
+ "bad": [
+  "No delivery date announced",
+  "Warranty and trim list not announced",
+  "No crash test found",
+  "Uses 7.8 litres per 100 km on petrol"
+ ]
+}

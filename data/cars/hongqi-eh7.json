@@ -1,0 +1,180 @@
+{
+ "id": "hongqi-eh7",
+ "brand": "hongqi",
+ "name": "Hongqi EH7",
+ "url": null,
+ "body": "Sedan",
+ "size": "Large",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "grey only",
+ "uae_launch": null,
+ "price_aed": {
+  "from": 99000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.dubicars.com/uae/new/hongqi/eh7/2025",
+  "note": "The price comes from a single advert for a new 2025 car marked for export, as there is no official UAE price."
+ },
+ "trims": [
+  "85 kWh RWD (EU spec, grey/export) AED 99,000"
+ ],
+ "battery_kwh": [
+  85
+ ],
+ "range_km": {
+  "value": 510,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 250,
+ "v800": null,
+ "ac_kw": 11,
+ "power_hp": 339,
+ "torque_nm": 450,
+ "accel_0_100": 6.2,
+ "drive": "RWD",
+ "dims": {
+  "l": 4980,
+  "w": 1915,
+  "h": 1490,
+  "wb": 3000
+ },
+ "boot_l": 420,
+ "frunk_l": null,
+ "ground_mm": 120,
+ "tow_kg": null,
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "Hongqi claimed Euro NCAP 5 stars (2025-10); CarGuide.ph found no euroncap.com listing; unverified"
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": null,
+  "vent_seats": false,
+  "air_susp": null,
+  "lidar": null,
+  "noa": null,
+  "v2l": null,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": null,
+  "audio": null,
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The advertised car is built for Europe, so our figures come mostly from European brochures. Check the actual car before you pay.",
+ "sources": [
+  "https://www.dubicars.com/uae/new/hongqi/eh7/2025",
+  "https://en.wikipedia.org/wiki/Hongqi_EH7",
+  "https://www.electrive.com/2024/06/06/hongqi-to-launch-eh7-electric-saloon-in-europe-in-2024",
+  "https://www.carguide.ph/2025/11/did-hongqi-philippines-just-mislead.html",
+  "https://cleantechnica.com/2025/10/22/hongqi-evs-achieve-top-5-star-rating-in-euro-ncap-safety-tests/",
+  "https://hongqi.dk/modeller/eh7/",
+  "https://downloads.ctfassets.net/mt8w0y3iajsh/2MJ2P4TtcGw4S46iuxv56X/430eecbf4c24b82346e0817636279230/Hongqi_EH7_brosjyre.pdf",
+  "https://hongqi.jo/en/eh7/"
+ ],
+ "variants": [
+  {
+   "name": "85 kWh RWD",
+   "price": 99000,
+   "price_source": "https://www.dubicars.com/2025-hongqi-eh7-1033881.html",
+   "battery_kwh": 85,
+   "range_km": {
+    "value": 510,
+    "cycle": "WLTP"
+   },
+   "power_hp": 339,
+   "drive": "RWD",
+   "note": "The advert is for an unused 2025 car with rear-wheel drive. It quotes 510 km in the European test.",
+   "adds": []
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://hongqi.dk/modeller/eh7/",
+   "note": "Hongqi's Danish site gives 420 litres, while the Norwegian importer says 400."
+  },
+  "ground_mm": {
+   "url": "https://downloads.ctfassets.net/mt8w0y3iajsh/2MJ2P4TtcGw4S46iuxv56X/430eecbf4c24b82346e0817636279230/Hongqi_EH7_brosjyre.pdf",
+   "note": "This comes from the Norwegian brochure for the same European car."
+  },
+  "dc_kw": {
+   "url": "https://downloads.ctfassets.net/mt8w0y3iajsh/2MJ2P4TtcGw4S46iuxv56X/430eecbf4c24b82346e0817636279230/Hongqi_EH7_brosjyre.pdf",
+   "note": "The Norwegian brochure and the Danish site agree on this figure."
+  },
+  "ac_kw": {
+   "url": "https://downloads.ctfassets.net/mt8w0y3iajsh/2MJ2P4TtcGw4S46iuxv56X/430eecbf4c24b82346e0817636279230/Hongqi_EH7_brosjyre.pdf",
+   "note": "This comes from the Norwegian brochure for the same European car."
+  },
+  "f.cam360": {
+   "url": "https://downloads.ctfassets.net/mt8w0y3iajsh/2MJ2P4TtcGw4S46iuxv56X/430eecbf4c24b82346e0817636279230/Hongqi_EH7_brosjyre.pdf",
+   "note": "The Norwegian brochure lists it for this trim."
+  },
+  "f.pano_roof": {
+   "url": "https://downloads.ctfassets.net/mt8w0y3iajsh/2MJ2P4TtcGw4S46iuxv56X/430eecbf4c24b82346e0817636279230/Hongqi_EH7_brosjyre.pdf",
+   "note": "The Norwegian brochure lists it for this trim."
+  },
+  "f.hud": {
+   "url": "https://downloads.ctfassets.net/mt8w0y3iajsh/2MJ2P4TtcGw4S46iuxv56X/430eecbf4c24b82346e0817636279230/Hongqi_EH7_brosjyre.pdf",
+   "note": "The Norwegian brochure gives it only to the four-wheel-drive cars."
+  },
+  "f.vent_seats": {
+   "url": "https://hongqi.jo/en/eh7/",
+   "note": "This comes from Hongqi's Jordan site, so check the actual car."
+  },
+  "f.carplay": {
+   "url": "https://hongqi.jo/en/eh7/",
+   "note": "Early cars may need an update to get it, so try your phone in the actual car."
+  },
+  "f.aa": {
+   "url": "https://hongqi.jo/en/eh7/",
+   "note": "Early cars may need an update to get it, so try your phone in the actual car."
+  },
+  "accel_0_100": {
+   "url": "https://hongqi.dk/modeller/eh7/",
+   "note": "The Norwegian brochure gives the same 6.2 seconds."
+  },
+  "range_km": {
+   "url": "https://downloads.ctfassets.net/mt8w0y3iajsh/2MJ2P4TtcGw4S46iuxv56X/430eecbf4c24b82346e0817636279230/Hongqi_EH7_brosjyre.pdf",
+   "note": "We use the European test because the advertised car is built for Europe."
+  }
+ },
+ "warranty": {
+  "years": 0,
+  "km": null,
+  "text": "None from the maker for an imported car. Any cover comes from the seller"
+ },
+ "warranty_battery": {
+  "years": 0,
+  "km": null,
+  "text": "None from the maker for an imported car. Any cover comes from the seller"
+ },
+ "summary": "A large electric sedan for buyers who accept a private import without a warranty from the maker. It goes about 410 km in summer and charges very quickly, and the only advert we found asks AED 99,000. With no dealer support here, a petrol MG 7 at AED 117,000 is a safer buy.",
+ "good": [
+  "About 410 km of range in summer",
+  "Fast charging at up to 250 kW",
+  "Three metres between the wheels",
+  "Low price for a large electric car"
+ ],
+ "bad": [
+  "Import only, with no warranty from the maker",
+  "Found in only one advert, meant for export",
+  "No crash test found",
+  "No head-up display or cooled seats",
+  "No Arabic menus or updates over the air"
+ ]
+}

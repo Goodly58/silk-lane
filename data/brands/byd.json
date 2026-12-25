@@ -1,0 +1,150 @@
+{
+ "id": "byd",
+ "name": "BYD",
+ "group": "BYD, a Chinese carmaker led by its founder, Wang Chuanfu, and listed in Hong Kong and Shenzhen",
+ "ownership": "private",
+ "founded": 1995,
+ "global_sales_2025": 4602436,
+ "sales_2026_ytd": "BYD sold 4,121,914 vehicles from January to November 2026, 1.4% fewer than a year earlier. In November it sold 500,170, with sales outside China up 31%.",
+ "countries": 119,
+ "markets_note": "Sold in China, Europe, the Middle East, Southeast Asia, Australia, New Zealand, Latin America, Africa, Japan and India. It exported more than 1 million vehicles in 2025.",
+ "financial_health": [
+  "2026-10: Net profit for July to September rose 28% to 10.0 billion yuan, but this was less than forecast, and goods in stock are up 60% since December 2025.",
+  "2026-10: Sales grew by 18.8% from July to September, the first quarter of growth after four quarters of decline.",
+  "2026-09: BYD reportedly raised its 2026 target for sales outside China to between 1.9 and 2.0 million, according to a Deutsche Bank note.",
+  "2026-08: Net profit for the first half of 2026 fell 20.5% to about 12.3 billion yuan, although the second quarter was 30% higher than a year earlier.",
+  "2026-03: Net profit for 2025 fell 19% to about 32.6 billion yuan, which was blamed on the price war in China.",
+  "2025: BYD sold a record 4.60 million vehicles, up 7.7%, and exported more than 1 million for the first time."
+ ],
+ "exit_risk": 1,
+ "exit_risk_why": [
+  "It is the world's largest maker of electric cars and plug-in hybrids.",
+  "It still makes a profit, although less than before in 2025 and early 2026.",
+  "Its sales outside China are growing fast and may nearly double in 2026.",
+  "Al-Futtaim, its UAE dealer, has 11 sites."
+ ],
+ "uae": {
+  "distributor": "Al-Futtaim Electric Mobility, part of Al-Futtaim Automotive",
+  "since": "2023-03",
+  "showrooms": 10,
+  "service_centres": 4,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ajman",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "warranty_vehicle": {
+   "years": 6,
+   "km": 150000,
+   "text": "The car is covered for 6 years or 150,000 km. Cover is shorter for LED lights and suspension, with 4 years or 100,000 km, and for screens and sound, with 3 years or 60,000 km.",
+   "extra": [
+    {
+     "label": "LED lights and suspension",
+     "years": 4,
+     "km": 100000
+    },
+    {
+     "label": "Screens and sound",
+     "years": 3,
+     "km": 60000
+    }
+   ]
+  },
+  "warranty_battery": {
+   "years": 8,
+   "km": 200000,
+   "text": "The main battery and the motor are covered for 8 years or 200,000 km. A battery that drops below 70% of its capacity in that time is covered too."
+  },
+  "service_plan": "The service plan is sold separately and passes to the next owner. SmartCare is a different product: it pays for small dents and scratches, not servicing.",
+  "roadside": null,
+  "home_charger": "Al-Futtaim sells a home charger with fitting, called Charge2MOOV, and checks your home within 48 hours. The Sealion 7 and Shark 6 come with a portable charging cable.",
+  "offers": "Year-end offers, valid in December 2026: the Seal comes with a home charger and either 0% finance or free insurance. The Sealion 7 comes with free registration and a home charger, and the Atto 8 with free registration and free insurance.",
+  "ota_updates": "yes",
+  "ota_note": "The UAE specification sheets list these updates, except the sheet for the Sealion 5. Owners say updates arrive later here than in China.",
+  "carplay": "yes",
+  "android_auto": "yes",
+  "arabic_ui": "yes",
+  "app": "The BYD app can lock the car, run the air conditioning and the seat ventilation, and show the battery level and whether the doors are closed.",
+  "website": "https://www.byduae.ae/en/",
+  "offers_until": "2026-12-31"
+ },
+ "resale_evidence": [
+  "2026-12: Of the BYDs, the Song Plus plug-in hybrid loses least, about 15% to 17% a year: 2024 and 2025 cars are advertised at AED 70,500 to 112,000.",
+  "2026-12: Used Seals from 2025 are advertised at 20% to 33% below new, and Han EVs from 2024 and 2025 at 46% to 50% below.",
+  "2026-12: Used Atto 3 cars from 2024 and 2025 are advertised at AED 60,000 to 78,500, around half or less of the AED 149,900 they cost new.",
+  "2026-10: Most of the 295 used BYDs on Dubizzle were private imports built for China, not cars sold by the UAE dealer.",
+  "2026-10: A new Shark 6 brought in by a private importer cost about AED 146,000, against AED 167,900 from the official dealer.",
+  "The Seal started at AED 194,900 in March 2024 and now starts at AED 149,900 for a cheaper trim, which pushes used prices down."
+ ],
+ "reliability_evidence": [
+  "2026-12: UAE owners report routine service visits of 7 to 8 hours in Dubai, and waits of weeks to months for body parts after an accident.",
+  "2026-12: UAE owners also report isolated faults, such as a Qin Plus delivered without engine oil, and CarPlay that sometimes drops out after a software update.",
+  "2026-09: Australia recalled 32,009 Shark 6 pickups because the cable that holds the spare wheel may fail.",
+  "2026-09: China recalled 183,211 older Tang and Qin cars over a brake pedal fault, after recalling 115,783 Tang and Yuan Pro cars in October 2025.",
+  "2026-09: The Sealion 5 got only three stars in the Australian crash test, the first BYD to get fewer than five.",
+  "2026-01: BYD recalled the Seal in India to check the main battery and replace it free of charge where needed."
+ ],
+ "pros": [
+  "Wide choice of electric cars and plug-in hybrids",
+  "6-year or 150,000 km warranty on the car",
+  "8 years of cover on battery and motor",
+  "Generous standard equipment",
+  "Present in six emirates",
+  "Strong finance offers"
+ ],
+ "cons": [
+  "Short record of used prices in the UAE",
+  "Private imports undercut official prices",
+  "Only four service centres",
+  "Only three crash-test stars for the Sealion 5",
+  "No information on roadside help",
+  "No highway assist in the UAE"
+ ],
+ "sources": [
+  "https://www.byduae.ae/en/",
+  "https://www.byduae.ae/en/new-cars/",
+  "https://www.byduae.ae/en/aftersales/",
+  "https://www.byduae.ae/en/benefits-of-byd/",
+  "https://www.byduae.ae/en/offers/",
+  "https://www.byduae.ae/en/news/byd-across-the-uae-where-to-find-us/",
+  "https://www.byduae.ae/en/electrification/charging/",
+  "https://www.byduae.ae/en/news/byd-new-model-launches/",
+  "https://cnevpost.com/2026/10/01/byd-sept-2026-sales/",
+  "https://cnevpost.com/byd/",
+  "https://cnevpost.com/2026/03/27/byd-2025-full-year-results/",
+  "https://cnevpost.com/2026/08/28/byd-h1-2026-earnings/",
+  "https://electrek.co/2026/01/02/byd-crushes-tesla-all-electric-sales-for-2025-secures-global-bev-crown/",
+  "https://fortune.com/asia/2025/06/11/byd-vows-timely-supplier-payments-as-china-scrutinizes-automakers",
+  "https://www.malaymail.com/news/money/2026/03/28/chinas-byd-hits-bump-at-home-as-profit-slip-19pc-for-2025-but-speeds-into-119-countries/214263",
+  "https://www.thenewdaily.com.au/finance/consumer/2026/09/17/byd-shark-ute-recall",
+  "https://www.electrive.com/2026/09/21/byd-recalls-183000-cars-in-china-over-brake-pedal-issue/",
+  "https://carnewschina.com/2025/10/17/byd-recalls-over-115000-tang-and-yuan-pro-models-for-safety-issues/",
+  "https://www.rushlane.com/amp/byd-seal-ev-recalled-in-india-free-battery-replacement-likely-12538950.html",
+  "https://www.carexpert.com.au/car-news/byd-sealion-5-slapped-with-three-star-safety-rating",
+  "https://uae.dubizzle.com/motors/used-cars/byd/",
+  "https://uae.yallamotor.com/used-cars/byd",
+  "https://carswitch.com/uae/used-cars/byd",
+  "https://carswitch.com/newsroom/chinese-car-brands-are-taking-over-uae-roads-what-this-means-for-used-car-resale-values-in-2026/",
+  "https://www.carz.com.my/2024/7/latest-byd-ota-update-brings-wireless-apple-carplay-to-atto-3-dolphin-seal",
+  "https://www.dubicars.com/2024-byd-atto-3-1052533.html",
+  "https://www.dubicars.com/2024-byd-han-1054305.html",
+  "https://carswitch.com/dubai/used-car/byd/song-plus/2025/920466",
+  "https://carswitch.com/dubai/used-car/byd/seal/2025/931735",
+  "https://www.reddit.com/r/chinesecarsuae/comments/1tjdgez/after_sales_experience_with_byd_al_futtaim/",
+  "https://www.reddit.com/r/chinesecarsuae/comments/1ydazf6/byd_service_after_the_free_servicing_ends/",
+  "https://www.reddit.com/r/BYD/comments/1uthzhx/some_problems_and_shortcomings_in_my_new_sealion_7/"
+ ],
+ "calib": {
+  "flagship": "byd-sealion7",
+  "group_short": "World's largest maker of plug-in cars",
+  "dealer_short": "Al-Futtaim Electric Mobility",
+  "resale": 3.5,
+  "resale_why": "The Atto 3 lost more than half its price and the Han almost half in about 2.5 years, after new prices were cut.",
+  "reliability": 6.0,
+  "reliability_why": "The technology is proven in millions of cars and we found no UAE recall, but other countries have recalled several models.",
+  "bottom_line": "Good for buyers who want a large, stable company and a wide choice from about AED 90,000. The main worry is that used prices fall fast."
+ }
+}

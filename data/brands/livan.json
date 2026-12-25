@@ -1,0 +1,109 @@
+{
+ "id": "livan",
+ "name": "Livan",
+ "group": "Afari, a listed Chinese company that used to be called Lifan, owns 55%, and Geely owns 45%",
+ "ownership": "mixed",
+ "founded": 2022,
+ "global_sales_2025": null,
+ "sales_2026_ytd": "The parent company Afari sold 78,684 vehicles from January to November 2026, 13.1% fewer than a year earlier, and 73,370 of them were petrol vehicles. We could not confirm a separate number for Livan.",
+ "countries": null,
+ "markets_note": "Livan sells in China and abroad, including Russia, Kazakhstan and the UAE, and its UAE dealer also names South America. We do not know how many cars it sells outside China.",
+ "financial_health": [
+  "2026-12: Livan's parent Afari sold 5,499 vehicles in November, 42% fewer than a year earlier, although its petrol vehicle sales rose 21% in the first eleven months.",
+  "2026-10: Afari made a profit of 76.5 million yuan on revenue of 7.71 billion yuan in the first nine months, but lost 1.8 million yuan in the third quarter.",
+  "2026-08: The Livan company itself made a profit of 8.2 million yuan in the first half of 2026, on revenue of 1.75 billion yuan.",
+  "2026-08: At the end of June the Livan company still owed 220 million yuan more than everything it owned was worth.",
+  "2026-04: Afari delivered 106,268 vehicles in 2025, including 72,655 petrol vehicles, and it also sells vehicles under the CaoCao name."
+ ],
+ "exit_risk": 4,
+ "exit_risk_why": [
+  "In June 2026 the Livan company owed more than everything it owned was worth.",
+  "The UAE has only one showroom and one service centre.",
+  "Only two models have been sold here since February 2025.",
+  "Geely's stake and the Al Khoory Group as distributor give some support."
+ ],
+ "uae": {
+  "distributor": "Next Generation Mobility, part of the Al Khoory Group",
+  "since": "2025-02",
+  "showrooms": 1,
+  "service_centres": 1,
+  "emirates": [
+   "Dubai"
+  ],
+  "warranty_vehicle": {
+   "years": 6,
+   "km": 200000,
+   "text": "Six years or 200,000 km from the day of purchase, whichever comes first. The manufacturer stands behind this warranty."
+  },
+  "warranty_battery": {
+   "years": null,
+   "km": null,
+   "text": "Both models sold here are petrol cars, so they have no large battery."
+  },
+  "service_plan": "The dealer offers scheduled maintenance and genuine parts at Ras Al Khor in Dubai, but we could not confirm that any free servicing comes with the car.",
+  "roadside": null,
+  "home_charger": null,
+  "offers": null,
+  "ota_updates": "unknown",
+  "ota_note": "The dealer publishes nothing about software updates in the UAE.",
+  "carplay": "unknown",
+  "android_auto": "unknown",
+  "arabic_ui": "unknown",
+  "app": "No phone app for UAE owners that we could confirm.",
+  "website": "https://livanuae.com/"
+ },
+ "resale_evidence": [
+  "2026-12: DubiCars had no used Livans for sale, although its brand page mentions a price of AED 50,000.",
+  "2026-12: One Dubizzle advert asked AED 55,000 for a 2025 X6 Pro Luxury made for the Gulf, but with 0 km it says nothing about used prices.",
+  "We found no used Livan made for the Gulf with a known original price, so we cannot measure how much value the brand loses."
+ ],
+ "reliability_evidence": [
+  "DriveArabia gives the 2026 X6 Pro 4 out of 5 for reliability and has not rated the S6 Pro.",
+  "The DriveArabia guides to the two models name no fault that keeps coming back.",
+  "The dealer lists one workshop with a parts counter, in Dubai.",
+  "Sales here began only in February 2025, so there is little long-term evidence from the UAE."
+ ],
+ "pros": [
+  "Six-year warranty on the car",
+  "High warranty limit of 200,000 km",
+  "Turbo engine with 178 hp in both models",
+  "Parts counter at the Dubai workshop"
+ ],
+ "cons": [
+  "Only one service centre in the UAE",
+  "Too few used cars to judge prices",
+  "No crash test rating that we could confirm",
+  "Equipment of each trim is unclear"
+ ],
+ "sources": [
+  "https://livanuae.com/",
+  "https://livanuae.com/our-story/",
+  "https://livanuae.com/explore-models/",
+  "https://livanuae.com/s6-pro/",
+  "https://livanuae.com/x6-pro/",
+  "https://livanuae.com/contact/",
+  "https://livanuae.com/after-sales-services/",
+  "https://ngmuae.com/2025/02/27/livan-auto-makes-uae-debut-under-al-khoory-groups-next-generation-mobility/",
+  "https://www.hkexnews.hk/app/sehk/2026/108460/documents/sehk26042702865.pdf",
+  "https://static.cninfo.com.cn/finalpage/2026-08-25/1225500347.PDF",
+  "https://static.cninfo.com.cn/finalpage/2026-10-31/1225650817.PDF",
+  "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705057.PDF",
+  "https://www.drivearabia.com/carprices/uae/livan/livan-s6-pro/2026/",
+  "https://www.drivearabia.com/carprices/uae/livan/livan-x6-pro/2026/",
+  "https://www.dubicars.com/uae/used/livan",
+  "https://www.dubicars.com/new-cars/livan",
+  "https://dubai.dubizzle.com/motors/used-cars/livan/x6-pro/2026/12/19/2025-livan-x6-pro-luxury-gcc-specs-2-436---f79a53fe8b464865b49a744b8bab7301/",
+  "https://livan-motors.ru/model/s6pro/",
+  "https://livan.kz/wp-content/themes/understrap/images/x6-2025.pdf"
+ ],
+ "calib": {
+  "flagship": "livan-x6-pro",
+  "group_short": "Afari holds 55%, Geely 45%",
+  "dealer_short": "Next Generation Mobility",
+  "resale": 2.5,
+  "resale_why": "There are too few adverts to judge: the only recent one for a car made for the Gulf showed 0 km.",
+  "reliability": 5.0,
+  "reliability_why": "The warranty is long and one guide rates the X6 Pro well, but Livan has one workshop and under two years of history here.",
+  "bottom_line": "Good for buyers near Dubai who want a petrol car with 178 hp and a six-year warranty. The main worry is support: the only service centre is in Ras Al Khor in Dubai."
+ }
+}

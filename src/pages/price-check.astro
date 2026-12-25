@@ -1,0 +1,64 @@
+---
+import { getCollection } from 'astro:content';
+import { ArrowRight } from 'lucide-react';
+import QuoteCheck from '@/features/quote/QuoteCheck';
+import { FIRST_CAR, newestYear, readDate, toQuoteCar } from '@/features/quote/model';
+import Page from '@/layouts/Page.astro';
+import { carById, market, photos } from '@/lib/data';
+import { listOf, plural } from '@/lib/format';
+import { carPics, url } from '@/lib/pictures';
+import { SITE } from '@/site.config';
+
+const seed = toQuoteCar(carById[FIRST_CAR], market, carPics(photos[FIRST_CAR]));
+const read = readDate(market.read), newest = newestYear(market.read);
+const known = Object.entries(market.models).filter(([id]) => carById[id]).map(([id, m]) => ({ car: carById[id], n: m.n, rough: m.n === 0, old: m.n > 0 && !Object.keys(m.est).length })).sort((a, b) => b.n - a.n);
+const total = known.reduce((s, x) => s + x.n, 0);
+const groups = [...new Map(known.map((x) => [x.car.brand.id, x.car.brand.name]))].map(([id, name]) => ({ id, name, cars: known.filter((x) => x.car.brand.id === id) }));
+/** the models with nearly new ones for sale to hold a quote against */
+const compared = known.filter((x) => !x.old && !x.rough), brandsCompared = [...new Set(compared.map((x) => x.car.brand.name))].sort();
+const guides = await getCollection('guide');
+const reads = ['talk-to-the-dealer', 'new-or-nearly-new', 'service-contract'].map((slug) => guides.find((g) => g.id === slug)).filter((g) => !!g);
+const description = 'Type the price a UAE dealer gave you. See if it is fair next to the list price, and for some brands next to nearly new cars on Dubizzle, and get a number to aim for.';
+---
+<Page title="Dealer price check" description={description} page="price-check" jsonLd={{ '@context': 'https://schema.org', '@type': 'WebApplication', name: `${SITE.name} price check`, description, applicationCategory: 'FinanceApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: 0, priceCurrency: SITE.currency } }}>
+  <Fragment slot="head">
+    <link rel="preload" as="fetch" crossorigin="anonymous" href={url('/data/index.json')} />
+    <link rel="preload" as="fetch" crossorigin="anonymous" href={url('/data/market.json')} />
+  </Fragment>
+  <Fragment slot="no-js">The price check needs JavaScript, which is off. Below is an example with one car. You can still read <a href={url('/guide/talk-to-the-dealer/')}>how to talk to the dealer</a>.</Fragment>
+  <div slot="hero" class="hero-text">
+    <h1>Is the dealer&rsquo;s price fair?</h1>
+    <p class="lead">Type the price you were given. We compare it with the list price and give you a number to aim for. For {compared.length} {listOf(brandsCompared)} models we also compare it with nearly new cars on Dubizzle.</p>
+  </div>
+
+  <div class="pc-first"><QuoteCheck client:load picker seed={seed} /></div>
+
+  <section class="section wrap" aria-labelledby="how-h">
+    <div class="section-head"><h2 id="how-h">How to use this</h2></div>
+    <ol class="pc-steps">
+      <li><h3>Ask for one written total</h3><p>It should show the car, VAT, registration, insurance and every fee on its own line. Leave the monthly payment for later.</p></li>
+      <li><h3>Type it in</h3><p>Choose the exact trim and tick what the price already covers. The verdict is about the car alone, so free extras can&rsquo;t hide a high price.</p></li>
+      <li><h3>Ask for the number</h3><p>Copy the message and send it to two or three dealers. Keep each answer here, and pick the lowest total you can get in writing.</p></li>
+    </ol>
+  </section>
+
+  <section class="section wrap" aria-labelledby="which-h">
+    <div class="section-head"><h2 id="which-h">Cars with second-hand prices</h2><p>We read {total} ads for UAE cars on Dubizzle on {read}. These are the cars they cover. Every other car is compared with its list price only, and the page says so.</p></div>
+    <div class="pc-cars">
+      {groups.map((g) => (
+        <div class="pc-brand">
+          <h3>{g.name}</h3>
+          <ul>{g.cars.map((x) => <li><a href={url(`/price-check/?car=${x.car.id}`)}>{x.car.name}<span>{x.rough ? 'No ads yet, a rough figure' : x.old ? `${plural(x.n, 'ad')}, all older cars` : plural(x.n, 'ad')}</span></a></li>)}</ul>
+        </div>
+      ))}
+    </div>
+    <p class="quiet pc-note">Our second-hand figure is the middle price of nearly new cars: {newest - 1} or later, under 20,000 km, and built for the UAE. We leave out export cars and prices too low to be real. With fewer than three ads we call the figure rough.</p>
+  </section>
+
+  <section class="section wrap" aria-labelledby="read-h">
+    <div class="section-head"><h2 id="read-h">Read before you sign</h2></div>
+    <ul class="pc-reads">
+      {reads.map((g) => <li><a href={url(`/guide/${g.id}/`)}><h3>{g.data.title}</h3><p>{g.data.summary}</p><ArrowRight className="icon" aria-hidden="true" /></a></li>)}
+    </ul>
+  </section>
+</Page>

@@ -1,0 +1,185 @@
+{
+ "id": "greatwall-poer",
+ "brand": "gwm",
+ "name": "Great Wall Poer",
+ "url": "https://gwmuae.com/Poer/Poer",
+ "body": "Pickup",
+ "size": "Large",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": null,
+ "price_aed": {
+  "from": 84900,
+  "to": 99900,
+  "as_of": "2026-12",
+  "vat_incl": false,
+  "source": "https://www.dubicars.com/news/largest-gwm-showroom-opens-dubai.html",
+  "note": "These are starting prices from a UAE listing site with VAT added by us, and the LCV has no published price."
+ },
+ "trims": [
+  "High Double Cabin 2.0T Diesel 4x4",
+  "High Double Cabin 2.0T Petrol 4x4",
+  "LCV Double Cabin 2.0T Petrol 4x4"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 80,
+ "fuel_l100": 8.5,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 188,
+ "torque_nm": 400,
+ "accel_0_100": 11.5,
+ "drive": "AWD",
+ "dims": {
+  "l": 5416,
+  "w": 1947,
+  "h": 1886,
+  "wb": 3230
+ },
+ "boot_l": null,
+ "frunk_l": 0,
+ "ground_mm": 227,
+ "tow_kg": null,
+ "ncap": {
+  "body": null,
+  "stars": null,
+  "year": null,
+  "note": "Not counted: ANCAP 5★ 2021 exists, but the UAE High has only two airbags and is outside the tested range."
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "4 speakers",
+  "awd": true,
+  "diff_lock": true,
+  "offroad_modes": null
+ },
+ "note": "The five stars Australia gave this pickup in 2021 do not count for the UAE High trims, which have only two airbags. The published warranty names Haval and Tank, so ask for the pickup's cover in writing.",
+ "sources": [
+  "https://gwmuae.com/Poer/Poer",
+  "https://gwmuae.com/Static/pdf/poer_high_dc_4x4_Diesel.pdf",
+  "https://gwmuae.com/Static/pdf/poer_high_dc_4x4_Petrol.pdf",
+  "https://gwmuae.com/Static/pdf/poer_lcv_dc_4x4_Petrol.pdf",
+  "https://www.dubicars.com/news/largest-gwm-showroom-opens-dubai.html",
+  "https://www.drivearabia.com/carprices/uae/great-wall/great-wall-poer/2026/",
+  "https://www.ancap.com.au/safety-ratings/great-wall-motors/ute/3e7f24",
+  "https://www.ancap.com.au/safety-ratings/great-wall-motors/cannon/69b07e",
+  "https://www.gwm.cl/media/nwnplolj/poer-plus-v07-2025.pdf"
+ ],
+ "variants": [
+  {
+   "name": "High Double Cabin 2.0T Diesel 4x4",
+   "price": 84900,
+   "vat_incl": false,
+   "price_source": "https://www.dubicars.com/news/largest-gwm-showroom-opens-dubai.html",
+   "adds": [],
+   "note": "The only diesel on the UAE page, with 188 hp and 400 Nm. It is also the cheapest trim with a price.",
+   "unknown": [
+    "accel_0_100",
+    "fuel_l100"
+   ]
+  },
+  {
+   "name": "High Double Cabin 2.0T Petrol 4x4",
+   "price": 99900,
+   "vat_incl": false,
+   "price_source": "https://www.dubicars.com/news/largest-gwm-showroom-opens-dubai.html",
+   "torque_nm": 360,
+   "accel_0_100": 11.5,
+   "adds": [
+    "Petrol engine",
+    "Paddle shifters"
+   ],
+   "note": "The price is a starting figure from a listing site, so ask for a written quote."
+  },
+  {
+   "name": "LCV Double Cabin 2.0T Petrol 4x4",
+   "price": null,
+   "vat_incl": null,
+   "price_source": null,
+   "power_hp": 215,
+   "torque_nm": 380,
+   "f": {
+    "audio": "6 speakers",
+    "diff_lock": null
+   },
+   "adds": [
+    "Side and curtain airbags",
+    "Low gears for slow driving off the road",
+    "12.3-inch screen",
+    "Wireless phone charging",
+    "Remote start"
+   ],
+   "note": "A shorter pickup with 215 hp and more safety kit. Its sheet gives no price, measurements or tank size.",
+   "unknown": [
+    "accel_0_100",
+    "dims",
+    "fuel_l100",
+    "fuel_tank_l",
+    "ground_mm"
+   ]
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/great-wall/great-wall-poer/2026/",
+   "note": "This is for the petrol engine from a site that does not name the test, and another UAE site says 9.4 litres."
+  },
+  "accel_0_100": {
+   "url": "https://www.drivearabia.com/carprices/uae/great-wall/great-wall-poer/2026/",
+   "note": "This figure is for the petrol High trim."
+  },
+  "ground_mm": {
+   "url": "https://www.gwm.cl/media/nwnplolj/poer-plus-v07-2025.pdf",
+   "note": "This comes from Great Wall in Chile for the same body and tyres, as the UAE sheets do not give it."
+  }
+ },
+ "summary": "A sturdy double-cab pickup for work and desert trips, with a diesel option. The High trims sit 227 mm off the ground, have a locking differential, and start at about AED 89,000 with VAT. They list only two airbags, and we found no crash test that covers them.",
+ "good": [
+  "Locking differential on the High trims",
+  "227 mm off the ground, above average",
+  "Diesel engine with 400 Nm of pull",
+  "Six service centres in the UAE",
+  "80 litre tank on the High trims"
+ ],
+ "bad": [
+  "Only two airbags on the High trims",
+  "No crash test found for the UAE pickup",
+  "Slow, 0 to 100 km/h in 11.5 seconds",
+  "No 360 degree camera on the High trims",
+  "Price of the LCV trim not published"
+ ],
+ "warranty": {
+  "years": null,
+  "km": null,
+  "text": "The published warranty names only Haval and Tank. Ask what the pickups get"
+ },
+ "calib": {
+  "reliability": 5.0,
+  "reliability_why": "We found little about how Great Wall pickups last here. The good reports are about Tank, which has the same maker.",
+  "resale": 4.5,
+  "resale_why": "We found few used prices for Great Wall pickups. YallaMotor says Chinese brands keep about 50% to 55% of their value after three years."
+ }
+}

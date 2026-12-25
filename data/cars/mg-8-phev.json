@@ -1,0 +1,136 @@
+{
+ "id": "mg-8-phev",
+ "brand": "mg",
+ "name": "MG 8 PHEV",
+ "url": "https://www.mg-uae.com/models/mg-8-phev/",
+ "body": "Sedan",
+ "size": "Mid",
+ "powertrain": "PHEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-09",
+ "price_aed": {
+  "from": 95894,
+  "to": 104894,
+  "as_of": "2026-12",
+  "vat_incl": false,
+  "source": "https://www.mg-uae.com/ar/news/mg-motor-launches-the-all-new-mg8/",
+  "note": "We added VAT to the dealer's launch prices, and ZigWheels now lists AED 99,900 and AED 109,900."
+ },
+ "trims": [
+  "1.5 Standard",
+  "1.5 Comfort"
+ ],
+ "battery_kwh": [
+  21.4
+ ],
+ "range_km": {
+  "value": 125,
+  "cycle": "UAE-claimed"
+ },
+ "ev_range_km": 125,
+ "total_range_km": 1655,
+ "fuel_tank_l": 55,
+ "fuel_l100": null,
+ "dc_kw": 28,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 201,
+ "torque_nm": 330,
+ "accel_0_100": 7.9,
+ "drive": "FWD",
+ "dims": {
+  "l": 4887,
+  "w": 1890,
+  "h": 1510,
+  "wb": 2810
+ },
+ "boot_l": null,
+ "frunk_l": 0,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": null,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The battery is covered for 8 years or 120,000 km, less than on other MGs. MG claims 125 electric km and 1,655 km in total, which you should not expect in summer.",
+ "sources": [
+  "https://www.mg-uae.com/models/mg-8-phev/",
+  "https://media-hub-prod.mgmotor.me/brochures/en/mg8_brochure_eng_v1.8.pdf",
+  "https://www.mg-uae.com/compare/",
+  "https://www.mg-uae.com/ar/news/mg-motor-launches-the-all-new-mg8/",
+  "https://www.mg-uae.com/news/mg8-phev-debuts-in-the-uae",
+  "https://www.drivearabia.com/carprices/uae/mg/mg-8/2026/",
+  "https://www.zigwheels.ae/new-cars/mg/8",
+  "https://en.wikipedia.org/wiki/Roewe_D7"
+ ],
+ "variants": [
+  {
+   "name": "1.5 Standard",
+   "price": 95894,
+   "vat_incl": false,
+   "price_source": "https://www.mg-uae.com/ar/news/mg-motor-launches-the-all-new-mg8/",
+   "adds": [],
+   "note": "It has 17-inch wheels, a reversing camera, rear air vents and a 10.25-inch driver's display."
+  },
+  {
+   "name": "1.5 Comfort",
+   "price": 104894,
+   "vat_incl": false,
+   "price_source": "https://www.mg-uae.com/ar/news/mg-motor-launches-the-all-new-mg8/",
+   "f": {
+    "vent_seats": true,
+    "cam360": true
+   },
+   "adds": [
+    "Curtain airbags",
+    "Cooled driver's seat with memory",
+    "360 degree camera",
+    "Powered front passenger seat",
+    "12.3-inch driver's display",
+    "18-inch alloy wheels"
+   ],
+   "note": "The airbags and the cooled seat justify the extra AED 9,450."
+  }
+ ],
+ "ev_cycle": "UAE-claimed",
+ "warranty_battery": {
+  "years": 8,
+  "km": 120000,
+  "text": "8 years or 120,000 km, whichever comes first"
+ },
+ "summary": "A low-priced plug-in hybrid sedan for commuters who can charge at home but still want petrol for long drives. It goes about 85 km on electricity in a UAE summer, further than the BYD Seal 6 plug-in hybrid. The BYD costs about the same and has a crash test result, which this car does not.",
+ "good": [
+  "About 85 electric km in a UAE summer",
+  "About 1,266 km in summer with a full tank",
+  "Car covered for 6 years or 200,000 km",
+  "Cooled driver's seat on the Comfort",
+  "Five service centres in the UAE"
+ ],
+ "bad": [
+  "No crash test found",
+  "Curtain airbags only on the Comfort",
+  "Boot size not published",
+  "Fast charging peaks at only 28 kW",
+  "No adaptive cruise control listed"
+ ]
+}

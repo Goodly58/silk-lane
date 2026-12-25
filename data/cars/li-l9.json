@@ -1,0 +1,169 @@
+{
+ "id": "li-l9",
+ "brand": "li",
+ "name": "Li Auto L9",
+ "url": "https://www.liauto.com/en_ae/l9",
+ "body": "SUV",
+ "size": "Full",
+ "powertrain": "EREV",
+ "seats": [
+  6
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-09",
+ "price_aed": {
+  "from": 335000,
+  "to": 370000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://gulfnews.com/business/corporate-news/al-fahim-motors-opens-li-auto-showroom-in-dubai-1.500744109",
+  "note": "It was launched in September 2026 at AED 319,900 and AED 359,900, and the higher prices were quoted when the Dubai showroom opened in November."
+ },
+ "trims": [
+  "Ultra AED 335,000",
+  "Livis AED 370,000"
+ ],
+ "battery_kwh": [
+  72.7
+ ],
+ "range_km": {
+  "value": 350,
+  "cycle": "WLTC"
+ },
+ "ev_range_km": 350,
+ "total_range_km": 1370,
+ "fuel_tank_l": 60,
+ "fuel_l100": 6.6,
+ "dc_kw": 420,
+ "v800": true,
+ "ac_kw": null,
+ "power_hp": 563,
+ "torque_nm": 710,
+ "accel_0_100": 4.8,
+ "drive": "AWD",
+ "dims": {
+  "l": 5255,
+  "w": 2000,
+  "h": 1810,
+  "wb": 3125
+ },
+ "boot_l": null,
+ "frunk_l": null,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2023,
+  "note": "Previous-gen L9 (2021 protocol); 2026 model not yet rated",
+  "tested": "China tested the earlier L9, and the 2026 car has no result yet.",
+  "other": true
+ },
+ "f": {
+  "carplay": true,
+  "aa": false,
+  "hud": null,
+  "massage": null,
+  "vent_seats": null,
+  "air_susp": true,
+  "lidar": true,
+  "noa": null,
+  "v2l": null,
+  "fridge": true,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": true,
+  "heat_pump": null,
+  "audio": "29 speakers, plus 4 in the headrests of the Livis",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The five-star Chinese crash test dates from 2023, before the new 2026 car, and that test is easier than the European one. The menus are in Arabic, but voice control in Arabic is not ready yet.",
+ "sources": [
+  "https://www.liauto.com/en_ae/l9",
+  "https://gulfnews.com/business/corporate-news/al-fahim-motors-opens-li-auto-showroom-in-dubai-1.500744109",
+  "https://cnevpost.com/2026/09/04/li-auto-launches-new-l9-uae/",
+  "https://evlife.world/mena/ev-news/li-auto-l9-l8-l6-gulf-launch/",
+  "https://www.zigwheels.ae/car-news/li-auto-l9-launched-in-uae-price-563hp-erev-420km-range-and-features",
+  "https://www.khaleejtimes.com/al-fahim-group-member-al-fahim-motors-launches-li-auto-in-the-uae-with-the-all-new-li-l9-livis-advancing-smart-electrified-mobility",
+  "https://carnewschina.com/2023/04/22/li-auto-l9-scores-five-stars-in-c-ncap-crash-test/",
+  "https://chinaevpro.com/models/li-auto-l9",
+  "https://en.wikipedia.org/wiki/Li_L9",
+  "https://www.suparide.ae/Li-Auto/L9/Standard/HYP002114",
+  "https://www.drom.ru/catalog/li/l9/specs/trunk/"
+ ],
+ "variants": [
+  {
+   "name": "Ultra",
+   "price": 335000,
+   "price_source": "https://gulfnews.com/business/corporate-news/al-fahim-motors-opens-li-auto-showroom-in-dubai-1.500744109",
+   "note": "It has the same engine, motors and battery as the Livis. Ask which driver-assistance sensors it has, because the sources do not agree.",
+   "f": {
+    "lidar": null
+   },
+   "adds": []
+  },
+  {
+   "name": "Livis",
+   "price": 370000,
+   "price_source": "https://gulfnews.com/business/corporate-news/al-fahim-motors-opens-li-auto-showroom-in-dubai-1.500744109",
+   "f": {
+    "lidar": true
+   },
+   "adds": [
+    "Active suspension",
+    "Four laser sensors for driver assistance",
+    "Two driver-assistance chips",
+    "Two-tone paint and halo lights",
+    "Speakers in the headrests"
+   ],
+   "note": "DriveArabia lists it higher, at AED 387,000 to AED 390,000, so ask for a written quote."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.liauto.com/en_ae/l9",
+   "note": "A Chinese listing gives a slightly lower 6.3 litres with an empty battery."
+  },
+  "f.cam360": {
+   "url": "https://www.liauto.com/en_ae/l9"
+  },
+  "fuel_tank_l": {
+   "url": "https://chinaevpro.com/models/li-auto-l9",
+   "note": "This is the figure for the Chinese car, because the UAE site gives none."
+  },
+  "dc_kw": {
+   "url": "https://en.wikipedia.org/wiki/Li_L9",
+   "note": "This is the Chinese figure. The UAE site gives no number and says the speed depends on the charger."
+  },
+  "f.pano_roof": {
+   "url": "https://www.suparide.ae/Li-Auto/L9/Standard/HYP002114",
+   "note": "This comes from UAE listing sites and not from the brand."
+  },
+  "boot_l_third": {
+   "url": "https://www.drom.ru/catalog/li/l9/specs/trunk/",
+   "note": "This comes from a Russian list for the 2026 car. We found no reliable figure with the third row folded."
+  },
+  "f.carplay": {
+   "url": "https://www.liauto.com/en_ae/l9",
+   "note": "UAE owners report that the official car has Apple CarPlay but not Android Auto."
+  }
+ },
+ "boot_l_third": 242,
+ "summary": "A luxury six-seat SUV for big families who want electric daily driving and no charging stops on long trips. It manages about 280 electric km in a UAE summer and has a fridge and a rear screen. The warranty length is unpublished, and the Lynk & Co 900 seats six for AED 80,000 less.",
+ "good": [
+  "About 280 electric km in a UAE summer",
+  "About 1,233 km in summer before refuelling",
+  "Air suspension and rear-wheel steering",
+  "Fridge and 21-inch rear screen",
+  "Quick, 4.8 seconds to 100 km/h"
+ ],
+ "bad": [
+  "Length of the warranty not published",
+  "Apple CarPlay and Android Auto not confirmed",
+  "Privately imported ones sell for far less",
+  "Only 242 litres of boot behind the third row",
+  "Service centres not published"
+ ]
+}

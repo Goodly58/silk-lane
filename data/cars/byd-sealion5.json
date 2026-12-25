@@ -1,0 +1,134 @@
+{
+ "id": "byd-sealion5",
+ "brand": "byd",
+ "name": "BYD Sealion 5 DM-i",
+ "url": "https://www.byduae.ae/en/new-cars/sealion5/",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "PHEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": null,
+ "price_aed": {
+  "from": 89900,
+  "to": 99900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.byduae.ae/en/new-cars/sealion5/",
+  "note": "The Premium costs AED 10,000 more than the Design, and it is the one to get because the driver assistance systems come only with it."
+ },
+ "trims": [
+  "Design 89,900",
+  "Premium 99,900"
+ ],
+ "battery_kwh": [
+  18.3
+ ],
+ "range_km": {
+  "value": 791,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": 81,
+ "total_range_km": 791,
+ "fuel_tank_l": 52,
+ "fuel_l100": 6.9,
+ "dc_kw": 0,
+ "v800": false,
+ "ac_kw": 6.6,
+ "power_hp": 210,
+ "torque_nm": 300,
+ "accel_0_100": 8.1,
+ "drive": "FWD",
+ "dims": {
+  "l": 4738,
+  "w": 1860,
+  "h": 1710,
+  "wb": 2712
+ },
+ "boot_l": 463,
+ "frunk_l": null,
+ "ground_mm": 150,
+ "tow_kg": null,
+ "ncap": {
+  "body": "ANCAP",
+  "stars": 3,
+  "year": 2026,
+  "note": "Sep-2026, 2026 protocol; first BYD below 5 stars"
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The seats are fabric and there is no sunroof. BYD's UAE sheet for this car does not list updates over the air, unlike the sheets for its other models.",
+ "sources": [
+  "https://www.byduae.ae/en/new-cars/sealion5/",
+  "https://dam.alfuttaim.com/wps/wcm/connect/690934b9-15fe-4174-91a8-03dfb3f9e6cc/2113211498+BYD+Leaflet+Enhancement+Brief+for+Web+%26+Showroom+Integration+SEALION5+21x29.7cm+E.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-690934b9-15fe-4174-91a8-03dfb3f9e6cc-pPw-Y3w",
+  "https://www.carexpert.com.au/car-news/byd-sealion-5-slapped-with-three-star-safety-rating"
+ ],
+ "variants": [
+  {
+   "name": "Design",
+   "price": 89900,
+   "vat_incl": true,
+   "price_source": "https://www.byduae.ae/en/configure/?material=BYSLN5DF026&modelName=afubyev10-2026&step=model",
+   "f": {
+    "cam360": false
+   },
+   "note": "A basic trim with a reversing camera, ordinary cruise control, and a boot lid and driver's seat you move by hand.",
+   "adds": []
+  },
+  {
+   "name": "Premium",
+   "price": 99900,
+   "vat_incl": true,
+   "price_source": "https://www.byduae.ae/en/configure/?material=BYSLN5DF026&modelName=afubyev10-2026&step=model",
+   "f": {
+    "cam360": true
+   },
+   "adds": [
+    "Adaptive cruise control and automatic emergency braking",
+    "Blind spot warning",
+    "360 degree camera and front parking sensors",
+    "Powered boot lid and folding mirrors",
+    "Electric driver's seat",
+    "Two-tone 18-inch wheels"
+   ]
+  }
+ ],
+ "summary": "The cheapest BYD here, a simple plug-in hybrid SUV for people who charge at home and mostly drive in town. It does about 65 km on electricity in summer, but earned only three stars in the Australian crash test. The WEY 03 costs about the same and does 104 km on electricity, but has no crash test.",
+ "good": [
+  "Plug-in hybrid SUV from AED 89,900",
+  "About 65 km on electricity in summer",
+  "Can power appliances from its battery",
+  "Wireless Apple CarPlay and Android Auto",
+  "BYD has four service centres in the UAE"
+ ],
+ "bad": [
+  "Only three stars in the 2026 Australian crash test",
+  "No cooled seats on either trim",
+  "Automatic emergency braking only on the Premium",
+  "No fast charging",
+  "Boot of 463 litres, smaller than most rivals"
+ ],
+ "brand_uae": {
+  "ota_updates": "unknown"
+ }
+}

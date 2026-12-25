@@ -1,0 +1,157 @@
+{
+ "id": "exeed-vx-petrol",
+ "brand": "exeed",
+ "name": "Exeed VX (petrol)",
+ "url": "https://exeed-uae.com/en/models/vx",
+ "body": "SUV",
+ "size": "Large",
+ "powertrain": "ICE",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2023-06",
+ "price_aed": {
+  "from": 129999,
+  "to": 154999,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://exeed-uae.com/en/models/vx",
+  "note": "This is the dealer's list price, and it does not say whether VAT is included."
+ },
+ "trims": [
+  "2.0TGDI Luxury",
+  "2.0TGDI Flagship"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 65,
+ "fuel_l100": 8.98,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 245,
+ "torque_nm": 400,
+ "accel_0_100": 9.3,
+ "drive": "AWD",
+ "dims": {
+  "l": 5010,
+  "w": 1940,
+  "h": 1800,
+  "wb": 2900
+ },
+ "boot_l": 461,
+ "frunk_l": 0,
+ "ground_mm": 200,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2021,
+  "note": "Chinese Lanyue scored 92.4% under the 2018 rules. The UAE facelift has different equipment.",
+  "tested": "China tested the car before its update, with other equipment.",
+  "other": true
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "iFLYTEK, 23 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "The five stars come from a 2021 Chinese test, which is easier than the European one. The dealer advertises more power than its brochure, and we use the lower figure.",
+ "sources": [
+  "https://exeed-uae.com/en/models/vx",
+  "https://development.al-ghurair.com/dx/api/dam/v1/collections/825fe058-14e9-4306-9b49-cc1fff9a2a82/items/407da0f8-41fb-4131-8ada-76b27f3bca21/renditions/7d03330f-f362-4a6f-8f06-29d5b6b2e4f6?binary=true",
+  "https://exeed-uae.com/en/models",
+  "https://www.c-ncap.org.cn/news/8d2cab9281bb4496acc60908e9d7674d",
+  "https://al-ghurair.com/en/newsroom-hub/newsdetailen/Al%2BGhurair%2BLaunches%2BUnique%2BPop-up%2BShowroom%2BConcept%2BFor%2BExeed%2BUAE%2BDebut",
+  "https://www.khaleejtimes.com/kt-network/exeed-unveils-impressive-line-up-of-premium-suv-models-in-the-uae",
+  "https://drivemeonline.com/exeed-vx-2025-review-luxury-for-starters/",
+  "https://www.arabwheels.ae/new-cars/exeed/vx/specifications/",
+  "https://www.bitauto.com/global/exeed/vx/config/",
+  "https://autocatalogarchive.com/wp-content/uploads/2025/01/Exeed-VX-2025-UAE.pdf",
+  "https://www.thenationalnews.com/lifestyle/motoring/2024/01/28/exeed-vx-chinese-suv-review/"
+ ],
+ "variants": [
+  {
+   "name": "2.0TGDI Luxury",
+   "price": 129999,
+   "vat_incl": null,
+   "price_source": "https://exeed-uae.com/en/models/vx",
+   "f": {},
+   "adds": [],
+   "note": "It already has an eight-speed automatic, seven terrain settings, 20-inch wheels and a front passenger screen."
+  },
+  {
+   "name": "2.0TGDI Flagship",
+   "price": 154999,
+   "vat_incl": null,
+   "price_source": "https://exeed-uae.com/en/models/vx",
+   "f": {
+    "hud": true,
+    "massage": true
+   },
+   "adds": [
+    "Head-up display",
+    "Massage front seats",
+    "Cooled second row",
+    "Power-folding third row",
+    "Nappa leather",
+    "Two wireless charging spots"
+   ],
+   "note": "The engine is the same, so the extra money buys comfort only."
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://www.thenationalnews.com/lifestyle/motoring/2024/01/28/exeed-vx-chinese-suv-review/",
+   "note": "This was measured in a UAE road test of the car before its facelift, and Russian lists give 784 litres, probably to the roof."
+  },
+  "ground_mm": {
+   "url": "https://www.arabwheels.ae/new-cars/exeed/vx/specifications/",
+   "note": "A Russian site also gives 200 mm, while a UAE listing site says 220 mm."
+  },
+  "fuel_l100": {
+   "url": "https://www.bitauto.com/global/exeed/vx/config/",
+   "note": "This is a Chinese figure for the same engine and four-wheel drive, as there is no UAE figure."
+  },
+  "f.aa": {
+   "url": "https://autocatalogarchive.com/wp-content/uploads/2025/01/Exeed-VX-2025-UAE.pdf",
+   "note": "The 2026 UAE brochure only names Apple CarPlay, so check Android Auto if you need it."
+  }
+ },
+ "summary": "A seven-seat petrol SUV with four-wheel drive for large families, priced from AED 129,999. The cabin is well equipped, with 23 speakers and cooled front seats. The MG RX9 also has seven seats and four-wheel drive, costs less, and has a larger boot and a stronger crash-test record.",
+ "good": [
+  "Seven seats and four-wheel drive on both trims",
+  "Car warranty of seven years or 200,000 km",
+  "23 speakers and a front passenger screen",
+  "200 mm off the ground, above average"
+ ],
+ "bad": [
+  "9.3 seconds to 100 km/h, slower than most SUVs",
+  "Uses about 9 litres per 100 km",
+  "Used ones lose value fast",
+  "Owners report long waits for body parts",
+  "Software updates need a workshop visit"
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "changan-cs75-plus",
+ "brand": "changan",
+ "name": "Changan CS75 Plus",
+ "url": null,
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": null,
+ "price_aed": {
+  "from": 115500,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/changan/changan-cs75-plus/2026/",
+  "note": "A listing site gives AED 115,500 to 116,000 and does not say whether VAT is included."
+ },
+ "trims": [
+  "Sport"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 58,
+ "fuel_l100": 8.1,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 233,
+ "torque_nm": 390,
+ "accel_0_100": 9,
+ "drive": "FWD",
+ "dims": {
+  "l": 4700,
+  "w": 1865,
+  "h": 1710,
+  "wb": 2710
+ },
+ "boot_l": 620,
+ "frunk_l": 0,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": {
+  "body": null,
+  "stars": null,
+  "year": null,
+  "note": "Not counted: C-NCAP 5★ 2019 exists, but it was for an earlier body and engine than the UAE car."
+ },
+ "f": {
+  "carplay": false,
+  "aa": false,
+  "hud": true,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "Sony, 8 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The boot size and the sprint time come from UAE car sites, not from Changan. Bring a full suitcase to the test drive if space matters to you.",
+ "sources": [
+  "https://www.drivearabia.com/carprices/uae/changan/changan-cs75-plus/2026/",
+  "https://www.zigwheels.ae/new-cars/changan/cs75-plus",
+  "https://www.c-ncap.org.cn/evaluation/f7a98bac0d5f45c7a5ca8a0fdb3bcdea",
+  "https://www.bitauto.com/en-ae/changan/cs75-plus/config/"
+ ],
+ "variants": [
+  {
+   "name": "Sport",
+   "price": 115500,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/changan/changan-cs75-plus/2026/",
+   "adds": [],
+   "note": "The only trim here. It has 19-inch wheels, two-zone air conditioning, adaptive cruise control, remote parking and a 360 degree camera that records."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/changan/changan-cs75-plus/2026/",
+   "note": "The fuel figure comes from a listing site that does not name the test behind it."
+  }
+ },
+ "summary": "A well-equipped petrol SUV with a big boot, for families who can live without Apple CarPlay and Android Auto. It has cooled front seats, a head-up display and Sony sound. We found no crash test, and the Geely Starray Plus costs about the same with phone support and four-wheel drive.",
+ "good": [
+  "Boot of 620 litres, much larger than average",
+  "Head-up display and cooled front seats",
+  "Warranty of six years or 250,000 km",
+  "Sony sound and panoramic roof",
+  "Three service centres in the UAE"
+ ],
+ "bad": [
+  "No built-in Apple CarPlay or Android Auto",
+  "No crash test found",
+  "About 610 km on a tank, less than some rivals",
+  "Other Changan models have lost value quickly",
+  "No four-wheel drive"
+ ]
+}

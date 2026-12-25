@@ -1,0 +1,110 @@
+{
+ "id": "nio",
+ "name": "NIO",
+ "group": "A Chinese carmaker listed in New York, Hong Kong and Singapore, which also owns the brands Onvo and Firefly. CYVN Holdings of Abu Dhabi is a major investor",
+ "ownership": "mixed",
+ "founded": 2014,
+ "global_sales_2025": 326028,
+ "sales_2026_ytd": "It delivered 368,870 cars from January to November 2026, 33% more than a year earlier. For the last quarter it expects 17% to 19% fewer cars than a year earlier.",
+ "countries": null,
+ "markets_note": "Outside China it sells its cars itself in Norway, Germany, the Netherlands, Sweden, Denmark and the UAE. Since 2025 local dealers also sell them in Singapore, Uzbekistan and Costa Rica.",
+ "financial_health": [
+  "2026-12: It expects to deliver 101,000 to 104,000 cars in the last quarter, after October brought its first year-on-year fall in 31 months.",
+  "2026-12: It lost only 33 million yuan in the third quarter and held 63 billion yuan in cash, but its own capital is thin at 4.6 billion.",
+  "2026-12: The EL8 is the only model left in the UAE, after the ET5 and EC6 were removed from the website.",
+  "2026-09: It lost 528 million yuan in the second quarter, while revenue rose 69% to 32.1 billion yuan.",
+  "2026-03: It made its first quarterly profit ever, 283 million yuan, in the last quarter of 2025, and aims to break even in 2026.",
+  "2025: It lost 14.9 billion yuan on revenue of 87.5 billion yuan, while deliveries rose 47% to 326,028 cars."
+ ],
+ "exit_risk": 3,
+ "exit_risk_why": [
+  "CYVN, an investor from Abu Dhabi, set up NIO's Middle East company together with NIO.",
+  "NIO lost 14.9 billion yuan in 2025.",
+  "Its first quarterly profit came only at the end of 2025.",
+  "It has only two locations in the UAE.",
+  "The cars sold here are from an older generation."
+ ],
+ "uae": {
+  "distributor": "NIO MENA, run by NIO itself together with CYVN Holdings of Abu Dhabi",
+  "since": "2024-10",
+  "showrooms": 2,
+  "service_centres": null,
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai"
+  ],
+  "warranty_vehicle": {
+   "years": 5,
+   "km": 150000,
+   "text": "The car is covered for 5 years or 150,000 km, according to NIO's UAE website."
+  },
+  "warranty_battery": {
+   "years": 8,
+   "km": 160000,
+   "text": "The battery is covered for 8 years or 160,000 km, according to NIO's UAE website."
+  },
+  "service_plan": "The car site ZigWheels lists a service contract for 5 years or 150,000 km, but we could not confirm this.",
+  "roadside": null,
+  "home_charger": "NIO's own home charger is available when you buy the car.",
+  "offers": "Until 31 December 2026 NIO covers the down payment, the first year of insurance and registration, and a home charger or an ADNOC voucher. The offer also mentions three years of battery swaps.",
+  "ota_updates": "yes",
+  "ota_note": "NIO says its cars here get software updates over the air, and that the seats of the EL8 can be improved this way too.",
+  "carplay": "unknown",
+  "android_auto": "unknown",
+  "arabic_ui": "unknown",
+  "app": "NIO has its own phone app for its cars.",
+  "website": "https://www.nio.ae/en",
+  "offers_until": "2026-12-31"
+ },
+ "resale_evidence": [
+  "2026-10: A 2024 EL8 made for the Gulf, with only 780 km, was advertised at AED 215,000, about 40% below the new price of AED 359,900.",
+  "2026-10: A 2024 EL8 made for the Gulf, with 23,606 km, was advertised at AED 240,000, about 33% below the new price.",
+  "2026-10: A 2025 ET5 made for the Gulf, with 3,000 km, was advertised at AED 169,999, against AED 199,900 new.",
+  "Only three used NIO cars were advertised in the whole UAE."
+ ],
+ "reliability_evidence": [
+  "2025-05: A battery swap station was announced for Dubai, but we could not confirm that it has opened.",
+  "2025-05: About 15% of owners were using battery swaps.",
+  "2025-02: A battery swap station opened at Yas Marina in Abu Dhabi.",
+  "2023-07: The ET5 scored five stars in the European crash test Euro NCAP.",
+  "We found no recall in 2025 or 2026 for the models sold in the UAE."
+ ],
+ "pros": [
+  "Battery swap in three minutes",
+  "Backed by Abu Dhabi state money",
+  "Lidar sensor on every car",
+  "Interiors with a premium feel"
+ ],
+ "cons": [
+  "Used prices fall steeply",
+  "Only two locations in the UAE",
+  "Models from an older generation",
+  "CarPlay is not confirmed"
+ ],
+ "sources": [
+  "https://www.nio.ae/en",
+  "https://www.nio.ae/en/news/launch-of-et5-ec6",
+  "https://www.nio.ae/en/news/sheikh-zayed-road-welcomes-nio-hub-dubai",
+  "https://www.nio.ae/en/news/first-power-swap-station",
+  "https://www.nio.ae/en/news/99-percent-faster-charging",
+  "https://www.nio.ae/en/news/nio-house-abu-dhabi",
+  "https://www.nio.ae/en/news/nio-inc-provides-2025-delivery-update",
+  "https://www.drivearabia.com/carprices/uae/nio/",
+  "https://kr-asia.com/nio-hits-first-operating-profit-in-q4-as-turnaround-begins-to-show",
+  "https://www.automotiveworld.com/news/nio-posts-first-ever-quarterly-profit-after-decade-of-losses/",
+  "https://pulse2.com/nio-q2-2026-revenue-jumps-69-to-4-74-billion-as-deliveries-reach-107658/",
+  "https://cnevpost.com/2026/10/01/roundup-sept-2026-deliveries-china-automakers/",
+  "https://zigwheels.ae/new-cars/nio/ec6",
+  "https://uae.dubizzle.com/motors/used-cars/nio/"
+ ],
+ "calib": {
+  "flagship": "nio-et5",
+  "group_short": "Listed company with Abu Dhabi investor CYVN",
+  "dealer_short": "NIO MENA",
+  "resale": 3.0,
+  "resale_why": "The EL8 is advertised 33% to 40% below its new price after about two years, and only three used NIOs are for sale.",
+  "reliability": 5.5,
+  "reliability_why": "The ET5 has five Euro NCAP stars, and the ET5 and ES8 won their classes in J.D. Power's 2026 quality study in China.",
+  "bottom_line": "Good for buyers who want a premium electric car and can use the battery swap station on Yas Island. The main worries are heavy losses, older models and weak resale."
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "id": "jetour-t2",
+ "brand": "jetour",
+ "name": "Jetour T2 (2.0T petrol)",
+ "url": "https://www.jetouruae.com/en/new-models/jetour-t2/",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5,
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-01",
+ "price_aed": {
+  "from": 129000,
+  "to": 150000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/jetour/jetour-t2/2027/",
+  "note": "Prices come from listing and review sites that differ by a few thousand dirhams, so ask for a quote including VAT."
+ },
+ "trims": [
+  "Luxury",
+  "Luxury Plus",
+  "Luxury Plus 7-seat"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 70,
+ "fuel_l100": 7.2,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 251,
+ "torque_nm": 390,
+ "accel_0_100": 9.5,
+ "drive": "AWD",
+ "dims": {
+  "l": 4785,
+  "w": 2006,
+  "h": 1880,
+  "wb": 2800
+ },
+ "boot_l": 580,
+ "frunk_l": 0,
+ "ground_mm": 220,
+ "tow_kg": null,
+ "ncap": {
+  "body": "ASEAN NCAP",
+  "stars": 5,
+  "year": 2025,
+  "note": "86.50 pts (adult 37.17/40), 2021-2025 protocol"
+ },
+ "f": {
+  "carplay": "listed",
+  "aa": "listed",
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "Sony, 12 speakers on the Luxury Plus",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "One UAE source gives 7.2 litres per 100 km, but others say about 9.5, which would cut the range on a tank well below 830 km. Early cars had a different gearbox, so check what you are buying.",
+ "sources": [
+  "https://www.jetouruae.com/en/new-models/jetour-t2/",
+  "https://www.jetouruae.com/static/pdfs/t2-luxury-compressed.pdf",
+  "https://www.drivearabia.com/carprices/uae/jetour/jetour-t2/2027/",
+  "https://carswitch.com/uae/new-cars/jetour/t2",
+  "https://gulfnews.com/business/corporate-news/the-elite-cars-launches-jetour-t2-in-the-uae-1.1706684919574",
+  "http://www.aseancap.org/x/result.php?slug=jetour-t2",
+  "https://www.jetouruae.com/static/pdfs/t2-updated-eng.pdf"
+ ],
+ "variants": [
+  {
+   "name": "Luxury",
+   "price": 129000,
+   "price_source": "https://www.drivearabia.com/carprices/uae/jetour/jetour-t2/2027/",
+   "seats": [
+    5
+   ],
+   "f": {
+    "carplay": "listed",
+    "aa": "listed",
+    "massage": false
+   },
+   "note": "Jetour's UAE brochure describes only the Luxury Plus, so check the equipment and gearbox of this one in the car.",
+   "adds": []
+  },
+  {
+   "name": "Luxury Plus",
+   "price": 144000,
+   "price_source": "https://carswitch.com/uae/new-cars/jetour/t2",
+   "seats": [
+    5
+   ],
+   "f": {
+    "carplay": "listed",
+    "aa": "listed",
+    "audio": "Sony, 12 speakers"
+   },
+   "adds": [
+    "Eight-speed automatic",
+    "Massage for the driver",
+    "Sony sound with 12 speakers",
+    "Driver assistance features",
+    "20-inch wheels"
+   ],
+   "note": "It also has cooled and heated front seats and a household socket in the boot."
+  },
+  {
+   "name": "Luxury Plus 7-Seater",
+   "price": 150000,
+   "price_source": "https://www.drivearabia.com/carprices/uae/jetour/jetour-t2/2027/",
+   "seats": [
+    7
+   ],
+   "f": {
+    "carplay": "listed",
+    "aa": "listed"
+   },
+   "adds": [
+    "Longer body with a third row",
+    "Two extra seats"
+   ],
+   "note": "The boot size with all seven seats in use is not published, so look at it first.",
+   "unknown": [
+    "boot_l",
+    "dims"
+   ]
+  }
+ ],
+ "refs": {
+  "accel_0_100": {
+   "url": "https://www.drivearabia.com/carprices/uae/jetour/jetour-t2/2027/",
+   "note": "Other sources give 8.7 to 8.9 seconds."
+  },
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/jetour/jetour-t2/2027/",
+   "note": "Other sources say about 9.5 litres per 100 km, so expect more than this."
+  },
+  "boot_l": {
+   "url": "https://www.jetouruae.com/static/pdfs/t2-updated-eng.pdf",
+   "note": "This is for the five-seat car, and the seven-seat figure is not published."
+  }
+ },
+ "summary": "A petrol SUV for families who want real four-wheel drive, a rugged look and an easy resale. It clears 220 mm, holds 580 litres and can be had with seven seats. Expect it to use more fuel than the 7.2 litres per 100 km we show, and choose the Luxury Plus, the only trim in Jetour's brochure.",
+ "good": [
+  "Four-wheel drive on every trim",
+  "High ground clearance of 220 mm",
+  "Boot of 580 litres with five seats",
+  "Seven-seat trim for AED 6,000 more",
+  "One of the easiest Chinese brands to resell"
+ ],
+ "bad": [
+  "Real fuel use is probably above the quoted figure",
+  "No locking axles for serious off-road driving",
+  "Warranty on the whole car is not published",
+  "Some owners report screen faults and parts delays",
+  "Crash test is regional, not Euro NCAP"
+ ],
+ "warranty": {
+  "years": null,
+  "km": null,
+  "text": "Not published, apart from 10 years or 1 million km on the engine. Ask the dealer in writing"
+ }
+}

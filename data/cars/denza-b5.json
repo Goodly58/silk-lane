@@ -1,0 +1,150 @@
+{
+ "id": "denza-b5",
+ "brand": "denza",
+ "name": "Denza B5",
+ "url": "https://www.denza-uae.ae/en/new-cars/b5/",
+ "body": "Off-roader",
+ "size": "Large",
+ "powertrain": "PHEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-11",
+ "price_aed": {
+  "from": 194900,
+  "to": 217900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.denza-uae.ae/en/new-cars/b5/",
+  "note": null
+ },
+ "trims": [
+  "Deluxe 194,900",
+  "Flagship 217,900"
+ ],
+ "battery_kwh": [
+  31.8
+ ],
+ "range_km": {
+  "value": 780,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": 80,
+ "total_range_km": 780,
+ "fuel_tank_l": 83,
+ "fuel_l100": null,
+ "dc_kw": 100,
+ "v800": null,
+ "ac_kw": 11,
+ "power_hp": 570,
+ "torque_nm": 760,
+ "accel_0_100": 4.8,
+ "drive": "AWD",
+ "dims": {
+  "l": 4921,
+  "w": 1970,
+  "h": 1930,
+  "wb": 2800
+ },
+ "boot_l": 470,
+ "frunk_l": null,
+ "ground_mm": 180,
+ "tow_kg": null,
+ "ncap": {
+  "body": "ANCAP",
+  "stars": 5,
+  "year": 2025,
+  "note": "Dec-2025: AOP 86%, COP 95%, VRU 74%, SA 78%"
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": true,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "Devialet, 14 speakers",
+  "awd": true,
+  "diff_lock": true,
+  "offroad_modes": true
+ },
+ "note": "It is sold in China as the Fang Cheng Bao Leopard 5. Some parts are covered for only three or four years, so ask for the list.",
+ "sources": [
+  "https://www.denza-uae.ae/en/new-cars/b5/",
+  "https://dam.alfuttaim.com/wps/wcm/connect/3acbc651-d455-4e3e-abc8-db81fb0a4eca/Denza+B5+Specs+Sheet+-+Eng.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-3acbc651-d455-4e3e-abc8-db81fb0a4eca-q1HNK76",
+  "https://www.cars24.com.au/car-news/denza-b5-earns-5-star-ancap-safety-rating/",
+  "https://www.icartea.com/en/news/denza-officially-launches-b5-and-b8-luxury-suvs-in-the-uae-a-new-era-for-premium-chinese-brands",
+  "https://www.arabwheels.ae/new-cars/denza/b5/specifications/",
+  "https://dam.alfuttaim.com/wps/wcm/connect/dc8eb3c4-c411-456f-8f5e-9d35fd040247/Denza+B5+Specs.pdf?MOD=AJPERES"
+ ],
+ "variants": [
+  {
+   "name": "Deluxe",
+   "price": 194900,
+   "vat_incl": true,
+   "price_source": "https://www.denza-uae.ae/en/new-cars/b5/",
+   "accel_0_100": 4.8,
+   "f": {
+    "hud": false,
+    "massage": false
+   },
+   "note": "It has a locking rear differential but no front one, and no hydraulic suspension. The tailgate is manual and the seats are artificial leather.",
+   "adds": []
+  },
+  {
+   "name": "Flagship",
+   "price": 217900,
+   "vat_incl": true,
+   "price_source": "https://www.denza-uae.ae/en/new-cars/b5/",
+   "accel_0_100": 5.0,
+   "f": {
+    "hud": true,
+    "massage": true
+   },
+   "adds": [
+    "Hydraulic suspension",
+    "Locking front differential",
+    "Head-up display and digital mirror",
+    "Heated front seats with massage",
+    "20-inch wheels and power tailgate",
+    "Cooled second-row seats"
+   ],
+   "note": "This is the trim for serious off-road use. It takes 5.0 seconds to 100 km/h, against 4.8 for the Deluxe."
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://www.arabwheels.ae/new-cars/denza/b5/specifications/",
+   "note": "An Australian review also gives 470 litres, while the UAE page only says around 400 to 475 litres."
+  },
+  "ev_range_km": {
+   "url": "https://dam.alfuttaim.com/wps/wcm/connect/dc8eb3c4-c411-456f-8f5e-9d35fd040247/Denza+B5+Specs.pdf?MOD=AJPERES",
+   "note": "The 80 km comes from the dealer group's sheet for the Saudi site, which describes a car with the same power and total range as the UAE one."
+  }
+ },
+ "ev_cycle": "WLTP",
+ "summary": "A fast five-seat plug-in hybrid off-roader for drivers who want real desert ability and a strong crash rating. It has 570 hp and five stars in Australian tests. Expect only about 64 km on electricity in summer, and a smaller boot than its rivals.",
+ "good": [
+  "Five stars in the 2025 Australian crash test",
+  "570 hp, more than most off-roaders",
+  "Locking rear differential on both trims",
+  "Cooled seats, fridge and panoramic roof included",
+  "Battery covered eight years with no km limit"
+ ],
+ "bad": [
+  "About 64 km on electricity in summer",
+  "Boot of 470 litres, small for its class",
+  "180 mm off the ground, low for an off-roader",
+  "Only one Denza service centre in the UAE",
+  "Hardly any used ones to show resale value"
+ ]
+}

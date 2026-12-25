@@ -1,0 +1,172 @@
+{
+ "id": "deepal-g318",
+ "brand": "deepal",
+ "name": "Deepal G318",
+ "url": "https://www.altayermotors.com/deepal/new-models/g318/",
+ "body": "Off-roader",
+ "size": "Large",
+ "powertrain": "EREV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-11",
+ "price_aed": {
+  "from": 144900,
+  "to": 159900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.altayermotors.com/deepal/new-models/g318/",
+  "note": "The Pro price is confirmed by the dealer, while the Ultra and Adventure were out of its online stock in December 2026."
+ },
+ "trims": [
+  "MID AED 144,900 (MY27; 129,900 at launch)",
+  "HIGH AED 154,900 (MY27; 139,900 at launch)",
+  "HIGH AT (High Terrain) AED 144,900 at launch"
+ ],
+ "battery_kwh": [
+  35.07
+ ],
+ "range_km": {
+  "value": 138,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": 138,
+ "total_range_km": 848,
+ "fuel_tank_l": 60,
+ "fuel_l100": 8.75,
+ "dc_kw": 53,
+ "v800": false,
+ "ac_kw": 6.6,
+ "power_hp": 424,
+ "torque_nm": 575,
+ "accel_0_100": 5.9,
+ "drive": "AWD",
+ "dims": {
+  "l": 5010,
+  "w": 1985,
+  "h": 1960,
+  "wb": 2880
+ },
+ "boot_l": 500,
+ "frunk_l": null,
+ "ground_mm": 210,
+ "tow_kg": 1600,
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "No ANCAP/Euro NCAP/ASEAN NCAP rating found"
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": true,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": null,
+  "audio": "16 speakers with an amplifier, or 8 on Pro",
+  "awd": true,
+  "diff_lock": true,
+  "offroad_modes": true
+ },
+ "note": "It can drive through water up to 600 mm deep and tow 1,600 kg. A press release mentions a lifetime battery warranty, but the terms are unclear, so count on eight years or 150,000 km.",
+ "sources": [
+  "https://www.altayermotors.com/deepal/new-models/g318/",
+  "https://user-s7bmrsx.cld.bz/DEEPAL-G318-Spec-Sheet-English-21-Nov",
+  "https://www.altayermotors.com/stock/deepal-g318/",
+  "https://www.altayermotors.com/stock/21747485-DEEPAL-G318-MID/",
+  "https://www.altayermotors.com/deepal/news-events/deepal-expands-regional-line-up-by-unveiling-the-g318-in-the-uae-with-al-tayer-motors/",
+  "https://finance.yahoo.com/news/deepal-al-tayer-motors-unveil-135200570.html",
+  "https://www.zigwheels.ae/new-cars/deepal",
+  "https://changankuwait.com/cars/deepal-g318/"
+ ],
+ "variants": [
+  {
+   "name": "Pro",
+   "price": 144900,
+   "vat_incl": true,
+   "price_source": "https://www.altayermotors.com/stock/21910548-deepal-g318-pro/",
+   "f": {
+    "air_susp": false,
+    "massage": false,
+    "audio": "8 speakers"
+   },
+   "note": "The same engine, motors, battery and locking differential as the dearer trims, without the air suspension and massage seats. It was called Mid before.",
+   "adds": []
+  },
+  {
+   "name": "Ultra",
+   "price": 154900,
+   "vat_incl": true,
+   "price_source": "https://www.altayermotors.com/deepal/new-models/g318/",
+   "f": {
+    "air_susp": true,
+    "massage": true,
+    "audio": "16 speakers with an amplifier"
+   },
+   "adds": [
+    "Adaptive air suspension",
+    "Front seats that massage",
+    "16 speakers with an amplifier"
+   ],
+   "note": "Called High before. The extra AED 10,000 buys a good deal of comfort."
+  },
+  {
+   "name": "Adventure",
+   "price": 159900,
+   "vat_incl": true,
+   "price_source": "https://www.altayermotors.com/deepal/new-models/g318/",
+   "f": {
+    "air_susp": true,
+    "massage": true,
+    "audio": "16 speakers with an amplifier"
+   },
+   "adds": [
+    "All-terrain tyres",
+    "Off-road trim pack",
+    "Roof rack"
+   ],
+   "note": "Called High Terrain before. Worth it mainly if you often leave the road."
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://changankuwait.com/cars/deepal-g318/",
+   "note": "The 500 litres comes from Deepal's Kuwait site, and other countries quote different figures."
+  },
+  "f.carplay": {
+   "url": "https://user-s7bmrsx.cld.bz/DEEPAL-G318-Spec-Sheet-English-21-Nov"
+  },
+  "f.aa": {
+   "url": "https://user-s7bmrsx.cld.bz/DEEPAL-G318-Spec-Sheet-English-21-Nov"
+  },
+  "f.hud": {
+   "url": "https://user-s7bmrsx.cld.bz/DEEPAL-G318-Spec-Sheet-English-21-Nov",
+   "note": "The UAE equipment list does not mention a head-up display, so we take it that there is none."
+  }
+ },
+ "summary": "A comfortable off-roader for people who want real desert ability and quiet electric commuting. It does about 110 km on electricity in summer, and a petrol engine then keeps the battery charged. We found no crash test and there is one service centre, while the Tank 300 Hybrid is a safer bet for resale.",
+ "good": [
+  "Four-wheel drive with a locking rear differential",
+  "About 110 km on electricity in summer",
+  "Air suspension and massage seats from the Ultra",
+  "424 hp, 5.9 seconds to 100 km/h",
+  "Costs less than most off-roaders of its kind"
+ ],
+ "bad": [
+  "No crash test found",
+  "Only one service centre in the UAE",
+  "Fast charging is slow, at 53 kW",
+  "Boot of 500 litres, smaller than average",
+  "Only 210 mm off the ground, below average"
+ ]
+}

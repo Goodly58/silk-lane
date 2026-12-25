@@ -1,0 +1,135 @@
+{
+ "id": "changan-eado-plus",
+ "brand": "changan",
+ "name": "Changan Eado Plus",
+ "url": null,
+ "body": "Sedan",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": null,
+ "price_aed": {
+  "from": 63000,
+  "to": 73500,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/changan/changan-eado/2026/",
+  "note": "The Limited costs AED 10,500 more than the Trend, and it is worth it for the airbags and emergency braking alone."
+ },
+ "trims": [
+  "Trend",
+  "Limited"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 51,
+ "fuel_l100": 5.4,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 178,
+ "torque_nm": 300,
+ "accel_0_100": 7.9,
+ "drive": "FWD",
+ "dims": {
+  "l": 4770,
+  "w": 1840,
+  "h": 1440,
+  "wb": 2765
+ },
+ "boot_l": 520,
+ "frunk_l": 0,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "6 speakers on Limited, 4 on Trend",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The boot size and acceleration come from UAE car sites, not from Changan.",
+ "sources": [
+  "https://www.drivearabia.com/carprices/uae/changan/changan-eado/2026/",
+  "https://www.zigwheels.ae/new-cars/changan/eado-plus",
+  "https://www.c-ncap.org.cn/evaluation/35300c44ff314f36b713a807b5efe4b8",
+  "https://auto.sina.com.cn/news/2012-09-10/10001029799.shtml",
+  "https://www.bitauto.com/en-ae/changan/eado-plus/config/"
+ ],
+ "variants": [
+  {
+   "name": "Trend",
+   "price": 63000,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/changan/changan-eado/2026/",
+   "adds": [],
+   "note": "It has 17-inch wheels, an ordinary sunroof, seats you adjust by hand, and reversing and blind spot cameras.",
+   "f": {
+    "audio": "4 speakers"
+   }
+  },
+  {
+   "name": "Limited",
+   "price": 73500,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/changan/changan-eado/2026/",
+   "f": {
+    "vent_seats": true,
+    "pano_roof": true,
+    "cam360": true,
+    "audio": "6 speakers"
+   },
+   "adds": [
+    "Curtain airbags",
+    "Adaptive cruise control and automatic emergency braking",
+    "Cooled electric seats",
+    "Panoramic roof",
+    "360 degree camera that also shows underneath",
+    "Wireless phone charging"
+   ],
+   "note": "It also gets 18-inch wheels and steering that helps keep you in the middle of the lane."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/changan/changan-eado/2026/",
+   "note": "Two UAE car sites give 5.4 litres per 100 km, but neither names a test, so real use may be higher."
+  }
+ },
+ "summary": "A roomy, frugal petrol sedan for buyers who want a lot of car for about AED 70,000. The Limited has cooled seats, a panoramic roof and adaptive cruise control, and goes about 800 km on a tank. We found no crash test, and the cheaper Trend has no curtain airbags.",
+ "good": [
+  "Boot of 520 litres, larger than most sedans",
+  "About 800 km on a tank",
+  "Cooled seats and panoramic roof for AED 73,500",
+  "Warranty of six years or 250,000 km",
+  "Apple CarPlay and Android Auto on both trims"
+ ],
+ "bad": [
+  "No crash test found",
+  "Trend has no curtain airbags or emergency braking",
+  "Other Changan models have lost value quickly",
+  "Updates over the air not confirmed"
+ ]
+}

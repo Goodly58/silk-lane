@@ -1,0 +1,99 @@
+{
+ "id": "dongfeng",
+ "name": "Dongfeng",
+ "group": "Dongfeng Motor Corporation, a carmaker owned by the Chinese state. The group includes Aeolus, eπ and Zhengzhou Nissan pickups",
+ "ownership": "state",
+ "founded": 1969,
+ "global_sales_2025": null,
+ "sales_2026_ytd": "The whole group sold 1,021,000 vehicles in the first half of 2026, counting all its brands and joint ventures. We found no separate figure for the models sold as Dongfeng in the UAE.",
+ "countries": null,
+ "markets_note": "Dongfeng exports cars and commercial vehicles to more than 150 countries and regions.",
+ "financial_health": [
+  "2026-07: Dongfeng sold 1.021 million vehicles in the first half of the year, with its own brands up 13.6% to 725,000 and exports up 97%.",
+  "2025: Dongfeng reported 275,752 sales for eπ Technology, which covers several brand names, up 28.3%.",
+  "2025: The state-owned company had 467.46 billion yuan in total assets at the end of the year."
+ ],
+ "exit_risk": 3,
+ "exit_risk_why": [
+  "Dongfeng is a large carmaker owned by China's central government.",
+  "The partnership with its UAE dealer for passenger cars only began in late 2024.",
+  "Two workshops cover Dubai and Abu Dhabi."
+ ],
+ "uae": {
+  "distributor": "MAHY Khoory Automotive",
+  "since": "2024-10",
+  "showrooms": 5,
+  "service_centres": 2,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "warranty_vehicle": {
+   "years": 6,
+   "km": 200000,
+   "text": "The dealer's page gives 6 years or 200,000 km, and also offers 10 years with no km limit under certain conditions. Get the one that applies to your car in writing."
+  },
+  "warranty_battery": {
+   "years": null,
+   "km": null,
+   "text": "We could not confirm separate terms for the main battery in the UAE."
+  },
+  "service_plan": "The current offer includes 2 years or 30,000 km of servicing.",
+  "roadside": "6 years of roadside help under the advertised offer.",
+  "home_charger": null,
+  "offers": "Selected cars come with finance offers and a 10-year warranty with no km limit, if you meet the conditions. We found no end date, so ask the dealer.",
+  "ota_updates": "unknown",
+  "ota_note": null,
+  "carplay": "some",
+  "android_auto": "some",
+  "arabic_ui": "yes",
+  "app": null,
+  "website": "https://dongfeng-uae.com/"
+ },
+ "resale_evidence": [
+  "The car site DubiCars listed a 2026 Shine E1, built for the Gulf, with 1,000 km at AED 44,000.",
+  "Most of the Mage cars advertised had only been driven for delivery, so they show little about used prices.",
+  "The car guide DriveArabia rates the resale value of the 2026 Mage at 3.5 out of 5."
+ ],
+ "reliability_evidence": [
+  "The car guide DriveArabia rates the 2026 Mage at 4 out of 5 for reliability and lists no known faults.",
+  "There is little UAE experience so far with the newer 007 and 008, which use a petrol engine to charge the battery."
+ ],
+ "pros": [
+  "Owned by the Chinese state",
+  "Two dealer workshops in the UAE",
+  "Petrol and plug-in cars to choose from",
+  "Two pickup models"
+ ],
+ "cons": [
+  "Short history in the UAE",
+  "The warranty is described in different ways",
+  "Little known about used plug-in prices"
+ ],
+ "sources": [
+  "https://dongfeng-uae.com/models/",
+  "https://dongfeng-uae.com/contact/",
+  "https://dongfeng-uae.com/after-sales/",
+  "https://dongfeng-uae.com/offers/",
+  "https://dongfeng-uae.com/wp-content/uploads/2026/10/MAGE-PHEV-2026.pdf",
+  "https://dongfeng-uae.com/wp-content/uploads/2026/10/Dongfeng-008-01.pdf",
+  "https://dongfeng-uae.com/wp-content/uploads/2026/08/Z9.pdf",
+  "https://www.dfmc.com.cn/dfmc/gywm/qygk/qyjs/index.html",
+  "https://etp.dfmc.com.cn/xydt/002002/20260109/a6ae86b3-d0ff-440b-999d-cf8ea209e2d2.html",
+  "https://app.xinhuanet.com/news/article.html?articleId=20260710bdd3397b84114e04a3f1a563bb940e8f",
+  "https://www.drivearabia.com/news/2024/10/31/dongfeng-motor-debuts-in-uae-with-first-dubai-showroom/",
+  "https://www.drivearabia.com/carprices/uae/dongfeng/dongfeng-mage/2026/",
+  "https://www.dubicars.com/uae/used/dongfeng-aeolus",
+  "https://www.dongfeng-global.com/news/203"
+ ],
+ "calib": {
+  "flagship": "dongfeng-008",
+  "group_short": "Dongfeng, owned by the Chinese state",
+  "dealer_short": "MAHY Khoory Automotive",
+  "resale": 3.5,
+  "resale_why": "DriveArabia rates the Mage's resale value at 3.5 out of 5, but few of the cars advertised have been driven much.",
+  "reliability": 5,
+  "reliability_why": "DriveArabia rates the Mage well, but the plug-in cars are too new here to show a pattern.",
+  "bottom_line": "Good for buyers who want a wide choice of petrol cars, plug-ins and pickups. The main worry is the warranty, so check which terms apply to your trim and its battery."
+ }
+}

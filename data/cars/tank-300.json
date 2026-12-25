@@ -1,0 +1,145 @@
+{
+ "id": "tank-300",
+ "brand": "gwm",
+ "name": "Tank 300",
+ "url": "https://gwmuae.com/Tank/Tank300",
+ "body": "Off-roader",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2023-06",
+ "price_aed": {
+  "from": 109900,
+  "to": 134900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://alnaboodah.com/en/Media/gwm-accelerates-uae-growth-with-expanding-suv-and-off-road-line-up-with-al-naboodah-group",
+  "note": "Two UAE sources say these prices include VAT, but the brand's own page hints it may be extra."
+ },
+ "trims": [
+  "Challenger",
+  "Conqueror"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 80,
+ "fuel_l100": 9.5,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 224,
+ "torque_nm": 387,
+ "accel_0_100": 9.5,
+ "drive": "AWD",
+ "dims": {
+  "l": 4760,
+  "w": 1930,
+  "h": 1927,
+  "wb": 2750
+ },
+ "boot_l": 400,
+ "frunk_l": 0,
+ "ground_mm": 224,
+ "tow_kg": null,
+ "ncap": {
+  "body": "ANCAP",
+  "stars": 5,
+  "year": 2022,
+  "note": "All Australian and New Zealand variants. Local Challenger has four airbags, and UAE equipment differs from the test car.",
+  "tested": "Tested in Australia. The Challenger here has only four airbags."
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": true,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "Infinity, 9 speakers",
+  "awd": true,
+  "diff_lock": true,
+  "offroad_modes": true
+ },
+ "note": "The sprint time is a UAE car site's estimate. Four-wheel drive is part-time, so you switch it on when you need it. The crash-tested Australian car was equipped differently from UAE cars, and the Challenger has only four airbags.",
+ "sources": [
+  "https://gwmuae.com/Tank/Tank300",
+  "https://gwmuae.com/Static/pdf/tank300.pdf",
+  "https://gwmuae.com/Static/pdf/Brochure_tank300.pdf",
+  "https://alnaboodah.com/en/Media/gwm-accelerates-uae-growth-with-expanding-suv-and-off-road-line-up-with-al-naboodah-group",
+  "https://www.zigwheels.ae/new-cars/tank/300",
+  "https://dubaicarindex.com/buy/new/tank/tank-300/conqueror",
+  "https://www.drivearabia.com/news/2023/06/13/swaidan-trading-launches-premium-suv-brand-gwm-tank-in-the-uae/",
+  "https://www.drivearabia.com/carprices/uae/tank/tank-300/2026/",
+  "https://www.dubicars.com/new-cars/tank/300",
+  "https://www.ancap.com.au/safety-ratings/great-wall-motors/tank-300/9cd3ff",
+  "https://www.gwm.com.my/content/dam/gwm/pages/my/en/exclusive-service/pdf/owner-manual-tank300.pdf",
+  "https://www.dubicars.com/news/largest-gwm-showroom-opens-dubai.html"
+ ],
+ "variants": [
+  {
+   "name": "Challenger",
+   "price": 109900,
+   "vat_incl": true,
+   "price_source": "https://alnaboodah.com/en/Media/gwm-accelerates-uae-growth-with-expanding-suv-and-off-road-line-up-with-al-naboodah-group",
+   "adds": [],
+   "note": "It already has the locking rear differential and a massaging driver's seat."
+  },
+  {
+   "name": "Conqueror",
+   "price": 134900,
+   "vat_incl": true,
+   "price_source": "https://www.zigwheels.ae/new-cars/tank/300",
+   "f": {
+    "vent_seats": true
+   },
+   "adds": [
+    "Locking front differential",
+    "Six airbags",
+    "Cooled front seats",
+    "Nappa leather",
+    "Cabin lighting in 64 colours"
+   ],
+   "note": "The better choice for summer heat and for safety."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/tank/tank-300/2026/",
+   "note": "The test is not named, and Chile lists 10.2 litres for the petrol car."
+  },
+  "price_vat": {
+   "url": "https://www.dubicars.com/news/largest-gwm-showroom-opens-dubai.html",
+   "note": "The dealer's article says VAT is included, but the brand's page adds VAT to the monthly payment."
+  }
+ },
+ "summary": "A compact, tough petrol off-roader for people who will really use it in the desert. It has low-range gears, a locking rear differential and five stars in the 2022 Australian crash test. The boot is small at 400 litres, and the AED 109,900 Challenger has only four airbags.",
+ "good": [
+  "Low-range gears and locking rear differential",
+  "Five stars in the Australian crash test, 2022",
+  "Far cheaper than most off-roaders",
+  "Engine and gearbox covered for 10 years",
+  "360 degree camera on both trims"
+ ],
+ "bad": [
+  "Boot of 400 litres, small for its kind",
+  "Four airbags on the Challenger",
+  "Slow, about 9.5 seconds to 100 km/h",
+  "No cooled seats on the Challenger"
+ ]
+}

@@ -1,0 +1,142 @@
+/* Running costs. The cars stand on --base, and everything on the left (wide) or below (tall) takes turns in the same place. */
+.t-costs { --col: calc(var(--u) * 20); --base: calc(var(--u) * 14.4); --plot: calc(100cqh - var(--u) * 29); --road: calc(var(--u) * 8.4); }
+[data-shape='tall'] .t-costs { --col: calc(var(--u) * 18.6); --base: calc(var(--u) * 29.4); --plot: calc(100cqh - var(--u) * 42.5); --road: calc(var(--u) * 6.6); }
+[data-shape='tall'] .film.t-costs .f-floor { bottom: calc(var(--u) * -18); height: calc(var(--u) * 53); }
+
+/* four shades of one paint, as on the page */
+.t-costs .sh.loss { background-color: var(--fill); color: var(--ink); }
+.t-costs .sh.insurance { background-color: color-mix(in oklab, var(--accent) 24%, var(--fill)); color: var(--ink); }
+.t-costs .sh.energy { background-color: color-mix(in oklab, var(--accent) 66%, var(--fill)); color: var(--on-accent); }
+.t-costs .sh.service { background-color: var(--accent); color: var(--on-accent); }
+[data-theme='dark'] .t-costs .sh.insurance { color: var(--on-accent); }
+
+.t-costs .spot { position: absolute; visibility: hidden; }
+.t-costs .at-car { left: calc(var(--u) * 23); width: calc(var(--u) * 54); bottom: calc(var(--u) * 7); height: calc(var(--u) * 2); }
+.t-costs .at-tag { left: calc(var(--u) * 31); width: calc(var(--u) * 38); top: calc(var(--u) * 4.4); height: calc(var(--u) * 2); }
+.t-costs .at-road { left: calc(var(--u) * 49.6); width: calc(var(--u) * 43.6); bottom: var(--road); height: calc(var(--u) * 2); }
+.t-costs .at-add { left: calc(var(--u) * 53.2); width: calc(var(--col) * 1.4); bottom: calc(var(--base) + var(--u) * 3); height: calc(var(--u) * 18.2); }
+[data-shape='tall'] .t-costs .at-add { left: calc(var(--u) * 26.4); width: var(--col); bottom: calc(var(--base) - var(--u) * 6); height: calc(var(--u) * 11); }
+[data-shape='tall'] .t-costs .at-car { left: calc(var(--u) * 2.4); width: calc(var(--u) * 44); bottom: 17cqh; }
+[data-shape='tall'] .t-costs .at-tag { left: calc(var(--u) * 6.4); width: calc(var(--u) * 36); top: 11cqh; }
+[data-shape='tall'] .t-costs .at-road { left: calc(var(--u) * 7); width: calc(var(--u) * 35); }
+
+/* ---------- a car on its column ---------- */
+.t-costs .pair { position: absolute; inset: 0; }
+.t-costs .col { position: absolute; bottom: var(--base); left: calc(var(--u) * 50); width: var(--col); height: 0; }
+.t-costs .c1 { left: calc(var(--u) * 74.6); }
+[data-shape='tall'] .t-costs .c0 { left: calc(var(--u) * 3.8); }
+[data-shape='tall'] .t-costs .c1 { left: calc(var(--u) * 26.4); }
+.t-costs .plot { position: absolute; bottom: 0; width: 1px; height: var(--plot); visibility: hidden; }
+.t-costs .line { position: absolute; left: 0; right: 0; top: 0; height: calc(var(--u) * 0.24); border-radius: 9px; background: var(--ink-2); }
+.t-costs .tower { position: absolute; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column-reverse; }
+.t-costs .tower .sh { display: block; box-sizing: border-box; overflow: hidden; border-top: calc(var(--u) * 0.2) solid var(--ground); background-clip: padding-box; }
+.t-costs .tower .sh > span { display: flex; justify-content: space-between; gap: calc(var(--u) * 0.6); padding: 0 calc(var(--u) * 1.1); font-size: calc(var(--u) * 1.75); line-height: 1; white-space: nowrap; }
+.t-costs .tower em { font-style: normal; }
+.t-costs .tower b { font: 650 1em / 1 var(--font-display); font-variant-numeric: tabular-nums; }
+[data-shape='tall'] .t-costs .tower .sh > span { font-size: calc(var(--u) * 2.2); padding-inline: calc(var(--u) * 0.9); }
+.t-costs .lift { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; display: grid; gap: calc(var(--u) * 0.5); }
+.t-costs .act, .t-costs .hop { position: relative; }
+.t-costs .f-car { position: relative; }
+.t-costs .plus { position: absolute; left: 0; right: 0; top: 34%; width: fit-content; margin: auto; padding: calc(var(--u) * 0.35) calc(var(--u) * 0.9); border-radius: calc(var(--u) * 0.9); background: var(--surface); color: var(--ink); visibility: hidden; font: 700 calc(var(--u) * 2.2) / 1.1 var(--font-display); font-variant-numeric: tabular-nums; box-shadow: 0 calc(var(--u) * 0.3) calc(var(--u) * 0.9) oklab(0.15 0 0 / 0.2); }
+[data-shape='tall'] .t-costs .plus { font-size: calc(var(--u) * 2.5); }
+.t-costs .f-car[data-car='mg-4'] img { rotate: 1.6deg; }
+.t-costs .f-car[data-car='mg-7'] img { rotate: -3.2deg; }
+.t-costs .sum { text-align: center; white-space: nowrap; margin-inline: -20%; }
+.t-costs .sum b { display: inline-block; font: 700 calc(var(--u) * 2.9) / 1.1 var(--font-display); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.t-costs .sum small { font-size: calc(var(--u) * 1.75); color: var(--ink-2); }
+[data-shape='tall'] .t-costs .sum b { font-size: calc(var(--u) * 2.8); }
+[data-shape='tall'] .t-costs .sum small { font-size: calc(var(--u) * 2.2); }
+
+/* the price tag: hangs in the first scene, then lies at the foot of the column */
+.t-costs .foot { position: absolute; left: 50%; top: calc(var(--u) * 0.9); width: 0; display: flex; justify-content: center; }
+.t-costs .tag { position: relative; display: grid; justify-items: center; padding: calc(var(--u) * 1) calc(var(--u) * 1.8) calc(var(--u) * 0.85); border-radius: calc(var(--u) * 1.5); background: var(--surface); box-shadow: 0 calc(var(--u) * 0.4) calc(var(--u) * 1.3) oklab(0.15 0 0 / 0.14); white-space: nowrap; }
+.t-costs .tag strong { font: 600 calc(var(--u) * 1.85) / 1.2 var(--font-display); color: var(--ink-2); }
+.t-costs .tag b { font: 700 calc(var(--u) * 2.5) / 1.1 var(--font-display); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+[data-shape='tall'] .t-costs .tag strong { font-size: calc(var(--u) * 2.2); }
+.t-costs .string { position: absolute; left: 50%; bottom: 100%; width: calc(var(--u) * 0.16); height: calc(var(--u) * 14); margin: 0 0 calc(var(--u) * -0.9) calc(var(--u) * -0.08); background: var(--ink-2); transform-origin: 50% 0; }
+.t-costs .eye { position: absolute; left: 50%; top: calc(var(--u) * 0.4); width: calc(var(--u) * 0.6); height: calc(var(--u) * 0.6); margin-left: calc(var(--u) * -0.3); border-radius: 50%; background: var(--fill); }
+.t-costs .least { position: absolute; z-index: 3; left: calc(var(--u) * 58); bottom: calc(var(--base) - var(--u) * 10.6); padding: calc(var(--u) * 0.45) calc(var(--u) * 1.2); border-radius: calc(var(--u) * 1); background: var(--good-bg); color: var(--good); font: 650 calc(var(--u) * 1.9) / 1.2 var(--font-display); white-space: nowrap; box-shadow: 0 calc(var(--u) * 0.3) calc(var(--u) * 0.9) oklab(0.15 0 0 / 0.14); }
+[data-shape='tall'] .t-costs .least { left: calc(var(--u) * 15.6); bottom: calc(var(--base) - var(--u) * 4.2); font-size: calc(var(--u) * 2.3); }
+.t-costs .add { position: absolute; left: calc(var(--u) * 74.6); bottom: var(--base); width: var(--col); height: calc(var(--u) * 13); display: grid; place-content: center; justify-items: center; gap: calc(var(--u) * 0.8); border-radius: calc(var(--u) * 1.4) calc(var(--u) * 1.4) 0 0; background: var(--soft); font: 600 calc(var(--u) * 2.1) / 1.2 var(--font-display); }
+[data-shape='tall'] .t-costs .add { left: calc(var(--u) * 26.4); height: calc(var(--u) * 11); font-size: calc(var(--u) * 2.4); }
+
+/* ---------- heading and key ---------- */
+.t-costs .say { position: absolute; left: calc(var(--u) * 5.5); top: calc(var(--u) * 7); width: calc(var(--u) * 40); display: flex; flex-wrap: wrap; gap: 0 0.24em; font-size: calc(var(--u) * 6.4); }
+.t-costs .say span { position: relative; }
+.t-costs .say .w2 { margin-right: 20%; }
+.t-costs .say .w3 i { position: absolute; z-index: -1; left: -4%; right: -4%; bottom: 0.02em; height: 0.36em; border-radius: 0.12em; background: var(--fill); opacity: 0.6; transform-origin: 0 50%; }
+[data-shape='tall'] .t-costs .say { left: calc(var(--u) * 3.8); top: 5.5cqh; font-size: calc(var(--u) * 6.4); }
+.t-costs .key { position: absolute; z-index: 4; left: calc(var(--u) * 5.5); top: calc(var(--u) * 26.4); display: grid; gap: calc(var(--u) * 1.5); font: 600 calc(var(--u) * 2.5) / 1.2 var(--font-display); }
+.t-costs .key li { display: flex; align-items: center; gap: calc(var(--u) * 1.3); white-space: nowrap; }
+.t-costs .hole { position: relative; flex: none; width: calc(var(--u) * 2.8); height: calc(var(--u) * 2.8); border-radius: calc(var(--u) * 0.95); background: var(--soft); }
+.t-costs .hole .sh { position: absolute; inset: 0; border-radius: inherit; }
+[data-shape='tall'] .t-costs .key { left: calc(var(--u) * 3.8); top: auto; bottom: calc(var(--u) * 6.8); grid-template-columns: auto auto; gap: calc(var(--u) * 2.1) calc(var(--u) * 3); font-size: calc(var(--u) * 2.4); }
+[data-shape='tall'] .t-costs .key li { gap: calc(var(--u) * 1); }
+.t-costs .slab { position: absolute; z-index: 3; left: 0; top: 0; visibility: hidden; border-radius: calc(var(--u) * 0.6); }
+
+/* ---------- the sliders ---------- */
+.t-costs .set { position: absolute; left: calc(var(--u) * 5); top: calc(var(--u) * 9); width: calc(var(--u) * 39.5); padding: calc(var(--u) * 2.8) calc(var(--u) * 3) calc(var(--u) * 3.6); display: grid; gap: calc(var(--u) * 3); }
+.t-costs .rng { display: grid; grid-template-columns: 1fr auto; align-items: baseline; }
+.t-costs .lab { grid-column: 1 / -1; font-weight: 600; font-size: calc(var(--u) * 2.15); white-space: nowrap; }
+.t-costs .val { font-size: calc(var(--u) * 3.6); font-variant-numeric: tabular-nums; }
+.t-costs .note { grid-column: 2; grid-row: 2; text-align: right; font-variant-numeric: tabular-nums; }
+.t-costs .rail { position: relative; grid-column: 1 / -1; height: calc(var(--u) * 1.5); margin: calc(var(--u) * 1.5) 0 calc(var(--u) * 0.4); border-radius: 99px; background: linear-gradient(to right, var(--fill) calc(var(--p, 0.3) * 100%), var(--soft) 0); }
+.t-costs .rail b { position: absolute; left: calc(var(--p, 0.3) * 100%); top: 50%; width: calc(var(--u) * 3.4); height: calc(var(--u) * 3.4); margin: calc(var(--u) * -1.7) 0 0 calc(var(--u) * -1.7); border-radius: calc(var(--u) * 1.25); background: var(--accent); border: calc(var(--u) * 0.4) solid var(--surface); }
+[data-shape='tall'] .t-costs .set { left: calc(var(--u) * 2.6); top: auto; bottom: calc(var(--u) * 3.4); width: calc(var(--u) * 43.6); padding: calc(var(--u) * 1.5) calc(var(--u) * 2.4) calc(var(--u) * 1.6); gap: calc(var(--u) * 1.3); }
+[data-shape='tall'] .t-costs .rng { grid-template-columns: 1fr calc(var(--u) * 13.5); align-items: center; gap: 0 calc(var(--u) * 2.4); }
+[data-shape='tall'] .t-costs .lab { font-size: calc(var(--u) * 2.3); line-height: 1.15; }
+[data-shape='tall'] .t-costs .rail { grid-column: 1; grid-row: 2; margin: 0 0 0 calc(var(--u) * 0.6); }
+[data-shape='tall'] .t-costs .val { grid-column: 2; grid-row: 2; font-size: calc(var(--u) * 3); text-align: right; line-height: 1.15; }
+[data-shape='tall'] .t-costs .note { display: none; }
+
+/* ---------- the total per month ---------- */
+.t-costs .month { position: absolute; left: calc(var(--u) * 5.5); top: calc(var(--u) * 12.5); width: calc(var(--u) * 43); }
+.t-costs .lead { display: flex; flex-wrap: wrap; gap: 0 0.26em; width: calc(var(--u) * 41); }
+.t-costs .month :is(.lead, .per) { font-size: calc(var(--u) * 4.8); }
+.t-costs .big { font-size: calc(var(--u) * 9); line-height: 1.12; white-space: nowrap; margin-top: calc(var(--u) * 0.6); }
+.t-costs .big span { display: inline-block; }
+[data-shape='tall'] .t-costs .month { left: calc(var(--u) * 3.8); top: auto; bottom: calc(var(--u) * 4.4); display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 calc(var(--u) * 1.2); }
+[data-shape='tall'] .t-costs .month .lead { width: calc(var(--u) * 32); margin-right: calc(var(--u) * 8); font-size: calc(var(--u) * 3.5); }
+[data-shape='tall'] .t-costs .big { font-size: calc(var(--u) * 6.6); margin-top: 0; }
+[data-shape='tall'] .t-costs .month .per { font-size: calc(var(--u) * 3.3); }
+
+/* ---------- day one ---------- */
+.t-costs .city { position: absolute; left: calc(var(--u) * 24); width: calc(var(--u) * 94); max-width: none; bottom: calc(var(--road) + var(--u) * 6); overflow: visible; }
+.t-costs .city path { fill: var(--floor); }
+[data-shape='tall'] .t-costs .city { left: calc(var(--u) * -30); bottom: calc(var(--u) * 17); }
+.t-costs .way { position: absolute; left: 0; right: 0; bottom: calc(var(--road) - var(--u) * 3.2); height: calc(var(--u) * 6.2); overflow: hidden; background: var(--surface); }
+.t-costs .way i { position: absolute; left: 0; top: 50%; width: 200%; height: calc(var(--u) * 0.6); margin-top: calc(var(--u) * 1); background: repeating-linear-gradient(to right, var(--fill) 0 calc(var(--u) * 5), transparent 0 calc(var(--u) * 9)); }
+.t-costs .extra { position: absolute; left: calc(var(--u) * 53.4); top: calc(var(--u) * 7.4); display: grid; justify-items: start; gap: calc(var(--u) * 0.6); white-space: nowrap; }
+.t-costs .extra b { font-size: calc(var(--u) * 7); font-variant-numeric: tabular-nums; }
+.t-costs .extra span { font-size: calc(var(--u) * 2.9); }
+.t-costs .bill { position: absolute; z-index: 4; left: calc(var(--u) * 5); top: 0; width: calc(var(--u) * 43); padding: calc(var(--u) * 3) calc(var(--u) * 2.4) calc(var(--u) * 2.6); background: var(--surface); color: var(--ink); filter: drop-shadow(0 calc(var(--u) * 0.8) calc(var(--u) * 1.4) oklab(0.15 0 0 / 0.16)); font-size: calc(var(--u) * 2);
+  /* a torn edge, like the bill on the page */
+  mask: radial-gradient(calc(var(--u) * 0.6) at 50% 100%, transparent 96%, #000) 0 0 / calc(var(--u) * 1.8) 100% round no-repeat; }
+.t-costs .bill h3 { font-size: calc(var(--u) * 3); padding-bottom: calc(var(--u) * 1); }
+.t-costs .bill ul { overflow: hidden; }
+.t-costs .bill li { display: flex; align-items: center; gap: calc(var(--u) * 0.9); height: calc(var(--u) * 3.5); border-top: 1px solid var(--line); white-space: nowrap; }
+.t-costs .bill li strong { font-weight: 600; }
+.t-costs .bill li b { margin-left: auto; font: 650 1em / 1 var(--font-display); font-variant-numeric: tabular-nums; }
+.t-costs .done { display: grid; place-items: center; flex: none; width: calc(var(--u) * 1.9); height: calc(var(--u) * 1.9); border-radius: calc(var(--u) * 0.6); background: var(--accent); color: var(--on-accent); }
+.t-costs .done svg { width: 74%; height: 74%; stroke-width: 3.4; }
+.t-costs .total { display: flex; align-items: baseline; justify-content: space-between; border-top: calc(var(--u) * 0.3) solid var(--ink); padding-top: calc(var(--u) * 1.1); font: 650 calc(var(--u) * 2.6) / 1 var(--font-display); }
+.t-costs .total b { font-variant-numeric: tabular-nums; }
+[data-shape='tall'] .t-costs .bill { left: calc(var(--u) * 1.4); width: calc(var(--u) * 46); padding: calc(var(--u) * 2.2) calc(var(--u) * 2) calc(var(--u) * 2.2); font-size: calc(var(--u) * 2.25); }
+[data-shape='tall'] .t-costs .bill li { height: min(var(--u) * 3.2, 5.2cqh); }
+[data-shape='tall'] .t-costs .done { width: calc(var(--u) * 2.1); height: calc(var(--u) * 2.1); }
+
+/* ---------- low phones, where the picture is almost square ---------- */
+@container stage (min-aspect-ratio: 17 / 20) {
+  [data-shape='tall'] .t-costs { --base: calc(var(--u) * 27.6); --plot: calc(100cqh - var(--u) * 40); --road: calc(var(--u) * 5.4); }
+  [data-shape='tall'] .t-costs .say { top: calc(var(--u) * 1.8); width: calc(var(--u) * 46); font-size: calc(var(--u) * 3.9); }
+  [data-shape='tall'] .t-costs .say .w2 { margin-right: 0; }
+  [data-shape='tall'] .t-costs .key { bottom: calc(var(--u) * 4.6); }
+  [data-shape='tall'] .t-costs .set { bottom: calc(var(--u) * 2.6); padding-block: calc(var(--u) * 1.1); gap: calc(var(--u) * 1); }
+  [data-shape='tall'] .t-costs .month { bottom: calc(var(--u) * 3.2); }
+  [data-shape='tall'] .t-costs .at-tag { top: 9cqh; left: calc(var(--u) * 9.4); width: calc(var(--u) * 30); }
+  [data-shape='tall'] .t-costs .at-car { left: calc(var(--u) * 4.4); width: calc(var(--u) * 40); bottom: 14cqh; }
+  [data-shape='tall'] .t-costs .at-road { left: calc(var(--u) * 13); width: calc(var(--u) * 22); }
+  [data-shape='tall'] .t-costs .bill { padding-block: calc(var(--u) * 1.3) calc(var(--u) * 1.6); }
+  [data-shape='tall'] .t-costs .bill h3 { font-size: calc(var(--u) * 2.7); padding-bottom: calc(var(--u) * 0.5); }
+  [data-shape='tall'] .t-costs .total { padding-top: calc(var(--u) * 0.6); }
+}

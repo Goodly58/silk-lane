@@ -1,0 +1,132 @@
+{
+ "id": "dongfeng-shine",
+ "brand": "dongfeng",
+ "name": "Dongfeng Shine",
+ "url": "https://dongfeng-uae.com/shine/",
+ "body": "Sedan",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-10",
+ "price_aed": {
+  "from": 49900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/dongfeng/dongfeng-shine/2026/",
+  "note": "This is a starting price for the 2026 car from a listing site."
+ },
+ "trims": [
+  "E1"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 50,
+ "fuel_l100": 6.24,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 123,
+ "torque_nm": 158,
+ "accel_0_100": 13,
+ "drive": "FWD",
+ "dims": {
+  "l": 4670,
+  "w": 1812,
+  "h": 1490,
+  "wb": 2680
+ },
+ "boot_l": 454,
+ "frunk_l": null,
+ "ground_mm": 150,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "year": 2020,
+  "stars": 5,
+  "note": "China Yixuan scored 85.0% in the 2020 assessment, published in 2021. UAE E1 equipment differs.",
+  "tested": "China tested its own car, and the cheapest trim here has other equipment."
+ },
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "4 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "It earned five stars in the Chinese crash test in 2020, which is easier than the European one. That result may not match the UAE car, so do not lean on it.",
+ "sources": [
+  "https://dongfeng-uae.com/shine/",
+  "https://dongfeng-uae.com/wp-content/uploads/2026/08/SHINE-E1.pdf",
+  "https://dongfeng-uae.com/models/",
+  "https://www.drivearabia.com/news/2024/10/31/dongfeng-motor-debuts-in-uae-with-first-dubai-showroom/",
+  "https://zxb.ccn.com.cn/html/zxb/20210211/108048.html",
+  "https://www.drivearabia.com/carprices/uae/dongfeng/dongfeng-shine/2026/",
+  "https://www.c-ncap.org.cn/evaluation/10b3ba1e24c142bca9f4614999fa72eb",
+  "https://www.dfmc.com.cn/news/company/news_20210412_1002.html",
+  "https://www.arabwheels.ae/new-cars/dongfeng/shine/specifications/",
+  "https://uae.icartea.com/en/newcars/dongfeng/dongfeng-shine/specifications-comparison"
+ ],
+ "variants": [
+  {
+   "name": "E1",
+   "price": 49900,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/dongfeng/dongfeng-shine/2026/",
+   "f": {},
+   "adds": [],
+   "note": "It has 16-inch wheels, a reversing camera and phone screen mirroring."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://dongfeng-uae.com/wp-content/uploads/2026/08/SHINE-E1.pdf",
+   "note": "The source does not say which test this figure comes from."
+  },
+  "ground_mm": {
+   "url": "https://www.arabwheels.ae/new-cars/dongfeng/shine/specifications/",
+   "note": "One listing site gives 170 mm instead."
+  },
+  "f.aa": {
+   "url": "https://uae.icartea.com/en/newcars/dongfeng/dongfeng-shine/specifications-comparison",
+   "note": "The brochure mentions only phone screen mirroring, so try it with your phone."
+  }
+ },
+ "summary": "One of the cheapest Chinese sedans on sale in the UAE, for buyers who just need simple daily transport. AED 49,900 buys a 13-inch touchscreen, an automatic gearbox and a normal-sized boot of 454 litres. It is slow, at 13 seconds to 100 km/h, and only two airbags are listed.",
+ "good": [
+  "Costs less than its closest rivals",
+  "Bigger boot than the MG 5",
+  "About 680 km on a tank",
+  "Automatic gearbox and air conditioning",
+  "Large 13-inch touchscreen"
+ ],
+ "bad": [
+  "Only two airbags listed",
+  "Very slow, 13 seconds to 100 km/h",
+  "Likely to lose value fast",
+  "Apple CarPlay not confirmed",
+  "Only two service centres in the UAE"
+ ]
+}

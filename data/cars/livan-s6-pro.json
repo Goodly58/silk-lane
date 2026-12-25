@@ -1,0 +1,133 @@
+{
+ "id": "livan-s6-pro",
+ "brand": "livan",
+ "name": "Livan S6 Pro",
+ "url": "https://livanuae.com/s6-pro/",
+ "body": "Sedan",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-02",
+ "price_aed": {
+  "from": 64000,
+  "to": 71000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/livan/livan-s6-pro/2026/",
+  "note": "These are the lowest prices in a listing site's guide, which does not say whether VAT is included."
+ },
+ "trims": [
+  "Honor",
+  "Flagship"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 55,
+ "fuel_l100": 6.3,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 178,
+ "torque_nm": 290,
+ "accel_0_100": 8.4,
+ "drive": "FWD",
+ "dims": {
+  "l": 4730,
+  "w": 1818,
+  "h": 1480,
+  "wb": 2702
+ },
+ "boot_l": 418,
+ "frunk_l": 0,
+ "ground_mm": 150,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": null,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": null,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": null,
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The tank size, boot size and height off the ground come from the same-size car sold in Russia. Local guides disagree on Apple CarPlay and Android Auto, so try your phone before you buy.",
+ "sources": [
+  "https://livanuae.com/s6-pro/",
+  "https://ngmuae.com/2025/02/27/livan-auto-makes-uae-debut-under-al-khoory-groups-next-generation-mobility/",
+  "https://www.drivearabia.com/carprices/uae/livan/livan-s6-pro/2026/",
+  "https://www.suparide.ae/Livan/S6-Pro",
+  "https://www.suparide.ae/Livan/S6-Pro/Honor/HYP001979",
+  "https://www.suparide.ae/Livan/S6-Pro/Flagship/HYP001980",
+  "https://www.auto-data.net/en/livan-s6-pro-1.5t-181hp-dct-54276",
+  "https://livan-motors.ru/model/s6pro/"
+ ],
+ "variants": [
+  {
+   "name": "Honor",
+   "price": 64000,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/livan/livan-s6-pro/2026/",
+   "adds": [],
+   "note": "The dealer lists six airbags, a rear camera and rear parking sensors for the car, without saying which trim has them."
+  },
+  {
+   "name": "Flagship",
+   "price": 71000,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/livan/livan-s6-pro/2026/",
+   "adds": [],
+   "note": "We found no reliable list of what the extra AED 7,000 buys, so ask for it in writing."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://livanuae.com/s6-pro/",
+   "note": "Another UAE site gives the same figure."
+  },
+  "f.cam360": {
+   "url": "https://livanuae.com/s6-pro/",
+   "note": "The official page describes only a rear camera."
+  },
+  "f.aa": {
+   "url": "https://www.suparide.ae/Livan/S6-Pro/Honor/HYP001979"
+  },
+  "f.carplay": {
+   "url": "https://www.suparide.ae/Livan/S6-Pro/Honor/HYP001979"
+  }
+ },
+ "summary": "A cheap petrol sedan with a lively engine, for buyers willing to take a chance on a little-known brand. It reaches 100 km/h in 8.4 seconds and starts at AED 64,000. Livan has one service centre and may not stay here, so the Geely Emgrand at AED 68,900 is the safer choice.",
+ "good": [
+  "Far cheaper than the average sedan",
+  "Stronger performance than the Geely Emgrand",
+  "About 740 km on a tank",
+  "Warranty of six years or 200,000 km",
+  "Two 12.3-inch screens"
+ ],
+ "bad": [
+  "High risk that the brand leaves",
+  "Only one service centre in the UAE",
+  "No crash test found",
+  "Boot of 418 litres, small for a sedan",
+  "Apple CarPlay and Android Auto need checking"
+ ]
+}

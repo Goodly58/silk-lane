@@ -1,0 +1,129 @@
+{
+ "id": "jac-js6-pro",
+ "brand": "jac",
+ "name": "JAC JS6 Pro",
+ "url": "https://jacuae.com/js6-pro.html",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-12",
+ "price_aed": {
+  "from": 88095,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://jacuae.com/js6-pro.html",
+  "note": "This is the dealer's starting price, the same as for the older JS6 Flagship."
+ },
+ "trims": [
+  "Flagship 1.5T 7DCT"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 55,
+ "fuel_l100": 7.8,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 181,
+ "torque_nm": 300,
+ "accel_0_100": 9.8,
+ "drive": "FWD",
+ "dims": {
+  "l": 4605,
+  "w": 1890,
+  "h": 1700,
+  "wb": 2720
+ },
+ "boot_l": 670,
+ "frunk_l": 0,
+ "ground_mm": 160,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2021,
+  "note": "Original Chinese Sehol QX scored 91.9%. No separate test found for the Pro facelift.",
+  "tested": "China tested the older JS6, and we found no test of the Pro.",
+  "other": true
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "4 speakers and 4 tweeters",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "JAC claims a 670-litre boot, against 490 for the older JS6 of the same length, so look at it yourself. The acceleration time comes from JAC's international site.",
+ "sources": [
+  "https://jacuae.com/js6-pro.html",
+  "https://jacuae.com/en/wp-content/uploads/2026/01/J01800-AHM-WS-JAC-Specs-Sheet-JS6_Pro.jpg",
+  "https://jacuae.com/en/al-habtoor-motors-propels-jac-to-new-heights-in-the-uae-with-launch-of-three-next-generation-models/",
+  "https://jacuae.com/en/offers_lp/dsf26-js6-pro/",
+  "https://www.dubaiweek.ae/al-habtoor-motors-expands-jac-line-up-in-the-uae-with-three-new-vehicle-launches/",
+  "https://carswitch.com/uae/new-cars/jac/js6",
+  "https://jacen.jac.com.cn/models/js6-2026/",
+  "https://jacen.jac.com.cn/spec-js62026/",
+  "https://www.c-ncap.org.cn/news/8baa77e23887495f9a64ec92de64af0d",
+  "https://www.c-ncap.org.cn/evaluation/b3ec380a6a9c47cba7960c87d15cf19b",
+  "https://en.wikipedia.org/wiki/JAC_QX"
+ ],
+ "variants": [
+  {
+   "name": "Flagship 1.5T 7DCT",
+   "price": 88095,
+   "vat_incl": null,
+   "price_source": "https://jacuae.com/js6-pro.html",
+   "f": {},
+   "adds": [],
+   "note": "This is the updated JS6, with a seven-speed automatic instead of six speeds."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://jacuae.com/js6-pro.html",
+   "note": "JAC's site shows the same fuel figure behind several other models, so do not rely on it."
+  },
+  "price_vat": {
+   "url": "https://jacuae.com/en/offers_lp/dsf26-js6-pro/",
+   "note": "The dealer confirms VAT for its monthly offer, and the list price fits that too."
+  }
+ },
+ "summary": "A well-equipped petrol family SUV under AED 90,000, backed by a dealer with seven service centres. Cooled front seats, adaptive cruise control and a panoramic roof are all included. It is not quick, and the MG HS Hybrid+ costs a little more but is quicker and did better in crash tests.",
+ "good": [
+  "Cooled front seats at a low price",
+  "Adaptive cruise control and 360 degree camera included",
+  "Wireless Apple CarPlay and Android Auto",
+  "Seven service centres across the UAE",
+  "Warranty of 5 years with no km limit"
+ ],
+ "bad": [
+  "Slow, at 9.8 seconds to 100 km/h",
+  "Crash test was done on the older JS6",
+  "Only about 600 km on a tank",
+  "No four-wheel drive",
+  "JAC cars tend to lose value fast"
+ ]
+}

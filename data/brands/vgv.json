@@ -1,0 +1,104 @@
+{
+ "id": "vgv",
+ "name": "VGV",
+ "group": "Sinotruk, a Chinese truck maker controlled by the state-owned Shandong Heavy Industry",
+ "ownership": "state",
+ "founded": 2019,
+ "global_sales_2025": null,
+ "sales_2026_ytd": "We found no separate sales figures for VGV.",
+ "countries": null,
+ "markets_note": "VGV sells SUVs in the UAE and Russia. Its parent Sinotruk exports to more than 110 countries, but mostly trucks.",
+ "financial_health": [
+  "2026-09: The listed part of its parent Sinotruk reported revenue of 70.84 billion yuan for the first half of 2026, up 39.2%.",
+  "2026-09: We found no separate earnings figure for VGV in that report.",
+  "2025: Sinotruk Group reported revenue of 230.4 billion yuan, up 20.1%, and 305,000 of its 452,000 vehicles were heavy trucks."
+ ],
+ "exit_risk": 4,
+ "exit_risk_why": [
+  "Its parent is a large state company, but its main business is heavy trucks.",
+  "We could confirm only one SUV showroom, in Dubai.",
+  "Few used cars are for sale, and it is unclear which workshops look after the SUVs."
+ ],
+ "uae": {
+  "distributor": "Huanyu Automotive Trading, with one SUV showroom in Dubai. Royal Swiss Auto Trading sells the Sinotruk Bolden pickups in Abu Dhabi",
+  "since": "2024-10",
+  "showrooms": 1,
+  "service_centres": null,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "warranty_vehicle": {
+   "years": 6,
+   "km": 200000,
+   "text": "The offer for the VGV SUVs covers 6 years or 200,000 km. The Bolden S7 and S9 pickups come from another dealer, which advertises its own terms of five plus five years."
+  },
+  "warranty_battery": {
+   "years": null,
+   "km": null,
+   "text": "The SUVs and pickups all have an ordinary engine, so there is no main battery to cover."
+  },
+  "service_plan": "The Bolden S7 and S9 pickups come with a service package for 5 years or 100,000 km, but we could not confirm a plan for the SUVs.",
+  "roadside": null,
+  "home_charger": null,
+  "offers": "Free registration is advertised with the VGV SUVs. We found no end date, so ask whether it still runs.",
+  "ota_updates": "partial",
+  "ota_note": "The Bolden S7 pickup is listed with software updates over the air, but we could not confirm them for the SUVs.",
+  "carplay": "unknown",
+  "android_auto": "unknown",
+  "arabic_ui": "unknown",
+  "app": null,
+  "website": "https://www.vgvuae.com/"
+ },
+ "resale_evidence": [
+  "A 2024 U70 Pro made for the Gulf, with 14,500 km, was advertised at AED 47,500 in Dubai.",
+  "The car guide DriveArabia rates the resale value of the U70 Pro 3 out of 5.",
+  "Few of the used cars for sale have been driven far enough to compare."
+ ],
+ "reliability_evidence": [
+  "The car guide DriveArabia rates the U70 Pro 4 out of 5 for reliability and lists no known problems.",
+  "The SUVs are offered with a six-year warranty, but there is little evidence from cars with a high mileage here."
+ ],
+ "pros": [
+  "Made by a state-owned company",
+  "SUVs with up to seven seats",
+  "Six-year warranty offered on the SUVs",
+  "Double-cab pickups as well as SUVs"
+ ],
+ "cons": [
+  "Only one confirmed SUV showroom",
+  "Few used cars to judge resale by",
+  "Pickups and SUVs have different warranties"
+ ],
+ "sources": [
+  "https://www.vgvuae.com/product.html",
+  "https://www.vgvuae.com/Offers.html",
+  "https://www.vgvuae.com/cyx.html",
+  "https://www.mysinotruk.ae/about-us",
+  "https://www.mysinotruk.ae/contact-us",
+  "https://www.mysinotruk.ae/models/bolden-s7-passenger",
+  "https://www.mysinotruk.ae/models/bolden-s9-off-road",
+  "https://ae.linkedin.com/company/huanyu-automotive-trading-llc",
+  "https://truckandfleetme.com/magazines/sinotruk-enters-uae-lcv-and-car-market-via-vgv/",
+  "https://vgvmotor.ru/about/",
+  "https://en.sinotruk.com/sinotruk_xg_en/attachDir/2024/09/2024093016424747209.pdf",
+  "https://lvyes.sinotruk.com/sinotruk/gyzq/jtjj/index.html",
+  "https://newsfile.futunn.com/public/NN-PersistNoticeAttachment/7781/20260928/12348403-0.PDF",
+  "https://www.drivearabia.com/carprices/uae/vgv/vgv-u70-pro/2026/",
+  "https://dubai.dubizzle.com/motors/used-cars/vgv/u70-pro/2026/10/26/vgv-u70-pro-2024-full-options-panoramic-ro-2-187---39487f0488a147a4a9707ba673d4690a/",
+  "https://www.marklines.com/en/news/233560?sitesearchKey=light+vehicle",
+  "https://www.arabwheels.ae/blog/chinese-sinotruks-brand-vgv-makes-debut-in-uae/",
+  "https://www.vgvuae.com/",
+  "https://www.vgvuae.com/contact.html"
+ ],
+ "calib": {
+  "flagship": "vgv-u75-plus",
+  "group_short": "Sinotruk, a state-owned Chinese truck maker",
+  "dealer_short": "Huanyu Automotive Trading",
+  "resale": 3,
+  "resale_why": "There is little to go by, only one U70 Pro advert and a guide score of 3 out of 5.",
+  "reliability": 5,
+  "reliability_why": "The U70 Pro has an encouraging guide score, but parts supply and long-term experience in the UAE are uncertain.",
+  "bottom_line": "The SUVs suit families who need five or seven seats. The main worry is support, so check where it is serviced and who gives the warranty, especially for a Bolden pickup."
+ }
+}

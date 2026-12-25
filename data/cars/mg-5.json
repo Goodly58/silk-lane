@@ -1,0 +1,150 @@
+{
+ "id": "mg-5",
+ "brand": "mg",
+ "name": "MG 5",
+ "url": "https://www.mg-uae.com/models/mg-5/",
+ "body": "Sedan",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-11",
+ "price_aed": {
+  "from": 51126,
+  "to": 58000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.mg-uae.com/models/mg-5/",
+  "note": "The starting price is from the dealer, the others are the lowest on DriveArabia, and it is not stated whether VAT is included."
+ },
+ "trims": [
+  "Standard",
+  "Comfort",
+  "Deluxe"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 45,
+ "fuel_l100": 6.0,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 109,
+ "torque_nm": 140,
+ "accel_0_100": 11.5,
+ "drive": "FWD",
+ "dims": {
+  "l": 4607,
+  "w": 1818,
+  "h": 1489,
+  "wb": 2680
+ },
+ "boot_l": 406,
+ "frunk_l": 0,
+ "ground_mm": 117,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "4 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The Australian crash test of an MG 5 is for a different car, which is sold here as the MG GT. In China this sedan is closely related to the Roewe i5.",
+ "sources": [
+  "https://www.mg-uae.com/models/mg-5/",
+  "https://media-hub-prod.mgmotor.me/brochures/en/mg_5_brochure_en_v03_lowres_1_.pdf",
+  "https://www.mg-uae.com/compare/",
+  "https://www.drivearabia.com/carprices/uae/mg/mg-5/2026/",
+  "https://www.zigwheels.ae/car-feature-stories/2025-mg5-variants-explained",
+  "https://www.travelsdubai.com/14-Nov-2024/mg-motor-launches-stylish-and-affordable-mg5-in-middle-east",
+  "https://en.wikipedia.org/wiki/MG5_(automobile)",
+  "https://media-hub-prod.mgmotor.me/manuals/MG_5_English.pdf"
+ ],
+ "variants": [
+  {
+   "name": "Standard",
+   "price": 51126,
+   "vat_incl": null,
+   "price_source": "https://www.mg-uae.com/models/mg-5/",
+   "adds": [],
+   "note": "It has fabric seats, 16-inch alloy wheels, rear sensors and a 10.25-inch touchscreen. Apple CarPlay and Android Auto need a cable."
+  },
+  {
+   "name": "Comfort",
+   "price": 53400,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/mg/mg-5/2026/",
+   "adds": [
+    "Rear camera",
+    "Front side airbags",
+    "Imitation leather seats"
+   ],
+   "note": "It appears in the 2025 price sheet, so ask the dealer whether it is still sold."
+  },
+  {
+   "name": "Deluxe",
+   "price": 58000,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/mg/mg-5/2026/",
+   "f": {
+    "cam360": true,
+    "audio": "6 speakers"
+   },
+   "adds": [
+    "Curtain airbags",
+    "360 degree camera",
+    "Sunroof",
+    "Wireless phone charger",
+    "Powered driver's seat",
+    "12.3-inch driver's display"
+   ],
+   "note": "The curtain airbags alone make this the trim to choose."
+  }
+ ],
+ "refs": {
+  "ground_mm": {
+   "url": "https://media-hub-prod.mgmotor.me/manuals/MG_5_English.pdf",
+   "note": "This is for a fully loaded car, from the owner's manual, so it looks lower than rivals measured empty."
+  },
+  "fuel_l100": {
+   "url": "https://media-hub-prod.mgmotor.me/brochures/en/mg_5_brochure_en_v03_lowres_1_.pdf",
+   "note": "This is worked out from MG's 16.8 km per litre, and the test is not named. DriveArabia lists 6.1 litres."
+  }
+ },
+ "summary": "A plain petrol sedan for commuters who want a new car with a long warranty for little money. It starts at AED 51,126 and is covered for 6 years or 200,000 km. It is slow, and we found no crash test. The Dongfeng Shine is cheaper and does better on safety, though its brand is weaker here.",
+ "good": [
+  "Starts at AED 51,126",
+  "Warranty of 6 years or 200,000 km",
+  "Moderate petrol use, about 6 litres per 100 km",
+  "Five service centres in the UAE"
+ ],
+ "bad": [
+  "No crash test found",
+  "Slow, 11.5 seconds to 100 km/h",
+  "Boot of 406 litres, small for a sedan",
+  "No rear camera on the Standard",
+  "Curtain airbags only on the Deluxe"
+ ]
+}

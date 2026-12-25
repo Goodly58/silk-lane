@@ -1,0 +1,123 @@
+{
+ "id": "jetour-x50",
+ "brand": "jetour",
+ "name": "Jetour X50",
+ "url": "https://www.jetouruae.com/en/new-models/jetour-x50/",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-12",
+ "price_aed": {
+  "from": 69500,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": false,
+  "source": "https://www.dubicars.com/news/jetour-x50-launched-in-uae.html",
+  "note": "The price comes from a launch report with VAT added, as Jetour advertises only monthly payments."
+ },
+ "trims": [
+  "Premium"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 45,
+ "fuel_l100": 5.6,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 154,
+ "torque_nm": 230,
+ "accel_0_100": null,
+ "drive": "FWD",
+ "dims": {
+  "l": 4397,
+  "w": 1841,
+  "h": 1654,
+  "wb": 2601
+ },
+ "boot_l": 398,
+ "frunk_l": 0,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "Fuel figures vary from 5.6 to 7.8 litres per 100 km, so do not count on the lower one. Jetour's 6-year cover is confirmed for other models, so get the X50's terms in writing.",
+ "sources": [
+  "https://www.jetouruae.com/en/new-models/jetour-x50/",
+  "https://www.jetouruae.com/static/pdfs/jetour-x50-2027-compressed.pdf",
+  "https://www.drivearabia.com/carprices/uae/jetour/jetour-x50/2026/",
+  "https://www.dubicars.com/news/jetour-x50-launched-in-uae.html"
+ ],
+ "variants": [
+  {
+   "name": "Premium",
+   "price": 69500,
+   "vat_incl": false,
+   "price_source": "https://www.dubicars.com/news/jetour-x50-launched-in-uae.html",
+   "note": "This is the only UAE trim. It has a 10.25-inch screen, 18-inch wheels and a six-speed automatic.",
+   "adds": []
+  }
+ ],
+ "added": "2026-12",
+ "refs": {
+  "uae_launch": {
+   "url": "https://www.dubicars.com/news/jetour-x50-launched-in-uae.html",
+   "note": "It was first shown in Dubai in December 2024."
+  },
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/jetour/jetour-x50/2026/",
+   "note": "The source does not name the test, and another UAE site says 7.8 litres."
+  }
+ },
+ "summary": "The cheapest Jetour, a small petrol SUV for city drivers and first-time buyers. For about AED 73,000 you get six airbags, a 360 degree camera and blind-spot warning. It has no automatic emergency braking, and the similarly priced Chery Tiggo 7 Champion has more space.",
+ "good": [
+  "Six airbags at a low price",
+  "360 degree camera and blind-spot warning",
+  "Easier to resell than most Chinese rivals",
+  "Wireless phone charging and electric sunroof",
+  "Seven service centres across the UAE"
+ ],
+ "bad": [
+  "No automatic emergency braking",
+  "No crash test found",
+  "Boot of 398 litres, smaller than average",
+  "No adaptive cruise control or cooled seats",
+  "Some owners report screen faults and parts delays"
+ ],
+ "brand_uae": {
+  "ota_updates": "unknown"
+ },
+ "warranty": {
+  "years": null,
+  "km": null,
+  "text": "Not published, apart from 10 years or 1 million km on the engine. Ask the dealer in writing"
+ }
+}

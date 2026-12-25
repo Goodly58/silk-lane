@@ -1,0 +1,188 @@
+{
+ "id": "baic-x7",
+ "brand": "baic",
+ "name": "BAIC X7",
+ "url": "https://baicuae.com/model/X7",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2021",
+ "price_aed": {
+  "from": 105000,
+  "to": 124950,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://carswitch.com/uae/new-cars/baic/x7",
+  "note": "The prices come from a UAE car site and match the dealer's trim names, but VAT is not mentioned."
+ },
+ "trims": [
+  "LV2",
+  "LV3",
+  "LV4"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 60,
+ "fuel_l100": 7.6,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 185,
+ "torque_nm": 305,
+ "accel_0_100": 8.0,
+ "drive": "FWD",
+ "dims": {
+  "l": 4745,
+  "w": 1892,
+  "h": 1715,
+  "wb": 2800
+ },
+ "boot_l": 410,
+ "frunk_l": 0,
+ "ground_mm": 200,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2020,
+  "note": "Chinese 1.5T DCT, 88.5%. Test predates the facelift now shown by BAIC UAE.",
+  "tested": "China tested the car before its update.",
+  "other": true
+ },
+ "f": {
+  "carplay": true,
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The dealer lists only its own phone link and does not name Apple CarPlay. The same car in Saudi Arabia, sold as the X75, has CarPlay as standard, so try your phone first.",
+ "sources": [
+  "https://baicuae.com/model/X7",
+  "https://baicserver.baicuae.com/model",
+  "https://baicuae.com/_nuxt/BB2OTR2A.js",
+  "https://carswitch.com/uae/new-cars/baic/x7",
+  "https://www.drivearabia.com/carprices/uae/baic/baic-x7/2026/",
+  "https://www.madena.ae/cars/baic/x7",
+  "https://www.c-ncap.org.cn/evaluation/4c85c9800a594fe7bfb9f7d2598105b6",
+  "https://www.c-ncap.org.cn/article-detail/312ecbbb885c4f82931dc006e0e5ce92?type=2",
+  "https://carprices.ae/brands/baic/2021/x7-suv",
+  "https://uae.yallamotor.com/new-cars/baic/x7/2023/1-5t-honor",
+  "https://www.zigwheels.ae/new-cars/baic/x7/specifications",
+  "https://uae.yallamotor.com/new-cars/baic/x7/2026/1-5t-honor"
+ ],
+ "variants": [
+  {
+   "name": "LV2",
+   "price": 105000,
+   "vat_incl": null,
+   "price_source": "https://carswitch.com/uae/new-cars/baic/x7",
+   "adds": [],
+   "note": "It has normal cruise control and two-zone air conditioning, but none of the driver aids of the LV3."
+  },
+  {
+   "name": "LV3",
+   "price": 114000,
+   "vat_incl": null,
+   "price_source": "https://carswitch.com/uae/new-cars/baic/x7",
+   "f": {
+    "audio": "8 speakers"
+   },
+   "adds": [
+    "Automatic emergency braking",
+    "Adaptive cruise control",
+    "Lane keeping",
+    "Wireless phone charger",
+    "19-inch wheels",
+    "Two more speakers"
+   ],
+   "note": "It also has an assistant for driving in traffic jams."
+  },
+  {
+   "name": "LV4",
+   "price": 124950,
+   "vat_incl": null,
+   "price_source": "https://carswitch.com/uae/new-cars/baic/x7",
+   "f": {
+    "audio": "8 speakers",
+    "massage": true,
+    "vent_seats": true,
+    "cam360": true
+   },
+   "adds": [
+    "Cooled massage seats",
+    "360 degree camera",
+    "Automatic parking",
+    "Blind spot warning",
+    "Memory for the driver's seat"
+   ],
+   "note": "It keeps the driver aids of the LV3 and adds a leg rest for the front passenger."
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://carprices.ae/brands/baic/2021/x7-suv",
+   "note": "This generation arrived with the 2021 or 2022 model, and an updated one is sold now."
+  },
+  "boot_l": {
+   "url": "https://uae.yallamotor.com/new-cars/baic/x7/2023/1-5t-honor",
+   "note": "BAIC's Saudi and international sheets give the same figure."
+  },
+  "ground_mm": {
+   "url": "https://www.zigwheels.ae/new-cars/baic/x7/specifications",
+   "note": "The dealer says more than 200 mm."
+  },
+  "accel_0_100": {
+   "url": "https://uae.yallamotor.com/new-cars/baic/x7/2026/1-5t-honor",
+   "note": "For the car with 305 Nm. An older one with 275 Nm is listed at 11 seconds."
+  },
+  "fuel_l100": {
+   "url": "https://uae.yallamotor.com/new-cars/baic/x7/2026/1-5t-honor",
+   "note": "The test is not named, and an older car with less pulling power is listed at 6.8 litres."
+  },
+  "f.carplay": {
+   "url": "https://www.zigwheels.ae/new-cars/baic/x7/specifications",
+   "note": "The UAE dealer lists only its own phone link, while BAIC Saudi says Apple CarPlay is standard on the same car."
+  },
+  "f.hud": {
+   "url": "https://baicuae.com/model/X7"
+  }
+ },
+ "summary": "A calm five-seat petrol SUV for families who care more about comfort than pace. Every trim has a panoramic roof, and the LV4 adds cooled massage seats and a surround camera. The boot is smaller than average, and a Haval H6 with four-wheel drive costs less than the cheapest X7.",
+ "good": [
+  "Panoramic roof on every trim",
+  "About 200 mm off the ground",
+  "Five stars in the Chinese crash test, 2020",
+  "Four service centres in the UAE",
+  "Cooled massage seats on the LV4"
+ ],
+ "bad": [
+  "Boot of 410 litres, smaller than average",
+  "No automatic emergency braking on the LV2",
+  "Phone connection needs checking",
+  "No four-wheel drive",
+  "An X7 recall and complaints about parts"
+ ]
+}

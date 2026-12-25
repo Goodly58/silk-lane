@@ -1,0 +1,73 @@
+---
+import '@/features/guide/guide.css';
+import { ArrowRight } from 'lucide-react';
+import { getCollection } from 'astro:content';
+import { longDate } from '@/features/brands/facts';
+import { article, GROUPS, inOrder, wordsOf } from '@/features/guide/article';
+import GuideSearch from '@/features/guide/GuideSearch';
+import { GROUP_PAINT } from '@/features/guide/tools';
+import Page from '@/layouts/Page.astro';
+import { nb, plural } from '@/lib/format';
+import { PAINT, paintCss } from '@/lib/paint';
+import { url } from '@/lib/pictures';
+
+const all = inOrder(await getCollection('guide')), glossary = all.find((e) => e.id === 'glossary'), articles = all.filter((e) => e.id !== 'glossary').map((e) => ({ e, a: article(e) }));
+const groups = GROUPS.map((g) => ({ name: g, items: articles.filter((x) => x.e.data.group === g) })).filter((g) => g.items.length);
+const first = ['which-power', 'warranty', 'talk-to-the-dealer'].map((id) => articles.find((x) => x.e.id === id)).filter((x) => !!x);
+const checked = articles.map((x) => x.e.data.updated.toISOString().slice(0, 10)).sort().at(-1)!;
+const words = glossary ? wordsOf(glossary) : [], sample = ['CLTC', 'GCC spec', 'EREV', 'GB/T', 'Agency repair', 'LFP', 'OTA', 'ISOFIX'].map((w) => words.find((x) => x.word === w)).filter((w) => !!w);
+const lists = articles.filter((x) => x.a.tasks).length;
+---
+<Page title="The guide to buying a Chinese car in the UAE" page="guide" paint={PAINT.leaf} description={`${articles.length} short articles about buying a Chinese car in the UAE: warranty, charging, insurance, resale, imports, real range and what to ask the dealer. With sources and checklists.`}>
+  <div slot="hero" class="hero-text">
+    <h1>The buying guide</h1>
+    <p class="lead">Short answers to the questions that cost people money. Every article names its sources, and {lists} of them have a checklist to take to the dealer.</p>
+    <GuideSearch client:load target="guide-results" instead="guide-articles" />
+  </div>
+  <div class="wrap g-index">
+    <div id="guide-results"></div>
+    <div id="guide-articles">
+      <section style="margin-top: var(--s-7)">
+        <h2>Short of time? Read these three</h2>
+        <ul class="g-first">
+          {first.map(({ e, a }) => <li class="paint" style={paintCss(({ 'which-power': PAINT.sky, warranty: PAINT.leaf, 'talk-to-the-dealer': PAINT.sand } as Record<string, typeof PAINT.sky>)[e.id])}><h3><a href={url(`/guide/${e.id}/`)}>{nb(e.data.title)}</a></h3><p>{e.data.summary}</p><p class="g-min">{plural(a.minutes, 'minute')} to read</p></li>)}
+        </ul>
+      </section>
+
+      {groups.map((g) => (
+        <section class="section g-group paint" style={paintCss(GROUP_PAINT[g.name])}>
+          <div><h2>{g.name}</h2><p class="quiet">{plural(g.items.length, 'article')}, {plural(g.items.reduce((n, x) => n + x.a.minutes, 0), 'minute')} in all</p></div>
+          <ul>
+            {g.items.map(({ e, a }) => (
+              <li>
+                <h3><a href={url(`/guide/${e.id}/`)}>{nb(e.data.title)}</a></h3>
+                <p>{e.data.summary}</p>
+                <p class="g-min">{plural(a.minutes, 'minute')}{a.tasks > 0 && <span data-list={e.id} data-n={a.tasks}>Checklist of {a.tasks}</span>}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+
+      {glossary && (
+        <section class="section g-glossary paint" style={paintCss(PAINT.lilac)}>
+          <div>
+            <h2>{glossary.data.title}</h2>
+            <p>{plural(words.length, 'word')} from spec sheets and showrooms, each in one or two short lines.</p>
+            <a class="btn" href={url('/guide/glossary/')}>Open the glossary <ArrowRight className="icon" aria-hidden /></a>
+          </div>
+          <dl>{sample.map((w) => <div><dt><a href={url(`/guide/glossary/#${w.id}`)}>{w.word}</a></dt><dd>{w.meaning}</dd></div>)}</dl>
+        </section>
+      )}
+      <p class="small quiet g-foot">All articles were last checked on {longDate(checked)}. They are general information. For your own contract, loan or policy, the papers you sign decide.</p>
+    </div>
+  </div>
+</Page>
+<script>
+  import { readTicks } from '@/features/guide/ticks';
+  const ticks = readTicks();
+  for (const el of document.querySelectorAll<HTMLElement>('[data-list]')) {
+    const n = ticks[el.dataset.list!]?.length ?? 0, of = Number(el.dataset.n);
+    if (n) { el.textContent = n >= of ? 'Checklist done' : `Checklist, ${n} of ${of} ticked`; el.classList.add('on'); }
+  }
+</script>

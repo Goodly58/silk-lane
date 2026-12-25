@@ -1,0 +1,126 @@
+{
+ "id": "dfsk-fengon-ix7",
+ "brand": "dfsk",
+ "name": "DFSK Fengon ix7",
+ "url": "https://dfskuae.ae/fengon-ix7/",
+ "body": "SUV",
+ "size": "Large",
+ "powertrain": "ICE",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-01",
+ "price_aed": {
+  "from": 89000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://dfskuae.ae/",
+  "note": "This is the dealer's offer with VAT and registration included."
+ },
+ "trims": [
+  "2.0T Standard 4WD"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 70,
+ "fuel_l100": 9.2,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 228,
+ "torque_nm": 355,
+ "accel_0_100": 8.9,
+ "drive": "AWD",
+ "dims": {
+  "l": 4930,
+  "w": 1935,
+  "h": 1765,
+  "wb": 2810
+ },
+ "boot_l": 450,
+ "frunk_l": 0,
+ "ground_mm": 200,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": null,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": null,
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": null
+ },
+ "note": "Sources disagree on whether the car sold here has four-wheel drive or only front-wheel drive. Have the dealer confirm it in writing before you order.",
+ "sources": [
+  "https://dfskuae.ae/fengon-ix7/",
+  "https://dfskuae.ae/wp-content/uploads/2025/08/Group-93-min.jpg",
+  "https://dfskuae.ae/",
+  "https://www.drivearabia.com/news/2024/01/23/fengon-suv-range-launched-by-dfsk-green-motors/",
+  "https://www.zigwheels.ae/new-cars/dfsk/fengon-ix7/specifications",
+  "https://www.drivearabia.com/carprices/uae/dfsk/dfsk-fengon-ix7/2026/",
+  "https://www.suparide.ae/DFSK/Fengon-ix7/Standard/HYP001329",
+  "https://www.bitauto.com/en-ae/dfsk/ix7/config/",
+  "https://carprices.ae/brands/dfsk/2026/fengon-ix7/base"
+ ],
+ "variants": [
+  {
+   "name": "2.0T Standard 4WD",
+   "price": 89000,
+   "vat_incl": true,
+   "price_source": "https://dfskuae.ae/",
+   "f": {},
+   "adds": [],
+   "note": "The only trim we found, a seven-seat automatic with adaptive headlights."
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://www.drivearabia.com/news/2024/01/23/fengon-suv-range-launched-by-dfsk-green-motors/"
+  },
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/dfsk/dfsk-fengon-ix7/2026/"
+  },
+  "warranty": {
+   "url": "https://dfskuae.ae/"
+  }
+ },
+ "warranty": {
+  "years": 7,
+  "km": 150000,
+  "text": "7 years or 150,000 km, whichever comes first"
+ },
+ "summary": "A large seven-seat petrol SUV for families who want space and a long warranty for under AED 90,000. The cover runs seven years or 150,000 km. We found no crash test and phone support is not confirmed, so also see the Jetour X70, which is cheaper and has a stronger brand.",
+ "good": [
+  "Seven seats for AED 89,000",
+  "Warranty of seven years or 150,000 km",
+  "360 degree camera and panoramic roof",
+  "Price includes registration",
+  "Three years of roadside assistance"
+ ],
+ "bad": [
+  "No crash test found",
+  "Apple CarPlay and Android Auto not confirmed",
+  "Uses about 9.2 litres per 100 km",
+  "Few used ones, so resale is uncertain",
+  "Boot of 450 litres, small for its length"
+ ]
+}

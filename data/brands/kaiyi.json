@@ -1,0 +1,118 @@
+{
+ "id": "kaiyi",
+ "name": "Kaiyi",
+ "group": "An investment company backed by the Chinese city of Yibin owns about 81%, and the carmaker Chery owns 18%",
+ "ownership": "mixed",
+ "founded": 2014,
+ "global_sales_2025": null,
+ "sales_2026_ytd": "It sent 51,942 cars to dealers from January to October 2026, according to the China Passenger Car Association. We found no figure for sales to buyers worldwide.",
+ "countries": 57,
+ "markets_note": "Kaiyi says it sells in 57 countries with 60 partners and more than 500 sales outlets. Its markets include the Gulf, Central Asia and Latin America.",
+ "financial_health": [
+  "2026-12: Dealers received 3,321 Kaiyi cars in October, 54.7% fewer than a year earlier, according to the China Passenger Car Association.",
+  "2026-06: The UAE dealer, Legend, added an all-wheel-drive version and a plug-in hybrid version of the X7.",
+  "2026-01: Kaiyi made and sold more than 100,000 cars in 2025, according to the city of Yibin.",
+  "2026-01: Kaiyi said its exports rose by 233% in 2025.",
+  "2025-11: A company filing showed that Chery holds 18%, but we could not confirm any profit figure for Kaiyi itself."
+ ],
+ "exit_risk": 3,
+ "exit_risk_why": [
+  "Its main owner is backed by the city of Yibin, and Chery still holds a share.",
+  "Only one service centre is published for the whole UAE.",
+  "Its monthly sales go up and down a lot.",
+  "The UAE dealer added new models in 2026 and lists showrooms in Dubai and Abu Dhabi."
+ ],
+ "uae": {
+  "distributor": "Legend Multi Motors, part of Legend Holding Group",
+  "since": "2024-02",
+  "showrooms": 2,
+  "service_centres": 1,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "warranty_vehicle": {
+   "years": 5,
+   "km": 150000,
+   "text": "The car is covered for 5 years or 150,000 km. Some engine and gearbox parts get 10 years or 1,000,000 km, while some other parts have shorter cover.",
+   "headline": {
+    "years": 10,
+    "km": 1000000,
+    "covers": "some engine and gearbox parts"
+   }
+  },
+  "warranty_battery": {
+   "years": null,
+   "km": null,
+   "text": "We found no published cover for the main battery of the X7 plug-in hybrid in the UAE."
+  },
+  "service_plan": "The current offer includes servicing for 3 years or 60,000 km. The published workshop is in Ras Al Khor, Dubai.",
+  "roadside": "The current offer includes two years of roadside help.",
+  "home_charger": null,
+  "offers": "A limited offer includes three months of fuel, ceramic coating, insurance, registration and window tinting. We found no end date, so ask whether it still runs and for which models.",
+  "ota_updates": "unknown",
+  "ota_note": "We found no schedule for software updates in the UAE.",
+  "carplay": "some",
+  "android_auto": "some",
+  "arabic_ui": "partial",
+  "app": null,
+  "website": "https://www.kaiyi.ae/"
+ },
+ "resale_evidence": [
+  "2026-12: A 2024 X7 Flagship made for the Gulf, with 90,523 km, was advertised at AED 53,950 on DubiCars.",
+  "2026-12: A 2026 X7 for the Gulf with 20,224 km was advertised at AED 89,950, close to the AED 94,000 to AED 97,000 launch price of the two-litre version.",
+  "Both are asking prices, not completed sales, and the older car has a high mileage."
+ ],
+ "reliability_evidence": [
+  "The car guide DriveArabia rates the X7 4 out of 5 for reliability, but has no score for the X3 Pro.",
+  "The dealer publishes a list of the engine and gearbox parts that its long warranty covers.",
+  "There is little experience in the UAE with the all-wheel-drive and plug-in X7 launched in June 2026."
+ ],
+ "pros": [
+  "Engineering ties with Chery",
+  "Long cover on some engine and gearbox parts",
+  "Showrooms in Dubai and Abu Dhabi",
+  "Arabic screens in the X3 Pro"
+ ],
+ "cons": [
+  "Only one published service centre",
+  "Few used cars to judge resale by",
+  "Battery cover of the plug-in is unclear",
+  "Names of the X7 trims differ between sources"
+ ],
+ "sources": [
+  "https://www.kaiyi.ae/",
+  "https://www.kaiyi.ae/models",
+  "https://www.kaiyi.ae/we-are-kaiyi",
+  "https://www.kaiyi.ae/contact-us",
+  "https://www.kaiyi.ae/service-booking",
+  "https://www.kaiyi.ae/warranty",
+  "https://www.kaiyi.ae/offers",
+  "https://www.kaiyi.ae/downloads/KAIYI%20X3%20Pro%20Specs.pdf",
+  "https://www.kaiyi.ae/downloads/KAIYI%20X7%20Specs.pdf",
+  "https://www.kaiyi.ae/downloads/KAIYI%20E5%20Specs.pdf",
+  "https://www.prnewswire.co.uk/news-releases/kaiyi-auto-brand-is-launched-in-the-uae-under-the-burj-khalifa-302054767.html",
+  "https://www.globenewswire.com/news-release/2026/07/17/3329257/0/en/kaiyi-x7-hybrid-and-x7-awd-launch-in-the-uae-as-brand-expands-its-global-footprint.html",
+  "https://www.dubicars.com/news/2026-kaiyi-x7-x3-pro-price-reveal-new-showroom-dubai.html",
+  "https://www.drivearabia.com/carprices/uae/kaiyi/kaiyi-x7/2026/",
+  "https://www.drivearabia.com/carprices/uae/kaiyi/kaiyi-x3-pro/2026/",
+  "https://www.dubicars.com/dubai/used/kaiyi/x7",
+  "https://www.dubicars.com/2024-kaiyi-x7-2024-agency-warranty-l-aed-1057-monthly-1042522.html",
+  "https://www.kaiyiglobal.com/about-us",
+  "https://static.cninfo.com.cn/finalpage/2025-11-22/1224819426.PDF",
+  "https://ybsrd.gov.cn/contents/47/8962.html",
+  "https://www.globenewswire.com/news-release/2026/01/30/3229205/0/en/kaiyi-auto-exports-surge-233-in-2025-leading-chinese-brands-in-overseas-growth.html",
+  "https://auto.gasgoo.com/qcxl/article/82250.html",
+  "https://auto.gasgoo.com/qcxl/article/79038.html"
+ ],
+ "calib": {
+  "flagship": "kaiyi-x7-petrol",
+  "group_short": "Backed by Yibin city, Chery owns 18%",
+  "dealer_short": "Legend Multi Motors",
+  "resale": 3.8,
+  "resale_why": "Some used X7s are for sale, but prices depend heavily on age, mileage and engine, and few plug-in versions can be compared.",
+  "reliability": 5.0,
+  "reliability_why": "The X7 has a decent guide rating and a published list of covered parts, but there is little long-term evidence on the newer versions.",
+  "bottom_line": "The X7 suits families who need five or seven seats. Only one service centre is published, and the battery cover of the plug-in hybrid is unclear."
+ }
+}

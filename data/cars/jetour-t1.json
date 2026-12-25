@@ -1,0 +1,166 @@
+{
+ "id": "jetour-t1",
+ "brand": "jetour",
+ "name": "Jetour T1 (2.0T petrol)",
+ "url": "https://www.jetouruae.com/en/new-models/jetour-t1/",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-12",
+ "price_aed": {
+  "from": 99000,
+  "to": 124000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/jetour/jetour-t1/2027/",
+  "note": "Prices come from listing and review sites, which differ by several thousand dirhams, so ask for a quote including VAT."
+ },
+ "trims": [
+  "Comfort 2WD",
+  "Luxury 4WD",
+  "Flagship 2WD"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 70,
+ "fuel_l100": 6.8,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 251,
+ "torque_nm": 390,
+ "accel_0_100": 8.6,
+ "drive": "FWD/AWD",
+ "dims": {
+  "l": 4705,
+  "w": 1967,
+  "h": 1843,
+  "wb": 2800
+ },
+ "boot_l": 574,
+ "frunk_l": 0,
+ "ground_mm": 199,
+ "tow_kg": 1600,
+ "ncap": {
+  "body": "ASEAN NCAP",
+  "stars": 5,
+  "year": 2026,
+  "note": "87.66 pts (adult 38.09/40), 2.0T, 2021-2025 protocol"
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "8 speakers, or Sony with 9 on the Luxury",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "The crash test is from Southeast Asia and is easier than Euro NCAP. The fuel figure is for two-wheel drive, and the four-wheel-drive Luxury uses more.",
+ "sources": [
+  "https://www.jetouruae.com/en/new-models/jetour-t1/",
+  "https://www.jetouruae.com/static/pdfs/t1-compressed.pdf",
+  "https://www.drivearabia.com/carprices/uae/jetour/jetour-t1/2027/",
+  "https://carswitch.com/uae/new-cars/jetour/t1",
+  "https://www.yallamotor.com/news/jetour-t1-suv-launch-uae-features-pricing-hybrid-9667",
+  "http://www.aseancap.org/x/result.php?slug=jetour-t1"
+ ],
+ "variants": [
+  {
+   "name": "Comfort 2WD",
+   "price": 99000,
+   "price_source": "https://www.drivearabia.com/carprices/uae/jetour/jetour-t1/2027/",
+   "accel_0_100": 8.6,
+   "drive": "FWD",
+   "f": {
+    "pano_roof": false,
+    "audio": "8 speakers",
+    "awd": false,
+    "offroad_modes": false
+   },
+   "note": "It has cooled front seats, a 12.8-inch screen and wireless Apple CarPlay and Android Auto. Curtain airbags are missing.",
+   "adds": []
+  },
+  {
+   "name": "Luxury 4WD",
+   "price": 124000,
+   "price_source": "https://carswitch.com/uae/new-cars/jetour/t1",
+   "accel_0_100": 8.8,
+   "drive": "AWD",
+   "f": {
+    "pano_roof": true,
+    "audio": "Sony, 9 speakers",
+    "awd": true,
+    "offroad_modes": true
+   },
+   "adds": [
+    "Four-wheel drive with off-road modes",
+    "Curtain airbags",
+    "Emergency braking and adaptive cruise control",
+    "Panoramic roof",
+    "15.6-inch screen and Sony sound",
+    "Memory for the driver's seat"
+   ],
+   "fuel_l100": 7.3
+  },
+  {
+   "name": "Flagship 2WD",
+   "accel_0_100": 8.6,
+   "drive": "FWD",
+   "f": {
+    "pano_roof": false,
+    "audio": "8 speakers",
+    "awd": false,
+    "offroad_modes": false
+   },
+   "adds": [
+    "20-inch wheels",
+    "Sporty body kit",
+    "Better speakers as an option",
+    "Nicer upholstery as an option"
+   ],
+   "note": "Despite its name, this is a Comfort with styling extras, without the Luxury's equipment. No UAE price is published."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/jetour/jetour-t1/2027/",
+   "note": "This is for two-wheel drive, and the four-wheel-drive car uses about 7.3 litres per 100 km."
+  }
+ },
+ "summary": "A boxy petrol SUV for families who like the off-road look and want an easy resale. The Luxury gets four-wheel drive, a panoramic roof and Sony sound. Avoid the cheaper Comfort if safety matters, as it lacks curtain airbags and the driver assistance features.",
+ "good": [
+  "Five-star regional crash test from 2026",
+  "Boot of 574 litres, larger than average",
+  "Cooled front seats and 360 degree camera included",
+  "Arabic menus and voice control",
+  "6-year warranty with no km limit"
+ ],
+ "bad": [
+  "No curtain airbags on the Comfort",
+  "Four-wheel drive only on the Luxury",
+  "No low gears for serious off-road driving",
+  "Some owners report screen faults and parts delays",
+  "Slower than some rivals, despite 251 hp"
+ ]
+}

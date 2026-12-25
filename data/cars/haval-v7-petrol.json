@@ -1,0 +1,162 @@
+{
+ "id": "haval-v7-petrol",
+ "brand": "gwm",
+ "name": "Haval V7 (petrol)",
+ "url": "https://gwmuae.com/Haval/V7",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-02",
+ "price_aed": {
+  "from": 109900,
+  "to": 119900,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://alnaboodah.com/en/Media/gwm-accelerates-uae-growth-with-expanding-suv-and-off-road-line-up-with-al-naboodah-group",
+  "note": "Sources disagree on whether the starting price includes VAT, and for the High it is not clear."
+ },
+ "trims": [
+  "Medium",
+  "High"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 60,
+ "fuel_l100": 8.1,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 228,
+ "torque_nm": 380,
+ "accel_0_100": 8.5,
+ "drive": "AWD",
+ "dims": {
+  "l": 4800,
+  "w": 1950,
+  "h": 1843,
+  "wb": 2738
+ },
+ "boot_l": 586,
+ "frunk_l": 0,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": {
+  "body": null,
+  "stars": null,
+  "year": null,
+  "note": "Not counted: Euro NCAP 5★ 2026 exists, but Euro NCAP lists the hybrid and plug-in only, not this petrol."
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": null,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "8 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "The dealer has also mentioned a two-wheel-drive car without saying which trim it is. Check that the one you are quoted has four-wheel drive.",
+ "sources": [
+  "https://gwmuae.com/Haval/V7",
+  "https://gwmuae.com/Static/pdf/V7.pdf",
+  "https://alnaboodah.com/en/Media/gwm-accelerates-uae-growth-with-expanding-suv-and-off-road-line-up-with-al-naboodah-group",
+  "https://www.alnaboodah.com/Media/gwm-expands-its-suv-lineup-with-the-launch-of-the-bold-new-haval-v7",
+  "https://www.drivearabia.com/carprices/uae/haval/haval-v7/2027/",
+  "https://www.carbuy.ae/en/haval/v7/",
+  "https://www.euroncap.com/assessments/gwm/h7/1272/",
+  "https://www.bitauto.com/global/haval/raptor/config/",
+  "https://web.archive.org/web/20260710172236/https://gwmuae.com/Haval/V7",
+  "https://www.zigwheels.ae/new-cars/haval/v7/specifications"
+ ],
+ "variants": [
+  {
+   "name": "Medium",
+   "price": 109900,
+   "vat_incl": true,
+   "price_source": "https://alnaboodah.com/en/Media/gwm-accelerates-uae-growth-with-expanding-suv-and-off-road-line-up-with-al-naboodah-group",
+   "adds": [],
+   "note": "A UAE car site lists it with four-wheel drive. Confirm this before you pay."
+  },
+  {
+   "name": "High",
+   "price": 119900,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/haval/haval-v7/2027/",
+   "f": {
+    "hud": true,
+    "diff_lock": true,
+    "audio": "Love Sound, 10 speakers"
+   },
+   "adds": [
+    "Locking rear differential",
+    "Head-up display",
+    "Adaptive cruise control",
+    "Driver's seat memory",
+    "Automatic parking"
+   ],
+   "note": "Worth the extra for sand driving, as the locking differential comes only here."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/haval/haval-v7/2027/",
+   "note": "The test is not named, and a UAE car site used about 9.5 litres in mostly city driving."
+  },
+  "price_vat": {
+   "url": "https://web.archive.org/web/20260710172236/https://gwmuae.com/Haval/V7",
+   "note": "The brand's own page and the dealer's article disagree on whether VAT is included."
+  },
+  "f.pano_roof": {
+   "url": "https://gwmuae.com/Haval/V7",
+   "note": "A UAE listing site shows a sunroof on the Medium, and the South African sheet has the panoramic roof on every petrol trim."
+  },
+  "f.carplay": {
+   "url": "https://www.zigwheels.ae/new-cars/haval/v7/specifications",
+   "note": "This comes from the South African sheet for the same car, as the UAE brochure does not mention it."
+  },
+  "f.aa": {
+   "url": "https://www.zigwheels.ae/new-cars/haval/v7/specifications",
+   "note": "This comes from the South African sheet for the same car, as the UAE brochure does not mention it."
+  }
+ },
+ "summary": "A boxy five-seat petrol SUV for people who also take trips into the desert. Even the AED 109,900 Medium has cooled seats, a cooled armrest box and a 360 degree camera. The locking rear differential and adaptive cruise control need the High, and we found no crash test for the petrol car.",
+ "good": [
+  "Cooled seats and cooled armrest box",
+  "Locking rear differential on the High",
+  "Boot of 586 litres, larger than average",
+  "Drives through 580 mm of water",
+  "Warranty of 6 years or 200,000 km"
+ ],
+ "bad": [
+  "No crash test found for the petrol car",
+  "Used 9.5 litres per 100 km in city testing",
+  "No adaptive cruise control on the Medium",
+  "Less power than most similar SUVs, 228 hp"
+ ],
+ "calib": {
+  "reliability": 5.0,
+  "reliability_why": "We found little about how Haval cars last here. The good reports are about Tank, which has the same maker.",
+  "resale": 4.5,
+  "resale_why": "We found few used prices for Haval cars. YallaMotor says Chinese brands keep about 50% to 55% of their value after three years."
+ }
+}

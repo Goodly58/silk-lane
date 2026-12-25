@@ -1,0 +1,133 @@
+{
+ "id": "maxus-t90",
+ "brand": "maxus",
+ "name": "Maxus T90",
+ "url": "https://maxus.ae/PICKUP/T90",
+ "body": "Pickup",
+ "size": "Full-size",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-02",
+ "price_aed": {
+  "from": 96000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://maxus.ae/PICKUP/T90",
+  "note": "The dealer's starting price includes VAT, and no price is given for the Executive Luxury."
+ },
+ "trims": [
+  "Executive 4x4 AT",
+  "Executive Luxury 4x4 AT"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 75,
+ "fuel_l100": null,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 215,
+ "torque_nm": 480,
+ "accel_0_100": 10.5,
+ "drive": "AWD",
+ "dims": {
+  "l": 5365,
+  "w": 1900,
+  "h": 1814,
+  "wb": 3155
+ },
+ "boot_l": null,
+ "frunk_l": 0,
+ "ground_mm": 215,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "6 speakers",
+  "awd": true,
+  "diff_lock": true,
+  "offroad_modes": null
+ },
+ "note": "The dealer describes a turbo petrol engine, but its sheet lists the power without naming the fuel. Have the fuel type and the locking differential written on your order.",
+ "sources": [
+  "https://maxus.ae/PICKUP/T90",
+  "https://maxus.ae/Static/pdf/T90.pdf",
+  "https://www.zigwheels.ae/new-cars/maxus/t90",
+  "https://motorclash.com/cars/maxus-t90/",
+  "https://www.khaleejtimes.com/kt-network/maxus-unveils-four-all-new-models-at-al-naboodah-mobility-fest-2025",
+  "https://uae.yallamotor.com/new-cars/maxus/t90/2026/2-0t-luxury-4x4-petrol"
+ ],
+ "variants": [
+  {
+   "name": "Executive 4x4 AT",
+   "price": 96000,
+   "vat_incl": true,
+   "price_source": "https://maxus.ae/PICKUP/T90",
+   "adds": [],
+   "note": "It has a front sunroof, six airbags, a locking differential and a powered driver's seat. The acceleration time comes from a car site, not from Maxus."
+  },
+  {
+   "name": "Executive Luxury 4x4 AT",
+   "price": null,
+   "vat_incl": null,
+   "price_source": null,
+   "f": {
+    "diff_lock": null
+   },
+   "adds": [
+    "Black interior",
+    "Red stitching"
+   ],
+   "note": "Its sheet does not confirm the locking differential, so ask before paying more for this trim."
+  }
+ ],
+ "refs": {
+  "fuel_tank_l": {
+   "url": "https://uae.yallamotor.com/new-cars/maxus/t90/2026/2-0t-luxury-4x4-petrol"
+  },
+  "f.carplay": {
+   "url": "https://www.zigwheels.ae/new-cars/maxus/t90",
+   "note": "The maker's global page for the T90 also lists it."
+  },
+  "f.aa": {
+   "url": "https://www.zigwheels.ae/new-cars/maxus/t90",
+   "note": "The maker's global page for the T90 also lists it."
+  }
+ },
+ "summary": "A four-wheel-drive pickup with an eight-speed automatic, for drivers who want both work ability and some comfort. It has six airbags, a surround camera and CarPlay for AED 96,000, plus six service centres behind it. Confirm the fuel type before ordering, because the dealer's own papers leave it unclear.",
+ "good": [
+  "Four-wheel drive on both trims",
+  "Six airbags on the Executive trim",
+  "Camera view all round the car",
+  "Apple CarPlay and Android Auto",
+  "Six service centres in the UAE"
+ ],
+ "bad": [
+  "No crash test found",
+  "Fuel type is unclear in the dealer's papers",
+  "Fuel use and towing limit not published",
+  "No price for the Executive Luxury trim"
+ ]
+}

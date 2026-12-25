@@ -1,0 +1,152 @@
+{
+ "id": "nio-es8",
+ "brand": "nio",
+ "name": "NIO EL8 (ES8)",
+ "url": "https://www.nio.ae/en/models/el8",
+ "body": "SUV",
+ "size": "Full",
+ "powertrain": "BEV",
+ "seats": [
+  6
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-10",
+ "price_aed": {
+  "from": 359900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.nio.ae/en/models/el8",
+  "note": "The price includes VAT and the battery, and has not changed since the 2024 launch."
+ },
+ "trims": [
+  "Single trim, 100 kWh"
+ ],
+ "battery_kwh": [
+  100
+ ],
+ "range_km": {
+  "value": 515,
+  "cycle": "NEDC"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 240,
+ "v800": false,
+ "ac_kw": 11,
+ "power_hp": 644,
+ "torque_nm": 850,
+ "accel_0_100": 4.1,
+ "drive": "AWD",
+ "dims": {
+  "l": 5099,
+  "w": 1989,
+  "h": 1750,
+  "wb": 3070
+ },
+ "boot_l": 810,
+ "frunk_l": null,
+ "ground_mm": 160,
+ "tow_kg": null,
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "No Euro NCAP/ANCAP rating found for 2nd-gen ES8/EL8"
+ },
+ "f": {
+  "carplay": false,
+  "aa": false,
+  "hud": true,
+  "massage": null,
+  "vent_seats": true,
+  "air_susp": true,
+  "lidar": true,
+  "noa": false,
+  "v2l": null,
+  "fridge": true,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": null,
+  "audio": "Surround sound",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "It is the second generation of the ES8, from 2023, and is sold here as the EL8. It is the only NIO left in the UAE, and the number of service centres is not published.",
+ "sources": [
+  "https://www.nio.ae/en/models/el8",
+  "https://www.drivearabia.com/carprices/uae/nio/",
+  "https://www.arabianbusiness.com/lifestyle/cars-boats/chinese-ev-maker-nio-makes-middle-east-debut-with-uae-launch",
+  "https://uae.dubizzle.com/motors/used-cars/nio/",
+  "https://cdn.sanity.io/files/lt8mlrnh/production/3a94759a5c7e25b13d442fa206e08ad773fd718e.pdf",
+  "https://cdn.sanity.io/files/lt8mlrnh/production/b47b87c19fe9cee8a51e3e5240e06d9f941d9e89.pdf",
+  "https://www.nio.com/de_DE/el8"
+ ],
+ "variants": [
+  {
+   "name": "EL8 100 kWh",
+   "price": 359900,
+   "vat_incl": true,
+   "price_source": "https://uae.yallamotor.com/new-cars/nio/el8",
+   "note": "This is the only trim in the UAE. Car sites disagree slightly on its power, with 644 hp on one and 653 hp on another.",
+   "adds": []
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://cdn.sanity.io/files/lt8mlrnh/production/3a94759a5c7e25b13d442fa206e08ad773fd718e.pdf",
+   "note": "This is the space behind the second row, including 25 litres under the floor."
+  },
+  "boot_l_third": {
+   "url": "https://cdn.sanity.io/files/lt8mlrnh/production/3a94759a5c7e25b13d442fa206e08ad773fd718e.pdf",
+   "note": "This is the space behind the third row."
+  },
+  "ground_mm": {
+   "url": "https://cdn.sanity.io/files/lt8mlrnh/production/3a94759a5c7e25b13d442fa206e08ad773fd718e.pdf",
+   "note": "This is with the air suspension in its normal position, and it can be raised."
+  },
+  "dc_kw": {
+   "url": "https://cdn.sanity.io/files/lt8mlrnh/production/3a94759a5c7e25b13d442fa206e08ad773fd718e.pdf"
+  },
+  "ac_kw": {
+   "url": "https://cdn.sanity.io/files/lt8mlrnh/production/3a94759a5c7e25b13d442fa206e08ad773fd718e.pdf"
+  },
+  "f.carplay": {
+   "url": "https://cdn.sanity.io/files/lt8mlrnh/production/b47b87c19fe9cee8a51e3e5240e06d9f941d9e89.pdf",
+   "note": "Neither the UAE manual nor the UAE brochure mentions phone mirroring, so we take it as missing."
+  },
+  "f.aa": {
+   "url": "https://cdn.sanity.io/files/lt8mlrnh/production/b47b87c19fe9cee8a51e3e5240e06d9f941d9e89.pdf",
+   "note": "Neither the UAE manual nor the UAE brochure mentions phone mirroring, so we take it as missing."
+  },
+  "f.cam360": {
+   "url": "https://cdn.sanity.io/files/lt8mlrnh/production/3a94759a5c7e25b13d442fa206e08ad773fd718e.pdf"
+  },
+  "f.vent_seats": {
+   "url": "https://www.nio.ae/en/models/el8"
+  },
+  "dims.w": {
+   "url": "https://www.nio.com/de_DE/el8"
+  }
+ },
+ "boot_l_third": 265,
+ "summary": "A large six-seat electric SUV for families who want luxury and strong acceleration and can charge at home. It brings air suspension, a fridge and 644 hp. At about 350 km in summer it suits city life better than long trips, and the Li Auto L9 costs less and has a petrol engine to help.",
+ "good": [
+  "Air suspension for a smoother ride",
+  "Reaches 100 km/h in 4.1 seconds",
+  "Boot of 810 litres behind the second row",
+  "Fridge, cooled seats and head-up display",
+  "Battery covered for 8 years or 160,000 km"
+ ],
+ "bad": [
+  "About 350 km in summer",
+  "CarPlay and Android Auto not mentioned in NIO's UAE papers",
+  "A newer generation exists but is not sold here",
+  "No crash test found",
+  "Likely to lose value quickly"
+ ]
+}

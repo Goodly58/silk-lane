@@ -1,0 +1,178 @@
+{
+ "id": "exeed-rx",
+ "brand": "exeed",
+ "name": "Exeed RX PHEV",
+ "url": "https://exeed-uae.com/en/models/rx-phev",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "PHEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-04",
+ "price_aed": {
+  "from": 129999,
+  "to": 164999,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://exeed-uae.com/en/models/rx-phev",
+  "note": "Matte paint adds AED 5,000 to either trim."
+ },
+ "trims": [
+  "Comfort FWD 129,999",
+  "Comfort Matte 134,999",
+  "Prestige AWD 164,999",
+  "Prestige Matte 169,999"
+ ],
+ "battery_kwh": [
+  19.27,
+  34.46
+ ],
+ "range_km": {
+  "value": 150,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": 150,
+ "total_range_km": 1100,
+ "fuel_tank_l": 70,
+ "fuel_l100": 6.8,
+ "dc_kw": 74,
+ "v800": false,
+ "ac_kw": 6.6,
+ "power_hp": 597,
+ "torque_nm": 915,
+ "accel_0_100": 4.9,
+ "drive": "AWD",
+ "dims": {
+  "l": 4775,
+  "w": 1920,
+  "h": 1671,
+  "wb": 2800
+ },
+ "boot_l": 660,
+ "frunk_l": null,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": null,
+  "note": "Per EXEED UAE site; year n/a",
+  "tested": "Only the dealer mentions these stars, without a year, and we found no test report.",
+  "other": true
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": null,
+  "fridge": true,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "Sony, 8 or 14 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The five stars in the Chinese crash test come from the dealer, who gives no year, and that test is easier than the European one. Ask for the Comfort's power and acceleration in writing, because the UAE brochure does not give them.",
+ "sources": [
+  "https://exeed-uae.com/en/models/rx-phev",
+  "https://exeed-uae.com/brochures/EXEED_RX-PHEV_2026_Brochure_Landscape_v1.1.pdf",
+  "https://www.drivearabia.com/news/2025/04/14/exeed-launches-ev-and-hybrid-line-up-in-uae-with-new-flagship-showroom-in-abu-dhabi/",
+  "https://d1808tt1x3ilfu.cloudfront.net/revamp/RXPHEV_2026_A4_web_brochure_eng_2_1_59f4e3cef7.pdf",
+  "https://www.dubicars.com/news/exeed-rx-hybrid-launch-uae.html",
+  "https://syarah.com/carsguide/en/specs-2026-exeed-rx/"
+ ],
+ "variants": [
+  {
+   "name": "PHEV Comfort",
+   "price": 129999,
+   "price_source": "https://exeed-uae.com/en/models/rx-phev",
+   "battery_kwh": 19.27,
+   "range_km": {
+    "value": 80,
+    "cycle": "WLTC"
+   },
+   "ev_range_km": 80,
+   "ev_cycle": "WLTC",
+   "total_range_km": 1300,
+   "drive": "FWD",
+   "f": {
+    "awd": false,
+    "audio": "Sony, 8 speakers"
+   },
+   "note": "It has front-wheel drive and a simpler head-up display. The dealer does not publish its power or acceleration.",
+   "unknown": [
+    "accel_0_100",
+    "power_hp",
+    "torque_nm"
+   ],
+   "adds": []
+  },
+  {
+   "name": "PHEV Prestige",
+   "price": 164999,
+   "price_source": "https://exeed-uae.com/en/models/rx-phev",
+   "battery_kwh": 34.46,
+   "range_km": {
+    "value": 150,
+    "cycle": "WLTC"
+   },
+   "ev_range_km": 150,
+   "ev_cycle": "WLTC",
+   "total_range_km": 1100,
+   "power_hp": 596,
+   "accel_0_100": 4.9,
+   "drive": "AWD",
+   "f": {
+    "awd": true,
+    "audio": "Sony, 14 speakers"
+   },
+   "adds": [
+    "Four-wheel drive",
+    "Bigger battery, about 120 km in summer",
+    "Larger head-up display",
+    "Automatic parking and side sensors",
+    "Electrically adjusted steering column"
+   ],
+   "note": "The UAE site lists 596 hp and 4.9 seconds to 100 km/h for this trim."
+  }
+ ],
+ "refs": {
+  "torque_nm": {
+   "url": "https://d1808tt1x3ilfu.cloudfront.net/revamp/RXPHEV_2026_A4_web_brochure_eng_2_1_59f4e3cef7.pdf",
+   "note": "This is for the four-wheel-drive Prestige and comes from Exeed Kuwait, which lists slightly more power than the UAE site."
+  },
+  "fuel_tank_l": {
+   "url": "https://www.dubicars.com/news/exeed-rx-hybrid-launch-uae.html",
+   "note": "A UAE listing site also gives 70 litres."
+  },
+  "boot_l": {
+   "url": "https://syarah.com/carsguide/en/specs-2026-exeed-rx/",
+   "note": "This is probably measured to the roof, because the petrol RX has the same 660 litres in China but 500 litres in the UAE."
+  }
+ },
+ "summary": "A five-seat plug-in hybrid SUV with plenty of comfort equipment for families who can charge at home. The Prestige covers about 120 km on electricity in summer and has four-wheel drive. The cheaper Comfort manages about 64 km, less than the similarly priced Jetour T1 i-DM.",
+ "good": [
+  "Up to 120 km on electricity in summer",
+  "Massage seats, cooled seats and fridge on both trims",
+  "Battery warranty of eight years or 160,000 km",
+  "Five stars in the Chinese crash test",
+  "Arabic menus and voice control"
+ ],
+ "bad": [
+  "Comfort covers only about 64 km on electricity",
+  "Four-wheel drive costs AED 35,000 more",
+  "Boot size probably measured to the roof",
+  "Software updates need a workshop visit",
+  "Owners report long waits for body parts"
+ ]
+}

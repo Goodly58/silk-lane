@@ -1,0 +1,159 @@
+{
+ "id": "dongfeng-rich-7",
+ "brand": "dongfeng",
+ "name": "Dongfeng Rich 7",
+ "url": "https://dongfeng-uae.com/rich-7/",
+ "body": "Pickup",
+ "size": "Large",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-06",
+ "price_aed": {
+  "from": 63500,
+  "to": 89900,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://uae.icartea.com/en/newcars/dongfeng/dongfeng-rich-7/specifications-comparison",
+  "note": "Two listing sites agree on all three prices."
+ },
+ "trims": [
+  "Z72A MT",
+  "Z73A AT",
+  "Z75A AT 4WD"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 73,
+ "fuel_l100": 8.8,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 225,
+ "torque_nm": 360,
+ "accel_0_100": null,
+ "drive": "RWD",
+ "dims": {
+  "l": 5287,
+  "w": 1850,
+  "h": 1832,
+  "wb": 3150
+ },
+ "boot_l": null,
+ "frunk_l": null,
+ "ground_mm": 219,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "4 speakers, or 6 on the Z73A",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The dealer's sheet does not say which engine each trim has. A listing site gives all three the same 2.0 petrol engine.",
+ "sources": [
+  "https://dongfeng-uae.com/rich-7/",
+  "https://dongfeng-uae.com/wp-content/uploads/2026/10/Rich-7-Brochure.pdf",
+  "https://dongfeng-uae.com/models/",
+  "https://carswitch.com/uae/new-cars/dongfeng/rich-7",
+  "https://uae.icartea.com/en/newcars/dongfeng/dongfeng-rich-7/specifications-comparison",
+  "https://www.zigwheels.ae/new-cars/dongfeng/rich-7",
+  "https://auto.ae/catalog/dongfeng/rich_7/2022-2025/pickup-double-cab/"
+ ],
+ "variants": [
+  {
+   "name": "Z72A MT",
+   "price": 63500,
+   "vat_incl": null,
+   "price_source": "https://uae.icartea.com/en/newcars/dongfeng/dongfeng-rich-7/specifications-comparison",
+   "f": {
+    "audio": "4 speakers"
+   },
+   "adds": [],
+   "note": "It has two-wheel drive, a six-speed manual gearbox, fabric seats, manual air conditioning and 16-inch wheels."
+  },
+  {
+   "name": "Z73A AT",
+   "price": 89900,
+   "vat_incl": null,
+   "price_source": "https://uae.icartea.com/en/newcars/dongfeng/dongfeng-rich-7/specifications-comparison",
+   "f": {
+    "audio": "6 speakers"
+   },
+   "adds": [
+    "Eight-speed automatic gearbox",
+    "Sunroof",
+    "Leather seats",
+    "Electric front seats",
+    "Automatic air conditioning",
+    "18-inch wheels"
+   ],
+   "note": "This is the comfortable one, but it has two-wheel drive."
+  },
+  {
+   "name": "Z75A AT 4WD",
+   "price": 89900,
+   "vat_incl": null,
+   "price_source": "https://uae.icartea.com/en/newcars/dongfeng/dongfeng-rich-7/specifications-comparison",
+   "drive": "AWD",
+   "f": {
+    "awd": true,
+    "diff_lock": null,
+    "offroad_modes": null,
+    "audio": "4 speakers"
+   },
+   "adds": [
+    "Four-wheel drive",
+    "Side steps"
+   ],
+   "note": "It keeps the automatic gearbox, sunroof and leather. You go back to manual air conditioning and a driver's seat you adjust by hand."
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://truckandfleetme.com/news/dongfeng-rich-7-pickup-debuts-in-the-uae/",
+   "note": "A UAE trade magazine reported the launch on 30 June 2025."
+  },
+  "fuel_l100": {
+   "url": "https://auto.ae/catalog/dongfeng/rich_7/2022-2025/pickup-double-cab/",
+   "note": "The source does not say which test this figure comes from."
+  }
+ },
+ "summary": "A plain double-cab pickup for work, sold from AED 63,500 with a manual gearbox. Both automatics cost AED 89,900, so you choose between more comfort and four-wheel drive for the same money. Only two airbags are listed and no crash test was found, and the cheaper JAC T8 comes from a stronger brand here.",
+ "good": [
+  "Manual costs far less than the average pickup",
+  "Four-wheel drive available at AED 89,900",
+  "225 hp, slightly above the pickup average",
+  "About 710 km on a tank",
+  "Full-size spare wheel"
+ ],
+ "bad": [
+  "No crash test found",
+  "Only two airbags listed",
+  "Apple CarPlay and Android Auto not confirmed",
+  "Likely to lose value fast",
+  "Only two service centres in the UAE"
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "id": "kaiyi-x7-phev",
+ "brand": "kaiyi",
+ "name": "Kaiyi X7 PHEV",
+ "url": "https://www.kaiyi.ae/models",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "PHEV",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-06",
+ "price_aed": {
+  "from": null,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": null,
+  "note": "We found no cash price for a new one in the UAE."
+ },
+ "trims": [
+  "1.5T PHEV"
+ ],
+ "battery_kwh": [
+  22.5
+ ],
+ "range_km": {
+  "value": 150,
+  "cycle": "CLTC"
+ },
+ "ev_range_km": 150,
+ "total_range_km": 1200,
+ "fuel_tank_l": 60,
+ "fuel_l100": null,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 355,
+ "torque_nm": 530,
+ "accel_0_100": 7.9,
+ "drive": "FWD",
+ "dims": {
+  "l": 4738,
+  "w": 1968,
+  "h": 1708,
+  "wb": 2820
+ },
+ "boot_l": 518,
+ "frunk_l": null,
+ "ground_mm": 186,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": null,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": null,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": null,
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "Many figures come from the same car in China and the Philippines, because the UAE dealer publishes few. Ask for the battery size in writing.",
+ "sources": [
+  "https://www.kaiyi.ae/models",
+  "https://www.kaiyi.ae/models/x7",
+  "https://www.globenewswire.com/news-release/2026/07/17/3329257/0/en/kaiyi-x7-hybrid-and-x7-awd-launch-in-the-uae-as-brand-expands-its-global-footprint.html",
+  "https://www.drivearabia.com/news/2026/07/02/kaiyi-x7-awd-and-x7-phev-in-the-uae/",
+  "https://www.zigwheels.ae/car-news/kaiyi-x7-range-expands-with-awd-petrol-and-phev-offering-150km-electric-range",
+  "https://www.zigwheels.ae/new-cars/kaiyi/x7/1-5l-phev",
+  "https://www.kaiyiglobal.com/Product-Insights/435",
+  "https://efecomunica.efe.com/en/from-vehicle-to-mobile-power-station-kaiyi-x7-hybrid-unlocks-new-possibilities-for-outdoor-power/",
+  "https://www.kaiyi.com.ph/assets/car_model/kaiyi_x7_phev/kaiyi_x7_phev_brochure.pdf",
+  "https://cmgauto.uz/en/brands/kaiyi-x7",
+  "https://www.alsarabiq.com/en/brands/kaiyi/x7-phev",
+  "https://www.autoguideindia.com/world-news/kaiyi-x7-hybrid-a-spacious-suv-designed-for-different-family-needs/",
+  "https://data.carnewschina.com/database/kaiyi/kaiyi-kunlun-ihd/2024/params",
+  "https://www.drom.ru/catalog/kaiyi/x7_kunlun/465176/"
+ ],
+ "variants": [
+  {
+   "name": "1.5T PHEV",
+   "price": null,
+   "vat_incl": null,
+   "price_source": null,
+   "f": {},
+   "adds": [],
+   "note": "It was launched as the X7 Hybrid. Ask the dealer to confirm the trim name, the battery size and the equipment."
+  }
+ ],
+ "ev_cycle": "CLTC",
+ "refs": {
+  "boot_l": {
+   "url": "https://www.autoguideindia.com/world-news/kaiyi-x7-hybrid-a-spacious-suv-designed-for-different-family-needs/",
+   "note": "From the maker's text, which does not name the layout. It cannot be with all seven seats in use."
+  },
+  "battery_kwh": {
+   "url": "https://data.carnewschina.com/database/kaiyi/kaiyi-kunlun-ihd/2024/params",
+   "note": "Chinese figure. The UAE car claims the same range, but no battery size is published here."
+  },
+  "ground_mm": {
+   "url": "https://www.drom.ru/catalog/kaiyi/x7_kunlun/465176/",
+   "note": "Chinese figure for the same body, probably with the car fully loaded."
+  }
+ },
+ "summary": "A seven-seat plug-in hybrid SUV for families, with too many open questions to recommend yet. It should cover about 90 km on electricity in summer, but its price, charging speed and battery cover are not published. The Chery Tiggo 8 Super Hybrid has a price, a crash test and a stronger dealer.",
+ "good": [
+  "About 90 km on electricity in summer",
+  "Seven seats",
+  "About 840 km with battery and tank full",
+  "Apple CarPlay and Android Auto"
+ ],
+ "bad": [
+  "Price not published",
+  "No crash test found",
+  "Battery cover not published",
+  "Charging speed not known",
+  "Only one service centre in the UAE"
+ ]
+}

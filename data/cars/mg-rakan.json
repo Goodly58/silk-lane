@@ -1,0 +1,147 @@
+{
+ "id": "mg-rakan",
+ "brand": "mg",
+ "name": "MG Rakan",
+ "url": "https://www.mg-uae.com/models/mg-rakan/",
+ "body": "Off-roader",
+ "size": "Full-size",
+ "powertrain": "ICE",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026",
+ "price_aed": {
+  "from": 110662,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.mg-uae.com/models/mg-rakan/",
+  "note": "The dealer publishes a price for the Standard only, and does not say whether VAT is included."
+ },
+ "trims": [
+  "2.0T Standard",
+  "2.0T Luxury"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 75,
+ "fuel_l100": 9.52,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 247,
+ "torque_nm": 410,
+ "accel_0_100": null,
+ "drive": "AWD",
+ "dims": {
+  "l": 5046,
+  "w": 2016,
+  "h": 1876,
+  "wb": 2950
+ },
+ "boot_l": 1350,
+ "frunk_l": 0,
+ "ground_mm": 230,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "8 speakers",
+  "awd": true,
+  "diff_lock": true,
+  "offroad_modes": true
+ },
+ "note": "Its body matches that of the LDV D90 sold in Australia. The Maxus D90 Max here is a close rival with the same boot size, so compare the two.",
+ "sources": [
+  "https://www.mg-uae.com/models/mg-rakan/",
+  "https://media-hub-prod.mgmotor.me/brochures/en/mg_rakan_brochure_eng_v18.pdf",
+  "https://www.mg-uae.com/compare/",
+  "https://www.mg-uae.com/",
+  "https://www.cars24.ae/news/en/car-news/mg-rakan-4x4-launched-in-middle-east-new-toyota-fortuner-rival-read-details/"
+ ],
+ "variants": [
+  {
+   "name": "2.0T Standard",
+   "price": 110662,
+   "vat_incl": null,
+   "price_source": "https://www.mg-uae.com/models/mg-rakan/",
+   "adds": [],
+   "note": "It has a sunroof, a dashboard camera, a reversing camera and 18-inch wheels."
+  },
+  {
+   "name": "2.0T Luxury",
+   "price": null,
+   "vat_incl": null,
+   "price_source": null,
+   "f": {
+    "cam360": true,
+    "vent_seats": true,
+    "massage": true,
+    "pano_roof": true,
+    "audio": "12 speakers"
+   },
+   "adds": [
+    "Front and rear locking differentials",
+    "Cooled and heated seats",
+    "360 degree camera",
+    "Adaptive cruise control",
+    "Panoramic roof",
+    "Massage for the driver"
+   ],
+   "note": "It also has a powered tailgate. The two extra locks help most in deep sand and on rocks."
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://www.mg-uae.com/models/mg-rakan/",
+   "note": "MG does not publish the month. About November 2026 is likely."
+  },
+  "boot_l": {
+   "url": "https://www.cars24.ae/news/en/car-news/mg-rakan-4x4-launched-in-middle-east-new-toyota-fortuner-rival-read-details/",
+   "note": "This is with the third row folded and measured to the roof, so it looks bigger than rivals measured to the window line. MG gives 2,400 litres with both rear rows folded."
+  },
+  "boot_l_third": {
+   "url": "https://www.cars24.ae/news/en/car-news/mg-rakan-4x4-launched-in-middle-east-new-toyota-fortuner-rival-read-details/",
+   "note": "This is the space behind the third row with all seats in use."
+  },
+  "ground_mm": {
+   "url": "https://media-hub-prod.mgmotor.me/brochures/en/mg_rakan_brochure_eng_v18.pdf",
+   "note": "Early press reports gave 246 mm, but for the diesel car sold in Kuwait."
+  }
+ },
+ "boot_l_third": 343,
+ "summary": "A seven-seat petrol off-roader for desert trips and big families, priced well below most cars of its kind. AED 110,662 buys four-wheel drive, a locking centre differential and 230 mm of ground clearance. It only arrived in 2026, we found no crash test, and the cheaper trim does without curtain airbags.",
+ "good": [
+  "Seven seats and four-wheel drive from AED 110,662",
+  "High ground clearance of 230 mm",
+  "Locking centre differential for sand",
+  "Big boot with the third row folded",
+  "Warranty of 6 years or 200,000 km"
+ ],
+ "bad": [
+  "No crash test found",
+  "No curtain airbags on the Standard",
+  "No published price for the Luxury",
+  "Thirsty, about 9.5 litres per 100 km",
+  "Acceleration time not published"
+ ]
+}

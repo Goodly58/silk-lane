@@ -1,0 +1,217 @@
+{
+ "id": "exeed-sterra-et",
+ "brand": "exeed",
+ "name": "Exeed ET (Sterra ET)",
+ "url": "https://exeed-uae.com/en/models/et",
+ "body": "SUV",
+ "size": "Large",
+ "powertrain": "EREV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-04",
+ "price_aed": {
+  "from": 149999,
+  "to": 214999,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://exeed-uae.com/en/models/et",
+  "note": "The petrol-backed Ultra costs AED 50,000 more than the Pro, with the same engine, battery and power."
+ },
+ "trims": [
+  "REEV Pro 149,999",
+  "REEV Ultra 199,999",
+  "BEV 214,999"
+ ],
+ "battery_kwh": [
+  40,
+  77
+ ],
+ "range_km": {
+  "value": 150,
+  "cycle": "WLTC"
+ },
+ "ev_range_km": 150,
+ "total_range_km": 1140,
+ "fuel_tank_l": 67,
+ "fuel_l100": 6.4,
+ "dc_kw": null,
+ "v800": null,
+ "ac_kw": null,
+ "power_hp": 462,
+ "torque_nm": 634,
+ "accel_0_100": 4.8,
+ "drive": "AWD",
+ "dims": {
+  "l": 4980,
+  "w": 1975,
+  "h": 1694,
+  "wb": 3000
+ },
+ "boot_l": 546,
+ "frunk_l": null,
+ "ground_mm": 180,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2024,
+  "note": "86.4% under the 2024 rules; Chinese battery-electric ET 625 Pro tested",
+  "tested": "China tested the electric car, not the one with a petrol generator.",
+  "other": true
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": null,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": true,
+  "lidar": null,
+  "noa": false,
+  "v2l": false,
+  "fridge": true,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": true,
+  "heat_pump": null,
+  "audio": "23 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "The Chinese crash test is easier than the European one. The UAE brochure does not state how far the petrol-backed trims go on electricity.",
+ "sources": [
+  "https://exeed-uae.com/en/models/et",
+  "https://exeed-uae.com/en/models/et-bev",
+  "https://exeed-uae.com/brochures/EXEED_ET-EV_Brochure_Vertical_v1.5.pdf",
+  "https://www.dubicars.com/news/new-exeed-et-es-launched-in-uae.html",
+  "https://www.dubicars.com/new-cars/exeed/et/reev-pro-1",
+  "https://www.exeedinternational.com/global/et-reev/",
+  "https://www.c-ncap.org.cn/evaluation/7aed631b8aaebcb354ea7cc4cb1fb02e"
+ ],
+ "variants": [
+  {
+   "name": "REEV Pro",
+   "price": 149999,
+   "price_source": "https://exeed-uae.com/en/models/et",
+   "battery_kwh": 40,
+   "ev_cycle": "WLTC",
+   "total_range_km": 1140,
+   "power_hp": 462,
+   "torque_nm": 634,
+   "accel_0_100": 4.8,
+   "drive": "AWD",
+   "f": {
+    "carplay": true,
+    "aa": true,
+    "v2l": false,
+    "air_susp": null
+   },
+   "note": "This is the one to look at first. Ask whether it has air suspension, because the brochure and the website do not agree.",
+   "adds": []
+  },
+  {
+   "name": "REEV Ultra",
+   "price": 199999,
+   "price_source": "https://exeed-uae.com/en/models/et",
+   "battery_kwh": 40,
+   "ev_cycle": "WLTC",
+   "total_range_km": 1140,
+   "power_hp": 462,
+   "torque_nm": 634,
+   "accel_0_100": 4.8,
+   "drive": "AWD",
+   "f": {
+    "carplay": true,
+    "aa": true,
+    "v2l": false
+   },
+   "adds": [
+    "Real leather seats",
+    "Driver's seat with leg support",
+    "Soft-closing doors",
+    "Automatic parking",
+    "Electric steering column with memory",
+    "Air purifier"
+   ],
+   "note": "The extra money buys comfort, with no gain in range or power."
+  },
+  {
+   "name": "BEV Ultra",
+   "price": 214999,
+   "price_source": "https://exeed-uae.com/en/models/et-bev",
+   "battery_kwh": 77,
+   "range_km": {
+    "value": 410,
+    "cycle": "WLTC"
+   },
+   "ev_range_km": 410,
+   "ev_cycle": "WLTC",
+   "power_hp": 473,
+   "torque_nm": 660,
+   "accel_0_100": 4.8,
+   "drive": "AWD",
+   "f": {
+    "carplay": true,
+    "aa": true,
+    "v2l": true
+   },
+   "adds": [
+    "Fully electric, no petrol engine",
+    "473 hp",
+    "21-inch Michelin tyres",
+    "20 to 80% charge in 10 minutes"
+   ],
+   "note": "The charging time is the maker's claim. The peak charging speed is not published on the UAE site.",
+   "powertrain": "BEV"
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://www.dubicars.com/news/new-exeed-et-es-launched-in-uae.html",
+   "note": "A Russian dealer sheet also gives 546 litres, or 1,835 litres with the seats folded."
+  },
+  "fuel_tank_l": {
+   "url": "https://www.dubicars.com/new-cars/exeed/et/reev-pro-1",
+   "note": "A Russian dealer sheet also gives 67 litres."
+  },
+  "ground_mm": {
+   "url": "https://www.dubicars.com/new-cars/exeed/et/reev-pro-1",
+   "note": "Russian sites say the air suspension can move it between 147 and 227 mm."
+  },
+  "fuel_l100": {
+   "url": "https://www.exeedinternational.com/global/et-reev/",
+   "note": "This is Exeed's global figure with the petrol engine running, as there is no UAE figure."
+  },
+  "ev_range_km": {
+   "url": "https://www.dubicars.com/news/new-exeed-et-es-launched-in-uae.html",
+   "note": "This is for both petrol-backed trims."
+  },
+  "range_km": {
+   "url": "https://www.dubicars.com/news/new-exeed-et-es-launched-in-uae.html",
+   "note": "This is the electric range of the petrol-backed car, while the fully electric one is rated at 410 km."
+  },
+  "ncap": {
+   "url": "https://www.c-ncap.org.cn/evaluation/7aed631b8aaebcb354ea7cc4cb1fb02e",
+   "note": "Exeed China confirms the five stars."
+  }
+ },
+ "ev_cycle": "WLTC",
+ "summary": "A spacious, quick five-seat SUV for families who charge at home but still travel far. For AED 149,999 the Pro has 462 hp, four-wheel drive and massage seats. Choose the petrol-backed car for range, because the electric one covers only about 328 km in summer.",
+ "good": [
+  "462 hp and four-wheel drive from AED 149,999",
+  "About 1,026 km in all on petrol-backed trims",
+  "Massage seats, fridge and rear screen on every trim",
+  "Battery warranty of eight years or 160,000 km",
+  "Five stars in the 2024 Chinese crash test"
+ ],
+ "bad": [
+  "Electric trim covers about 328 km in summer",
+  "Peak fast-charging speed is not published",
+  "Software updates need a workshop visit",
+  "Owners report long waits for body parts",
+  "Used Exeeds lose value fast"
+ ]
+}

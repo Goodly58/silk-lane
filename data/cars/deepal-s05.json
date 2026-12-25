@@ -1,0 +1,138 @@
+{
+ "id": "deepal-s05",
+ "brand": "deepal",
+ "name": "Deepal S05",
+ "url": "https://www.altayermotors.com/deepal/new-models/s05/",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "EREV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025",
+ "price_aed": {
+  "from": 89900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.altayermotors.com/deepal/new-models/s05/",
+  "note": "The dealer gives AED 89,900 with VAT, while some car sites still show AED 91,000."
+ },
+ "trims": [
+  "REEV Max AED 91,000 (YallaMotor 2026-10; official 'from AED 89,900' 2026-07)"
+ ],
+ "battery_kwh": [
+  27.28
+ ],
+ "range_km": {
+  "value": 160,
+  "cycle": "unknown"
+ },
+ "ev_range_km": 160,
+ "total_range_km": 900,
+ "fuel_tank_l": 44.9,
+ "fuel_l100": null,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 213,
+ "torque_nm": 320,
+ "accel_0_100": 8.0,
+ "drive": "RWD",
+ "dims": {
+  "l": 4620,
+  "w": 1900,
+  "h": 1600,
+  "wb": 2880
+ },
+ "boot_l": 492,
+ "frunk_l": null,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "Not ANCAP-rated (ANCAP lists S07 only, 2026-10); Euro NCAP not found"
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": true,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": null,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": null,
+  "audio": "8 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The petrol engine works as a generator for the battery. The fully electric S05 announced at launch is no longer on the dealer's page.",
+ "sources": [
+  "https://www.altayermotors.com/deepal/new-models/s05/",
+  "https://user-s7bmrsx.cld.bz/S739-Changan-Deepal-S05-Specifications-Catalogue-V-E",
+  "https://www.altayermotors.com/deepal/news-events/al-tayer-motors-launches-deepals-newest-model-s05-in-the-uae/",
+  "https://www.altayermotors.com/deepal/news-events/al-tayer-motors-powers-deepals-rapid-expansion-in-the-uae/",
+  "https://uae.yallamotor.com/new-cars/deepal/s05/cn_new",
+  "https://www.zigwheels.ae/new-cars/deepal",
+  "https://www.ancap.com.au/safety-ratings/deepal",
+  "https://www.altayermotors.com/deepal/new-models/s05/",
+  "https://www.drivearabia.com/carprices/uae/deepal/deepal-s05/2026/"
+ ],
+ "variants": [
+  {
+   "name": "REEV Max",
+   "price": 89900,
+   "vat_incl": true,
+   "price_source": "https://www.altayermotors.com/deepal/news-events/al-tayer-motors-brings-super-hybrid-power-to-sharjah-with-a-new-deepal-showroom/",
+   "battery_kwh": 27.28,
+   "range_km": {
+    "value": 900,
+    "cycle": "NEDC"
+   },
+   "ev_range_km": 160,
+   "ev_cycle": "NEDC",
+   "total_range_km": 900,
+   "power_hp": 215,
+   "torque_nm": 320,
+   "drive": "RWD",
+   "note": "The only trim on the dealer's page. A fast charge from 30 to 80% takes 20 minutes, and the front passenger seat has a leg rest.",
+   "adds": []
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://www.altayermotors.com/deepal/news-events/al-tayer-motors-launches-deepals-newest-model-s05-in-the-uae/",
+   "note": "The exact launch date is not known, but it was on sale here by the end of July 2025."
+  },
+  "fuel_tank_l": {
+   "url": "https://www.drivearabia.com/carprices/uae/deepal/deepal-s05/2026/"
+  },
+  "battery_kwh": {
+   "url": "https://www.drivearabia.com/carprices/uae/deepal/deepal-s05/2026/"
+  }
+ },
+ "summary": "A well-equipped family SUV that drives on electricity in town and carries a petrol engine for long trips. It covers about 110 km on a charge in summer, far more than the BYD Sealion 5, for AED 89,900. There is no crash test we could find, and only one service centre.",
+ "good": [
+  "About 110 km on electricity in summer",
+  "Head-up display and cooled front seats",
+  "Costs the same as or less than its closest rivals",
+  "Wireless Apple CarPlay and Android Auto",
+  "Battery covered for eight years or 150,000 km"
+ ],
+ "bad": [
+  "No crash test found",
+  "Only one service centre in the UAE",
+  "Few used ones, so resale is uncertain",
+  "Boot of 492 litres, slightly smaller than average"
+ ]
+}

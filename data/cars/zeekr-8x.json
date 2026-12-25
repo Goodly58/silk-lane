@@ -1,0 +1,139 @@
+{
+ "id": "zeekr-8x",
+ "brand": "zeekr",
+ "name": "Zeekr 8X",
+ "url": "https://www.zeekrlife.com/en-ae/models/8x",
+ "body": "SUV",
+ "size": "Large",
+ "powertrain": "PHEV",
+ "seats": [
+  5,
+  6
+ ],
+ "uae_status": "announced",
+ "uae_launch": null,
+ "price_aed": {
+  "from": null,
+  "to": null,
+  "as_of": "2026-10",
+  "vat_incl": null,
+  "source": "https://www.zeekrlife.com/en-ae/models/8x",
+  "note": "Zeekr UAE only lets you register your interest. Private imports from China were listed at AED 385,000 to AED 490,000."
+ },
+ "trims": [],
+ "battery_kwh": [
+  55,
+  70
+ ],
+ "range_km": {
+  "value": 1416,
+  "cycle": "CLTC"
+ },
+ "ev_range_km": 410,
+ "total_range_km": 1416,
+ "fuel_tank_l": 55,
+ "fuel_l100": 6.5,
+ "dc_kw": null,
+ "v800": true,
+ "ac_kw": null,
+ "power_hp": 885,
+ "torque_nm": 935,
+ "accel_0_100": null,
+ "drive": "AWD",
+ "dims": {
+  "l": 5100,
+  "w": 1998,
+  "h": 1780,
+  "wb": 3069
+ },
+ "boot_l": 1133,
+ "frunk_l": null,
+ "ground_mm": 191,
+ "tow_kg": null,
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "No rating yet"
+ },
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": true,
+  "massage": null,
+  "vent_seats": true,
+  "air_susp": null,
+  "lidar": true,
+  "noa": null,
+  "v2l": null,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": null,
+  "audio": null,
+  "awd": true,
+  "diff_lock": null,
+  "offroad_modes": null
+ },
+ "note": "All figures are for the Chinese car with two motors. The strongest one has three motors and 1,381 hp. The boot figure uses another method than most, so it cannot be compared with the Zeekr 9X.",
+ "sources": [
+  "https://www.zeekrlife.com/en-ae/models/8x",
+  "https://cnevpost.com/2026/04/17/zeekr-launches-8x-suv/",
+  "https://www.dubicars.com/uae/used/zeekr",
+  "https://data.carnewschina.com/database/zeekr/zeekr-8x/2026/params",
+  "https://www.autohome.com.cn/config/spec/76856.html"
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://www.autohome.com.cn/config/spec/76856.html",
+   "note": "Chinese figure with five seats, and the way of measuring is not stated. It opens up to 2,200 litres with the seats folded."
+  },
+  "ground_mm": {
+   "url": "https://www.autohome.com.cn/config/spec/76856.html",
+   "note": "Chinese figure for a car with adjustable height. The most powerful one has 180 mm."
+  },
+  "torque_nm": {
+   "url": "https://data.carnewschina.com/database/zeekr/zeekr-8x/2026/params",
+   "note": "Chinese figure for the car with two motors. The strongest one has three motors and 1,410 Nm."
+  },
+  "fuel_tank_l": {
+   "url": "https://www.autohome.com.cn/config/spec/76856.html",
+   "note": "Taken from the Chinese car."
+  },
+  "fuel_l100": {
+   "url": "https://www.autohome.com.cn/config/spec/76856.html",
+   "note": "Chinese test with an empty battery for the car with two motors. The most powerful one uses 7.5 litres."
+  },
+  "f.cam360": {
+   "url": "https://www.autohome.com.cn/config/spec/76856.html",
+   "note": "Taken from the Chinese car."
+  },
+  "f.vent_seats": {
+   "url": "https://www.autohome.com.cn/config/spec/76856.html",
+   "note": "Taken from the Chinese car."
+  },
+  "f.pano_roof": {
+   "url": "https://www.autohome.com.cn/config/spec/76856.html",
+   "note": "Taken from the Chinese car. The glass is fixed and does not open."
+  },
+  "f.hud": {
+   "url": "https://data.carnewschina.com/database/zeekr/zeekr-8x/2026/params",
+   "note": "Taken from the Chinese car."
+  }
+ },
+ "summary": "A large and extremely powerful plug-in hybrid SUV that Zeekr plans to bring to the UAE in 2027. In China it covers more than 400 km on a generous electric test, which we expect to be about 260 km here in summer. There is no UAE price yet, and imports from China are too expensive to recommend.",
+ "good": [
+  "About 260 km on electricity in summer",
+  "885 hp, or 1,381 hp with three motors",
+  "Close to 1,000 km with battery and tank full",
+  "Five or six seats"
+ ],
+ "bad": [
+  "Not on sale here yet",
+  "UAE price and equipment not published",
+  "No crash test found",
+  "Charging speed not known",
+  "Used Zeekrs lose value quickly here"
+ ]
+}

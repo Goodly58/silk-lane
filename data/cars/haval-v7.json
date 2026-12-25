@@ -1,0 +1,115 @@
+{
+ "id": "haval-v7",
+ "brand": "gwm",
+ "name": "Haval V7 PHEV",
+ "url": "https://gwmuae.com/Haval/V7PHEV",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "PHEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "announced",
+ "uae_launch": null,
+ "price_aed": {
+  "from": null,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://gwmuae.com/Haval/V7PHEV",
+  "note": "The UAE page only lets you register interest and shows no price."
+ },
+ "trims": [
+  "Medium (price n/a)",
+  "High (price n/a)"
+ ],
+ "battery_kwh": [
+  27.5
+ ],
+ "range_km": {
+  "value": 115,
+  "cycle": "WLTC"
+ },
+ "ev_range_km": 115,
+ "ev_cycle": "WLTC",
+ "total_range_km": null,
+ "fuel_tank_l": 55,
+ "fuel_l100": null,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 359,
+ "torque_nm": 760,
+ "accel_0_100": 6.2,
+ "drive": "AWD",
+ "dims": {
+  "l": 4800,
+  "w": 1950,
+  "h": 1843,
+  "wb": 2738
+ },
+ "boot_l": 586,
+ "frunk_l": null,
+ "ground_mm": 200,
+ "tow_kg": null,
+ "ncap": {
+  "body": "Euro NCAP",
+  "stars": 5,
+  "year": 2026,
+  "note": "Rated as GWM H7 (HEV tested, covers PHEV): Safe Driving 69%, Crash Avoidance 76%, Crash Protection 88%, Post-Crash 90%",
+  "tested": "Europe tested the hybrid GWM H7, and the result also covers the plug-in."
+ },
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": "some",
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": null,
+  "audio": "8 speakers on the Medium, 10 on the High",
+  "awd": true,
+  "diff_lock": "some",
+  "offroad_modes": true
+ },
+ "note": "It is sold as the Haval Raptor in China, and the range, sprint and clearance figures come from there. The Euro NCAP stars belong to the export H7, which has a bigger battery and more power.",
+ "sources": [
+  "https://carnewschina.com/2023/09/12/great-wall-motor-haval-raptor-configuration-revealed-starting-price-22000-usd/",
+  "https://www.carsguide.com.au/family/gwm-haval-h7-raptor-98120",
+  "https://gwmuae.com/Haval/V7PHEV",
+  "https://gwmuae.com/static/pdf/v7phev.pdf",
+  "https://carnewschina.com/2025/08/10/2026-haval-raptor-phev-will-launch-on-august-19-with-updated-design-and-powertrain/",
+  "https://data.carnewschina.com/database/haval/haval-raptor/2026/params",
+  "https://en.wikipedia.org/wiki/Haval_Raptor",
+  "https://www.euroncap.com/assessments/gwm/h7/1272/",
+  "https://presse.gwm-motor.de/3275/sicherheit-zuerst-5-sterne-bewertung-fuer-den-gwm-haval-h7-und-ora-5-suv-beim-euro-ncap-sicherheitstest-2026/"
+ ],
+ "added": "2026-12",
+ "summary": "A five-seat plug-in hybrid SUV with four-wheel drive, announced for the UAE but not on sale yet. It has 359 hp, and a closely related model earned five stars from Euro NCAP in 2026. There is no price yet, so compare it with the four-wheel-drive Geely Monjaro EM-i at AED 149,300.",
+ "good": [
+  "About 92 km of electric driving in summer",
+  "Four-wheel drive with 359 hp",
+  "Boot of 586 litres, larger than average",
+  "Cooled seats, cooled armrest box and 360 degree camera",
+  "Socket in the boot for appliances"
+ ],
+ "bad": [
+  "No UAE price or sale date yet",
+  "Apple CarPlay and Android Auto not confirmed",
+  "Fast charging not confirmed",
+  "Range with a full tank not published here"
+ ],
+ "calib": {
+  "reliability": 5.0,
+  "reliability_why": "We found little about how Haval cars last here. The good reports are about Tank, which has the same maker.",
+  "resale": 4.5,
+  "resale_why": "We found few used prices for Haval cars. YallaMotor says Chinese brands keep about 50% to 55% of their value after three years."
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "id": "changan-cs35-plus",
+ "brand": "changan",
+ "name": "Changan CS35 Plus",
+ "url": null,
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": null,
+ "price_aed": {
+  "from": 63000,
+  "to": 73500,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/changan/changan-cs35-plus/2026/",
+  "note": "These are starting prices from a listing site, and only the Limited is in the dealer's online shop, so check that the Trend is still available."
+ },
+ "trims": [
+  "Trend",
+  "Limited"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 53,
+ "fuel_l100": 6.4,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 158,
+ "torque_nm": 260,
+ "accel_0_100": 11,
+ "drive": "FWD",
+ "dims": {
+  "l": 4335,
+  "w": 1825,
+  "h": 1660,
+  "wb": 2600
+ },
+ "boot_l": 402,
+ "frunk_l": 0,
+ "ground_mm": 180,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": false,
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "Pay the extra for the Limited if you can. The Trend also goes without automatic emergency braking.",
+ "sources": [
+  "https://www.drivearabia.com/carprices/uae/changan/changan-cs35-plus/2026/",
+  "https://www.zigwheels.ae/new-cars/changan/cs35-plus",
+  "https://www.bitauto.com/en-ae/changan/cs35-plus/config/",
+  "https://www.drom.ru/info/misc/changan-cs35-plus-tgdi-98804.html",
+  "https://changanauto.ru/storage/model/booklet/changan/2025/%D0%9B%D0%B8%D1%81%D1%82%D0%BE%D0%B2%D0%BA%D0%B0%20CS35%20+2025.pdf"
+ ],
+ "variants": [
+  {
+   "name": "Trend",
+   "price": 63000,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/changan/changan-cs35-plus/2026/",
+   "adds": [],
+   "note": "It has 17-inch alloy wheels, manual air conditioning, cruise control and a reversing camera."
+  },
+  {
+   "name": "Limited",
+   "price": 73500,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/changan/changan-cs35-plus/2026/",
+   "f": {
+    "pano_roof": true,
+    "cam360": true
+   },
+   "adds": [
+    "Panoramic roof",
+    "360 degree camera",
+    "Adaptive cruise control",
+    "Automatic emergency braking",
+    "Side and curtain airbags",
+    "Automatic air conditioning and 18-inch wheels"
+   ],
+   "note": "The brochure and the online sheet disagree on wireless charging and the powered boot lid, so check both on the car."
+  }
+ ],
+ "refs": {
+  "ground_mm": {
+   "url": "https://changanauto.ru/storage/model/booklet/changan/2025/%D0%9B%D0%B8%D1%81%D1%82%D0%BE%D0%B2%D0%BA%D0%B0%20CS35%20+2025.pdf",
+   "note": "The 180 mm comes from Changan in Russia, and a UAE car site gives the same figure."
+  },
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/changan/changan-cs35-plus/2026/",
+   "note": "Changan in Russia gives 7.6 litres per 100 km, so expect to use more than the 6.4 listed here."
+  }
+ },
+ "summary": "A small petrol SUV for budget buyers who want a long warranty from an established brand. The Limited trim has a panoramic roof, 360 degree camera and more airbags for AED 73,500. It has no Apple CarPlay and no crash test, while the MG ZS has both and costs AED 71,400 with a turbo engine.",
+ "good": [
+  "Warranty of six years or 250,000 km",
+  "360 degree camera and panoramic roof on Limited",
+  "About 700 km on a tank",
+  "Three service centres in the UAE",
+  "Air vents for the back seats"
+ ],
+ "bad": [
+  "No crash test found",
+  "No Apple CarPlay",
+  "Trend trim has only two airbags",
+  "Slow, 11 seconds to 100 km/h",
+  "Loses value quickly, judging by used prices"
+ ]
+}

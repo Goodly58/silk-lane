@@ -1,0 +1,58 @@
+---
+import Page from '@/layouts/Page.astro';
+import { ChevronDown } from 'lucide-react';
+import AskBar from '@/features/cars/AskBar';
+import Results, { type FirstCar } from '@/features/cars/Results';
+import { EMPTY } from '@/features/cars/ask';
+import { chapters, pick, rowOf } from '@/features/cars/pick';
+import { brands, cars, defaultScores, photos, settings } from '@/lib/data';
+import { brandUrl, carPics, carUrl, url } from '@/lib/pictures';
+import { PAINT } from '@/lib/paint';
+import type { RawCar } from '@/lib/types';
+import { costInputs } from '@/stores';
+import { SITE } from '@/site.config';
+
+// The same functions that run in the browser draw the first cars here, so nothing moves when the browser takes over.
+const FIRST = 12;
+const costs = Object.fromEntries(Object.entries(settings.costs).filter(([, v]) => typeof v === 'number')) as Record<string, number>;
+const inputs = costInputs(costs, {});
+const picked = pick(cars.map((c) => rowOf(c, defaultScores[c.id], carPics(photos[c.id]), inputs)), EMPTY, []);
+const plan = chapters(picked, EMPTY, settings.checked).map(({ k, title, note, n }) => ({ k, title, note, n }));
+/** Just what a card shows. The rest of each car arrives with the full list. */
+const lite = (c: RawCar) => ({
+  id: c.id, brand: c.brand, name: c.name, body: c.body, seats: c.seats, powertrain: c.powertrain, uae_status: c.uae_status, price_aed: { from: c.price_aed.from, vat_incl: c.price_aed.vat_incl ?? null },
+  dims: c.dims, ground_mm: c.ground_mm, f: {}, variants: c.variants?.slice(0, 2).map((t) => ({ name: t.name })),
+}) as unknown as RawCar;
+const first: FirstCar[] = picked.fits.slice(0, FIRST).map(({ row: r }) => ({ raw: lite(r.car.raw), brand: { id: r.car.brand.id, name: r.car.brand.name, uae: {} }, pics: { hero: r.pics!.hero, photo: r.pics!.hero ? undefined : r.pics!.photo }, total: r.total, month: r.month, strong: r.strong }));
+const top = first[0].pics, paint = top.hero?.paint ?? top.photo?.paint ?? PAINT.mist;
+const groups = brands.map((b) => ({ b, list: cars.filter((c) => c.brand.id === b.id).sort((x, y) => x.name.localeCompare(y.name, 'en')) })).filter((g) => g.list.length);
+const options = groups.map((g) => ({ id: g.b.id, name: g.b.name, n: g.list.length }));
+const jsonLd = { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Chinese cars in the UAE', numberOfItems: cars.length, itemListElement: picked.fits.slice(0, 50).map((f, i) => ({ '@type': 'ListItem', position: i + 1, name: f.row.car.name, url: SITE.url + carUrl(f.row.id) })) };
+const WAIT = `(()=>{const d=document.documentElement.classList,g=k=>{try{return localStorage.getItem('silk:'+k)||''}catch{return''}};if(location.search.length>1||g('answered')==='true'||g('weights').length>4||g('costs').length>2){d.add('cars-wait');setTimeout(()=>d.remove('cars-wait'),6000)}})()`;
+---
+<Page title="All Chinese cars in the UAE" description={`Browse all ${cars.length} Chinese cars for the UAE. Filter by price, seats, fuel and brand, and sort by score, price, range or cost to own.`} page="cars" paint={paint} jsonLd={jsonLd}>
+  <Fragment slot="head">
+    <link rel="preload" as="fetch" crossorigin="anonymous" href={url('/data/index.json')} />
+    <script is:inline set:html={WAIT} />
+    <noscript><style is:inline>.ask, .bar .find, .bar .slot, .bar .seg { display: none !important; }</style></noscript>
+  </Fragment>
+  <Fragment slot="no-js">These are the highest scores. Every car is listed by name further down. To filter and sort, turn on JavaScript.</Fragment>
+  <Fragment slot="hero">
+    <h1 class="sr">All Chinese cars in the UAE</h1>
+    <AskBar client:load brands={options} />
+  </Fragment>
+  <Results client:load count={cars.length} first={first} plan={plan} checked={settings.checked} costs={costs} />
+  <div class="wrap">
+    <details class="names">
+      <summary><h2>All {cars.length} cars by name</h2><ChevronDown className="icon" aria-hidden /></summary>
+      <div>
+        {groups.map(({ b, list }) => (
+          <section>
+            <h3><a href={brandUrl(b.id)}>{b.name}</a></h3>
+            <ul>{list.map((c) => <li><a href={carUrl(c.id)}>{c.name}</a></li>)}</ul>
+          </section>
+        ))}
+      </div>
+    </details>
+  </div>
+</Page>

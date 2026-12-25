@@ -1,0 +1,205 @@
+{
+ "id": "baic-bj60",
+ "brand": "baic",
+ "name": "BAIC BJ60",
+ "url": "https://baicuae.com/model/BJ60",
+ "body": "Off-roader",
+ "size": "Large",
+ "powertrain": "ICE",
+ "seats": [
+  5,
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2023-12",
+ "price_aed": {
+  "from": 164850,
+  "to": 209900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.arabwheels.ae/new-cars/baic/bj60/",
+  "note": "One car site says taxes come on top of the first three prices, but each is a round number plus exactly 5%, so VAT is most likely in them. The Flagship price does not say."
+ },
+ "trims": [
+  "Luxury 5-seat",
+  "Exclusive 5-seat",
+  "Exclusive 7-seat",
+  "Flagship 7-seat"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 85,
+ "fuel_l100": 9.5,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 263,
+ "torque_nm": 406,
+ "accel_0_100": 9.5,
+ "drive": "AWD",
+ "dims": {
+  "l": 5020,
+  "w": 1955,
+  "h": 1925,
+  "wb": 2820
+ },
+ "boot_l": 969,
+ "frunk_l": 0,
+ "ground_mm": 215,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": false,
+  "rear_screen": null,
+  "heat_pump": false,
+  "audio": "9 speakers",
+  "awd": true,
+  "diff_lock": true,
+  "offroad_modes": true
+ },
+ "note": "It is a mild hybrid, so a small battery helps the engine but the car never drives on electricity alone. Part of the equipment comes from the Bahrain list, because the UAE one is incomplete.",
+ "sources": [
+  "https://baicuae.com/model/BJ60",
+  "https://www.baicglobal.com/news/newsRelease/detail/171",
+  "https://baicserver.baicuae.com/model",
+  "https://uae.yallamotor.com/new-cars/baic/prices",
+  "https://www.arabwheels.ae/new-cars/baic/bj60/",
+  "https://www.arabwheels.ae/new-cars/baic/bj60/flagship/",
+  "https://www.arabwheels.ae/new-cars/baic/bj60/exclusive-5-seater/",
+  "https://www.arabwheels.ae/new-cars/baic/bj60/luxury-5-seater/",
+  "https://www.arabwheels.ae/new-cars/baic/bj60/flagship-7-seater/",
+  "https://www.arabwheels.ae/new-cars/baic/bj60/exclusive-7-seater/",
+  "https://carswitch.com/uae/new-cars/baic/bj60",
+  "https://www.drivearabia.com/carprices/uae/baic/baic-bj60/2026/",
+  "https://baicbahrain.khalilkanoomotors.com/vehicle/bj60",
+  "https://baicbahrain.khalilkanoomotors.com/blog/7-seater-suv-bahrain",
+  "https://www.auto-data.net/en/baic-bj60-2.0t-267hp-mild-hybrid-4wd-automatic-54035",
+  "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/baic/bj60/1generation/345094/"
+ ],
+ "variants": [
+  {
+   "name": "Luxury 5-seat",
+   "price": 164850,
+   "vat_incl": true,
+   "price_source": "https://www.arabwheels.ae/new-cars/baic/bj60/luxury-5-seater/",
+   "seats": [
+    5
+   ],
+   "adds": [],
+   "note": "It has an eight-speed automatic gearbox and five seats. The equipment comes from regional lists, so check it on the car."
+  },
+  {
+   "name": "Exclusive 5-seat",
+   "price": 172200,
+   "vat_incl": true,
+   "price_source": "https://www.arabwheels.ae/new-cars/baic/bj60/exclusive-5-seater/",
+   "seats": [
+    5
+   ],
+   "f": {
+    "cam360": true
+   },
+   "adds": [
+    "360 degree camera",
+    "Front locking differential",
+    "Massage in the back seats",
+    "Blind spot warning"
+   ],
+   "note": "The Bahrain list also shows cooled back seats."
+  },
+  {
+   "name": "Exclusive 7-seat",
+   "price": 177450,
+   "vat_incl": true,
+   "price_source": "https://www.arabwheels.ae/new-cars/baic/bj60/exclusive-7-seater/",
+   "seats": [
+    7
+   ],
+   "f": {
+    "cam360": true
+   },
+   "adds": [
+    "Two more seats in a third row"
+   ],
+   "note": "Ask the dealer to confirm the name of this trim before you order.",
+   "boot_l": 972
+  },
+  {
+   "name": "Flagship 7-seat",
+   "price": 209900,
+   "vat_incl": "unclear",
+   "price_source": "https://carswitch.com/uae/new-cars/baic/bj60",
+   "seats": [
+    7
+   ],
+   "f": {
+    "hud": true,
+    "cam360": true,
+    "audio": "Infinity, 12 speakers"
+   },
+   "adds": [
+    "Head-up display",
+    "Infinity sound system",
+    "Powered side steps",
+    "Setting for driving through water"
+   ],
+   "note": "One UAE car site lists this price for a five-seat car, so confirm the number of seats.",
+   "boot_l": 972
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://www.arabwheels.ae/new-cars/baic/bj60/flagship/",
+   "note": "Five-seat car, probably measured to the roof. The seven-seater is listed at 972 litres, most likely with the third row folded."
+  },
+  "accel_0_100": {
+   "url": "https://www.auto-data.net/en/baic-bj60-2.0t-267hp-mild-hybrid-4wd-automatic-54035",
+   "note": "Chinese figure for the same engine."
+  },
+  "fuel_l100": {
+   "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/baic/bj60/1generation/345094/",
+   "note": "Figure for the German car with the same engine."
+  },
+  "f.carplay": {
+   "url": "https://www.arabwheels.ae/new-cars/baic/bj60/"
+  },
+  "f.aa": {
+   "url": "https://www.arabwheels.ae/new-cars/baic/bj60/"
+  },
+  "price_vat": {
+   "url": "https://uae.yallamotor.com/new-cars/baic/prices",
+   "note": "The first three listed prices are exactly round numbers plus 5%, while the site says taxes are not included. The Flagship price does not say."
+  }
+ },
+ "summary": "A big, comfortable desert car with five or seven seats, for families who really leave the road. Every trim has a locking differential, cooled and massage seats and low-speed gears. It is slow for its size and has no crash test, and the petrol Tank 500 costs less and is more powerful.",
+ "good": [
+  "Four-wheel drive with a locking differential",
+  "Cooled and massage seats on every trim",
+  "About 760 km on a tank",
+  "Five or seven seats",
+  "Four service centres in the UAE"
+ ],
+ "bad": [
+  "No crash test found",
+  "Slow, 9.5 seconds to 100 km/h",
+  "Costs more than a petrol Tank 500",
+  "Boot size with seven seats in use not published",
+  "Trim names differ between UAE car sites"
+ ]
+}

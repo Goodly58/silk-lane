@@ -1,0 +1,38 @@
+---
+/** Where every fact and picture on the page comes from. */
+import { ChevronDown, ExternalLink } from 'lucide-react';
+import { sentence } from '@/features/brands/plain';
+import { settings } from '@/lib/data';
+import { date } from '@/lib/format';
+import { angleLabel, type Photo } from '@/lib/photos';
+import { url } from '@/lib/pictures';
+import type { Car } from '@/lib/types';
+import { sourceName } from '@/lib/words';
+interface Props { car: Car; photos: Photo[] }
+const { car, photos } = Astro.props;
+const r = car.raw, day = { day: 'numeric', month: 'long', year: 'numeric' } as const;
+const prices = [r.price_aed.source, ...(r.variants ?? []).map((v) => v.price_source)].filter((x): x is string => !!x && /^https?:/.test(x));
+const seen = new Map<string, number>();
+const links = [...new Set([...prices, ...(r.sources ?? [])])].map((href) => {
+  const n = sourceName(href), page = prices.includes(href) ? (n.page.startsWith('Brochure') ? 'Price list (PDF)' : 'Prices') : n.page, key = `${page}, ${n.site}`, k = (seen.get(key) ?? 0) + 1;
+  seen.set(key, k);
+  return { href, link: n.link, label: k > 1 ? `${page} ${k}, ${n.site}` : key };
+});
+const spam = links.some((l) => !l.link);
+const makeNote = (s?: string | null) => (s ? sentence(s) : '');
+const notes = [makeNote(r.price_aed.note), makeNote(r.note), ...(r.variants ?? []).map((v) => (v.note ? `${v.name}: ${makeNote(v.note)}` : ''))].filter(Boolean);
+---
+<section class="section wrap" id="sources" aria-labelledby="sources-h">
+  <div class="section-head"><h2 id="sources-h">Where this comes from</h2><p>Last checked on {date(settings.checked, day)}. If you find a mistake, trust the dealer's written offer over this page.</p></div>
+  <ul class="sources">
+    {links.map((l) => <li>{l.link ? <a href={l.href} target="_blank" rel="noopener nofollow">{l.label}<ExternalLink className="icon" aria-hidden /></a> : <span>{l.label}<small>Not linked</small></span>}</li>)}
+  </ul>
+  {spam && <p class="small quiet spam">We do not link to changan.ae for now, because that site has been showing spam.</p>}
+  {notes.length > 0 && <details class="more-box"><summary>Notes we made while checking<ChevronDown className="icon" aria-hidden /></summary><ul>{notes.map((n) => <li>{n}</li>)}</ul></details>}
+  {photos.length > 0 && (
+    <details class="more-box"><summary>Who took the photos<ChevronDown className="icon" aria-hidden /></summary>
+      <ul>{photos.map((p) => <li>{angleLabel(p.angle)}: <a href={p.source} target="_blank" rel="noopener">{p.author}</a>, {p.license_url ? <a href={p.license_url} target="_blank" rel="noopener">{p.license}</a> : p.license}{p.cut ? ', background removed' : ''}.{p.note ? ` ${p.note}` : ''}</li>)}</ul>
+      <p class="small quiet"><a href={url('/credits/')}>All photo credits</a></p>
+    </details>
+  )}
+</section>

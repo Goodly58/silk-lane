@@ -1,0 +1,131 @@
+{
+ "id": "lepas-l8",
+ "brand": "lepas",
+ "name": "LEPAS L8 Super Hybrid",
+ "url": "https://www.lepasuae.com/l8",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "PHEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-10",
+ "price_aed": {
+  "from": 123000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.dubicars.com/news/lepas-uae-prices-l4-l8.html",
+  "note": "DubiCars and ZigWheels list it at AED 123,000 but ArabWheels says AED 150,000, so get a written quote that includes VAT."
+ },
+ "trims": [
+  "Limited (Super Hybrid PHEV) - AED 123,000 (ArabWheels: 150,000)"
+ ],
+ "battery_kwh": [
+  18.4
+ ],
+ "range_km": {
+  "value": 90,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": 90,
+ "total_range_km": 1300,
+ "fuel_tank_l": 60,
+ "fuel_l100": 6.0,
+ "dc_kw": 40,
+ "v800": null,
+ "ac_kw": 6.6,
+ "power_hp": 275,
+ "torque_nm": 365,
+ "accel_0_100": 7.9,
+ "drive": "FWD",
+ "dims": {
+  "l": 4688,
+  "w": 1871,
+  "h": 1686,
+  "wb": 2800
+ },
+ "boot_l": 507,
+ "frunk_l": null,
+ "ground_mm": 171,
+ "tow_kg": 1500,
+ "ncap": {
+  "body": "Euro NCAP",
+  "stars": 5,
+  "year": 2026,
+  "note": "2026 protocol: Safe Driving 62%, Crash Avoidance 78%, Crash Protection 87%, Post-Crash 95%; based largely on L6 tests",
+  "tested": "Largely based on tests of the smaller Lepas L6."
+ },
+ "f": {
+  "carplay": "listed",
+  "aa": "listed",
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": null,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "Sony, 8 speakers on the British car",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": null
+ },
+ "note": "It is closely related to the second-generation Chery Tiggo 8. The boot size, ground clearance and Android Auto come from the British car, so check them on the one you are shown.",
+ "sources": [
+  "https://lepas.co.id/en/model/l8/",
+  "https://www.arnoldclark.com/new-cars/lepas/l8/1-5t-phev-essence-5dr-1dht/0/ref/blk_dlvkf4scgw4d2xkg",
+  "https://www.lepasuae.com/l8",
+  "https://www.lepasuae.com/brochures/lepas-l8-phev.pdf",
+  "https://www.lepasuae.com/offers/l8-super-hybrid",
+  "https://www.dubicars.com/news/lepas-uae-prices-l4-l8.html",
+  "https://www.dubicars.com/new-cars/lepas",
+  "https://www.arabwheels.ae/blog/chery-lepas-l8-uae-launch-price-specs/",
+  "https://www.drivearabia.com/carprices/uae/lepas/lepas-l8/2026/",
+  "https://www.synergycarleasing.co.uk/guides/lepas-l8-review/",
+  "https://carsauce.com/news/2027-lepas-l8-phev-five-star-euro-ncap-safety-rating",
+  "https://www.euroncap.com/press-media/skoda-peaq-scales-new-heights-with-2026-crash-protection-benchmark-as-nine-suvs-achieve-five-star-euro-ncap-ratings/"
+ ],
+ "added": "2026-12",
+ "total_cycle": "NEDC",
+ "variants": [
+  {
+   "name": "Limited Super Hybrid",
+   "price": 123000,
+   "price_source": "https://www.dubicars.com/news/lepas-uae-prices-l4-l8.html",
+   "note": "This is the only plug-in hybrid trim here. A petrol L8, the Style, is listed at AED 100,000.",
+   "adds": []
+  }
+ ],
+ "refs": {
+  "f.hud": {
+   "url": "https://www.lepasuae.com/brochures/lepas-l8-phev.pdf",
+   "note": "The full UAE equipment list never mentions a head-up display, so we take it that there is none."
+  },
+  "fuel_l100": {
+   "url": "https://www.arnoldclark.com/new-cars/lepas/l8/1-5t-phev-essence-5dr-1dht/0/ref/blk_dlvkf4scgw4d2xkg",
+   "note": "This is the European test figure with an empty battery, from the same hybrid sold in Britain. The brochure's 2.38 litres only applies when you keep the battery charged."
+  }
+ },
+ "summary": "A five-seat plug-in hybrid SUV for people who can charge at home and want comfort at a fair price. It pairs five Euro NCAP stars with massage seats for AED 123,000. The brand only arrived in October 2026 and has one service centre, so also look at the Omoda O7 SHS, which has a bigger boot.",
+ "good": [
+  "Five stars from Euro NCAP in 2026",
+  "Massage seats and cooled seats",
+  "Car covered for 7 years or 200,000 km",
+  "About 72 electric km in a UAE summer",
+  "Can power appliances from its battery"
+ ],
+ "bad": [
+  "Only one service centre in the UAE",
+  "New brand with no used cars to judge by",
+  "Fast charging peaks at only 40 kW",
+  "Two-wheel drive only",
+  "No price on the official website"
+ ]
+}

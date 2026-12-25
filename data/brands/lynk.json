@@ -1,0 +1,127 @@
+{
+ "id": "lynk",
+ "name": "Lynk & Co",
+ "group": "Geely, through two of its companies: Zeekr holds 51% and Geely Auto 49%",
+ "ownership": "private",
+ "founded": 2016,
+ "global_sales_2025": 350495,
+ "sales_2026_ytd": "It sold 240,048 cars from January to November 2026, 24% fewer than a year earlier.",
+ "countries": 30,
+ "markets_note": "It sells in more than 30 countries and regions, including China, Europe, the Gulf, Mexico, Brazil, Vietnam and Morocco.",
+ "financial_health": [
+  "2026-11: Lynk & Co sold 21,973 cars in November, 37% fewer than a year earlier.",
+  "2026-10: It sold 18,493 cars in September, and 92% of them were electric cars or plug-in hybrids.",
+  "2026-09: Volvo Cars will be the only distributor in the European Union from January 2027.",
+  "2026-01: It sold 350,495 cars in 2025, 23% more than in 2024 but below its target of 390,000.",
+  "2025-11: The Zeekr group, which includes Lynk & Co, lost 307 million yuan in the third quarter of 2025.",
+  "2025-02: Zeekr bought the 30% of Lynk & Co that Volvo Cars owned, for about 8 billion Swedish kronor."
+ ],
+ "exit_risk": 2,
+ "exit_risk_why": [
+  "It belongs to Geely, a large and profitable group.",
+  "Its worldwide sales fell by 24% from January to November 2026.",
+  "Its UAE dealer, Galadari, has been in business here for a long time."
+ ],
+ "uae": {
+  "distributor": "Galadari Motors, part of Galadari Brothers.",
+  "since": "2025-12",
+  "showrooms": 3,
+  "service_centres": 7,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Fujairah",
+   "Ras Al Khaimah"
+  ],
+  "warranty_vehicle": {
+   "years": 5,
+   "km": 150000,
+   "text": "5 years or 150,000 km, according to a Galadari advert. The official site does not confirm this."
+  },
+  "warranty_battery": {
+   "years": 8,
+   "km": 160000,
+   "text": "8 years or 160,000 km, according to a Galadari advert for the 900. We could not confirm this."
+  },
+  "service_plan": "The 900 was launched with a service package for 3 years or 40,000 km. An offer on the 06 includes free servicing up to 60,000 km.",
+  "roadside": "Roadside help is included, according to the UAE site. The terms are not published.",
+  "home_charger": null,
+  "offers": "In 2026 the 06 was offered with 0% finance for five years, a year of insurance and servicing up to 60,000 km. The 900 was launched with free electric side steps, an electric tow hitch and a year of insurance, so ask which of these still apply and until when.",
+  "ota_updates": "partial",
+  "ota_note": "The launch announcement says the 900 is set up for the Gulf and keeps getting updates over the air. It does not mention other models.",
+  "carplay": "some",
+  "android_auto": "some",
+  "arabic_ui": "partial",
+  "app": null,
+  "website": "https://lynkco.ae"
+ },
+ "resale_evidence": [
+  "2026-12: We found only one used Gulf-version car, an 06 from 2026 with 5,900 km at AED 67,000, 14% below new.",
+  "2026-12: An imported 2025 900 with 7,500 km was advertised at AED 195,000, while a new official one costs AED 255,000.",
+  "2026-12: Unused 900s imported from China were advertised at AED 198,000 to AED 225,000.",
+  "2026-10: An imported 2025 900 with 32,000 km was advertised at AED 178,000.",
+  "2026-09: OneClickDrive listed used 900s from about AED 210,000, and said official cars hold their value better than private imports.",
+  "The brand only launched here in December 2025, so there is no resale history yet."
+ ],
+ "reliability_evidence": [
+  "2026-12: UAE owners say the 900 comes with self-parking and some driver aids locked until later software updates.",
+  "2026-12: UAE owners say Android Auto is delayed on the 900, and showroom staff often cannot answer software questions.",
+  "2026-12: UAE owners praise the chassis of the 900, which comes from Volvo.",
+  "2026-10: DriveArabia lists no known problems for the 900, but has no reliability data on it.",
+  "2026-08: China recalled 74,037 Lynk & Co cars built in 2025, including the 900 and 08, to replace a faulty laser sensor free of charge.",
+  "We have not checked the recall list of the UAE Ministry of Economy."
+ ],
+ "pros": [
+  "The 900 is built on Volvo technology",
+  "Made for the Gulf, with a local warranty",
+  "The 900 has a long list of equipment",
+  "Seven service centres through Galadari"
+ ],
+ "cons": [
+  "Only one plug-in car on sale here",
+  "Only three showrooms",
+  "No resale history in the UAE",
+  "Sales fell in 2026"
+ ],
+ "sources": [
+  "https://lynkco.ae",
+  "https://lynkco.ae/location",
+  "https://lynkco.ae/special-offers",
+  "https://lynkco.ae/model/co-900",
+  "https://www.khaleejtimes.com/business/auto/lynk-co-officially-launches-in-the-uae-with-a-unique-lifestyle-and-performance-experience",
+  "https://www.zawya.com/en/press-release/companies-news/lynk-and-co-opens-flagship-showroom-on-sheikh-zayed-road-uj3u3pql",
+  "https://www.khaleejtimes.com/business/the-wait-is-over-the-lynk-co-900-is-now-open-for-pre-booking-through-galadari-brothers",
+  "https://www.drivearabia.com/news/2025/09/29/lynk-co-partners-with-galadari-brothers-to-launch-in-the-uae/",
+  "https://www.drivearabia.com/carprices/uae/lynk-and-co/lynk-and-co-900/2026/",
+  "https://blog.oneclickdrive.com/lynk-co-900-uae/",
+  "https://uae.dubizzle.com/motors/used-cars/lynk-co/",
+  "https://www.dubicars.com/uae/new/lynk-co",
+  "https://www.dubicars.com/dubai/new/lynk-co/900",
+  "https://autonews.gasgoo.com/articles/news/lynk-co-sells-18493-vehicles-in-september-as-nev-share-hits-record-high-2108185537948377089",
+  "https://newsroom.geely.com/geely-auto-sales-2025",
+  "https://autonews.gasgoo.com/articles/news/geely-autos-2025-cumulative-sales-exceed-302-million-targets-345-million-total-sales-in-2026-2007841500895645696",
+  "https://cnevpost.com/2025/12/22/zeekr-completes-merger-with-geely-delists-from-nyse/",
+  "https://www.automotiveworld.com/news-releases/volvo-cars-completes-the-divestment-of-its-30-percent-stake-in-lynk-co/",
+  "https://www.barchart.com/story/news/36152759/zeekr-group-reports-third-quarter-2025-unaudited-financial-results",
+  "https://press.lynkco.com/en-WW/270353-lynk-co-accelerates-european-growth-with-volvo-cars-as-exclusive-distributor/",
+  "https://carnewschina.com/2026/08/25/geely-recalls-nearly-93000-vehicles-due-to-lidar-failures-primarily-affecting-lynk-co-models/",
+  "https://www.manilatimes.net/2026/09/19/tmt-newswire/plentisoft/lynk-co-08-reaches-200000-global-deliveries/2428625",
+  "https://www.dubicars.com/2025-lynk-co-900-1049674.html",
+  "https://www.dubicars.com/2025-lynk-co-900-ultra-1044188.html",
+  "https://uae.yallamotor.com/used-cars/lynk-co/06/2026/used-lynk-co-06-2026-dubai-2151830",
+  "https://www.reddit.com/r/chinesecarsuae/comments/1w8n84i/lynkco_900_gcc_software/",
+  "https://lynkco-sa.com/en/models/lynk-co-01/",
+  "https://drive-ev.ae/cars/lynk-co-09-em-p/"
+ ],
+ "calib": {
+  "flagship": "lynk-900",
+  "group_short": "Geely, through Zeekr and Geely Auto",
+  "dealer_short": "Galadari Motors",
+  "resale": 3.5,
+  "resale_why": "Almost no official used cars are for sale, and 900s imported from China at AED 198,000 to AED 225,000 hold prices down.",
+  "reliability": 5.0,
+  "reliability_why": "In 2026 China recalled the 900 and 08 over a laser sensor, and there is no long-term UAE data yet.",
+  "bottom_line": "Lynk & Co suits buyers who want a well-equipped six-seater, the 900, from a brand owned by Geely. The main worry is resale, because there are almost no official used cars to go by yet."
+ }
+}

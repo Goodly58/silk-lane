@@ -1,0 +1,220 @@
+{
+ "id": "byd-ti7",
+ "brand": "byd",
+ "name": "BYD Ti 7",
+ "url": "https://www.byduae.ae/en/new-cars/byti75p027/",
+ "body": "SUV",
+ "size": "Large",
+ "powertrain": "PHEV",
+ "seats": [
+  5,
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-06",
+ "price_aed": {
+  "from": 157900,
+  "to": 179900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.byduae.ae/en/new-cars/",
+  "note": "The seven-seat trim could only be ordered ahead, with a refundable deposit of AED 5,000, so ask about delivery."
+ },
+ "trims": [
+  "5-seat Design 157,900",
+  "5-seat Premium 170,900",
+  "7-seat Premium 179,900"
+ ],
+ "battery_kwh": [
+  26.6
+ ],
+ "range_km": {
+  "value": 870,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": 80,
+ "total_range_km": 870,
+ "fuel_tank_l": 60,
+ "fuel_l100": 7.2,
+ "dc_kw": 54,
+ "v800": false,
+ "ac_kw": 6.6,
+ "power_hp": 480,
+ "torque_nm": 630,
+ "accel_0_100": 5.3,
+ "drive": "AWD",
+ "dims": {
+  "l": 5016,
+  "w": 1995,
+  "h": 1865,
+  "wb": 2920
+ },
+ "boot_l": 485,
+ "frunk_l": 32.5,
+ "ground_mm": 190,
+ "tow_kg": null,
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "No NCAP rating found"
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": true,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "14 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "In China it is the Tai 7 from BYD's Fang Cheng Bao brand. The figures come from a Saudi sheet posted on BYD's UAE site, so check them against the car you are shown.",
+ "sources": [
+  "https://www.byduae.ae/en/new-cars/byti75p027/",
+  "https://www.byduae.ae/en/pre-book/ti7/",
+  "https://dam.alfuttaim.com/wps/wcm/connect/b71f1d5e-64a2-450f-81d5-41ca950fda7d/2113213098+BYD+Ti-7+Launch+Saudi+Spec+sheet.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-b71f1d5e-64a2-450f-81d5-41ca950fda7d-q4qbAnI",
+  "https://cnevpost.com/2026/10/08/byd-launches-fang-cheng-bao-tai-7-uzbekistan/",
+  "https://www.drivearabia.com/news/2026/06/08/byd-ti7-uae/",
+  "https://dam.alfuttaim.com/wps/wcm/connect/006eb334-7435-4d8c-bb89-91b7a2998d4e/Ti+7+Spec+sheet+update.pdf?MOD=AJPERES",
+  "https://www.fleetnews.co.uk/car-reviews/byd-ti7"
+ ],
+ "variants": [
+  {
+   "name": "5 Seats Design",
+   "price": 157900,
+   "vat_incl": true,
+   "price_source": "https://www.byduae.ae/en/configure/?material=BYTI75D027&modelName=afubyev12-2027&step=model",
+   "range_km": {
+    "value": 870,
+    "cycle": "WLTP"
+   },
+   "ev_range_km": 80,
+   "ev_cycle": "WLTP",
+   "total_range_km": 870,
+   "accel_0_100": 5.3,
+   "seats": [
+    5
+   ],
+   "boot_l": 485,
+   "ground_mm": 190,
+   "f": {
+    "hud": false,
+    "massage": false,
+    "fridge": false
+   },
+   "note": "Only the front seats are cooled, and there is no head-up display. It already has adaptive suspension, crawl control and a mode for turning on the spot.",
+   "adds": []
+  },
+  {
+   "name": "5 Seats Premium",
+   "price": 170900,
+   "vat_incl": true,
+   "price_source": "https://www.byduae.ae/en/configure/?material=BYTI75D027&modelName=afubyev12-2027&step=model",
+   "range_km": {
+    "value": 870,
+    "cycle": "WLTP"
+   },
+   "ev_range_km": 80,
+   "ev_cycle": "WLTP",
+   "total_range_km": 870,
+   "accel_0_100": 5.3,
+   "seats": [
+    5
+   ],
+   "boot_l": 485,
+   "ground_mm": 190,
+   "f": {
+    "hud": true,
+    "massage": true,
+    "fridge": true
+   },
+   "adds": [
+    "Fridge and head-up display",
+    "Front seats that massage and heat",
+    "Cooled, electrically reclining second row",
+    "Better leather and 20-inch wheels",
+    "Built-in dash camera",
+    "Ambient lighting in several colours"
+   ]
+  },
+  {
+   "name": "7 Seats Premium",
+   "price": 179900,
+   "vat_incl": true,
+   "price_source": "https://www.byduae.ae/en/configure/?material=BYTI75D027&modelName=afubyev12-2027&step=model",
+   "range_km": {
+    "value": 885,
+    "cycle": "WLTP"
+   },
+   "ev_range_km": 105,
+   "ev_cycle": "WLTP",
+   "total_range_km": 885,
+   "accel_0_100": 5.4,
+   "seats": [
+    7
+   ],
+   "boot_l": 459,
+   "ground_mm": 180,
+   "f": {
+    "hud": true,
+    "massage": true,
+    "fridge": true
+   },
+   "adds": [
+    "Third row with its own air vents",
+    "Full-size spare wheel on the tailgate"
+   ],
+   "note": "The boot holds 127 litres with all seats up and 459 litres with the third row folded. It sits 10 mm lower than the five-seat trims.",
+   "boot_l_third": 127,
+   "dims": {
+    "l": 5146,
+    "w": 1995,
+    "h": 1865,
+    "wb": 2920
+   },
+   "unknown": [
+    "battery_kwh"
+   ]
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://www.drivearabia.com/news/2026/06/08/byd-ti7-uae/",
+   "note": "A UAE car site reported the launch on 3 June 2026."
+  },
+  "boot_l": {
+   "url": "https://dam.alfuttaim.com/wps/wcm/connect/006eb334-7435-4d8c-bb89-91b7a2998d4e/Ti+7+Spec+sheet+update.pdf?MOD=AJPERES",
+   "note": "The 485 litres is for the five-seat car and seems to be measured up to the windows, with a further 32.5 litres in a box on the tailgate."
+  },
+  "boot_l_third": {
+   "url": "https://www.fleetnews.co.uk/car-reviews/byd-ti7"
+  }
+ },
+ "boot_l_third": 127,
+ "summary": "A boxy, powerful plug-in hybrid SUV for families who like comfort and go off the tarmac now and then. It has 480 hp and four-wheel drive, and the Premium adds massage seats and a fridge. We found no crash test, while BYD's own Atto 8 has five stars.",
+ "good": [
+  "Four-wheel drive and 480 hp on every trim",
+  "Cooled seats and panoramic roof on every trim",
+  "Massage seats and a fridge on Premium",
+  "About 780 km on a full tank and battery",
+  "BYD has four service centres in the UAE"
+ ],
+ "bad": [
+  "No crash test found",
+  "Seven-seat boot is only 127 litres",
+  "Rivals go further on electricity",
+  "No locking differentials for serious off-road use",
+  "Other BYD models have lost value quickly here"
+ ]
+}

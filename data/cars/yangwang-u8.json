@@ -1,0 +1,123 @@
+{
+ "id": "yangwang-u8",
+ "brand": "yangwang",
+ "name": "Yangwang U8 Arabian Edition",
+ "url": "https://www.yangwanguae.ae/en/",
+ "body": "Off-roader",
+ "size": "Full",
+ "powertrain": "EREV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-09",
+ "price_aed": {
+  "from": 659900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.yangwanguae.ae/en/",
+  "note": "The launch price in October 2025 was AED 650,900."
+ },
+ "trims": [
+  "Arabian Edition 659,900"
+ ],
+ "battery_kwh": [
+  49.05
+ ],
+ "range_km": {
+  "value": 800,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": 112,
+ "total_range_km": 800,
+ "fuel_tank_l": 78,
+ "fuel_l100": null,
+ "dc_kw": 110,
+ "v800": null,
+ "ac_kw": 11,
+ "power_hp": 1180,
+ "torque_nm": 1280,
+ "accel_0_100": 3.6,
+ "drive": "AWD",
+ "dims": {
+  "l": 5319,
+  "w": 2050,
+  "h": 1930,
+  "wb": 3050
+ },
+ "boot_l": 1031,
+ "frunk_l": null,
+ "ground_mm": 285,
+ "tow_kg": null,
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "Not NCAP-tested"
+ },
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": true,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": true,
+  "heat_pump": null,
+  "audio": "Dynaudio, 22 speakers",
+  "awd": true,
+  "diff_lock": true,
+  "offroad_modes": true
+ },
+ "note": "It is sold as a plug-in hybrid, but the petrol engine works as a generator. It can turn on the spot and has an emergency floating mode.",
+ "sources": [
+  "https://www.yangwanguae.ae/en/",
+  "https://dam.alfuttaim.com/wps/wcm/connect/072a0064-ea96-40d7-960d-9cb5602d8391/YW-specsheet-v5_compressed.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-072a0064-ea96-40d7-960d-9cb5602d8391-pXVPjhz",
+  "https://www.cars24.ae/news/en/car-news/yangwang-u8-arabian-edition-launched-in-the-uae-at-aed-650900-see-details",
+  "https://www.dubicars.com/news/yangwang-u8-launched-in-uae.html"
+ ],
+ "variants": [
+  {
+   "name": "Arabian Edition",
+   "price": 659900,
+   "vat_incl": true,
+   "price_source": "https://www.yangwanguae.ae/en/",
+   "range_km": {
+    "value": 800,
+    "cycle": "WLTC"
+   },
+   "ev_range_km": 112,
+   "ev_cycle": "WLTC",
+   "total_range_km": 800,
+   "note": "This is the only trim in the UAE. It comes with gold details outside, a home charger and an adapter to power appliances.",
+   "adds": []
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://www.dubicars.com/news/yangwang-u8-launched-in-uae.html"
+  }
+ },
+ "summary": "A huge luxury off-roader with 1,180 hp, for wealthy buyers who want something almost nobody else drives. Four motors, 285 mm of ground clearance and locking differentials give it real desert ability. With only one Yangwang service centre in the UAE and hardly any used cars for sale, reselling it could be hard.",
+ "good": [
+  "Reaches 100 km/h in 3.6 seconds",
+  "Can drive through water one metre deep",
+  "Locking front and rear differentials",
+  "Battery covered for 8 years with no km limit",
+  "Dynaudio sound system with 22 speakers"
+ ],
+ "bad": [
+  "Only one service centre in the UAE",
+  "No crash test found",
+  "Phone mirroring is not confirmed",
+  "Very complex, with no owner reports to judge by",
+  "Only about 90 km on electricity in summer"
+ ]
+}

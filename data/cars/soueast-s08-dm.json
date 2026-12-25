@@ -1,0 +1,129 @@
+{
+ "id": "soueast-s08-dm",
+ "brand": "soueast",
+ "name": "Soueast S08 DM",
+ "url": "https://soueastuae.com/s08dm",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "PHEV",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-02",
+ "price_aed": {
+  "from": 119000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.drivearabia.com/carprices/uae/soueast/soueast-s08dm/2027/",
+  "note": "This is a starting price from a UAE car site for the 2027 model year, with VAT added."
+ },
+ "trims": [
+  "1.5TD + 1DHT"
+ ],
+ "battery_kwh": [
+  18.4
+ ],
+ "range_km": {
+  "value": 80,
+  "cycle": "WLTC"
+ },
+ "ev_range_km": 80,
+ "ev_cycle": "WLTC",
+ "total_range_km": 800,
+ "fuel_tank_l": 70,
+ "fuel_l100": 5.7,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 355,
+ "torque_nm": 530,
+ "accel_0_100": 7.9,
+ "drive": "FWD",
+ "dims": {
+  "l": 4810,
+  "w": 1930,
+  "h": 1705,
+  "wb": 2820
+ },
+ "boot_l": 450,
+ "frunk_l": null,
+ "ground_mm": 140,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": true,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "12 speakers, including a subwoofer",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "Soueast's own papers give two electric ranges, 80 km in the brochure and 85 km in a table. The acceleration time comes from a car site.",
+ "sources": [
+  "https://soueastuae.com/s08dm",
+  "https://soueastuae.com/front-asset/brochure/Brochure-S08DM.pdf",
+  "https://soueastuae.com/blog/soueast-uae-unveils-the-all-new-s08dm-7-seater-plug-in-hybrid-suv",
+  "https://www.drivearabia.com/carprices/uae/soueast/soueast-s08dm/2027/",
+  "https://drive-ev.ae/cars/soueast-s08-dm/",
+  "https://soueastuae.com/blog/7-seater-suv-boot-space-uae",
+  "https://www.arabwheels.ae/blog/soueast-s08dm-uae-review/"
+ ],
+ "variants": [
+  {
+   "name": "1.5TD + 1DHT",
+   "price": 119000,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/soueast/soueast-s08dm/2027/",
+   "f": {},
+   "adds": [],
+   "note": "This is the only trim in the UAE, and it uses the European type of fast charging plug."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/soueast/soueast-s08dm/2027/",
+   "note": "The car site does not say if the battery was empty, but the figure fits driving as a normal hybrid."
+  },
+  "price_vat": {
+   "url": "https://www.arabwheels.ae/blog/soueast-s08dm-uae-review/"
+  },
+  "boot_l": {
+   "url": "https://drive-ev.ae/cars/soueast-s08-dm/",
+   "note": "A UAE site gives this figure and names Soueast UAE as its source."
+  },
+  "boot_l_third": {
+   "url": "https://drive-ev.ae/cars/soueast-s08-dm/",
+   "note": "A UAE site gives this figure and names Soueast UAE as its source."
+  }
+ },
+ "boot_l_third": 94,
+ "summary": "A seven-seat plug-in hybrid SUV for families with short daily drives who can charge at home. It has massage seats, a fridge and about 60 km of electric driving in summer. Check the low 140 mm ground clearance, and compare the Chery Tiggo 8 Super Hybrid, which has five crash test stars for AED 122,500.",
+ "good": [
+  "Massage and cooled seats",
+  "Fridge in the armrest",
+  "About 60 km on electricity in summer",
+  "Powers appliances at up to 3.3 kW",
+  "Reported battery warranty of 8 years or 200,000 km"
+ ],
+ "bad": [
+  "Only 94 litres of boot with seven aboard",
+  "No crash test found",
+  "Charging speed is not confirmed",
+  "Low ground clearance of 140 mm",
+  "Two-wheel drive only"
+ ]
+}

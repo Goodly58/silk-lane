@@ -1,0 +1,128 @@
+{
+ "id": "dfsk-fengon-500",
+ "brand": "dfsk",
+ "name": "DFSK Fengon 500",
+ "url": "https://dfskuae.ae/fengon-500/",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-01",
+ "price_aed": {
+  "from": 46500,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://dfskuae.ae/",
+  "note": "This is the dealer's starting price, with VAT and registration included."
+ },
+ "trims": [
+  "1.5L Standard"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 50,
+ "fuel_l100": 6.9,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 114,
+ "torque_nm": 147,
+ "accel_0_100": null,
+ "drive": "FWD",
+ "dims": {
+  "l": 4385,
+  "w": 1850,
+  "h": 1645,
+  "wb": 2655
+ },
+ "boot_l": 318,
+ "frunk_l": 0,
+ "ground_mm": 191,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": null,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": null,
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "UAE sources disagree about the engine power and even about whether the gearbox is manual or automatic. Ask for the sheet of the exact car and drive it before you pay.",
+ "sources": [
+  "https://dfskuae.ae/fengon-500/",
+  "https://dfskuae.ae/wp-content/uploads/2025/08/1-section_500.jpg",
+  "https://dfskuae.ae/",
+  "https://www.drivearabia.com/news/2024/01/23/fengon-suv-range-launched-by-dfsk-green-motors/",
+  "https://carprices.ae/brands/dfsk/2026/fengon-500/1-5l",
+  "https://arion.ae/dfsk-fengon-500-2/",
+  "https://arion.ae/inventory/",
+  "https://www.bitauto.com/en-ae/dfsk/500/config/",
+  "https://www.drivearabia.com/carprices/uae/dfsk/dfsk-fengon-500/2026/",
+  "https://www.zigwheels.ae/new-cars/dfsk/fengon-500/specifications",
+  "https://www.c-ncap.org.cn/article-detail/d46ddf0b97f542bc8576856cf58ed439?type=1",
+  "https://www.dubicars.com/news/new-dfsk-fengon-suvs-launched-in-the-uae.html"
+ ],
+ "variants": [
+  {
+   "name": "1.5L Standard",
+   "price": 46500,
+   "vat_incl": true,
+   "price_source": "https://dfskuae.ae/",
+   "f": {},
+   "adds": [],
+   "note": "The dealer describes a 1.5 litre automatic with 17-inch wheels and rear parking sensors, but does not state the power."
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://www.drivearabia.com/news/2024/01/23/fengon-suv-range-launched-by-dfsk-green-motors/"
+  },
+  "power_hp": {
+   "url": "https://www.dubicars.com/news/new-dfsk-fengon-suvs-launched-in-the-uae.html",
+   "note": "The dealer does not state the power, and UAE sites give different figures for it, so ask for the sheet."
+  },
+  "torque_nm": {
+   "url": "https://www.dubicars.com/news/new-dfsk-fengon-suvs-launched-in-the-uae.html"
+  },
+  "fuel_l100": {
+   "url": "https://www.bitauto.com/en-ae/dfsk/500/config/",
+   "note": "The 6.9 litres per 100 km is for a 2022 manual car, and the automatic is listed at 7.0."
+  }
+ },
+ "summary": "A very cheap small petrol SUV for buyers who mainly need a new car with a low price. It costs AED 46,500 with registration included. The boot holds only 318 litres and we found no crash test. For about AED 9,000 more, the JAC JS3 has a 600-litre boot and a five-star Chinese test from 2015.",
+ "good": [
+  "New SUV for AED 46,500, registration included",
+  "Panoramic roof and keyless start",
+  "Rain-sensing wipers and rear parking sensors",
+  "Two service centres in the UAE"
+ ],
+ "bad": [
+  "No crash test found",
+  "Boot of 318 litres, very small for an SUV",
+  "Apple CarPlay and Android Auto not confirmed",
+  "Shorter warranty than most rivals",
+  "Young brand here with few used cars, so resale is uncertain"
+ ]
+}

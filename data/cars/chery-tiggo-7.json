@@ -1,0 +1,155 @@
+{
+ "id": "chery-tiggo-7",
+ "brand": "chery",
+ "name": "Chery Tiggo 7 (petrol)",
+ "url": "https://www.cheryuae.com/en/models/tiggo-7",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025",
+ "price_aed": {
+  "from": 94900,
+  "to": 101000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.cheryuae.com/en/models/tiggo-7",
+  "note": "The dealer publishes only the starting price, and the Luxury price comes from a listing site, so confirm it."
+ },
+ "trims": [
+  "1.5T Comfort",
+  "1.5T Luxury"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 51,
+ "fuel_l100": 7.4,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 154,
+ "torque_nm": 230,
+ "accel_0_100": 10.5,
+ "drive": "FWD",
+ "dims": {
+  "l": 4553,
+  "w": 1862,
+  "h": 1692,
+  "wb": 2670
+ },
+ "boot_l": 475,
+ "frunk_l": 0,
+ "ground_mm": 154,
+ "tow_kg": null,
+ "ncap": {
+  "body": "Euro NCAP",
+  "stars": 5,
+  "year": 2025,
+  "note": "October reassessment after curtain airbag fix. EU PHEV tested, UAE safety equipment varies.",
+  "tested": "Europe tested the plug-in hybrid, not this petrol car, and the cheapest trim here has fewer airbags.",
+  "other": true
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "Sony, 6 speakers, or 8 on the Luxury",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The five stars belong to the plug-in hybrid sold in Europe, and safety equipment here can differ. The boot and tank sizes come from the sheet for Aruba, and the acceleration figure from a listing site that does not name the trim.",
+ "sources": [
+  "https://www.cheryuae.com/en/models/tiggo-7",
+  "https://hotwheels-chery.awrdigital.io/content/Tiggo_7_FL_no_price_31dcc1d0c8/Tiggo_7_FL_no_price_31dcc1d0c8.pdf",
+  "https://www.cheryuae.com/en/compare-model",
+  "https://www.euroncap.com/assessments/chery/tiggo%207/1222ra/",
+  "https://motorclash.com/cars/chery-tiggo-7/",
+  "https://www.cheryabc.com/wp-content/uploads/2026/03/Chery-Tiggo-7-Spec-Sheet-ARU.pdf",
+  "https://www.chery.co.za/brochures/Tiggo-7-Specsheet.pdf",
+  "https://web.archive.org/web/20251110134257/https://cheryuae.com/"
+ ],
+ "variants": [
+  {
+   "name": "1.5T Comfort",
+   "price": 94900,
+   "vat_incl": null,
+   "price_source": "https://www.cheryuae.com/en/models/tiggo-7",
+   "f": {
+    "audio": "Sony, 6 speakers"
+   },
+   "adds": [],
+   "note": "It has a six-speed automatic gearbox, four airbags and a rear camera."
+  },
+  {
+   "name": "1.5T Luxury",
+   "price": 101000,
+   "vat_incl": null,
+   "price_source": "https://motorclash.com/cars/chery-tiggo-7/",
+   "f": {
+    "vent_seats": true,
+    "pano_roof": true,
+    "cam360": true,
+    "audio": "Sony, 8 speakers"
+   },
+   "adds": [
+    "Six airbags",
+    "Blind spot monitoring",
+    "360 degree camera",
+    "Panoramic roof",
+    "Electric tailgate",
+    "50 W phone charger"
+   ],
+   "note": "The cooled seat is the front passenger's. The driver's seat has heating and lumbar adjustment."
+  }
+ ],
+ "refs": {
+  "ground_mm": {
+   "url": "https://www.chery.co.za/brochures/Tiggo-7-Specsheet.pdf",
+   "note": "This comes from Chery's sheet for South Africa, for the same engine and size, because no UAE figure is published."
+  },
+  "fuel_l100": {
+   "url": "https://motorclash.com/cars/chery-tiggo-7/",
+   "note": "The source does not name the test, and Chery South Africa rates the same engine at 6.9 litres."
+  },
+  "uae_launch": {
+   "url": "https://web.archive.org/web/20251110134257/https://cheryuae.com/",
+   "note": "The date comes from old copies of the dealer's website, which show this shape after October 2025."
+  }
+ },
+ "summary": "A sensible petrol family SUV for buyers who put crash safety first. It earned five stars from Euro NCAP in 2025, and the Luxury trim has six airbags and blind spot monitoring. Compare the Haval H6 before you sign, as it costs about the same, performs better and has a bigger boot.",
+ "good": [
+  "Five stars from Euro NCAP in 2025",
+  "Dealer has three service centres",
+  "Two 12.3-inch screens",
+  "Sony sound on both trims",
+  "Cheaper than the average SUV"
+ ],
+ "bad": [
+  "154 hp, well below the SUV average",
+  "Boot of 475 litres, below average",
+  "Four airbags on the Comfort",
+  "No four-wheel drive",
+  "360 degree camera only on the Luxury"
+ ]
+}

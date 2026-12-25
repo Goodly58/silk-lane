@@ -1,0 +1,147 @@
+{
+ "id": "zeekr-009",
+ "brand": "zeekr",
+ "name": "Zeekr 009",
+ "url": "https://www.zeekrlife.com/en-ae/models/009",
+ "body": "MPV",
+ "size": "Full",
+ "powertrain": "BEV",
+ "seats": [
+  6,
+  7
+ ],
+ "uae_status": "announced",
+ "uae_launch": null,
+ "price_aed": {
+  "from": null,
+  "to": null,
+  "as_of": "2026-10",
+  "vat_incl": null,
+  "source": "https://www.zeekrlife.com/en-ae/models/009",
+  "note": "Zeekr UAE only lets you register your interest. The only one we saw here was a used import at AED 245,000."
+ },
+ "trims": [],
+ "battery_kwh": [
+  108,
+  115
+ ],
+ "range_km": {
+  "value": 740,
+  "cycle": "CLTC"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": null,
+ "v800": true,
+ "ac_kw": null,
+ "power_hp": 912,
+ "torque_nm": 913,
+ "accel_0_100": 3.9,
+ "drive": "AWD",
+ "dims": {
+  "l": 5217,
+  "w": 2024,
+  "h": 1812,
+  "wb": 3205
+ },
+ "boot_l": 2979,
+ "frunk_l": 29,
+ "ground_mm": 142,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2024,
+  "note": "89.8%, 2021 protocol, China car (009 WE facelift)",
+  "tested": "China tested its own car."
+ },
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": true,
+  "massage": null,
+  "vent_seats": true,
+  "air_susp": true,
+  "lidar": true,
+  "noa": null,
+  "v2l": null,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": null,
+  "audio": null,
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "All figures are for the Chinese car after its May 2026 update. The one sold here may have a smaller battery or other equipment.",
+ "sources": [
+  "https://www.zeekrlife.com/en-ae/models/009",
+  "https://cnevpost.com/2026/05/19/zeekr-upgrades-flagship-009-mpv/",
+  "https://www.dubicars.com/uae/used/zeekr",
+  "https://www.zeekrlife.com/en-au/posts/zeekr-009-fwd-delivers-best-in-range-efficiency-without-compromising-luxury/",
+  "https://www.c-ncap.org.cn/evaluation/dd7ecc682ad34bacdce8d186cadfb112",
+  "https://www.autohome.com.cn/config/spec/76820.html",
+  "https://data.carnewschina.com/database/zeekr/zeekr-009/2026/params"
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://www.zeekrlife.com/en-au/posts/zeekr-009-fwd-delivers-best-in-range-efficiency-without-compromising-luxury/",
+   "note": "Australian figure, measured to the roof and probably with the second row pushed forward."
+  },
+  "boot_l_third": {
+   "url": "https://www.zeekrlife.com/en-au/posts/zeekr-009-fwd-delivers-best-in-range-efficiency-without-compromising-luxury/",
+   "note": "Australian figure. Chinese lists give 376 to 544 litres."
+  },
+  "ncap": {
+   "url": "https://www.c-ncap.org.cn/evaluation/dd7ecc682ad34bacdce8d186cadfb112",
+   "note": "The test was done on the Chinese car."
+  },
+  "f.cam360": {
+   "url": "https://www.autohome.com.cn/config/spec/76820.html",
+   "note": "Taken from the Chinese car."
+  },
+  "torque_nm": {
+   "url": "https://data.carnewschina.com/database/zeekr/zeekr-009/2026/params",
+   "note": "Chinese figure for the four-wheel-drive car. The car with two-wheel drive has 440 Nm."
+  },
+  "ground_mm": {
+   "url": "https://www.autohome.com.cn/config/spec/76820.html",
+   "note": "Chinese figure for a fully loaded car."
+  },
+  "f.vent_seats": {
+   "url": "https://www.autohome.com.cn/config/spec/76820.html",
+   "note": "Taken from the Chinese car."
+  },
+  "f.hud": {
+   "url": "https://www.autohome.com.cn/config/spec/76820.html",
+   "note": "Taken from the Chinese car."
+  },
+  "f.pano_roof": {
+   "url": "https://www.autohome.com.cn/config/spec/76820.html",
+   "note": "Taken from the Chinese car. The glass is fixed and does not open."
+  },
+  "frunk_l": {
+   "url": "https://data.carnewschina.com/database/zeekr/zeekr-009/2026/params",
+   "note": "Taken from the Chinese car."
+  }
+ },
+ "boot_l_third": 574,
+ "summary": "A luxurious electric people carrier with six or seven seats, announced for the UAE but not on sale yet. In China it has air suspension, cooled seats and five crash test stars, and it should cover about 460 km in summer. Wait for the UAE price and equipment, or look at the Xpeng X9 today.",
+ "good": [
+  "Six or seven seats",
+  "About 460 km in summer",
+  "Five stars in the Chinese crash test, 2024",
+  "Air suspension and cooled seats",
+  "574 litres of boot with every seat in use"
+ ],
+ "bad": [
+  "Not on sale here yet",
+  "Price not published",
+  "UAE equipment not confirmed",
+  "Used Zeekrs lose value quickly here"
+ ]
+}

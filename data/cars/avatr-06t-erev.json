@@ -1,0 +1,156 @@
+{
+ "id": "avatr-06t-erev",
+ "brand": "avatr",
+ "name": "Avatr 06T EREV",
+ "url": "https://avatruae.com/model/avatr-06t/",
+ "body": "Wagon",
+ "size": "Mid",
+ "powertrain": "EREV",
+ "seats": [
+  5
+ ],
+ "uae_status": "pre-order",
+ "uae_launch": "2026-08",
+ "price_aed": {
+  "from": 215000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://avatruae.com/wp-content/uploads/2026/10/06T-2.pdf",
+  "note": "The price comes from the official UAE brochure and includes three years or 55,000 km of free maintenance."
+ },
+ "trims": [
+  "Dual-motor RWD EREV"
+ ],
+ "battery_kwh": [
+  46.6
+ ],
+ "range_km": {
+  "value": 1250,
+  "cycle": "CLTC"
+ },
+ "ev_range_km": 330,
+ "total_range_km": 1250,
+ "fuel_tank_l": 45,
+ "fuel_l100": 5.63,
+ "dc_kw": 240,
+ "v800": null,
+ "ac_kw": null,
+ "power_hp": 500,
+ "torque_nm": 690,
+ "accel_0_100": 4.4,
+ "drive": "RWD",
+ "dims": {
+  "l": 4940,
+  "w": 1960,
+  "h": 1475,
+  "wb": 2940
+ },
+ "boot_l": 517,
+ "frunk_l": 0,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "Not yet rated"
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": true,
+  "noa": null,
+  "v2l": null,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": false,
+  "audio": "Meridian, 16 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": null
+ },
+ "note": "The brochure calls it a dual motor car, but only the rear wheels are driven. Its cover ends at 200,000 km, sooner than for other Avatr cars.",
+ "sources": [
+  "https://avatruae.com/model/avatr-06t/",
+  "https://data.carnewschina.com/database/avatr/avatr-06t/2026/params",
+  "https://carnewschina.com/2026/04/23/avatr-launches-06t-wagon-with-up-to-955-hp-and-1250-km-range-starting-from-31900-usd/",
+  "https://avatruae.com/ownership/",
+  "https://www.autohome.com.cn/config/spec/76553.html"
+ ],
+ "variants": [
+  {
+   "name": "REEV Edition",
+   "price": 215000,
+   "price_source": "https://avatruae.com/wp-content/uploads/2026/10/06T-2.pdf",
+   "battery_kwh": 47,
+   "range_km": {
+    "value": 1250,
+    "cycle": "CLTC"
+   },
+   "ev_range_km": 330,
+   "ev_cycle": "CLTC",
+   "total_range_km": 1250,
+   "dc_kw": 240,
+   "ac_kw": 7,
+   "f": {
+    "carplay": true,
+    "aa": true,
+    "massage": true,
+    "vent_seats": true,
+    "lidar": true,
+    "audio": "Meridian, 16 speakers"
+   },
+   "note": "It has a 47 kWh battery and fast charging, but no air suspension, no heat pump and no front boot.",
+   "adds": []
+  }
+ ],
+ "warranty": {
+  "years": 5,
+  "km": 200000,
+  "text": "5 years or 200,000 km, whichever comes first"
+ },
+ "warranty_battery": {
+  "years": 7,
+  "km": 200000,
+  "text": "7 years or 200,000 km, whichever comes first"
+ },
+ "refs": {
+  "warranty": {
+   "url": "https://avatruae.com/ownership/"
+  },
+  "dc_kw": {
+   "url": "https://avatruae.com/model/avatr-06t/"
+  },
+  "fuel_l100": {
+   "url": "https://www.autohome.com.cn/config/spec/76553.html",
+   "note": "Chinese test with an empty battery, for the same trim."
+  },
+  "f.pano_roof": {
+   "url": "https://www.autohome.com.cn/config/spec/76553.html",
+   "note": "Taken from the Chinese car, same trim."
+  }
+ },
+ "summary": "A quick electric estate car with a petrol generator, for drivers who take long trips without charging stops. It covers about 210 km on electricity in summer and about 880 km with a full tank. You can only pre-order it, and the brand has a single service centre and an uncertain future here.",
+ "good": [
+  "About 210 km on electricity in summer",
+  "About 880 km with a full tank",
+  "4.4 seconds to 100 km/h",
+  "Boot of 517 litres",
+  "Cooled and massage seats in front"
+ ],
+ "bad": [
+  "Pre-order only, delivery dates not confirmed",
+  "No crash test found",
+  "The brand may not last here",
+  "Only one service centre in the UAE",
+  "No air suspension, unlike the electric 06T"
+ ],
+ "ev_cycle": "CLTC"
+}

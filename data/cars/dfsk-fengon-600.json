@@ -1,0 +1,162 @@
+{
+ "id": "dfsk-fengon-600",
+ "brand": "dfsk",
+ "name": "DFSK Fengon 600",
+ "url": "https://dfskuae.ae/fengon-600/",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  6
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-01",
+ "price_aed": {
+  "from": 73000,
+  "to": 95000,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://dfskuae.ae/",
+  "note": "The dealer only says from AED 73,000 with VAT, and the M2 and M3 prices are estimates from a car website."
+ },
+ "trims": [
+  "1.5T GDI M1",
+  "1.5T GDI M2",
+  "1.5T GDI M3"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 58,
+ "fuel_l100": 8.3,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 185,
+ "torque_nm": 300,
+ "accel_0_100": 10,
+ "drive": "FWD",
+ "dims": {
+  "l": 4720,
+  "w": 1865,
+  "h": 1710,
+  "wb": 2785
+ },
+ "boot_l": 347,
+ "frunk_l": 0,
+ "ground_mm": 200,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The dealer advertises automatic emergency braking without saying which trim has it. Get the airbags and the braking system confirmed in writing for your car.",
+ "sources": [
+  "https://dfskuae.ae/fengon-600/",
+  "https://dfskuae.ae/wp-content/uploads/2025/08/Group-84-min.jpg",
+  "https://dfskuae.ae/",
+  "https://arion.ae/dfsk-fengon-glory-600/",
+  "https://www.drivearabia.com/news/2024/01/23/fengon-suv-range-launched-by-dfsk-green-motors/",
+  "https://www.arabwheels.ae/new-cars/dfsk/fengon-600/",
+  "https://www.arabwheels.ae/new-cars/dfsk/fengon-600/1-5t-gdi-m1/",
+  "https://www.arabwheels.ae/new-cars/dfsk/fengon-600/1-5t-gdi-m2/",
+  "https://www.arabwheels.ae/new-cars/dfsk/fengon-600/1-5t-gdi-m3/",
+  "https://www.drivearabia.com/carprices/uae/dfsk/dfsk-fengon-600/2026/",
+  "https://uae.yallamotor.com/new-cars/dfsk/fengon-600/1-5t",
+  "https://www.zigwheels.ae/new-cars/dfsk/fengon-600",
+  "https://ironhorse.ru/dfsk/600-f508/"
+ ],
+ "variants": [
+  {
+   "name": "1.5T GDI M1",
+   "price": 73000,
+   "vat_incl": true,
+   "price_source": "https://dfskuae.ae/",
+   "f": {},
+   "adds": [],
+   "note": "A car website lists a 10-inch screen, a rear camera and two airbags. The dealer's starting price does not name the trim."
+  },
+  {
+   "name": "1.5T GDI M2",
+   "price": 93000,
+   "vat_incl": "unclear",
+   "price_source": "https://www.arabwheels.ae/new-cars/dfsk/fengon-600/",
+   "f": {
+    "cam360": true
+   },
+   "adds": [
+    "Bigger 12.3-inch screen",
+    "360 degree camera"
+   ],
+   "note": "Price and equipment come from a car website, not from the dealer."
+  },
+  {
+   "name": "1.5T GDI M3",
+   "price": 95000,
+   "vat_incl": "unclear",
+   "price_source": "https://www.arabwheels.ae/new-cars/dfsk/fengon-600/",
+   "f": {
+    "cam360": true
+   },
+   "adds": [
+    "Four airbags instead of two"
+   ],
+   "note": "The safest choice on paper, but its price is an estimate. Ask whether it has the automatic emergency braking in the adverts."
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://www.drivearabia.com/news/2024/01/23/fengon-suv-range-launched-by-dfsk-green-motors/"
+  },
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/dfsk/dfsk-fengon-600/2026/"
+  },
+  "f.pano_roof": {
+   "url": "https://dfskuae.ae/fengon-600/",
+   "note": "One UAE car site says only some trims have the panoramic roof, so check the car you are shown."
+  },
+  "warranty": {
+   "url": "https://dfskuae.ae/"
+  }
+ },
+ "warranty": {
+  "years": 7,
+  "km": 150000,
+  "text": "7 years or 150,000 km, whichever comes first"
+ },
+ "summary": "A petrol SUV with six individual seats, for bigger families on a small budget. The warranty runs seven years or 150,000 km and every trim has Apple CarPlay. We found no crash test and the M1 has only two airbags, while the Jetour X70 offers a stronger brand and a bigger boot.",
+ "good": [
+  "Six individual seats from AED 73,000",
+  "Warranty of seven years or 150,000 km",
+  "Apple CarPlay and Android Auto on every trim",
+  "Sits 200 mm off the ground"
+ ],
+ "bad": [
+  "No crash test found",
+  "Only two airbags on the M1",
+  "Boot of 347 litres, small for its size",
+  "Slow, 10 seconds to 100 km/h",
+  "The dealer does not say what each trim includes"
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "id": "mg-7",
+ "brand": "mg",
+ "name": "MG 7",
+ "url": "https://www.mg-uae.com/models/mg-7/",
+ "body": "Sedan",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-05",
+ "price_aed": {
+  "from": 98547,
+  "to": 117000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.mg-uae.com/models/mg-7/",
+  "note": "The 1.5T Deluxe price is from the dealer and the 2.0T Luxury price is from ZigWheels, while the other two trims have no price we trust."
+ },
+ "trims": [
+  "1.5T Standard",
+  "1.5T Deluxe",
+  "2.0T Comfort",
+  "2.0T Luxury"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 65,
+ "fuel_l100": 6.9,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 177,
+ "torque_nm": 300,
+ "accel_0_100": 8.2,
+ "drive": "FWD",
+ "dims": {
+  "l": 4884,
+  "w": 1889,
+  "h": 1447,
+  "wb": 2778
+ },
+ "boot_l": 375,
+ "frunk_l": 0,
+ "ground_mm": 135,
+ "tow_kg": null,
+ "ncap": {
+  "body": "ANCAP",
+  "stars": 5,
+  "year": 2025,
+  "note": "Australian IP42 built from September 2025 with standard centre and curtain airbags. UAE trim equipment differs.",
+  "tested": "Tested in Australia, where every MG 7 has centre and curtain airbags. The trims here differ."
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "4 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The Australian car that earned the five stars has curtain and centre airbags as standard, so the result may not hold for the cheaper trims here. MG's brochure gives two power figures, and we use the lower one. Its petrol use claims look too good.",
+ "sources": [
+  "https://www.mg-uae.com/models/mg-7/",
+  "https://media-hub-prod.mgmotor.me/brochures/en/mg_7_brochure_english_v1.7.pdf",
+  "https://www.mg-uae.com/compare/",
+  "https://www.dubicars.com/news/new-mg-7-uae-launch-price-trims-specs-details.html",
+  "https://www.drivearabia.com/carprices/uae/mg/mg-7/2026/",
+  "https://www.zigwheels.ae/new-cars/mg/7",
+  "https://www.ancap.com.au/safety-ratings/mg/7/15b046",
+  "https://mgmotor.com.au/brochures/MG7_2026.pdf"
+ ],
+ "variants": [
+  {
+   "name": "1.5T Standard",
+   "price": null,
+   "vat_incl": null,
+   "price_source": null,
+   "adds": [],
+   "note": "It has 18-inch wheels, cloth seats and rear sensors, but no rear camera."
+  },
+  {
+   "name": "1.5T Deluxe",
+   "price": 98547,
+   "vat_incl": null,
+   "price_source": "https://www.mg-uae.com/models/mg-7/",
+   "f": {
+    "pano_roof": true,
+    "cam360": true,
+    "audio": "6 speakers"
+   },
+   "adds": [
+    "360 degree camera",
+    "Panoramic roof",
+    "19-inch wheels",
+    "Two more speakers"
+   ],
+   "note": "This is the cheapest trim with a price from the dealer."
+  },
+  {
+   "name": "2.0T Comfort",
+   "price": null,
+   "vat_incl": null,
+   "price_source": null,
+   "power_hp": 247,
+   "torque_nm": 405,
+   "accel_0_100": 6.5,
+   "f": {
+    "audio": "6 speakers"
+   },
+   "adds": [
+    "Stronger 2.0 engine with 247 hp",
+    "Nine-speed automatic gearbox",
+    "Wireless phone charging"
+   ],
+   "note": "It loses the panoramic roof and 360 degree camera of the 1.5T Deluxe. Ask the dealer whether it is in stock.",
+   "fuel_l100": 7.2
+  },
+  {
+   "name": "2.0T Luxury",
+   "price": 117000,
+   "vat_incl": null,
+   "price_source": "https://www.zigwheels.ae/new-cars/mg/7",
+   "power_hp": 247,
+   "torque_nm": 405,
+   "accel_0_100": 6.5,
+   "f": {
+    "audio": "Bose, 9 speakers",
+    "pano_roof": true,
+    "cam360": true
+   },
+   "adds": [
+    "Curtain airbags",
+    "Adaptive cruise control",
+    "360 degree camera and panoramic roof",
+    "Bose sound system",
+    "Powered tailgate",
+    "Heated front seats"
+   ],
+   "note": "It also has a moving rear spoiler. This is the trim to choose for safety.",
+   "fuel_l100": 7.2
+  }
+ ],
+ "refs": {
+  "ground_mm": {
+   "url": "https://mgmotor.com.au/brochures/MG7_2026.pdf",
+   "note": "This is for an empty car, from the Australian figures. The UAE owner's manual gives about 120 mm fully loaded."
+  },
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/mg/mg-7/2026/",
+   "note": "This is for the 1.5 engine, and the 2.0 uses a little more. We left out MG's lower UAE claims because one of them matches motorway driving only."
+  },
+  "boot_l": {
+   "url": "https://www.dubicars.com/news/new-mg-7-uae-launch-price-trims-specs-details.html"
+  }
+ },
+ "summary": "A petrol sedan with a hatchback-style tailgate, for drivers who put style and safety ahead of space. It has five stars in the Australian crash test and a warranty of 6 years or 200,000 km. Its boot is only 375 litres, only the top trim has curtain airbags, and the cheapest has no rear camera.",
+ "good": [
+  "Five stars in the 2025 Australian crash test",
+  "Warranty of 6 years or 200,000 km",
+  "2.0 engine reaches 100 km/h in 6.5 seconds",
+  "Wide-opening tailgate instead of a boot lid",
+  "Five service centres in the UAE"
+ ],
+ "bad": [
+  "Boot of 375 litres, small for a sedan",
+  "Curtain airbags only on the 2.0T Luxury",
+  "No rear camera on the cheapest trim",
+  "No cooled seats on any trim",
+  "Two trims have no confirmed price"
+ ]
+}

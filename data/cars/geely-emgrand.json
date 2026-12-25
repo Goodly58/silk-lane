@@ -1,0 +1,140 @@
+{
+ "id": "geely-emgrand",
+ "brand": "geely",
+ "name": "Geely Emgrand",
+ "url": "https://www.geely.ae/en/car/emgrand",
+ "body": "Sedan",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2023-04",
+ "price_aed": {
+  "from": 63100,
+  "to": 68900,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://carswitch.com/uae/new-cars/geely/emgrand",
+  "note": "The prices come from a UAE listing site that does not say if VAT is included."
+ },
+ "trims": [
+  "GS",
+  "GF"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 50,
+ "fuel_l100": 6.4,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 121,
+ "torque_nm": 152,
+ "accel_0_100": 11.96,
+ "drive": "FWD",
+ "dims": {
+  "l": 4638,
+  "w": 1822,
+  "h": 1460,
+  "wb": 2650
+ },
+ "boot_l": 500,
+ "frunk_l": 0,
+ "ground_mm": 151,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "2 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The fuel figure comes from Kazakhstan for the car with the same six-speed automatic gearbox.",
+ "sources": [
+  "https://www.geely.ae/en/car/emgrand",
+  "https://cdn.sanity.io/files/8aq74th9/production/09079da2ad761af66dea7e35fce2c2a60f4dd5f5.pdf",
+  "https://www.geely.ae/en/fleet-sales",
+  "https://carswitch.com/uae/new-cars/geely/emgrand",
+  "https://pitstop.ae/brands/geely/emgrand",
+  "https://www.dubicars.com/new-cars/geely/emgrand/gs-15l",
+  "https://www.yallamotor.com/news/geely-lands-in-uae-with-agmc-as-official-distributor-8657",
+  "https://blog.oneclickdrive.com/geely-coolray-vs-emgrand-uae/",
+  "https://geely.kz/userdata/cars/cars_26/file_ru.pdf?1796118528",
+  "https://www.geely.ae/en/service-warranty"
+ ],
+ "variants": [
+  {
+   "name": "GS",
+   "price": 63100,
+   "vat_incl": null,
+   "price_source": "https://carswitch.com/uae/new-cars/geely/emgrand",
+   "adds": [],
+   "note": "It has fabric seats, an 8-inch screen and a reversing camera. Check if it has Apple CarPlay."
+  },
+  {
+   "name": "GF",
+   "price": 68900,
+   "vat_incl": null,
+   "price_source": "https://carswitch.com/uae/new-cars/geely/emgrand",
+   "f": {
+    "audio": "6 speakers",
+    "carplay": true
+   },
+   "adds": [
+    "Six airbags",
+    "Apple CarPlay",
+    "12.3-inch screen",
+    "Electric driver's seat",
+    "Sunroof",
+    "17-inch alloy wheels"
+   ],
+   "note": "For AED 5,800 more, the extra airbags make this the better buy."
+  }
+ ],
+ "warranty": {
+  "years": 7,
+  "km": 250000,
+  "text": "7 years or 250,000 km, whichever comes first"
+ },
+ "refs": {
+  "warranty": {
+   "url": "https://www.geely.ae/en/service-warranty",
+   "note": "The dealer's sedan page shows 7 years or 250,000 km, while its electric and plug-in cars have shorter cover."
+  }
+ },
+ "summary": "A simple petrol sedan for commuters who want low costs and a long warranty. It starts at AED 63,100, has a 500 litre boot and is covered for 7 years or 250,000 km. It is slow, we found no crash test, and only the GF is known to have Apple CarPlay.",
+ "good": [
+  "Warranty of 7 years or 250,000 km",
+  "Boot of 500 litres, larger than most sedans",
+  "Low price, from AED 63,100",
+  "Six airbags on the GF"
+ ],
+ "bad": [
+  "No crash test found for this generation",
+  "Only two airbags on the GS",
+  "Slow, about 12 seconds to 100 km/h",
+  "No adaptive cruise control",
+  "Android Auto not confirmed"
+ ]
+}

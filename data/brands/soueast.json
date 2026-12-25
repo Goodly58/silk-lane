@@ -1,0 +1,112 @@
+{
+ "id": "soueast",
+ "name": "Soueast",
+ "group": "Chery, a carmaker listed in Hong Kong, owned partly by the city of Wuhu and partly by private investors",
+ "ownership": "mixed",
+ "founded": 1995,
+ "global_sales_2025": null,
+ "sales_2026_ytd": "We could not confirm a sales figure for Soueast alone. Its parent, Chery Group, exported 1,936,365 vehicles from January to November 2026.",
+ "countries": 52,
+ "markets_note": "Sold in 52 countries and regions by September 2026, including the Middle East, Africa and Latin America.",
+ "financial_health": [
+  "2026-12: Chery Group exported 61.4% more vehicles from January to November than a year earlier.",
+  "2026-10: Chery, the listed parent company, earned 14.60 billion yuan in the first nine months of 2026, compared with 14.50 billion a year earlier.",
+  "2026-09: Soueast reported 318 sales outlets outside China, but it does not publish whether the brand itself makes a profit."
+ ],
+ "exit_risk": 2,
+ "exit_risk_why": [
+  "Its parent company, Chery, is profitable.",
+  "Elite Group has opened six showrooms for it in the UAE.",
+  "The cars have only been sold here since 2025."
+ ],
+ "uae": {
+  "distributor": "Elite Group Holding, with Elite Motors Services for servicing and repairs",
+  "since": "2025-01",
+  "showrooms": 6,
+  "service_centres": 2,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Ajman",
+   "Fujairah"
+  ],
+  "warranty_vehicle": {
+   "years": 5,
+   "km": 150000,
+   "text": "One UAE car site reports 5 years or 150,000 km for the S08. Ask the dealer to confirm the terms for your model.",
+   "headline": {
+    "years": 10,
+    "km": 1000000,
+    "covers": "some engine and gearbox parts"
+   }
+  },
+  "warranty_battery": {
+   "years": 8,
+   "km": 200000,
+   "text": "One UAE car site reports 8 years or 200,000 km for the main battery of the S08 DM. Ask about the S06 DM separately."
+  },
+  "service_plan": "Some cars come with 3 years of free servicing.",
+  "roadside": "Some cars come with 5 years of roadside help.",
+  "home_charger": null,
+  "offers": "Some models come with 0% finance and delayed payments. We found no end date for this, so ask the dealer.",
+  "ota_updates": "unknown",
+  "ota_note": null,
+  "carplay": "yes",
+  "android_auto": "yes",
+  "arabic_ui": "unknown",
+  "app": null,
+  "website": "https://soueastuae.com/"
+ },
+ "resale_evidence": [
+  "A 2025 S06 Comfort built for the Gulf, with 15,000 km, was advertised on DubiCars at AED 70,999.",
+  "A 2026 S09 built for the Gulf, with 15,910 km, was advertised on DubiCars at AED 81,999.",
+  "DriveArabia gives the S07 4.5 out of 5 for resale value, although few cars are three years old yet."
+ ],
+ "reliability_evidence": [
+  "DriveArabia lists no known faults for the 2027 S07, but gives it no score for reliability.",
+  "The dealer confirms service centres in Al Ain and Ajman, which Soueast shares with other brands.",
+  "We could not find a complete list of workshops, so there may be more than these two."
+ ],
+ "pros": [
+  "Six showrooms in four emirates",
+  "Two plug-in hybrid SUVs",
+  "Long cover for some engine and gearbox parts",
+  "Part of the large Chery group"
+ ],
+ "cons": [
+  "No long history of used prices here",
+  "Shorter warranty on the car as a whole",
+  "No full list of workshops"
+ ],
+ "sources": [
+  "https://soueastuae.com/",
+  "https://soueastuae.com/service",
+  "https://soueastuae.com/exclusive-offer",
+  "https://soueastuae.com/faqs/10",
+  "https://soueastuae.com/blog/elite-group-holding-unveils-soueast-motor-in-the-uae-redefining-the-future-of-mobility",
+  "https://soueastuae.com/front-asset/brochure/Brochure-S06.pdf",
+  "https://soueastuae.com/front-asset/brochure/Brochure-S08DM.pdf",
+  "https://www.soueast-motor.com/detail/?id=375",
+  "https://www.soueast-motor.com/detail/?id=294",
+  "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103000538.pdf",
+  "https://cnevpost.com/2026/12/02/chery-group-sales-nov-2026/",
+  "https://www.yallamotor.com/news/soueast-s08-luxury-seven-seater-uae-10-year-million-kilometre-warranty-55725",
+  "https://www.yallamotor.com/news/uae-warranties-decoded-55851",
+  "https://www.drivearabia.com/carprices/uae/soueast/soueast-s07/2027/",
+  "https://www.dubicars.com/dubai/used/soueast/s06",
+  "https://www.dubicars.com/dubai/used/soueast/s09",
+  "https://www.linkedin.com/posts/elite-groupholding_alain-ajman-showroomlaunch-activity-7442817762042843136--gi1",
+  "https://www.linkedin.com/posts/elite-groupholding_elitegroupholding-alain-automotiveretail-activity-7430566667841118210-X2c5",
+  "https://www.linkedin.com/posts/elite-groupholding_elitegroupholding-multibrandshowroom-ajman-activity-7427325710395965441--q7k"
+ ],
+ "calib": {
+  "flagship": "soueast-s09",
+  "group_short": "Chery, with state and private owners",
+  "dealer_short": "Elite Group Holding",
+  "resale": 4.5,
+  "resale_why": "Used cars are on offer and one price guide rates the S07 highly, but nobody knows yet what three-year-old cars will bring.",
+  "reliability": 5,
+  "reliability_why": "The dealer services the cars here and covers the engine for a long time, but there is little evidence on high-mileage cars.",
+  "bottom_line": "Good for buyers who want an SUV they can easily go and see, with six showrooms in four emirates. The main worry is the warranty, so get the limits for the car, the engine and the battery in writing."
+ }
+}

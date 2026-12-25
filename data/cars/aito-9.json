@@ -1,0 +1,159 @@
+{
+ "id": "aito-9",
+ "brand": "aito",
+ "name": "AITO 9",
+ "url": "https://aitoppm.com/model/aito-9/",
+ "body": "SUV",
+ "size": "Full",
+ "powertrain": "EREV",
+ "seats": [
+  5,
+  6
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-11",
+ "price_aed": {
+  "from": 440000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.arabwheels.ae/blog/aito-9-uae-launch-price-specs/",
+  "note": "The five-seater price was reported at the launch and is not printed by the dealer. The six-seater has no confirmed price."
+ },
+ "trims": [
+  "5-seat - AED 440,000",
+  "6-seat (captain chairs, right zero-gravity seat, Nappa, heated 3rd row) - AED 445,000 reported, unconfirmed"
+ ],
+ "battery_kwh": [
+  52
+ ],
+ "range_km": {
+  "value": 224,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": 224,
+ "total_range_km": 1191,
+ "fuel_tank_l": 65,
+ "fuel_l100": 6.9,
+ "dc_kw": null,
+ "v800": null,
+ "ac_kw": 7,
+ "power_hp": 481,
+ "torque_nm": 664,
+ "accel_0_100": 4.9,
+ "drive": "AWD",
+ "dims": {
+  "l": 5230,
+  "w": 1999,
+  "h": 1800,
+  "wb": 3110
+ },
+ "boot_l": 1252,
+ "frunk_l": null,
+ "ground_mm": 215,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2024,
+  "note": "First-gen M9 Max EV, 93.9% (2021 protocol); EREV/UAE car not rated separately",
+  "tested": "China tested the electric AITO M9, not this one with a petrol generator.",
+  "other": true
+ },
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": true,
+  "lidar": true,
+  "noa": true,
+  "v2l": true,
+  "fridge": "thermal box (hot/cold)",
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": true,
+  "heat_pump": null,
+  "audio": "25 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": null
+ },
+ "note": "This is the first generation of the AITO M9, sold in China from 2023. China got a newer one in 2026, which is not offered here. The crash test was done on the electric M9, not on this car with a petrol generator.",
+ "sources": [
+  "https://aitoppm.com/model/aito-9/",
+  "https://aitoautostorage.blob.core.windows.net/uploads/2026/08/The-AITO-9-Digital-Specs-Sheet.pdf",
+  "https://aitoautostorage.blob.core.windows.net/uploads/2026/08/AITO-9-Product-Brochure-.pdf",
+  "https://www.arabwheels.ae/blog/aito-9-uae-launch-price-specs/",
+  "https://www.dubicars.com/news/aito-5-aito-9-uae-launch-price-specs.html",
+  "https://en.wikipedia.org/wiki/AITO_M9",
+  "https://carnewschina.com/2024/07/15/aito-m9-from-huawei-seres-becomes-the-safest-car-in-china/",
+  "https://uae.yallamotor.com/new-cars/aito/9",
+  "https://www.drivearabia.com/carprices/uae/aito/aito-9/2026/",
+  "https://carsxt.com/ae/news/aito-9-uae-launch-2026"
+ ],
+ "added": "2026-12",
+ "variants": [
+  {
+   "name": "5-Seater",
+   "price": 440000,
+   "price_source": "https://www.arabwheels.ae/blog/aito-9-uae-launch-price-specs/",
+   "seats": [
+    5
+   ],
+   "boot_l": 1043,
+   "note": "The back row folds in two parts and opens up to 2,486 litres. It has three wireless chargers.",
+   "adds": []
+  },
+  {
+   "name": "6-Seater",
+   "seats": [
+    6
+   ],
+   "boot_l": 1252,
+   "adds": [
+    "Six seats in three pairs",
+    "Reclining lounge seat in the second row",
+    "Powered and heated third row",
+    "Four child seat anchor points"
+   ],
+   "note": "An early report gave AED 445,000, but that figure was later removed, so ask the dealer.",
+   "boot_l_third": 316
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://aitoautostorage.blob.core.windows.net/uploads/2026/08/The-AITO-9-Digital-Specs-Sheet.pdf",
+   "note": "Six-seat car with the third row folded, most likely measured to the roof. The five-seat car has 1,043 litres behind its second row."
+  },
+  "boot_l_third": {
+   "url": "https://aitoautostorage.blob.core.windows.net/uploads/2026/08/The-AITO-9-Digital-Specs-Sheet.pdf",
+   "note": "Only the six-seat car has a third row."
+  },
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/aito/aito-9/2026/",
+   "note": "The page does not name the test. A Chinese car site gives the same figure for driving with an empty battery."
+  },
+  "price_vat": {
+   "url": "https://carsxt.com/ae/news/aito-9-uae-launch-2026",
+   "note": "Worked out from another UAE listing, which shows AED 419,000 and AED 424,000 before VAT."
+  }
+ },
+ "boot_l_third": 316,
+ "summary": "A very large, very well-equipped family SUV that drives on electricity and carries a petrol generator for long trips. It covers about 180 km on electricity in summer and scored five stars in China. At AED 440,000 it costs more than the Zeekr 9X, from a brand that arrived in November 2026 with one service centre.",
+ "good": [
+  "About 180 km on electricity in summer",
+  "Boot of 1,043 litres as a five-seater",
+  "Five stars in the Chinese crash test, 2024",
+  "Air suspension, cooled seats and massage seats",
+  "Projector screen and fridge for the back seats"
+ ],
+ "bad": [
+  "Costs far more than most rivals",
+  "Only one service centre in the UAE",
+  "Boot of 316 litres with all six seats in use",
+  "China already sells a newer generation",
+  "Apple CarPlay not confirmed"
+ ]
+}

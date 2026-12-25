@@ -1,0 +1,23 @@
+name: A car is missing
+description: A Chinese car you can buy, or will soon be able to buy, in the UAE
+labels: ["new car"]
+body:
+  - type: input
+    id: car
+    attributes:
+      label: "Brand and model"
+      placeholder: "BYD Ti 7"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: "Link that shows it is sold here"
+      description: "The dealer's page is best"
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: "Anything else you know"
+      placeholder: "Price, trims, when it arrives"

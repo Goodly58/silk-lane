@@ -1,0 +1,104 @@
+{
+ "id": "smart",
+ "name": "smart",
+ "group": "A joint company owned half by Mercedes-Benz and half by Geely since 2019",
+ "ownership": "private",
+ "founded": 1994,
+ "global_sales_2025": null,
+ "sales_2026_ytd": null,
+ "countries": 36,
+ "markets_note": "In October 2026 the brand's website listed 36 markets, including China, the European Union, the UK, Australia, New Zealand, Southeast Asia and Latin America. In the Middle East it names the UAE, Jordan, Lebanon, Israel and Egypt.",
+ "financial_health": [
+  "2026-02: The smart #5 went on sale in the UAE, with a trim called Dune that is offered only here.",
+  "2025: Sales in Europe from January to September fell by more than half, from 19,889 to 9,130 cars.",
+  "2025: Sales in China from January to September were almost flat, at 32,948 cars against 33,619 a year earlier.",
+  "2024: The brand sold about 65,000 cars worldwide and missed its goal of 120,000 a year."
+ ],
+ "exit_risk": 3,
+ "exit_risk_why": [
+  "Worldwide sales are low and falling.",
+  "Mercedes-Benz and Geely own the brand together.",
+  "The AW Rostamani Group is a strong local distributor.",
+  "The terms of the five-year warranty are published."
+ ],
+ "uae": {
+  "distributor": "AW Rostamani Group, which trades as smart UAE",
+  "since": "2024-10",
+  "showrooms": 2,
+  "service_centres": 2,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "warranty_vehicle": {
+   "years": 5,
+   "km": 120000,
+   "text": "Five years or 120,000 km, whichever comes first. The cover stays with the car when it is sold."
+  },
+  "warranty_battery": {
+   "years": 8,
+   "km": 160000,
+   "text": "Eight years or 160,000 km, including the electric motor and its control electronics. The battery is repaired if its health falls below 70%."
+  },
+  "service_plan": "A service package comes with the car. How long it lasts is not published.",
+  "roadside": null,
+  "home_charger": "An offer in October 2026 included a free home charger with the BRABUS trims.",
+  "offers": "In October 2026 the BRABUS trims were offered from AED 2,099 a month with free insurance, registration and a home charger. We do not know if this offer still runs.",
+  "ota_updates": "unknown",
+  "ota_note": "The UAE website does not say if cars get software updates over the air.",
+  "carplay": "yes",
+  "android_auto": "yes",
+  "arabic_ui": "unknown",
+  "app": null,
+  "website": "https://uae.smart.com/en"
+ },
+ "resale_evidence": [
+  "2026-10: A 2026 #5 BRABUS made for the Gulf, with 6,807 km, was advertised on Dubizzle for AED 175,000, about 20% below its new price of AED 219,900.",
+  "2026-10: Another 2026 #5 BRABUS made for the Gulf, with 0 km, was advertised on Dubizzle for AED 205,000.",
+  "2026-10: A 2025 #1 Premium made for the Gulf, with 2,900 km, was advertised on Dubizzle for AED 93,000, against AED 114,900 new.",
+  "We found only 8 adverts for this brand in the whole UAE, and some were for an older model, the fortwo."
+ ],
+ "reliability_evidence": [
+  "2025-09: Euro NCAP, the European crash test programme, gave the #5 its best-in-class award for large SUVs.",
+  "All three models have five stars from Euro NCAP: the #1 in 2022, the #3 in 2023 and the #5 in 2025.",
+  "We found no recall in the UAE in 2025 or 2026.",
+  "The workshops are in Al Khabaisi in Dubai and in Musaffah in Abu Dhabi."
+ ],
+ "pros": [
+  "Wireless CarPlay and Android Auto",
+  "Five-year warranty that stays with the car",
+  "Every model has five stars in European crash tests",
+  "Large local distributor"
+ ],
+ "cons": [
+  "Worldwide sales are falling",
+  "The #1 and #3 charge slower than the #5",
+  "Small boots in the #1 and #3",
+  "Showrooms and service only in Dubai and Abu Dhabi"
+ ],
+ "sources": [
+  "https://uae.smart.com/en",
+  "https://uae.smart.com/en/warranty-terms",
+  "https://uae.smart.com/en/showrooms",
+  "https://uae.smart.com/en/services",
+  "https://uae.smart.com/en/offers",
+  "https://uae.smart.com/en/newsroom/smart-and-aw-rostamani-group-partnership",
+  "https://uae.smart.com/en/newsroom/suv-smart-5-launch-uae",
+  "https://www.drivearabia.com/carprices/uae/smart/",
+  "https://inovev.com/index.php/en/market-analyses/category-blog/21686-2025-26-3",
+  "https://www.electrive.com/2025/01/20/smart-5-could-nearly-double-global-sales",
+  "https://www.barchart.com/story/news/37179005/smart-5-named-safest-large-suv-of-2025-with-euro-ncap-best-in-class-award",
+  "https://global.smart.com/",
+  "https://uae.dubizzle.com/motors/used-cars/smart/"
+ ],
+ "calib": {
+  "flagship": "smart-5",
+  "group_short": "Mercedes-Benz and Geely, half each",
+  "dealer_short": "AW Rostamani Group",
+  "resale": 4.5,
+  "resale_why": "The #5 and #1 are advertised about 20% below the new price within a year, and few used cars are for sale.",
+  "reliability": 6.0,
+  "reliability_why": "Every model has five stars in European crash tests, and we found no recall in the UAE.",
+  "bottom_line": "Good for buyers who want an electric car designed by Mercedes-Benz and built by Geely, with a five-year warranty that passes to the next owner. The main worry is that worldwide sales are low and falling."
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "id": "gac-gs7",
+ "brand": "gac",
+ "name": "GAC GS7 PHEV",
+ "url": "https://www.gargashgacmotor.com/new-vehicles/gs7/",
+ "body": "SUV",
+ "size": "Large",
+ "powertrain": "PHEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-09",
+ "price_aed": {
+  "from": 159900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.gargashgacmotor.com/new-stock/21462131-gac-gs7/",
+  "note": "Ask for a written price with VAT, because sources disagree on whether it is included."
+ },
+ "trims": [
+  "GS7 PHEV AWD (MY2027) - AED 159,900"
+ ],
+ "battery_kwh": [
+  36.3
+ ],
+ "range_km": {
+  "value": 180,
+  "cycle": "CLTC"
+ },
+ "ev_range_km": 180,
+ "ev_cycle": "CLTC",
+ "total_range_km": 1020,
+ "fuel_tank_l": 50,
+ "fuel_l100": 6.5,
+ "dc_kw": 108,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 501,
+ "torque_nm": 613,
+ "accel_0_100": 5.8,
+ "drive": "AWD",
+ "dims": {
+  "l": 4900,
+  "w": 1950,
+  "h": 1780,
+  "wb": 2880
+ },
+ "boot_l": 720,
+ "frunk_l": null,
+ "ground_mm": 200,
+ "tow_kg": null,
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "No C-NCAP/Euro NCAP/ANCAP rating found for GS7/Trumpchi S7"
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": null,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": null,
+  "audio": "22 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "It is sold in China as the Trumpchi Xiangwang S7. Sources disagree on its power and on its Chinese electric range, so ask for the UAE sheet.",
+ "sources": [
+  "https://www.gactrumpchi.com/vehicles/gac-trumpchi-xiangwang-s7",
+  "https://data.carnewschina.com/database/gac-trumpchi/transfers-aspire-to-the-s7/2025/params",
+  "https://www.gargashgacmotor.com/new-vehicles/gs7/",
+  "https://www.gargashgacmotor.com/static/pdf/gs7-brochure-uae.pdf",
+  "https://www.gargashgacmotor.com/new-stock/21462131-gac-gs7/",
+  "https://www.yallamotor.com/news/2027-gac-gs7-phev-uae-price-specs-55667",
+  "https://www.zigwheels.ae/car-news/gac-gs7-phev-launched-in-the-uae-501-hp-and-up-to-1020-km-of-range",
+  "https://www.drivearabia.com/carprices/uae/gac/gac-gs7/2026/",
+  "https://www.arabwheels.ae/blog/2026-gac-gs7-phev-uae-price-specs-range-review/",
+  "https://data.carnewschina.com/database/gac-trumpchi/transfers-aspire-to-the-s7/2025"
+ ],
+ "added": "2026-12",
+ "variants": [
+  {
+   "name": "GS7 PHEV AWD",
+   "price": 159900,
+   "vat_incl": true,
+   "price_source": "https://www.gargashgacmotor.com/new-stock/21462131-gac-gs7/",
+   "note": "This is the only trim sold in the UAE.",
+   "adds": []
+  }
+ ],
+ "refs": {
+  "dc_kw": {
+   "url": "https://data.carnewschina.com/database/gac-trumpchi/transfers-aspire-to-the-s7/2025/params",
+   "note": "This is the Chinese figure for the same battery, and a UAE car site repeats 17 minutes from 30 to 80%."
+  }
+ },
+ "summary": "A five-seat plug-in hybrid SUV with a very large boot, for active families who can charge at home. It covers about 112 km on electricity in summer and has 720 litres of luggage space. The Exeed ET is a strong alternative for less, with a crash rating and a longer warranty.",
+ "good": [
+  "Boot of 720 litres, very large for five seats",
+  "About 112 km on electricity in summer",
+  "Four-wheel drive and 200 mm off the ground",
+  "Massage and cooled seats, head-up display",
+  "Ten airbags"
+ ],
+ "bad": [
+  "No crash test found",
+  "UAE fast-charging speed is not published",
+  "On sale only since September 2026",
+  "GAC cars lose over half their price in three years",
+  "Battery warranty distance limit is not published"
+ ]
+}

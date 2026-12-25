@@ -1,0 +1,137 @@
+{
+ "id": "rox",
+ "name": "ROX",
+ "group": "A private Chinese start-up founded by Chang Jing, who also started the robot vacuum maker Roborock. Its investors include Weiqiao, Tencent and Sequoia China",
+ "ownership": "private",
+ "founded": 2021,
+ "global_sales_2025": 15318,
+ "sales_2026_ytd": "It delivered 10,405 cars in the first half of 2026. It has published no figures since June.",
+ "countries": 40,
+ "markets_note": "It sells in more than 40 countries in the Middle East, Central Asia, Africa and Russia, but not in the European Union or Australia. A joint company in Egypt is due to build its cars there from 2027.",
+ "financial_health": [
+  "2026-12: It has still published no sales figures since June, when it had reached 35% of its target of 30,000 cars for the year.",
+  "2026-10: The first 100 Adamas cars built in the UAE were delivered from its plant in Abu Dhabi.",
+  "2026-09: The Abu Dhabi plant started work with support from the Abu Dhabi Investment Office, and should reach a capacity of 20,000 cars in 2027.",
+  "2025-12: It delivered 15,318 cars in 2025, about three times as many as in 2024 by our estimate.",
+  "2025-10: It had raised more than 1.5 billion US dollars in seven rounds, including 1 billion from Weiqiao in 2023.",
+  "2025-04: It denied rumours that it was bankrupt and that its founder had fled, and said it had enough money."
+ ],
+ "exit_risk": 4,
+ "exit_risk_why": [
+  "It is small, with only 15,318 cars sold in 2025.",
+  "It is a private company and has never said whether it makes a profit.",
+  "It stopped publishing monthly sales after June 2026.",
+  "Its last big investment, 1 billion US dollars from Weiqiao, was in 2023.",
+  "On the good side, it builds cars in Abu Dhabi, and sales about doubled in the first half of 2026."
+ ],
+ "uae": {
+  "distributor": "Futures Trans Motors, also known as ROX UAE. It is the only official dealer",
+  "since": "2024-04",
+  "showrooms": 3,
+  "service_centres": 2,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "warranty_vehicle": {
+   "years": 5,
+   "km": 140000,
+   "text": "The dealer's 2026 offer gives 5 years or 140,000 km. This is not on the official website, so ask for it in writing."
+  },
+  "warranty_battery": {
+   "years": 8,
+   "km": 240000,
+   "text": "The dealer's 2026 offer gives 8 years or 240,000 km on the battery. Ask for this in writing."
+  },
+  "service_plan": "Dealer adverts mention a service contract up to 100,000 km, and an unofficial source says a 2026 offer had the first three services free, so ask what is included now.",
+  "roadside": "An unofficial source says a 2026 offer included roadside help at any hour across the UAE, so ask whether it still applies.",
+  "home_charger": "An unofficial source says a 2026 offer included free installation of a wall charger at home, so ask whether it still applies.",
+  "offers": null,
+  "ota_updates": "yes",
+  "ota_note": "The official specifications of the Adamas confirm software updates over the air for the UAE.",
+  "carplay": "yes",
+  "android_auto": "no",
+  "arabic_ui": "yes",
+  "app": "The ROX app controls the car from a distance and lets the phone work as a key.",
+  "website": "https://rox-uae.com/"
+ },
+ "resale_evidence": [
+  "2026-12: More than 90% of the ROX cars advertised on DubiCars and Dubizzle were made for China.",
+  "2026-12: A 2024 ROX 01 made for the Gulf, with 27,500 km, was advertised at AED 179,000, 33% below the new price of AED 265,000.",
+  "2026-12: ROX 01 cars made for China were advertised at AED 181,000 to AED 203,000 unused, and AED 155,000 to AED 180,000 for used 2025 cars.",
+  "2026-12: Unused Adamas cars made for China were advertised at AED 230,000 to AED 265,000, while Gulf versions cost AED 290,000 to AED 295,000 in October.",
+  "2026-10: A 2024 ROX 01 made for the Gulf was advertised at AED 160,000 with 69,000 km, and a 2025 one at AED 180,000 with 31,000 km.",
+  "The car site CarSwitch estimates that an Adamas keeps about 44% of its value after five years, but this is not market data."
+ ],
+ "reliability_evidence": [
+  "2026-12: Neither model has Android Auto, and UAE owners say CarbitLink, the app that replaces it, is slow.",
+  "2026-12: UAE owners say early ROX 01 cars needed a different air-conditioning gas for summer, while the Adamas has a stronger compressor for the Middle East.",
+  "2026-12: Owners report that a service contract costs about AED 12,000 for two years, once the free services end.",
+  "2026-12: A parts store launched in 2026 promises delivery across the UAE by the next day.",
+  "2026-10: We found no recalls, and the car guide DriveArabia lists no known problems.",
+  "2024-08: The ROX 01 scored five stars in the Chinese crash test C-NCAP, after top marks in the insurers' test C-IASI in May."
+ ],
+ "pros": [
+  "The Adamas is assembled in Abu Dhabi",
+  "Strong commitment to the UAE",
+  "More than 1,100 km with battery and petrol",
+  "Rich standard equipment",
+  "Big cabin with three rows",
+  "CarPlay comes as standard"
+ ],
+ "cons": [
+  "Small start-up company",
+  "No Android Auto",
+  "Only two service centres",
+  "Sold only in Dubai and Abu Dhabi",
+  "Cheaper imports hurt resale prices",
+  "Warranty terms are not on the official site"
+ ],
+ "sources": [
+  "https://rox-uae.com/",
+  "https://rox-uae.com/about-rox-uae/",
+  "https://rox-uae.com/rox-service-center/",
+  "https://www.roxmotor.com/en",
+  "https://www.gulftoday.ae/business/2026/07/30/rox-strengthens-uae-presence-with-new-abu-dhabi-showroom-regional-parts-hub-and-expanded-aftersales-network",
+  "https://www.khaleejtimes.com/kt-network/rox-uae-by-futures-trans-motors-opens-new-showroom-at-marina-mall-abu-dhabi",
+  "https://gulfnews.com/business/corporate-news/rox-motors-to-launch-rox-01-off-road-caravan-in-mobility-live-middle-east-2024-expo-in-abu-dhabi-1.1714045083772",
+  "https://gulfnews.com/business/corporate-news/rox-motor-partners-with-w-motors-to-manufacture-nevs-in-abu-dhabi-1.500135411",
+  "https://www.drivearabia.com/carprices/uae/rox/",
+  "https://www.drivearabia.com/news/2026/09/06/rox-opens-abu-dhabi-factory-as-uae-production-of-adamas-begins/",
+  "https://www.agbi.com/manufacturing/2026/09/chinas-rox-motors-to-launch-uae-designed-car-next-year/",
+  "https://zigwheels.ae/car-news/rox-motor-hits-10000-global-sales-milestone-uae-surpasses-2000-deliveries",
+  "https://www.ithome.com/0/970/655.htm",
+  "https://www.ithome.com/0/957/849.htm",
+  "https://www.ithome.com/0/924/639.htm",
+  "https://www.ithome.com/0/998/573.htm",
+  "https://www.ithome.com/0/850/221.htm",
+  "https://www.ithome.com/0/814/812.htm",
+  "https://eu.36kr.com/zh/p/3507564459531138",
+  "https://news.qq.com/rain/a/20260116A03WSZ00",
+  "https://m.thepaper.cn/newsDetail_forward_32111833",
+  "https://www.jiemian.com/article/10170366.html",
+  "https://cnevpost.com/2026/04/29/rox-motor-pivots-china-ev-market-overseas-expansion/",
+  "https://www.autohome.com.cn/news/202408/1299815.html",
+  "https://uae.dubizzle.com/motors/used-cars/rox/",
+  "https://www.icartea.com/en/news/rox-rox-01-uae-exclusive-electric-vehicle-deals-special-offers-2026-electric",
+  "https://uae.icartea.com/en/car-prices/rox/01/rox-01-vip-5-years-warranty-open-mileage-service-contract-100-000-km-and-250-000-km-battery-warranty",
+  "https://carswitch.com/uae/new-cars/rox/adamas",
+  "https://www.dubicars.com/2025-rox-01-2025-vip-specs-perfect-condition-6-seats-tv-1057806.html",
+  "https://www.dubicars.com/2026-rox-01-long-range-6-seats-831947.html",
+  "https://www.dubicars.com/2026-rox-adamas-957125.html",
+  "https://www.roxmotor.com/en/adamas/configuration/",
+  "https://www.roxmotor.com/en/rox01/configuration/",
+  "https://www.reddit.com/r/rox01/comments/1pksxc0/rox_01_gcc_dubai_official_service_contract/",
+  "https://www.emirates247.com/business/rox-brings-luxury-experience-closer-with-its-first-abu-dhabi-showroom-next-day-uae-parts-hub-as-its-largest-uae-service-centre-nears-opening/4273"
+ ],
+ "calib": {
+  "flagship": "rox-adamas",
+  "group_short": "Private start-up backed by Weiqiao and Tencent",
+  "dealer_short": "Futures Trans Motors",
+  "resale": 3.5,
+  "resale_why": "More than 90% of ROX cars for sale are cheaper imports made for China, and a Gulf ROX 01 lost 33% in two years.",
+  "reliability": 5.0,
+  "reliability_why": "The ROX 01 scored five stars in the Chinese crash test and we found no recalls, but this young brand has little long-term data.",
+  "bottom_line": "Good for families who want a roomy, well-equipped range extender with six or seven seats. The main worry is whether this young start-up will survive."
+ }
+}

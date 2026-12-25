@@ -1,0 +1,222 @@
+{
+ "id": "smart-5",
+ "brand": "smart",
+ "name": "smart #5",
+ "url": "https://uae.smart.com/en/models/smart-5",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-02",
+ "price_aed": {
+  "from": 159900,
+  "to": 219900,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://uae.smart.com/en/newsroom/suv-smart-5-launch-uae",
+  "note": null
+ },
+ "trims": [
+  "Pro",
+  "Premium",
+  "Dune",
+  "BRABUS"
+ ],
+ "battery_kwh": [
+  76,
+  100
+ ],
+ "range_km": {
+  "value": 590,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 400,
+ "v800": true,
+ "ac_kw": 22,
+ "power_hp": 637,
+ "torque_nm": 710,
+ "accel_0_100": 3.8,
+ "drive": "RWD/AWD",
+ "dims": {
+  "l": 4692,
+  "w": 1920,
+  "h": 1705,
+  "wb": 2900
+ },
+ "boot_l": 630,
+ "frunk_l": 72,
+ "ground_mm": 175,
+ "tow_kg": null,
+ "ncap": {
+  "body": "Euro NCAP",
+  "stars": 5,
+  "year": 2025,
+  "note": "Best in Class large SUV 2025 (AOP 88%, COP 93%)"
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": true,
+  "massage": null,
+  "vent_seats": null,
+  "air_susp": null,
+  "lidar": null,
+  "noa": false,
+  "v2l": null,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "Sennheiser, 20 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "The Dune costs more than the Premium but has simpler sound, seats and headlights. Pay for it only if you want four-wheel drive and its look.",
+ "sources": [
+  "https://uae.smart.com/en/models/smart-5",
+  "https://uae.smart.com/en/newsroom/suv-smart-5-launch-uae",
+  "https://www.barchart.com/story/news/37179005/smart-5-named-safest-large-suv-of-2025-with-euro-ncap-best-in-class-award",
+  "https://uae.dubizzle.com/motors/used-cars/smart/"
+ ],
+ "variants": [
+  {
+   "name": "Pro",
+   "price": 159900,
+   "price_source": "https://uae.smart.com/en/models/smart-5",
+   "battery_kwh": [
+    76
+   ],
+   "range_km": {
+    "value": 465,
+    "cycle": "WLTP"
+   },
+   "dc_kw": 150,
+   "ac_kw": 11,
+   "power_hp": 335,
+   "torque_nm": 373,
+   "accel_0_100": 6.9,
+   "drive": "RWD",
+   "ground_mm": 165,
+   "f": {
+    "awd": false,
+    "audio": "9 speakers",
+    "offroad_modes": false
+   },
+   "note": "It has a smaller 76 kWh battery, 19-inch wheels and man-made leather seats. Its off-road modes are not confirmed.",
+   "adds": []
+  },
+  {
+   "name": "Premium",
+   "price": 199900,
+   "price_source": "https://uae.smart.com/en/models/smart-5",
+   "battery_kwh": [
+    100
+   ],
+   "range_km": {
+    "value": 590,
+    "cycle": "WLTP"
+   },
+   "dc_kw": 400,
+   "ac_kw": 22,
+   "power_hp": 358,
+   "torque_nm": 373,
+   "accel_0_100": 6.5,
+   "drive": "RWD",
+   "ground_mm": 175,
+   "f": {
+    "awd": false,
+    "audio": "Sennheiser, 20 speakers"
+   },
+   "adds": [
+    "100 kWh battery, about 100 km more in summer",
+    "Fast charging at up to 400 kW",
+    "Sennheiser sound system",
+    "Nappa leather and heated rear seats",
+    "Headlights that adapt their beam"
+   ]
+  },
+  {
+   "name": "Dune",
+   "price": 209900,
+   "price_source": "https://uae.smart.com/en/models/smart-5",
+   "battery_kwh": [
+    100
+   ],
+   "range_km": {
+    "value": 540,
+    "cycle": "WLTP"
+   },
+   "dc_kw": 400,
+   "ac_kw": 22,
+   "power_hp": 579,
+   "torque_nm": 643,
+   "accel_0_100": 4.9,
+   "drive": "AWD",
+   "ground_mm": 175,
+   "f": {
+    "awd": true,
+    "audio": "9 speakers"
+   },
+   "adds": [
+    "Four-wheel drive and 579 hp",
+    "Roof rack and ladder",
+    "20-inch wheels in their own design"
+   ],
+   "note": "This trim is sold only in the UAE. It loses the Premium's Sennheiser sound, nappa leather and adaptive headlights."
+  },
+  {
+   "name": "BRABUS",
+   "price": 219900,
+   "price_source": "https://uae.smart.com/en/models/smart-5",
+   "battery_kwh": [
+    100
+   ],
+   "range_km": {
+    "value": 540,
+    "cycle": "WLTP"
+   },
+   "dc_kw": 400,
+   "ac_kw": 22,
+   "power_hp": 637,
+   "torque_nm": 710,
+   "accel_0_100": 3.8,
+   "drive": "AWD",
+   "ground_mm": 175,
+   "f": {
+    "awd": true,
+    "audio": "Sennheiser, 20 speakers"
+   },
+   "adds": [
+    "637 hp, 100 km/h in 3.8 seconds",
+    "Sennheiser sound system",
+    "Suede-like seats, heated in the back",
+    "21-inch wheels",
+    "Headlights that adapt their beam"
+   ],
+   "note": "Its sheet does not repeat the official range, so we use the Dune's 540 km."
+  }
+ ],
+ "summary": "A family-size electric SUV for people who travel far and want to spend little time charging. The Premium covers about 470 km in summer and has a 630 litre boot and five Euro NCAP stars. The Zeekr 7X costs AED 10,000 less, goes slightly further and comes from a stronger brand here.",
+ "good": [
+  "Fast charging at up to 400 kW from the Premium",
+  "About 470 km in summer for the Premium",
+  "Boot of 630 litres, larger than average",
+  "Five Euro NCAP stars in 2025",
+  "Head-up display and surround camera on every trim"
+ ],
+ "bad": [
+  "Cooled seats are not listed on any trim",
+  "The Pro fast charges at only 150 kW",
+  "Only two service centres in the UAE",
+  "Updates over the air are not confirmed"
+ ]
+}

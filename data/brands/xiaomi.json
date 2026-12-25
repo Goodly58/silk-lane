@@ -1,0 +1,118 @@
+{
+ "id": "xiaomi",
+ "name": "Xiaomi",
+ "group": "Xiaomi, the Chinese phone maker listed in Hong Kong, which fully owns its car business. It has no official car business in the UAE",
+ "ownership": "private",
+ "founded": 2021,
+ "global_sales_2025": 411082,
+ "sales_2026_ytd": "It delivered 387,912 cars from January to November 2026, 7.3% more than a year earlier. Its target of 550,000 for the year is out of reach.",
+ "countries": 1,
+ "markets_note": "Xiaomi officially sells its cars only in China. It plans to start in 14 countries in Europe, Southeast Asia and the Middle East from the second half of 2027, while a UAE dealer already sells cars made for China on its own initiative.",
+ "financial_health": [
+  "2026-12: It delivered a record 51,254 cars in November, 10.8% more than a year earlier.",
+  "2026-11: Xiaomi's car and artificial intelligence business made an operating loss of 3.4 billion yuan in the third quarter, after 2.6 billion in the second.",
+  "2026-11: Revenue from cars fell 19.9% in the third quarter, and the profit of the whole group fell 68% to 3.88 billion yuan.",
+  "2026-11: Xiaomi's chief Lei Jun said official sales abroad start in 2027, while a Chinese news site reported that Xiaomi has not authorised the UAE sales.",
+  "2026-09: It signed preliminary agreements with eight German dealer groups, before its planned start in Europe in 2027.",
+  "2026-03: It delivered 411,082 cars in 2025, and the car and artificial intelligence business made its first full-year operating profit, 900 million yuan."
+ ],
+ "exit_risk": 4,
+ "exit_risk_why": [
+  "Xiaomi gives no factory support for its cars in the UAE.",
+  "The only warranty comes from the seller Gargash and its service partner.",
+  "Xiaomi's own launch in 2027 may leave these cars, made for China, on the sidelines.",
+  "Its car business is losing money again in 2026.",
+  "On the good side, Xiaomi itself is a large listed company."
+ ],
+ "uae": {
+  "distributor": "None official. Gargash Prime Automotive, part of Gargash Group, sells cars made for China on its own initiative, and Electric Vehicle Services does the warranty work and servicing. A Chinese news site reports that Xiaomi has not authorised this",
+  "since": "2026-11",
+  "showrooms": 1,
+  "service_centres": null,
+  "emirates": [
+   "Dubai"
+  ],
+  "warranty_vehicle": {
+   "years": 5,
+   "km": 150000,
+   "text": "This is a dealer warranty of up to 5 years or 150,000 km, not a Xiaomi factory warranty. Its full terms are not published."
+  },
+  "warranty_battery": {
+   "years": null,
+   "km": null,
+   "text": "No separate battery cover is published. Xiaomi's own battery warranty of 8 years or 160,000 km is valid only in China, according to a European importer."
+  },
+  "service_plan": "Gargash's adverts include servicing up to 60,000 km, done by Electric Vehicle Services, but the full terms are not published.",
+  "roadside": null,
+  "home_charger": "No home charger is mentioned, and Gargash does not say which charging port its cars have. Cars made for China normally have a Chinese port, and with an adapter fast charging is limited to about 90 kW, according to a European importer.",
+  "offers": "Gargash Prime, at Etihad Mall in Al Khawaneej, Dubai, leases the SU7 from AED 3,899 a month, the YU7 from AED 4,199 and the SkyNomad N70 Pro from AED 4,699. We found no end date for these prices.",
+  "ota_updates": "partial",
+  "ota_note": "The software relies on Chinese servers, so in the Gulf updates over the air can fail or arrive without notice, and some online features do not work. Electric Vehicle Services updates cars by hand and loads local maps, but menus in English or Arabic are not confirmed.",
+  "carplay": "yes",
+  "android_auto": "unknown",
+  "arabic_ui": "unknown",
+  "app": "Not confirmed for the UAE. Xiaomi's car app needs a Xiaomi account on Chinese servers.",
+  "website": "https://gargashprimeautomotive.ae"
+ },
+ "resale_evidence": [
+  "There is no used market in the UAE yet, because the first cars were due only in December 2026 and most versions in February 2027.",
+  "Car news sites say Gargash asks 41% to 44% more than in China for the SU7 and YU7, and about 82% more for the SkyNomad.",
+  "Xiaomi plans its own launch for 2027, with cars made for the local market.",
+  "Fewer people will want a used car that was made for China and has no factory warranty."
+ ],
+ "reliability_evidence": [
+  "2026: The SU7 and YU7 each won their class in J.D. Power's quality study of new electric cars in China.",
+  "2026-08: Xiaomi recalled 390,435 SU7 cars in China over the emergency door release, and fixed it with a software update and labels.",
+  "2026-06: The YU7 scored five stars and 93.5% in the Chinese crash test C-NCAP, and the older SU7 Max also reached 93.5% in 2025.",
+  "2025-09: Xiaomi recalled 116,887 SU7 cars because of their highway driving assistant.",
+  "2025-03: Three people died in an SU7 crash while the driver assistance was switched on.",
+  "In the UAE a separate company, Electric Vehicle Services, repairs the cars, and it says parts take weeks to arrive from China."
+ ],
+ "pros": [
+  "Strong results in Chinese quality studies",
+  "Electric system of about 800 volts",
+  "Long range in the Chinese test",
+  "CarPlay works in the Chinese version",
+  "Sold by the long-established Gargash Group",
+  "Can be leased by the month"
+ ],
+ "cons": [
+  "Sales here are not authorised by Xiaomi",
+  "Software and servers made for China",
+  "Only the dealer gives a warranty",
+  "Costs over 40% more than in China",
+  "Type of charging port is not confirmed",
+  "Xiaomi's own 2027 launch may be cheaper"
+ ],
+ "sources": [
+  "https://gargashprimeautomotive.ae/",
+  "https://gargashprimeautomotive.ae/buy/su7",
+  "https://gargashprimeautomotive.ae/buy/yu7",
+  "https://tbreak.com/xiaomi-cars-uae-launch-gargash-price/",
+  "https://carnewschina.com/2026/11/19/xiaomi-hits-global-market-as-su7-yu7-and-skynomad-open-uae-presales/",
+  "https://www.globalchinaev.com/post/uae-dealer-prices-xiaomi-su7-from-169900-aed-about-41-above-its-china-price",
+  "https://technode.com/2026/11/24/xiaomis-overseas-expansion-takes-shape-with-uae-pre-orders-and-european-ambitions/",
+  "https://carzle.ae/blog/xiaomi-su7-and-yu7-in-the-uae-what-a-phone-maker-s-ev",
+  "https://evsksa.com/en/blog/xiaomi-su7-maintenance-saudi-arabia/",
+  "https://automar.pt/en/electric/xiaomi/su7",
+  "https://greenshift.earth/electric-vehicles/xiaomi-auto/xiaomi-auto-delivers-51254-vehicles-nov-2026-cnevpost",
+  "https://www.globalchinaev.com/post/xiaomis-ev-arm-swings-to-a-34-billion-cny-loss-as-q3-deliveries-slip-7",
+  "https://theevreport.com/xiaomi-q3-2026-results-ev-revenue-deliveries",
+  "https://ir.mi.com/system/files-encrypted/nasdaq_kms/assets/2026/03/24/5-35-03/25Q4%20EN%20AC%20Xiaomi.pdf",
+  "https://cnevpost.com/2026/08/21/china-biggest-auto-recall-hits-tesla-xiaomi-leapmotor-others/",
+  "https://china.jdpower.com/press-releases/2026-china-new-energy-vehicle-initial-quality-study-nev-iqs",
+  "https://carnewschina.com/2026/01/31/2025-j-d-power-nev-quality-ranking-byd-below-average-tesla-and-aito-in-top-3/",
+  "https://en.wikipedia.org/wiki/Xiaomi_SU7",
+  "https://en.wikipedia.org/wiki/Xiaomi_YU7"
+ ],
+ "calib": {
+  "flagship": "xiaomi-su7",
+  "group_short": "Phone maker listed in Hong Kong",
+  "dealer_short": "Gargash Prime, not official",
+  "resale": 2.5,
+  "resale_why": "The cars are made for China and not authorised by Xiaomi, its own 2027 launch may undercut them, and no used prices exist.",
+  "reliability": 5.0,
+  "reliability_why": "Quality studies and crash tests in China went well, but the SU7 had large recalls and a separate company does the servicing here.",
+  "bottom_line": "Desirable cars for buyers who accept an import made for China with only a dealer warranty. Xiaomi does not sell them here itself, and its own launch is due in 2027."
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "id": "forthing-v9-phev",
+ "brand": "forthing",
+ "name": "Forthing V9 PHEV",
+ "url": "https://www.forthing-uae.com/en/forthing_v9-hev-phev.html",
+ "body": "MPV",
+ "size": "Full-size",
+ "powertrain": "PHEV",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025",
+ "price_aed": {
+  "from": 169900,
+  "to": 189900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://motorclash.com/offer/v9-phev-pre-sale-with-roof-screen-included/",
+  "note": "The Premium price includes VAT, but it is unclear whether the Guardian Edition price does."
+ },
+ "trims": [
+  "Premium",
+  "Guardian Edition"
+ ],
+ "battery_kwh": [
+  34.9
+ ],
+ "range_km": {
+  "value": 160,
+  "cycle": "UAE-claimed"
+ },
+ "ev_range_km": 160,
+ "ev_cycle": "UAE-claimed",
+ "total_range_km": null,
+ "fuel_tank_l": 58,
+ "fuel_l100": 6.8,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 306,
+ "torque_nm": 540,
+ "accel_0_100": null,
+ "drive": "FWD",
+ "dims": {
+  "l": 5251,
+  "w": 1920,
+  "h": 1820,
+  "wb": 3018
+ },
+ "boot_l": 1416,
+ "frunk_l": null,
+ "ground_mm": 160,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": null,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": true,
+  "heat_pump": null,
+  "audio": "8 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "Power and boot figures come from the global car with the same battery. The brochure promises 160 km of electric range without naming the test, so expect less.",
+ "sources": [
+  "https://www.forthing-uae.com/en/forthing_v9-hev-phev.html",
+  "https://forthing-uae.com/wp-content/uploads/2025/05/Forthing-V9-Brochure-PDF-V1.pdf",
+  "https://www.forthing-uae.com/",
+  "https://www.forthing-uae.com/en/forthing_v9-guardian-edition.html",
+  "https://imagecdn.zigwheels.ae/brochures/104/2291/forthing-v9-255718.pdf",
+  "https://www.forthing-uae.com/data/models.json",
+  "https://www.zigwheels.ae/new-cars/forthing/v9",
+  "https://www.forthingmotor.com/v9-product/",
+  "https://bims47.motorshow.in.th/en/forthing-v9-en/",
+  "https://motorclash.com/offer/v9-phev-pre-sale-with-roof-screen-included/",
+  "https://www.fxauto.com.cn/index.php/heavyBuyer/specialcar",
+  "https://www.khaleejtimes.com/kt-network/forthing-hosts-landmark-gala-showcases-new-models-and-ramadan-offers",
+  "https://www.forthingmotor.com/v9-2-product/",
+  "https://www.forthing-uae.com/en/newsroom.html",
+  "https://forthingindumotora.cl/content/dam/forthing/general/descargables/V9%20HEV%20Overseas%20User%20Manual.pdf",
+  "https://forthing.be/en/modellen/forthing-9/",
+  "https://www.yiche.com/zhai/1960854/"
+ ],
+ "variants": [
+  {
+   "name": "Premium",
+   "price": 169900,
+   "vat_incl": true,
+   "price_source": "https://motorclash.com/offer/v9-phev-pre-sale-with-roof-screen-included/",
+   "f": {},
+   "adds": [],
+   "note": "This is the normal family trim. The roof screen has been part of a dealer offer, so ask whether it is included."
+  },
+  {
+   "name": "Guardian Edition",
+   "price": 189900,
+   "vat_incl": "unclear",
+   "price_source": "https://www.forthing-uae.com/",
+   "range_km": {
+    "value": null,
+    "cycle": "unknown"
+   },
+   "ev_cycle": null,
+   "f": {
+    "rear_screen": null
+   },
+   "adds": [
+    "Rear seat that extends out electrically",
+    "Turning and lifting seat mechanism"
+   ],
+   "note": "It is made for passengers who find getting in difficult. Ask for its battery size and range, which are not confirmed.",
+   "unknown": [
+    "battery_kwh",
+    "boot_l",
+    "ev_range_km",
+    "power_hp",
+    "torque_nm"
+   ]
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://www.forthing-uae.com/en/newsroom.html",
+   "note": "A UAE brochure has existed since May 2025, but the exact month sales began is not published."
+  },
+  "ground_mm": {
+   "url": "https://forthingindumotora.cl/content/dam/forthing/general/descargables/V9%20HEV%20Overseas%20User%20Manual.pdf",
+   "note": "This comes from the maker's overseas manual, which also covers this plug-in hybrid."
+  },
+  "fuel_l100": {
+   "url": "https://forthing.be/en/modellen/forthing-9/",
+   "note": "This is the use with an empty battery, from the official Belgian page for the same car."
+  },
+  "boot_l": {
+   "url": "https://www.yiche.com/zhai/1960854/",
+   "note": "This is a Chinese figure and probably measured to the roof, and the larger 2,616 litres needs the second row pushed fully forward."
+  },
+  "boot_l_third": {
+   "url": "https://www.yiche.com/zhai/1960854/",
+   "note": "Forthing's global site gives the same figure."
+  }
+ },
+ "boot_l_third": 593,
+ "summary": "A large seven-seat plug-in hybrid van for families who can charge at home. It covers about 109 km on electricity in summer, and a special trim helps passengers with limited mobility. Without a charger at home, take the hybrid V9, which costs AED 20,000 less.",
+ "good": [
+  "About 109 km on electricity in summer",
+  "593 litres of boot with all seats in use",
+  "Massage seats in two rows",
+  "Special trim for passengers with limited mobility",
+  "306 hp, more than most family vans"
+ ],
+ "bad": [
+  "No crash test found",
+  "Peak fast-charging speed is unclear",
+  "In the UAE only since 2023, little resale history",
+  "Warranty terms for this car not confirmed"
+ ]
+}

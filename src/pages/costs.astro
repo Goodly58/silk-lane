@@ -1,0 +1,31 @@
+---
+import { getEntry } from 'astro:content';
+import { ArrowRight } from 'lucide-react';
+import Page from '@/layouts/Page.astro';
+import CostsTool, { type Start } from '@/features/costs/CostsTool';
+import { costCar } from '@/features/costs/model';
+import { defaultEvaluation, photos } from '@/lib/data';
+import { PAINT } from '@/lib/paint';
+import { carPics, url } from '@/lib/pictures';
+
+const start: Start[] = defaultEvaluation.fits.filter((r) => r.car.priceFrom).slice(0, 3).map((r) => {
+  const main = r.car.base ?? r.car;
+  return { car: costCar(main, r.car.trimIndex), pics: carPics(photos[main.id]) };
+});
+const articles = (await Promise.all(['running-costs', 'on-the-road', 'insurance', 'resale', 'service-contract', 'high-mileage'].map((id) => getEntry('guide', id)))).filter((x) => x != null);
+---
+<Page title="Running costs" page="costs" paint={PAINT.sand} description="What a Chinese car really costs in the UAE each month: lost value, insurance, charging or petrol, and servicing, for up to four cars. With the full price on day one, registration and plates included.">
+  <link slot="head" rel="preload" as="fetch" crossorigin="anonymous" href={url('/data/index.json')} />
+  <Fragment slot="no-js">Choosing cars and moving the sliders needs JavaScript, which is off. Below is an example with three cars. <a href={url('/cars/')}>The page of each car</a> shows what that one costs.</Fragment>
+  <div slot="hero" class="hero-text">
+    <h1>What a car really costs</h1>
+    <p class="lead">The price is only the start. Put up to four cars side by side and see what each one costs you, from the day you pay to the day you sell.</p>
+  </div>
+  <CostsTool client:load start={start} />
+  <section class="section wrap" aria-labelledby="read-h">
+    <div class="section-head"><h2 id="read-h">Read before you sign</h2><p>Short answers to the money questions, with sources.</p></div>
+    <ul class="costs-read">
+      {articles.map((g) => <li><a href={url(`/guide/${g.id}/`)}><strong>{g.data.title}</strong><ArrowRight className="icon" aria-hidden /><span>{g.data.summary}</span></a></li>)}
+    </ul>
+  </section>
+</Page>

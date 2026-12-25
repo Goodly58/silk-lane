@@ -1,0 +1,106 @@
+{
+ "id": "gwm",
+ "name": "GWM (Haval / Tank / WEY)",
+ "group": "Great Wall Motor, a private carmaker controlled by Wei Jianjun. Its brands are Haval, Tank, WEY, ORA and Poer",
+ "ownership": "private",
+ "founded": 1984,
+ "global_sales_2025": 1320000,
+ "sales_2026_ytd": "It sold about 1.18 million vehicles from January to November 2026, 2% fewer than a year earlier. It sold 609,967 of them outside China, 36% more.",
+ "countries": null,
+ "markets_note": "It sells in China, Russia, the Middle East, Australia, New Zealand, Southeast Asia, Latin America and South Africa.",
+ "financial_health": [
+  "2026-11: The company sold 71,128 vehicles outside China in November, a record.",
+  "2026-11: Profit in the third quarter was 41% lower than a year earlier.",
+  "2025: Profit fell by 21.7% to 9.91 billion yuan, while revenue rose by 10.2% to 222.8 billion yuan.",
+  "2025: It sold about 1.32 million vehicles, 7.3% more than in 2024.",
+  "2025: It sold 506,100 vehicles outside China, 11.7% more than in 2024."
+ ],
+ "exit_risk": 2,
+ "exit_risk_why": [
+  "It is a private group that makes a profit, 9.9 billion yuan in 2025.",
+  "Its UAE partner, the Al Naboodah Group, has sold its cars since 2003.",
+  "That dealer does not sell any plug-in cars yet."
+ ],
+ "uae": {
+  "distributor": "Swaidan Trading, part of the Al Naboodah Group, for Haval and Tank. Smart Mobility International sells WEY.",
+  "since": "2003",
+  "showrooms": 6,
+  "service_centres": 6,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Fujairah"
+  ],
+  "warranty_vehicle": {
+   "years": 6,
+   "km": 200000,
+   "text": "6 years or 200,000 km, whichever comes first, on Haval and Tank. On Tank, the engine and gearbox get 10 years or 1 million km.",
+   "headline": {
+    "years": 10,
+    "km": 1000000,
+    "covers": "the engine and gearbox",
+    "only": "Tank"
+   }
+  },
+  "warranty_battery": {
+   "years": 8,
+   "km": 160000,
+   "text": "8 years or 160,000 km on the hybrid battery of the Tank 500."
+  },
+  "service_plan": null,
+  "roadside": null,
+  "home_charger": null,
+  "offers": "The dealer advertises monthly payments, for example from AED 2,199 a month for a Tank 500. Ask how long this price lasts.",
+  "ota_updates": "unknown",
+  "ota_note": "The dealer does not say whether UAE cars get updates.",
+  "carplay": "yes",
+  "android_auto": "yes",
+  "arabic_ui": "unknown",
+  "app": null,
+  "website": "https://gwmuae.com"
+ },
+ "resale_evidence": [
+  "DriveArabia gives the Tank 500 4 out of 5 for resale.",
+  "In 2026 YallaMotor said Chinese brands keep about 50% to 55% of their value after three years."
+ ],
+ "reliability_evidence": [
+  "2026-11: The Haval V7 plug-in hybrid, not on sale here yet, earned five stars from Euro NCAP, the European crash test, under its foreign name H7.",
+  "2024: The Tank 500 Hybrid earned five stars from ANCAP, the Australian crash test.",
+  "DriveArabia lists no known problems for the Tank 500.",
+  "The engine and gearbox of Tank models are covered for 10 years or 1 million km."
+ ],
+ "pros": [
+  "Same UAE partner since 2003",
+  "Great Wall Motor makes a profit",
+  "Tank engine and gearbox covered for ten years",
+  "Six showrooms and six service centres"
+ ],
+ "cons": [
+  "Main dealer sells no plug-in cars yet",
+  "Its Tank hybrids cannot be plugged in",
+  "The Tank 500 Hybrid is expensive"
+ ],
+ "sources": [
+  "https://gwmuae.com/",
+  "https://gwmuae.com/Warranty",
+  "https://gwmuae.com/Contact/Showrooms",
+  "https://gwmuae.com/Contact/ServiceCenter",
+  "https://gwmuae.com/Tank/Tank700",
+  "https://www.drivearabia.com/news/2023/06/13/swaidan-trading-launches-premium-suv-brand-gwm-tank-in-the-uae/",
+  "https://autonews.gasgoo.com/articles/other/great-wall-motor-achieves-10-billion-in-net-profit-in-2025-2018735184029786113",
+  "https://filingreader.com/news-wire/shanghai/2026-09-01/great-wall-motor-reports-august-sales-and-production",
+  "https://www.drivearabia.com/carprices/uae/tank/tank-500/2026/",
+  "https://www.yallamotor.com/news/how-do-chinese-cars-perform-in-resale-value-55049"
+ ],
+ "calib": {
+  "flagship": "tank-500",
+  "group_short": "Great Wall Motor, private and profitable",
+  "dealer_short": "Swaidan Trading",
+  "resale": 5.5,
+  "resale_why": "DriveArabia rates the Tank 500 well for resale, 4 out of 5.",
+  "reliability": 6.0,
+  "reliability_why": "The Tank 500 did well in the Australian crash test, DriveArabia lists no known problems for it, and Tank engines and gearboxes have ten-year cover.",
+  "bottom_line": "GWM suits buyers who want a proven off-road hybrid, the Tank 500, with six service centres behind it. The weak point is that the main dealer does not sell any plug-in cars yet."
+ }
+}

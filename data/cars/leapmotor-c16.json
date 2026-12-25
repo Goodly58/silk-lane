@@ -1,0 +1,200 @@
+{
+ "id": "leapmotor-c16",
+ "brand": "leapmotor",
+ "name": "Leapmotor C16",
+ "url": null,
+ "body": "SUV",
+ "size": "Large",
+ "powertrain": "EREV",
+ "seats": [
+  6
+ ],
+ "uae_status": "grey only",
+ "uae_launch": null,
+ "price_aed": {
+  "from": null,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": null,
+  "note": "We found no new one for sale in the UAE. The only price we saw was for a used car."
+ },
+ "trims": [
+  "EREV 200 LiDAR (China spec, grey)"
+ ],
+ "battery_kwh": [
+  28.4
+ ],
+ "range_km": {
+  "value": 200,
+  "cycle": "CLTC"
+ },
+ "ev_range_km": 200,
+ "total_range_km": null,
+ "fuel_tank_l": 50,
+ "fuel_l100": 5.4,
+ "dc_kw": null,
+ "v800": null,
+ "ac_kw": null,
+ "power_hp": 228,
+ "torque_nm": 320,
+ "accel_0_100": 8.46,
+ "drive": null,
+ "dims": {
+  "l": 4915,
+  "w": 1905,
+  "h": 1770,
+  "wb": 2825
+ },
+ "boot_l": 1022,
+ "frunk_l": null,
+ "ground_mm": 205,
+ "tow_kg": null,
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "No Euro NCAP/ANCAP test found"
+ },
+ "f": {
+  "carplay": false,
+  "aa": false,
+  "hud": false,
+  "massage": null,
+  "vent_seats": null,
+  "air_susp": null,
+  "lidar": true,
+  "noa": null,
+  "v2l": null,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": null,
+  "rear_screen": null,
+  "heat_pump": null,
+  "audio": null,
+  "awd": null,
+  "diff_lock": false,
+  "offroad_modes": null
+ },
+ "note": "All figures are for the Chinese car. With all six seats in use, the boot holds only 209 litres.",
+ "sources": [
+  "https://uae.dubizzle.com/motors/used-cars/leapmotor/",
+  "https://www.autohome.com.cn/ask/25084200.html",
+  "https://www.bitauto.com/global/leapmotor/c16/config/",
+  "https://www.auto-data.net/en/leapmotor-c16-1.5l-28.4-231hp-erev-6-seat-55101",
+  "https://data.carnewschina.com/database/leapmotor/zero-trotter-c16/2026/params"
+ ],
+ "variants": [
+  {
+   "name": "EREV 200",
+   "battery_kwh": 28.4,
+   "ev_range_km": 200,
+   "ev_cycle": "CLTC",
+   "total_range_km": 1095,
+   "range_km": {
+    "value": 1095,
+    "cycle": "CLTC"
+   },
+   "power_hp": 228,
+   "torque_nm": 320,
+   "drive": "RWD",
+   "seats": [
+    6
+   ],
+   "note": "It has a 28.4 kWh battery and a petrol generator. China sells an updated car with a slightly larger boot, so check which one you are offered.",
+   "adds": []
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://www.autohome.com.cn/ask/25084200.html",
+   "note": "Chinese figure for the six-seater with the third row folded, probably measured to the roof. The updated car is listed at 1,066 litres."
+  },
+  "boot_l_third": {
+   "url": "https://www.autohome.com.cn/ask/25084200.html",
+   "note": "Chinese figure with all six seats in use. The updated car is listed at 275 litres."
+  },
+  "dims": {
+   "url": "https://www.bitauto.com/global/leapmotor/c16/config/",
+   "note": "Chinese figure for the same car, as there is no official UAE car."
+  },
+  "ground_mm": {
+   "url": "https://www.auto-data.net/en/leapmotor-c16-1.5l-28.4-231hp-erev-6-seat-55101",
+   "note": "Chinese figure for the same car, as there is no official UAE car. With a full load it is lower."
+  },
+  "accel_0_100": {
+   "url": "https://www.bitauto.com/global/leapmotor/c16/config/",
+   "note": "Chinese figure for the same car, as there is no official UAE car."
+  },
+  "torque_nm": {
+   "url": "https://www.bitauto.com/global/leapmotor/c16/config/",
+   "note": "Chinese figure for the same car, as there is no official UAE car."
+  },
+  "power_hp": {
+   "url": "https://data.carnewschina.com/database/leapmotor/zero-trotter-c16/2026/params",
+   "note": "Chinese figure for the same car, as there is no official UAE car."
+  },
+  "fuel_tank_l": {
+   "url": "https://www.bitauto.com/global/leapmotor/c16/config/",
+   "note": "Chinese figure for the same car, as there is no official UAE car."
+  },
+  "fuel_l100": {
+   "url": "https://www.auto-data.net/en/leapmotor-c16-1.5l-28.4-231hp-erev-6-seat-55101",
+   "note": "Chinese test for driving with an empty battery. A stricter test gives 6.3 litres for the updated car."
+  },
+  "battery_kwh": {
+   "url": "https://www.bitauto.com/global/leapmotor/c16/config/",
+   "note": "Chinese figure for the same car, as there is no official UAE car."
+  },
+  "ev_range_km": {
+   "url": "https://www.bitauto.com/global/leapmotor/c16/config/",
+   "note": "Chinese figure for the same car, as there is no official UAE car. A stricter test gives 134 km."
+  },
+  "range_km": {
+   "url": "https://www.bitauto.com/global/leapmotor/c16/config/",
+   "note": "Chinese figure for the same car, as there is no official UAE car."
+  },
+  "f.hud": {
+   "url": "https://data.carnewschina.com/database/leapmotor/zero-trotter-c16/2026/params",
+   "note": "The Chinese car has none, and there is no official UAE car."
+  },
+  "f.pano_roof": {
+   "url": "https://data.carnewschina.com/database/leapmotor/zero-trotter-c16/2026/params",
+   "note": "The Chinese car has a fixed glass roof, and there is no official UAE car."
+  },
+  "f.carplay": {
+   "url": "https://data.carnewschina.com/database/leapmotor/zero-trotter-c16/2026/params",
+   "note": "The Chinese car only offers a phone system called Carlink, and there is no official UAE car."
+  },
+  "f.aa": {
+   "url": "https://data.carnewschina.com/database/leapmotor/zero-trotter-c16/2026/params",
+   "note": "The Chinese car only offers a phone system called Carlink, and there is no official UAE car."
+  }
+ },
+ "boot_l_third": 209,
+ "warranty": {
+  "years": 0,
+  "km": null,
+  "text": "None from the maker for an imported car. Any cover comes from the seller"
+ },
+ "warranty_battery": {
+  "years": 0,
+  "km": null,
+  "text": "None from the maker for an imported car. Any cover comes from the seller"
+ },
+ "ev_cycle": "CLTC",
+ "summary": "A six-seat family SUV that only reaches the UAE as a private import from China. It covers about 125 km on electricity in summer and has a petrol generator for longer trips. There is no dealer, no warranty, no crash test and no price for a new one, so a Jaecoo J8 or BYD Atto 8 is the safer choice.",
+ "good": [
+  "About 125 km on electricity in summer",
+  "Six seats and a panoramic roof",
+  "About 770 km with a full tank",
+  "205 mm off the ground"
+ ],
+ "bad": [
+  "No dealer or service centre in the UAE",
+  "No warranty from the maker",
+  "No crash test found",
+  "No Apple CarPlay or Android Auto",
+  "No price for a new one"
+ ]
+}

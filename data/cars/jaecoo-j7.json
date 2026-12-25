@@ -1,0 +1,162 @@
+{
+ "id": "jaecoo-j7",
+ "brand": "omoda-jaecoo",
+ "name": "Jaecoo J7 SHS",
+ "url": null,
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "PHEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-10",
+ "price_aed": {
+  "from": 114900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://omodajaecoo-dubai.ae/en/product/jaecoo/j7-shs/",
+  "note": "The cheaper Trend trim at AED 99,900 is gone, and two-tone paint brings the Smart to AED 116,900."
+ },
+ "trims": [
+  "SHS Trend 99,900",
+  "SHS Smart 110,000"
+ ],
+ "battery_kwh": [
+  18.3
+ ],
+ "range_km": {
+  "value": 90,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": 90,
+ "total_range_km": 1200,
+ "fuel_tank_l": 60,
+ "fuel_l100": 4.7,
+ "dc_kw": 40,
+ "v800": false,
+ "ac_kw": 6.6,
+ "power_hp": 328,
+ "torque_nm": 515,
+ "accel_0_100": 8.5,
+ "drive": "FWD",
+ "dims": {
+  "l": 4500,
+  "w": 1865,
+  "h": 1680,
+  "wb": 2672
+ },
+ "boot_l": 340,
+ "frunk_l": null,
+ "ground_mm": 200,
+ "tow_kg": null,
+ "ncap": {
+  "body": "Euro NCAP",
+  "stars": 5,
+  "year": 2025,
+  "note": "Jaecoo 7 PHEV; ANCAP 5-star 2025 too"
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": true,
+  "massage": null,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": null,
+  "audio": "Sony, 8 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": null
+ },
+ "note": "The charging speeds come from the export sheet. Ask whether the five-year service plan is included in the price you are quoted.",
+ "sources": [
+  "https://www.yallamotor.com/news/jaecoo-j7-shs-hybrid-launched-in-the-uae-54644",
+  "https://www.cars24.ae/news/en/car-news/toyota-rav4-rival-jaecoo-j7-shs-launched-in-the-uae-check-details/",
+  "https://www.drivearabia.com/carprices/uae/jaecoo/jaecoo-j7/2026/",
+  "https://omodajaecoo.com.au/models/jaecoo-j7-shs",
+  "https://news.euroncap.com/safercars/jaecoo-7-phev---euro-ncap-2025-results---5-stars/s/bbdedb15-f910-48b3-88ed-6c393b8a73b3",
+  "https://en.wikipedia.org/wiki/Jaecoo_J7",
+  "https://omodajaecoo-dubai.ae/en/catalogs/jaecoo/j7-shs/",
+  "https://www.drivearabia.com/carprices/uae/jaecoo/jaecoo-j7/2027/",
+  "https://www.omodajaecoo.cl//wp-content/uploads/2025/08/NUEVA_FICHA-TECNICA-J7-SHS-V7.pdf"
+ ],
+ "variants": [
+  {
+   "name": "SHS Smart",
+   "price": 114900,
+   "vat_incl": true,
+   "price_source": "https://omodajaecoo-dubai.ae/en/installment-calculator/",
+   "battery_kwh": 18.3,
+   "range_km": {
+    "value": 93,
+    "cycle": "WLTC"
+   },
+   "ev_range_km": 93,
+   "ev_cycle": "WLTC",
+   "power_hp": 328,
+   "torque_nm": 515,
+   "drive": "FWD",
+   "boot_l": 500,
+   "f": {
+    "carplay": "wireless",
+    "aa": "wireless",
+    "audio": "Sony, 8 speakers"
+   },
+   "note": "The only trim left on the Dubai dealer's site. It has seven airbags, heated and cooled front seats and an electric tailgate.",
+   "adds": []
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://omodajaecoo-dubai.ae/en/catalogs/jaecoo/j7-shs/"
+  },
+  "fuel_tank_l": {
+   "url": "https://omodajaecoo-dubai.ae/en/catalogs/jaecoo/j7-shs/"
+  },
+  "fuel_l100": {
+   "url": "https://omodajaecoo-dubai.ae/en/catalogs/jaecoo/j7-shs/",
+   "note": "The dealer does not name the test, but this is the figure for driving as a hybrid, and DriveArabia lists a higher 6.0 litres."
+  },
+  "accel_0_100": {
+   "url": "https://www.drivearabia.com/carprices/uae/jaecoo/jaecoo-j7/2027/",
+   "note": "The car site MotorClash UAE lists the same 8.5 seconds."
+  },
+  "ground_mm": {
+   "url": "https://www.omodajaecoo.cl//wp-content/uploads/2025/08/NUEVA_FICHA-TECNICA-J7-SHS-V7.pdf",
+   "note": "This comes from the official sheet for Chile, as no UAE figure is published."
+  },
+  "dims": {
+   "url": "https://omodajaecoo-dubai.ae/en/catalogs/jaecoo/j7-shs/"
+  },
+  "power_hp": {
+   "url": "https://omodajaecoo-dubai.ae/en/catalogs/jaecoo/j7-shs/"
+  },
+  "torque_nm": {
+   "url": "https://omodajaecoo-dubai.ae/en/catalogs/jaecoo/j7-shs/"
+  }
+ },
+ "summary": "A five-seat plug-in hybrid SUV for people who can charge at home and still take long trips. Expect about 74 km on electricity in summer, with the battery covered for 10 years. The cheaper Chery Tiggo 7 Super Hybrid has a stronger brand here, but manages only about 61 km.",
+ "good": [
+  "Five stars from Euro NCAP in 2025",
+  "Battery covered for 10 years with no km limit",
+  "About 1,080 km with a full tank and battery",
+  "Cooled seats, head-up display and panoramic roof included",
+  "Can power appliances from its battery"
+ ],
+ "bad": [
+  "Two Australian recalls in 2026, one for petrol cars only",
+  "Owners report faulty internet units and no spare ones",
+  "Front-wheel drive only in the UAE",
+  "Fast charging tops out at 40 kW",
+  "No used prices yet to judge resale"
+ ]
+}

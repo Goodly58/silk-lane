@@ -1,0 +1,173 @@
+{
+ "id": "baic-x55",
+ "brand": "baic",
+ "name": "BAIC X55",
+ "url": "https://baicuae.com/model/X55",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2023",
+ "price_aed": {
+  "from": 69000,
+  "to": 95000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://carswitch.com/uae/new-cars/baic/x55",
+  "note": "The prices come from a UAE car site. Another site leaves out the Fashion and lists the Honor at AED 100,000."
+ },
+ "trims": [
+  "Fashion",
+  "Luxury",
+  "Honor"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 53,
+ "fuel_l100": 7.7,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 185,
+ "torque_nm": 305,
+ "accel_0_100": 7.84,
+ "drive": "FWD",
+ "dims": {
+  "l": 4620,
+  "w": 1886,
+  "h": 1680,
+  "wb": 2735
+ },
+ "boot_l": 350,
+ "frunk_l": 0,
+ "ground_mm": 160,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2023,
+  "note": "Chinese Mofang 1.5T DCT Diamond, 89.1% under the 2021 protocol. BAIC identifies it as X55 II.",
+  "tested": "China tested its own car, sold there as the Mofang."
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": null,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "4 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The UAE pages give two different figures for pulling power, 275 and 305 Nm. The equipment comes from the dealer's own table.",
+ "sources": [
+  "https://baicuae.com/model/X55",
+  "https://baicserver.baicuae.com/uploads/.tmp/481_442.jpg",
+  "https://baicserver.baicuae.com/model",
+  "https://baicuae.com/_nuxt/BB2OTR2A.js",
+  "https://carswitch.com/uae/new-cars/baic/x55",
+  "https://www.drivearabia.com/carprices/uae/baic/baic-x55/2026/",
+  "https://www.zigwheels.ae/new-cars/baic/x55",
+  "https://www.baicglobal.com/models/26",
+  "https://www.baicglobal.com/news/newsRelease/detail/164",
+  "https://c-ncap.org.cn/article-detail/1699309955028439042?type=2",
+  "https://www.linkedin.com/posts/baic-uae_baicuae-uae-x55-activity-7068946043110866944-wgic",
+  "https://uae.yallamotor.com/new-cars/baic/x55/2026/1-5t-honor",
+  "https://www.arabwheels.ae/new-cars/baic/x55/"
+ ],
+ "variants": [
+  {
+   "name": "Fashion",
+   "price": 69000,
+   "vat_incl": null,
+   "price_source": "https://carswitch.com/uae/new-cars/baic/x55",
+   "adds": [],
+   "note": "It has fabric seats, a hand-adjusted driver's seat and a reversing camera. Ask whether it is really available at this price."
+  },
+  {
+   "name": "Luxury",
+   "price": 86100,
+   "vat_incl": null,
+   "price_source": "https://carswitch.com/uae/new-cars/baic/x55",
+   "f": {
+    "pano_roof": true
+   },
+   "adds": [
+    "Panoramic roof",
+    "Powered driver's seat",
+    "Roof rails",
+    "Rear armrest"
+   ],
+   "note": "Two UAE car sites agree on this price."
+  },
+  {
+   "name": "Honor",
+   "price": 95000,
+   "vat_incl": null,
+   "price_source": "https://carswitch.com/uae/new-cars/baic/x55",
+   "f": {
+    "pano_roof": true,
+    "cam360": true,
+    "audio": "8 speakers",
+    "vent_seats": null
+   },
+   "adds": [
+    "Automatic braking for pedestrians",
+    "Adaptive cruise control",
+    "360 degree camera",
+    "Lane keeping",
+    "Powered tailgate",
+    "Eight speakers"
+   ],
+   "note": "It is the trim to choose if safety equipment matters to you."
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://www.linkedin.com/posts/baic-uae_baicuae-uae-x55-activity-7068946043110866944-wgic",
+   "note": "It arrived between January and May 2023, and the month is not published."
+  },
+  "fuel_l100": {
+   "url": "https://uae.yallamotor.com/new-cars/baic/x55/2026/1-5t-honor",
+   "note": "The test is not named. Two sources agree on it and a third lists 7.2 litres."
+  },
+  "f.carplay": {
+   "url": "https://www.arabwheels.ae/new-cars/baic/x55/"
+  },
+  "f.aa": {
+   "url": "https://www.arabwheels.ae/new-cars/baic/x55/"
+  }
+ },
+ "summary": "A sharp-looking petrol SUV for drivers who want a lively car for little money. It reaches 100 km/h in 7.8 seconds and scored five stars in China, with prices from AED 69,000. The boot is small at 350 litres, and automatic braking for pedestrians is listed only on the Honor.",
+ "good": [
+  "Five stars in the Chinese crash test, 2023",
+  "Quicker than most rivals at this price",
+  "Apple CarPlay and Android Auto on every trim",
+  "Four service centres in the UAE"
+ ],
+ "bad": [
+  "Boot of 350 litres, small for a family",
+  "Adaptive cruise control only on the Honor",
+  "No four-wheel drive",
+  "160 mm off the ground, lower than average",
+  "Used ones appear to lose a lot of value"
+ ]
+}

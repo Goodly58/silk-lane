@@ -1,0 +1,164 @@
+{
+ "id": "voyah-free",
+ "brand": "voyah",
+ "name": "Voyah Free",
+ "url": "https://voyahuae.com/models/voyah-free-awd",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "EREV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-05",
+ "price_aed": {
+  "from": 155000,
+  "to": 165000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://voyahuae.com/models/voyah-free-awd",
+  "note": "The official site does not say whether VAT is included, so ask for the full price in writing."
+ },
+ "trims": [
+  "RWD AED 155,000",
+  "AWD AED 165,000"
+ ],
+ "battery_kwh": [
+  43
+ ],
+ "range_km": {
+  "value": 259,
+  "cycle": "CLTC"
+ },
+ "ev_range_km": 259,
+ "total_range_km": 1357,
+ "fuel_tank_l": 56,
+ "fuel_l100": 6.69,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 483,
+ "torque_nm": 720,
+ "accel_0_100": 4.5,
+ "drive": "RWD/AWD",
+ "dims": {
+  "l": 4905,
+  "w": 1950,
+  "h": 1645,
+  "wb": 2960
+ },
+ "boot_l": 560,
+ "frunk_l": null,
+ "ground_mm": 160,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2022,
+  "note": "Earlier Free, same body: 91.3% (reported 2022-02); UAE brochure cites C-NCAP 5-star",
+  "tested": "China tested an earlier Free with the same body.",
+  "other": true
+ },
+ "f": {
+  "carplay": "no",
+  "aa": null,
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": true,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "Dynaudio, 10 speakers in the Chinese car",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "The brochure ranges of 318 and 259 km on electricity come from the generous Chinese test. The Exeed ET costs AED 149,999 with a stronger warranty, but does only about 120 km on electricity.",
+ "sources": [
+  "https://voyahuae.com/models/voyah-free-awd",
+  "https://voyahuae.com/models/voyah-free-rwd",
+  "https://voyahwebstorageaccount.blob.core.windows.net/media/documents/VOYAH_FREE_AWD-RWD_Brochure.pdf",
+  "https://voyahuae.com/offers/free-rwd-offer",
+  "https://www.drivearabia.com/car-reviews/2025-voyah-free/",
+  "https://data.carnewschina.com/database/voyah/voyah-free/2024/params",
+  "https://data.carnewschina.com/database/voyah/voyah-free/2025/params",
+  "https://carnewschina.com/?p=113377",
+  "https://uae.dubizzle.com/motors/used-cars/voyah/free/"
+ ],
+ "variants": [
+  {
+   "name": "RWD",
+   "price": 155000,
+   "price_source": "https://voyahuae.com/offers/free-rwd-offer",
+   "battery_kwh": 43,
+   "range_km": {
+    "value": 318,
+    "cycle": "CLTC"
+   },
+   "ev_range_km": 318,
+   "ev_cycle": "CLTC",
+   "total_range_km": 1485,
+   "power_hp": 288,
+   "torque_nm": 410,
+   "accel_0_100": 7.2,
+   "drive": "RWD",
+   "ground_mm": 150,
+   "f": {
+    "air_susp": false,
+    "awd": false
+   },
+   "note": "Has normal springs instead of air suspension. Its 288 hp is enough for 100 km/h in 7.2 seconds.",
+   "adds": []
+  },
+  {
+   "name": "AWD",
+   "price": 165000,
+   "price_source": "https://voyahuae.com/models/voyah-free-awd",
+   "battery_kwh": 43,
+   "range_km": {
+    "value": 259,
+    "cycle": "CLTC"
+   },
+   "ev_range_km": 259,
+   "ev_cycle": "CLTC",
+   "total_range_km": 1357,
+   "power_hp": 483,
+   "torque_nm": 720,
+   "accel_0_100": 4.5,
+   "drive": "AWD",
+   "ground_mm": 160,
+   "f": {
+    "air_susp": true,
+    "awd": true
+   },
+   "adds": [
+    "Four-wheel drive with two motors",
+    "483 hp, 100 km/h in 4.5 seconds",
+    "Air suspension with adjustable height",
+    "Higher top speed of 200 km/h"
+   ],
+   "note": "It goes about 162 km on electricity in summer, less than the other trim. The same car cost AED 185,000 in 2025."
+  }
+ ],
+ "summary": "A roomy five-seat SUV for people who want electric daily drives and petrol for long trips. The rear-wheel-drive trim covers about 198 km in summer before the engine is needed, far more than similar plug-in SUVs. Accept that it has no Apple CarPlay and that fast charging is not confirmed.",
+ "good": [
+  "About 198 km on electricity in summer",
+  "About 1,040 km with a full tank and battery",
+  "Cooled massage seats on both trims",
+  "Longer and roomier than the average SUV",
+  "Can power appliances from the battery"
+ ],
+ "bad": [
+  "No Apple CarPlay",
+  "Fast charging speed not confirmed",
+  "Imported 2022 cars lost over half their value",
+  "No head-up display",
+  "Low to the ground at 150 mm when loaded"
+ ]
+}

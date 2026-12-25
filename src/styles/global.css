@@ -1,0 +1,5 @@
+@import '@fontsource-variable/gabarito/wght.css';
+@import '@fontsource-variable/reddit-sans/wght.css';
+@import './tokens.css';
+@import './base.css';
+@import './parts.css';

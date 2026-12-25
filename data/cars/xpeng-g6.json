@@ -1,0 +1,196 @@
+{
+ "id": "xpeng-g6",
+ "brand": "xpeng",
+ "name": "Xpeng G6",
+ "url": "https://www.xpeng.com/ae/g6.html",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-10",
+ "price_aed": {
+  "from": 162500,
+  "to": 179000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.xpeng.com/ae/g6.html",
+  "note": "The prices come from the price tool on Xpeng's UAE site, while the top of the same page shows a lower AED 157,500."
+ },
+ "trims": [
+  "RWD Long Range AED 162,500",
+  "AWD Performance AED 179,000"
+ ],
+ "battery_kwh": [
+  80.8
+ ],
+ "range_km": {
+  "value": 535,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 451,
+ "v800": true,
+ "ac_kw": 11,
+ "power_hp": 480,
+ "torque_nm": 660,
+ "accel_0_100": 4.13,
+ "drive": "RWD/AWD",
+ "dims": {
+  "l": 4758,
+  "w": 1920,
+  "h": 1650,
+  "wb": 2890
+ },
+ "boot_l": 571,
+ "frunk_l": null,
+ "ground_mm": 160,
+ "tow_kg": null,
+ "ncap": {
+  "body": "Euro NCAP",
+  "stars": 5,
+  "year": 2024,
+  "note": "Pre-facelift G6; facelift not retested",
+  "tested": "Europe tested the car before its 2025 update.",
+  "other": true
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": null,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": true,
+  "audio": "18 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "Xpeng's UAE site shows the 2025 facelift but not its battery size or power. We took those from the official German sheet, whose range and charging figures match. The crash test was done on the car before the facelift.",
+ "sources": [
+  "https://www.xpeng.com/ae/g6.html",
+  "https://www.drivearabia.com/carprices/uae/xpeng/xpeng-g6/2026/",
+  "https://www.xpeng.com/news/0191eb126790918dc2b08a02823600d1",
+  "https://s-cdn.xpeng.com/commoncms/prod/2026-11-06/e4d330c5343a4d83af790c446387be4f.pdf?name=Germany_Austria_G6_TechSpecs_112026",
+  "https://www.dubicars.com/news/new-xpeng-g6-g9-launched-in-uae.html",
+  "https://evkx.net/models/xpeng/g6/g6_rwd_long_range/specifications/",
+  "https://www.arabwheels.ae/new-cars/xpeng/g6/"
+ ],
+ "variants": [
+  {
+   "name": "RWD Long Range",
+   "price": 162500,
+   "price_source": "https://www.xpeng.com/ae/g6.html",
+   "battery_kwh": [
+    80.8
+   ],
+   "range_km": {
+    "value": 535,
+    "cycle": "WLTP"
+   },
+   "dc_kw": 451,
+   "ac_kw": 11,
+   "power_hp": 292,
+   "torque_nm": 440,
+   "accel_0_100": 6.7,
+   "drive": "RWD",
+   "f": {
+    "awd": false
+   },
+   "note": "The official range is 535 km on 18-inch wheels and 525 km on 20-inch wheels.",
+   "adds": []
+  },
+  {
+   "name": "AWD Performance",
+   "price": 179000,
+   "price_source": "https://www.xpeng.com/ae/g6.html",
+   "battery_kwh": [
+    80.8
+   ],
+   "range_km": {
+    "value": 510,
+    "cycle": "WLTP"
+   },
+   "dc_kw": 451,
+   "ac_kw": 11,
+   "power_hp": 480,
+   "torque_nm": 660,
+   "accel_0_100": 4.13,
+   "drive": "AWD",
+   "f": {
+    "awd": true
+   },
+   "adds": [
+    "Four-wheel drive and 480 hp",
+    "0 to 100 km/h in 4.13 seconds",
+    "20-inch wheels"
+   ],
+   "note": "Its summer range is about 20 km shorter."
+  }
+ ],
+ "refs": {
+  "power_hp": {
+   "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-06/e4d330c5343a4d83af790c446387be4f.pdf?name=Germany_Austria_G6_TechSpecs_112026",
+   "note": "The official German sheet gives this, and its charging and range figures match the UAE trims."
+  },
+  "torque_nm": {
+   "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-06/e4d330c5343a4d83af790c446387be4f.pdf?name=Germany_Austria_G6_TechSpecs_112026",
+   "note": "The official German sheet gives this, and the Long Range has 440 Nm."
+  },
+  "battery_kwh": {
+   "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-06/e4d330c5343a4d83af790c446387be4f.pdf?name=Germany_Austria_G6_TechSpecs_112026",
+   "note": "The official German sheet gives this, and its charging and range figures match the UAE trims."
+  },
+  "ac_kw": {
+   "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-06/e4d330c5343a4d83af790c446387be4f.pdf?name=Germany_Austria_G6_TechSpecs_112026",
+   "note": "The official German sheet gives this, and its range figures match the UAE trims."
+  },
+  "f.carplay": {
+   "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-06/e4d330c5343a4d83af790c446387be4f.pdf?name=Germany_Austria_G6_TechSpecs_112026",
+   "note": "The maker lists it on the official German sheet, although one UAE car site says it is missing."
+  },
+  "f.aa": {
+   "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-06/e4d330c5343a4d83af790c446387be4f.pdf?name=Germany_Austria_G6_TechSpecs_112026",
+   "note": "The maker lists it on the official German sheet."
+  },
+  "f.cam360": {
+   "url": "https://www.dubicars.com/news/new-xpeng-g6-g9-launched-in-uae.html",
+   "note": "The official German sheet and a UAE car site both list it."
+  },
+  "f.hud": {
+   "url": "https://evkx.net/models/xpeng/g6/g6_rwd_long_range/specifications/",
+   "note": "The official German sheet does not list one either."
+  },
+  "ground_mm": {
+   "url": "https://www.arabwheels.ae/new-cars/xpeng/g6/",
+   "note": "A second source gives the same 160 mm."
+  }
+ },
+ "summary": "An electric family SUV with very fast charging, for people who often drive long distances. It goes from 10% to 80% in about 12 minutes on a strong enough charger and covers about 430 km in summer. Get the warranty in writing, because adverts disagree about it.",
+ "good": [
+  "Charges from 10% to 80% in about 12 minutes",
+  "About 430 km in summer",
+  "Five Euro NCAP stars in 2024",
+  "Massage and cooled seats on both trims",
+  "Updates over the air at no data cost"
+ ],
+ "bad": [
+  "Warranty terms are not published by Xpeng UAE",
+  "No head-up display",
+  "Low ground clearance of 160 mm",
+  "Likely to lose value quickly"
+ ]
+}

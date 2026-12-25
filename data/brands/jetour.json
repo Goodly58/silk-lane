@@ -1,0 +1,143 @@
+{
+ "id": "jetour",
+ "name": "Jetour",
+ "group": "Chery, a carmaker listed in Hong Kong, with the governments of Wuhu city and Anhui province as its largest owners",
+ "ownership": "mixed",
+ "founded": 2018,
+ "global_sales_2025": 622590,
+ "sales_2026_ytd": "Jetour sold 532,891 cars from January to November 2026, 7.1% fewer than a year earlier. In the UAE it was the best-selling Chinese brand from January to September, with 15,053 cars, 21% more than a year earlier and 8.0% of the market.",
+ "countries": 100,
+ "markets_note": "Sold in more than 100 countries, including in Latin America, Africa and Southeast Asia, but not in the European Union or the United States. The Middle East is its biggest region abroad, with more than 70,000 sales in 2025.",
+ "financial_health": [
+  "2026-12: The UAE network has grown to 8 showrooms and 7 service centres, with new sites in Fujairah and Ras Al Khaimah.",
+  "2026-10: Its parent company Chery made a profit of 5.4 billion yuan from July to September, up 16%, and holds 89 billion yuan in net cash.",
+  "2026-10: Chery plans to turn Jetour into a premium off-road brand, as part of a wider change to its brands.",
+  "2026-09: Chery Group sold about 2.2 million vehicles from January to September, up 9.9%, and its exports rose 65.6% to about 1.55 million.",
+  "2026-03: Chery reported that its net profit for 2025 rose 34.6% to 19.0 billion yuan, on revenue of 300.3 billion yuan.",
+  "2025: Jetour sold 622,590 cars, up 9.5%, but missed its target of 800,000."
+ ],
+ "exit_risk": 2,
+ "exit_risk_why": [
+  "Chery, its parent company, is profitable, listed in Hong Kong and backed by the state.",
+  "The Middle East is a key market for Jetour.",
+  "It has a large UAE network of its own, with a new main service centre in Dubai.",
+  "Its sales in China are falling in 2026.",
+  "It depends on a single private dealer group here."
+ ],
+ "uae": {
+  "distributor": "Elite Group Holding, the only official dealer in the UAE",
+  "since": "2021-04",
+  "showrooms": 8,
+  "service_centres": 7,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Ajman",
+   "Fujairah",
+   "Ras Al Khaimah"
+  ],
+  "warranty_vehicle": {
+   "years": 6,
+   "km": null,
+   "text": "The T1, T1 i-DM and T2 i-DM are covered for 6 years with no km limit. For the petrol T2, Dashing, X50 and X70, Jetour publishes only the engine cover, so ask for the rest in writing.",
+   "headline": {
+    "years": 10,
+    "km": 1000000,
+    "covers": "the engine"
+   },
+   "unlimited": true
+  },
+  "warranty_battery": {
+   "years": 8,
+   "km": 160000,
+   "text": "The battery of the 2027 plug-in hybrids is covered for 8 years or 160,000 km. An older page about the T2 i-DM says 8 years or 150,000 km."
+  },
+  "service_plan": "Every model comes with a service contract for 3 years or 30,000 km.",
+  "roadside": "Roadside help is included, but the number of years is not published.",
+  "home_charger": "Jetour does not advertise a home charger. The T2 i-DM comes with a portable cable for a normal UAE socket.",
+  "offers": "Until the end of December 2026 the dealer advertises savings of up to AED 17,000. It does not say how much each model gets.",
+  "ota_updates": "partial",
+  "ota_note": "UAE press reports say the G700 gets updates over the air, but Jetour does not mention them on its own UAE pages. We could not confirm them for older models such as the X50, X70 and Dashing.",
+  "carplay": "yes",
+  "android_auto": "yes",
+  "arabic_ui": "yes",
+  "app": "No app for controlling the car from your phone is listed for the UAE version of the T2.",
+  "website": "https://www.jetouruae.com/en/",
+  "offers_until": "2026-12-31"
+ },
+ "resale_evidence": [
+  "2026-12: Used G700 cars from 2026 with 12,000 to 31,000 km are advertised at AED 189,000 to 260,000, which is 94% to 108% of the new price.",
+  "2026-12: Used T2 i-DM plug-in hybrids from 2025 and 2026 are advertised at AED 129,000 to 142,000, which is 11% to 19% below new.",
+  "2026-12: Going by the adverts, the petrol T2 loses about 10% to 18% of its price a year, and the petrol T1 about 13% to 20%.",
+  "2026-10: CarSwitch estimates that the T2 keeps about 68% of its price after three years and 53% after five, and the T1 about 66% and 51%.",
+  "2026-05: The dealer opened its own shop for certified used cars, Jetour Trusted Preowned, in Al Quoz in Dubai.",
+  "New T2 cars built for China sell here for AED 88,000 to 115,000, which undercuts cars built for the Gulf."
+ ],
+ "reliability_evidence": [
+  "2026-12: Owners of the T2 i-DM report failures of the small 12-volt battery, and air conditioning that is weak for the rear seats in summer.",
+  "2026-12: Owners report waits of 12 to 16 weeks for a new T2 and about two weeks for a service appointment.",
+  "2026-10: We found no recall of the T1, T2 or G700 here or in Saudi Arabia, but China recalled 33,077 X70 Plus cars in 2023 over the open-bonnet warning.",
+  "2026-09: In South Africa, Jetour raised the load limit of the T1 and T2 from 300 to 475 kg on paper only, and the Automobile Association there questions this.",
+  "The petrol T2 got five stars in the Southeast Asian crash test in 2025, and the petrol T1 in 2026.",
+  "UAE reviews mention few serious faults, but they do mention screen glitches, problems with early T2 gearboxes, waits for parts and doubts about how the cars will age."
+ ],
+ "pros": [
+  "10-year or 1 million km engine warranty",
+  "A lot of power for the price",
+  "Plug-in hybrids with large batteries",
+  "Seven service centres in the UAE",
+  "Real off-road equipment on the G700",
+  "Arabic menus, CarPlay and Android Auto"
+ ],
+ "cons": [
+  "No official price list",
+  "Phone app and software updates unclear",
+  "Private imports pull used prices down",
+  "Worldwide sales fell in 2026",
+  "Depends on a single private dealer",
+  "Fast-charging power of T models not published"
+ ],
+ "sources": [
+  "https://www.jetouruae.com/en/",
+  "https://www.jetouruae.com/en/offers/",
+  "https://www.jetouruae.com/en/blog/jetour-uae-opens-its-largest-service-center-globally-in-dubai/",
+  "https://www.jetouruae.com/en/contact-us/jetour-showroom-fujairah/",
+  "https://www.prnewswire.com/news-releases/the-elite-cars-proudly-announces-its-exclusive-partnership-of-the-jetour-brand-in-the-united-arab-emirates-301269545.html",
+  "https://gulfnews.com/auto/elite-group-holding-expands-uae-footprint-with-multi-brand-showrooms-service-centres-in-al-ain-and-ajman-1.500453830",
+  "https://www.khaleejtimes.com/business/elite-group-holding-debuts-jetour-trusted-preowned-in-uae-with-its-first-regional-state-of-the-art-flagship-showroom",
+  "https://zigwheels.ae/car-news/jetour-uae-records-230-growth-with-bold-expansion-and-new-suv-lineup",
+  "https://kr-asia.com/jetour-is-the-hottest-car-brand-in-dubai-heres-why",
+  "https://finance.yahoo.com/news/jetour-achieves-no-1-sales-091900091.html",
+  "https://jetour.co.za/jetour-celebrates-annual-global-sales-record-of-622-590-for-2025/",
+  "https://autonews.gasgoo.com/articles/news/chery-group-eyes-32-million-vehicles-of-annual-sales-for-2026-2008487816202076160",
+  "https://autonews.gasgoo.com/articles/market-industry/chery-group-sells-over-22-million-vehicles-in-q1-q3-2026-exports-surpass-2025-total-2108188324371320833",
+  "https://cnevpost.com/2026/09/02/chery-auto-aug-2026-sales/",
+  "https://cnevpost.com/2026/03/18/chery-posts-34-6-profit-jump-in-2025/",
+  "https://cnevpost.com/2025/09/25/chery-goes-public-hong-kong/",
+  "https://paultan.org/2026/10/08/chery-to-take-jetour-upmarket-as-a-premium-off-roader-brand-in-globalization-3-0-shake-up/",
+  "https://uae.dubizzle.com/motors/used-cars/jetour/t2/",
+  "https://carswitch.com/uae/new-cars/jetour/t2",
+  "https://carswitch.com/uae/new-cars/jetour/t1",
+  "https://uae.yallamotor.com/new-cars/jetour",
+  "https://www.yallamotor.com/news/how-reliable-is-the-jetour-t2-in-the-uae-2025-review-53622",
+  "https://www.timeslive.co.za/motoring/2026-09-30-concerns-remain-over-jetour-t1-and-t2-payload-capacity/",
+  "https://www.jetourksa.com/",
+  "https://www.dubicars.com/2026-jetour-g700-1053169.html",
+  "https://www.dubicars.com/2026-jetour-t2-2026-aed-2196month-20-dp-30-day-return-warranty-service-history-1054152.html",
+  "https://www.dubicars.com/2025-jetour-t2-2025-aed-1778month-0-dp-30-day-return-warranty-service-history-1053217.html",
+  "https://gulfnews.com/auto/elite-group-holding-unveils-the-largest-jetour-service-centre-globally-1.500548809",
+  "https://www.reddit.com/r/chinesecarsuae/comments/1vu7ri8/jetour_t2_idm_thoughts_help/",
+  "https://www.reddit.com/r/chinesecarsuae/comments/1vvrc9g/jetour_t2_parents_do_your_kids_evercomplain_about/",
+  "https://www.reddit.com/r/DubaiPetrolHeads/comments/1xr8sp4/jetour_uae_told_me_id_have_my_t2_in_6_weeks_i_was/"
+ ],
+ "calib": {
+  "flagship": "jetour-g700",
+  "group_short": "Chery, state-backed and listed",
+  "dealer_short": "Elite Group Holding",
+  "resale": 6.0,
+  "resale_why": "It has the most used cars of any Chinese brand here, and nearly new G700s are advertised at about the new price.",
+  "reliability": 5.5,
+  "reliability_why": "Many are driven in the Gulf and we found no UAE recall, but people complain about screen glitches, early gearboxes and waits for parts.",
+  "bottom_line": "Good for buyers who want a capable plug-in hybrid from about AED 129,000 and plenty of places to service it. The main worry is weak software support, and there is no official price list."
+ }
+}

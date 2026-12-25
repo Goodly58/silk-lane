@@ -1,0 +1,139 @@
+---
+import { getCollection } from 'astro:content';
+import { longDate, source } from '@/features/brands/facts';
+import Page from '@/layouts/Page.astro';
+import { brandById, brands, cars, photos, settings } from '@/lib/data';
+import { int, plural } from '@/lib/format';
+import { PAINT } from '@/lib/paint';
+import { angleLabel } from '@/lib/photos';
+import { carUrl, cutSrc, photoSrc } from '@/lib/pictures';
+import { SITE } from '@/site.config';
+
+/** Where the text of each licence lives. */
+function licenceUrl(l: string, own?: string) {
+  if (own) return own;
+  if (/^CC0/i.test(l)) return 'https://creativecommons.org/publicdomain/zero/1.0/';
+  const m = l.match(/^CC (BY(?:-SA)?) (\d\.\d)(?: ([a-z]{2}))?$/i);
+  return m ? `https://creativecommons.org/licenses/${m[1].toLowerCase()}/${m[2]}/${m[3] ? `${m[3]}/` : ''}` : null;
+}
+const list = cars.filter((c) => photos[c.id]?.length).sort((a, b) => a.name.localeCompare(b.name)).map((c) => ({ c, own: photos[c.id] }));
+const all = list.flatMap((x) => x.own), people = [...new Set(all.map((p) => p.author))];
+const count = (l: string[]) => [...l.reduce((m, x) => m.set(x, (m.get(x) ?? 0) + 1), new Map<string, number>())].sort((a, b) => b[1] - a[1]);
+const thanks = count(all.map((p) => p.author)).slice(0, 12), missing = cars.filter((c) => !photos[c.id]?.length);
+
+const guides = await getCollection('guide');
+const pages = [...new Set([...brands.flatMap((b) => b.sources ?? []), ...cars.flatMap((c) => c.raw.sources ?? []), ...guides.flatMap((g) => g.data.sources.map((s) => s.url))])].map(source);
+const sites = count(pages.map((s) => s.label)), linkable = new Map(pages.map((s) => [s.label, s.url ? new URL(s.url).origin : null]));
+const code: [string, string, string, string][] = [
+  ['Astro', 'https://astro.build', 'MIT', 'builds the pages'], ['React', 'https://react.dev', 'MIT', 'runs the parts that react to you'], ['Radix UI', 'https://www.radix-ui.com', 'MIT', 'pop-ups and menus that work with a keyboard'],
+  ['Motion', 'https://motion.dev', 'MIT', 'lists that move into place'], ['GSAP', 'https://gsap.com', 'Standard licence, free of charge', 'the moving intros'], ['cmdk', 'https://cmdk.paco.me', 'MIT', 'the search box'],
+  ['Nano Stores', 'https://github.com/nanostores/nanostores', 'MIT', 'remembers your choices in your browser'], ['PhotoSwipe', 'https://photoswipe.com', 'MIT', 'photos at full size'], ['Lucide', 'https://lucide.dev', 'ISC', 'the icons'], ['sharp', 'https://sharp.pixelplumbing.com', 'Apache 2.0', 'prepares the pictures'], ['Zod', 'https://zod.dev', 'MIT', 'checks the data'],
+];
+---
+<Page title="Photo credits, sources and thanks" page="credits" paint={PAINT.stone} description={`Who took the ${int(all.length)} photos on ${SITE.name}, under which licence, and where our facts, fonts and code come from.`}>
+  <div slot="hero" class="hero-text">
+    <h1>Photos, sources and thanks</h1>
+    <p class="lead">{plural(people.length, 'photographer')} shared the {int(all.length)} photos on this site for anyone to use. Without them there would be nothing to look at.</p>
+  </div>
+  <div class="wrap">
+    <section class="intro">
+      <div>
+        <h2>What we did to the photos</h2>
+        <p>All of them come from Wikimedia Commons, each under the licence named below. We cropped and resized them. For the cars that stand on a coloured floor, we also removed the background with software. We did not repaint or reshape any car.</p>
+        <p>If a photo has a ShareAlike licence, our version of it has the same one. The colour of each page is measured from the paint of the car in the picture.</p>
+        <p>Some photos show a car as it is sold in another country. Wheels, lights and badges can differ from the UAE version.</p>
+      </div>
+      <div>
+        <h2>Most photos from</h2>
+        <ol class="thanks">{thanks.map(([a, n]) => <li><span>{a}</span><span>{n}</span></li>)}</ol>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Every photo, by car</h2>
+      <div class="tools"><label><span class="sr">Find a car or a photographer</span><input id="find" type="search" placeholder="Car or photographer" autocomplete="off" /></label><p id="found" aria-live="polite">{list.length} cars</p></div>
+      <div id="list">
+        {list.map(({ c, own }) => (
+          <details data-find={`${c.name} ${brandById[c.brand.id].name} ${[...new Set(own.map((p) => p.author))].join(' ')}`.toLowerCase()}>
+            <summary><strong>{c.name}</strong><span>{plural(own.length, 'photo')}</span></summary>
+            <ul>
+              {own.map((p) => { const l = licenceUrl(p.license, p.license_url); return (
+                <li>
+                  <img src={p.cut ? cutSrc(p.file, 's') : photoSrc(p.file, 's')} width={p.cut?.[0] ?? p.w} height={p.cut?.[1] ?? p.h} alt="" loading="lazy" decoding="async" />
+                  <p><strong>{angleLabel(p.angle)}</strong>, by {p.author}. {l ? <a href={l} rel="license noopener">{p.license}</a> : p.license}. <a href={p.source} rel="noopener">Original photo</a>.{p.cut && ' Also used without its background.'}{p.note && ` ${p.note.replace(/\.?$/, '.')}`}</p>
+                </li>
+              ); })}
+            </ul>
+            <a class="go" href={carUrl(c.id)}>See the {c.name}</a>
+          </details>
+        ))}
+        <p id="none" hidden>No car or photographer with that name.</p>
+      </div>
+      {missing.length > 0 && <p class="small quiet miss">{plural(missing.length, 'car')} {missing.length === 1 ? 'has' : 'have'} no photo that we may use yet, so {missing.length === 1 ? 'it is' : 'they are'} drawn from the measurements: {missing.map((c, i) => <>{i > 0 && ', '}<a href={carUrl(c.id)}>{c.name}</a></>)}. If you took a photo of one, put it on Wikimedia Commons and tell us on <a href={`${SITE.repo}/issues`}>GitHub</a>.</p>}
+    </section>
+
+    <section class="section two">
+      <div>
+        <h2>Where the facts come from</h2>
+        <p>We read {pages.length.toLocaleString('en-US')} pages on {plural(sites.length, 'site')}. Every car, brand and guide article lists its own at the end. The data was last checked on {longDate(settings.checked)}.</p>
+        <p>These are the sites we used most:</p>
+        <ul class="sites">{sites.slice(0, 24).map(([s, n]) => <li>{linkable.get(s) ? <a href={linkable.get(s)!} rel="noopener nofollow">{s}</a> : <span>{s}</span>}<span>{plural(n, 'page')}</span></li>)}</ul>
+        <p>Facts belong to nobody, but finding them takes work. If you use our data, please name {SITE.name} and the source we name.</p>
+      </div>
+      <div>
+        <h2>Fonts and code</h2>
+        <p>The headings are set in <a href="https://github.com/naipefoundry/gabarito" rel="noopener">Gabarito</a> by Naipe Foundry, and the text in <a href="https://github.com/reddit/redditsans" rel="noopener">Reddit Sans</a> by Reddit. Both have the SIL Open Font License 1.1.</p>
+        <p>The site is open source, and stands on the work of many others:</p>
+        <ul class="code">{code.map(([name, href, lic, what]) => <li><a href={href} rel="noopener">{name}</a><span>{what}</span><small>{lic}</small></li>)}</ul>
+        <p>The code is on <a href={SITE.repo}>GitHub</a>. Car and brand names belong to their owners. We are not connected to any of them.</p>
+      </div>
+    </section>
+  </div>
+</Page>
+<script>
+  // Filters the list while you type. It works on what is already on the page.
+  const box = document.querySelector<HTMLInputElement>('#find')!, rows = [...document.querySelectorAll<HTMLElement>('#list > details')], found = document.getElementById('found')!, none = document.getElementById('none')!;
+  const run = () => {
+    const words = box.value.toLowerCase().split(/\s+/).filter(Boolean);
+    let n = 0;
+    for (const r of rows) { const on = words.every((w) => r.dataset.find!.includes(w)); r.hidden = !on; if (on) n++; }
+    found.textContent = `${n} ${n === 1 ? 'car' : 'cars'}`;
+    none.hidden = n > 0;
+  };
+  box.addEventListener('input', run);
+  if (box.value) run();
+</script>
+<style is:global>
+  .intro { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 40px 72px; margin-top: var(--s-7); }
+  .intro > div, .two > div { display: grid; gap: 14px; align-content: start; }
+  .intro h2, .two h2 { font-size: var(--t-2xl); }
+  .intro p { max-width: 40rem; }
+  .thanks { columns: 2; column-gap: 32px; font-size: var(--t-s); }
+  .thanks li, .sites li { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; break-inside: avoid; overflow-wrap: anywhere; line-height: 1.35; }
+  .thanks li span:last-child, .sites li span:last-child:not(:only-child) { color: var(--ink-2); white-space: nowrap; }
+  .tools { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin: var(--s-5) 0; }
+  .tools label { flex: 0 1 360px; }
+  .tools input { width: 100%; height: 56px; padding: 0 20px; border: 0; border-radius: var(--r-m); background: var(--soft); }
+  .tools input::placeholder { color: var(--ink-2); opacity: 1; }
+  .tools p { font-weight: 600; }
+  #list { columns: 2; column-gap: 48px; }
+  #list details { break-inside: avoid; border-bottom: 1px solid var(--line); }
+  #list summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 52px; list-style: none; }
+  #list summary::-webkit-details-marker { display: none; }
+  #list summary strong { font: 600 1.125rem / 1.25 var(--font-display); }
+  #list summary:hover strong { text-decoration: underline; text-underline-offset: 0.18em; }
+  #list summary span { color: var(--ink-2); font-size: var(--t-s); white-space: nowrap; }
+  #list li { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 18px; align-items: center; padding: 12px 0; }
+  #list li img { width: 104px; height: 70px; object-fit: contain; border-radius: var(--r-s); background: var(--soft); }
+  #list li p { font-size: var(--t-s); line-height: 1.5; overflow-wrap: anywhere; }
+  .go { display: inline-flex; align-items: center; min-height: 44px; margin-bottom: 12px; font-weight: 600; font-size: var(--t-s); }
+  .miss { margin-top: var(--s-6); max-width: 60rem; }
+  .two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px 72px; }
+  .sites { columns: 2; column-gap: 40px; font-size: var(--t-s); }
+  .code li { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr) auto; gap: 4px 20px; padding: 10px 0; border-top: 1px solid var(--line); line-height: 1.4; }
+  .code li a { font-weight: 600; }
+  .code small { font-size: var(--t-s); color: var(--ink-2); text-align: right; }
+  @media (max-width: 1023px) { .intro, .two { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 760px) { #list { columns: 1; } }
+  @media (max-width: 480px) { .sites, .thanks { columns: 1; } .code li { grid-template-columns: minmax(0, 1fr) auto; } .code li span { grid-column: 1 / -1; grid-row: 2; } }
+</style>

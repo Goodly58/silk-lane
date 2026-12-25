@@ -1,0 +1,125 @@
+/* The page itself: its strip at the top, its list below. */
+.t-new .sheet { position: absolute; inset: 0; background: var(--page); }
+.t-new :is(.top, .list) { position: absolute; inset: 0; }
+/* Cars turn on their wheels. It is written here, in percent, so it stays right when a car changes size and the film is dragged back. */
+.t-new :is(.f-car, .f-car .car) { transform-origin: 50% 100%; }
+.t-new { --bw: calc(var(--u) * 25.6); --sh: calc(var(--u) * 33); }
+.t-new .mark { --p: 0; padding: 0.12em 0.42em; margin-left: -0.42em; border-radius: 0.45em; background: linear-gradient(var(--fill) 0 0) left / calc(var(--p) * 100%) 100% no-repeat; }
+.t-new .just { position: absolute; left: calc(var(--u) * 6); top: calc(var(--u) * 6); }
+.t-new .just span { display: inline-block; }
+
+.t-new .strip { position: absolute; left: calc(var(--u) * 6); top: calc(var(--u) * 17.2); width: calc(var(--u) * 88); height: var(--sh); overflow: hidden; }
+.t-new :is(.zoom, .belt) { position: absolute; left: 0; top: 0; width: 100%; height: var(--sh); }
+.t-new .bay { position: absolute; left: calc(var(--i) * var(--bw)); top: 0; width: var(--bw); height: 100%; padding: calc(var(--u) * 1.9) calc(var(--u) * 2.4); isolation: isolate; color: var(--ink); }
+.t-new .bay::before { content: ''; position: absolute; z-index: -1; inset: calc(var(--u) * -16) -1px calc(var(--u) * -16) 0; background: var(--ground); }
+.t-new .bay:first-child::before { left: calc(var(--u) * -40); }
+.t-new .bay .on { font-size: calc(var(--u) * 2.1); font-weight: 600; }
+.t-new .bay .on .mark { display: inline-block; }
+.t-new .bay .f-car { left: 8%; width: 84%; bottom: calc(var(--u) * 11.7); }
+.t-new .bay .who { position: absolute; left: calc(var(--u) * 2.4); right: calc(var(--u) * 1.4); top: calc(var(--sh) - var(--u) * 10.6); }
+.t-new .bay .who strong { display: block; font-size: calc(var(--u) * 2.7); line-height: 1.12; }
+.t-new .bay .who p { margin-top: calc(var(--u) * 0.6); }
+
+/* What the page has between the two: it only goes by. */
+.t-new .soon { position: absolute; left: 0; right: 0; top: 0; height: calc(var(--u) * 43); }
+.t-new .soon .f-h { position: absolute; left: calc(var(--u) * 6); top: calc(var(--u) * 5.4); font-size: calc(var(--u) * 4.8); }
+.t-new .next { position: absolute; left: calc(var(--u) * 6); top: calc(var(--u) * 13); width: calc(var(--u) * 43); height: calc(var(--u) * 26.5); padding: calc(var(--u) * 2.8) calc(var(--u) * 3.2); border-radius: calc(var(--u) * 3.6); overflow: hidden; isolation: isolate; color: var(--ink); background: radial-gradient(58% 46% at 80% 104%, var(--floor) 99%, transparent), var(--ground); }
+.t-new .next + .next { left: calc(var(--u) * 51); }
+.t-new .next p { font-size: calc(var(--u) * 2.1); font-weight: 600; }
+.t-new .next h3 { margin-top: calc(var(--u) * 0.8); font-size: calc(var(--u) * 2.6); line-height: 1.2; }
+.t-new .next .f-car { right: calc(var(--u) * 1); bottom: calc(var(--u) * 1.4); width: calc(var(--u) * 20); z-index: -1; }
+
+/* The heading rolls up like the page does, and what is new comes up from under the line. */
+.t-new .head { position: absolute; left: 0; right: 0; top: 0; height: calc(var(--u) * 13.4); overflow: hidden; }
+.t-new .all { position: absolute; left: calc(var(--u) * 6); top: calc(var(--u) * 5.4); font-size: calc(var(--u) * 4.8); }
+.t-new .since { position: absolute; left: calc(var(--u) * 6); right: calc(var(--u) * 5); top: calc(var(--u) * 5.8); font: 500 calc(var(--u) * 3.5) / 1.3 var(--font-display); font-variant-numeric: tabular-nums; }
+.t-new .since strong { font-weight: 750; }
+.t-new .since .mark { margin: 0; }
+.t-new .rows { position: absolute; left: calc(var(--u) * 6); right: calc(var(--u) * 6); top: calc(var(--u) * 13.4); }
+.t-new .row { display: grid; grid-template-columns: calc(var(--u) * 19) minmax(0, 1fr); gap: calc(var(--u) * 3); align-items: center; height: calc(var(--u) * 13); border-top: calc(var(--u) * 0.16) solid var(--line); }
+.t-new .slot { height: calc(var(--u) * 10.6); }
+.t-new .kind { display: flex; flex-wrap: wrap; align-items: center; gap: calc(var(--u) * 0.4) calc(var(--u) * 1); font-size: calc(var(--u) * 2.35); }
+.t-new .kind strong { font-weight: 650; }
+.t-new .when { margin-left: 0; }
+.t-new .fresh { padding: 0.18em 0.62em; border-radius: 0.5em; background: var(--accent); color: var(--on-accent); font-weight: 600; }
+.t-new .txt h3 { margin-top: calc(var(--u) * 0.6); font-size: calc(var(--u) * 3.55); line-height: 1.2; }
+.t-new .ttl { --p: 0; padding-bottom: 0.06em; background: linear-gradient(currentColor 0 0) 0 100% / calc(var(--p) * 100%) 0.09em no-repeat; }
+
+/* One line of the list, opened up to the whole stage. */
+.t-new .world { position: absolute; overflow: hidden; background: var(--ground); color: var(--ink); isolation: isolate; z-index: 1; }
+.t-new .rig { position: absolute; left: calc(var(--u) * 5); top: calc(var(--u) * -14); width: calc(var(--u) * 38.5); transform-origin: 50% 0; }
+.t-new .string { position: absolute; left: calc(50% - var(--u) * 0.5); top: 0; width: calc(var(--u) * 1); height: calc(var(--u) * 24); max-width: none; }
+.t-new .string path { stroke: var(--accent); stroke-width: 3.6; fill: none; }
+.t-new .tag { position: relative; margin-top: calc(var(--u) * 21); height: calc(var(--u) * 36); filter: drop-shadow(0 calc(var(--u) * 1) calc(var(--u) * 1.8) oklab(0.15 0 0 / 0.2)); }
+.t-new .shape { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; fill: var(--surface); }
+.t-new .tag-in { position: absolute; left: calc(var(--u) * 3.6); right: calc(var(--u) * 2.6); top: calc(var(--u) * 7); }
+.t-new .tag .kind, .t-new .sign .kind { font-size: calc(var(--u) * 2.4); }
+.t-new .lead { display: grid; margin-top: calc(var(--u) * 1); }
+.t-new .lead .f-t { grid-area: 1 / 1; font-size: calc(var(--u) * 3); line-height: 1.2; max-width: 11em; }
+.t-new .lead .old { align-self: end; font-size: calc(var(--u) * 4.2); }
+.t-new .amount { position: relative; margin-top: calc(var(--u) * 1.2); font-size: calc(var(--u) * 7); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.t-new .amount small { font-size: 0.42em; letter-spacing: 0; }
+.t-new .amount :is(.old, .now) { position: absolute; margin-left: 0.16em; }
+.t-new .was { margin-top: calc(var(--u) * 1.4); font-size: calc(var(--u) * 2.5); color: var(--ink-2); }
+
+.t-new .awning { position: absolute; left: 0; right: 0; top: calc(var(--u) * -5); display: flex; height: calc(var(--u) * 14.4); filter: drop-shadow(0 calc(var(--u) * 0.6) calc(var(--u) * 1) oklab(0.15 0 0 / 0.16)); }
+.t-new .awning i { flex: 1; margin-right: -1px; border-radius: 0 0 50% 50% / 0 0 32% 32%; background: var(--accent); }
+.t-new .awning i:nth-child(even) { background: var(--surface); }
+.t-new .sign { position: absolute; left: calc(var(--u) * 6); top: calc(var(--u) * 14.6); }
+.t-new .word { font-size: calc(var(--u) * 13.4); overflow: hidden; padding-bottom: 0.08em; margin-top: calc(var(--u) * 0.6); white-space: nowrap; }
+.t-new .word span { display: inline-block; }
+.t-new .rest { font-size: calc(var(--u) * 3); }
+
+.t-new .bye { position: absolute; left: 0; right: 0; top: calc(var(--u) * 6); text-align: center; }
+.t-new .bye .kind { justify-content: center; font-size: calc(var(--u) * 2.6); }
+.t-new .bye .f-h { margin-top: calc(var(--u) * 1); font-size: calc(var(--u) * 5.6); }
+.t-new .bye .f-h span { display: block; }
+.t-new .spot { position: absolute; left: 17%; width: 66%; max-width: none; bottom: calc(var(--u) * 5); height: calc(var(--u) * 11); }
+.t-new .spot path { fill: none; stroke: var(--surface); stroke-width: 7; stroke-linejoin: round; stroke-linecap: round; }
+[data-theme='dark'] .t-new .spot path { stroke: var(--fill); }
+.t-new .stamp { position: absolute; z-index: 7; left: 0; right: 0; margin: auto; bottom: 14%; width: calc(var(--u) * 17); height: calc(var(--u) * 17); color: var(--ink); }
+.t-new .stamp svg { display: block; width: 100%; height: 100%; max-width: none; }
+.t-new .stamp circle { fill: var(--surface); }
+
+/* Phones. On a short phone the stage is lower than 4 by 5, so the unit follows the height too. */
+[data-shape='tall'] .film.t-new { --u: min(2.05cqw, 1.64cqh); --bw: calc(var(--u) * 27); --sh: calc(var(--u) * 39); }
+[data-shape='tall'] .t-new .just { left: calc(var(--u) * 3); top: calc(var(--u) * 5.4); }
+[data-shape='tall'] .t-new .strip { left: 0; width: 100%; top: calc(var(--u) * 15.4); }
+[data-shape='tall'] .t-new .bay :is(.on, .who p) { font-size: calc(var(--u) * 2.4); }
+[data-shape='tall'] .t-new .bay .f-car { bottom: calc(var(--u) * 14); }
+[data-shape='tall'] .t-new .bay .who { top: calc(var(--sh) - var(--u) * 11.8); }
+[data-shape='tall'] .t-new .bay .who strong { font-size: calc(var(--u) * 3.1); }
+[data-shape='tall'] .t-new .all { left: calc(var(--u) * 3); top: calc(var(--u) * 5); font-size: calc(var(--u) * 3.7); white-space: nowrap; }
+[data-shape='tall'] .t-new .since { left: calc(var(--u) * 3); right: 0; top: calc(var(--u) * 2.7); font-size: calc(var(--u) * 2.6); white-space: nowrap; }
+[data-shape='tall'] .t-new .since strong { display: block; font-size: calc(var(--u) * 3.7); line-height: 1.25; }
+[data-shape='tall'] .t-new .since .mark { margin-left: -0.42em; }
+[data-shape='tall'] .t-new .head { height: calc(var(--u) * 12.6); }
+[data-shape='tall'] .t-new .soon { height: calc(var(--u) * 45); }
+[data-shape='tall'] .t-new .soon .f-h { left: calc(var(--u) * 3); top: calc(var(--u) * 4); font-size: calc(var(--u) * 3.7); }
+[data-shape='tall'] .t-new .next { left: calc(var(--u) * 3); right: calc(var(--u) * 3); width: auto; top: calc(var(--u) * 10.6); height: calc(var(--u) * 31); background: radial-gradient(90% 30% at 60% 104%, var(--floor) 99%, transparent), var(--ground); }
+[data-shape='tall'] .t-new .next p { font-size: calc(var(--u) * 2.3); }
+[data-shape='tall'] .t-new .next h3 { font-size: calc(var(--u) * 2.9); }
+[data-shape='tall'] .t-new .next .f-car { width: calc(var(--u) * 27); }
+[data-shape='tall'] .t-new .rows { z-index: 2; left: calc(var(--u) * 3); right: calc(var(--u) * 3); top: calc(var(--u) * 12.6); }
+[data-shape='tall'] .t-new .row { grid-template-columns: calc(var(--u) * 13.4) minmax(0, 1fr); gap: calc(var(--u) * 2); height: calc(var(--u) * 14.8); }
+[data-shape='tall'] .t-new .slot { height: calc(var(--u) * 11.8); }
+[data-shape='tall'] .t-new .txt { position: relative; align-self: stretch; display: grid; align-content: center; }
+[data-shape='tall'] .t-new .row .kind { display: grid; grid-template-columns: auto 1fr; gap: 0 calc(var(--u) * 0.8); font-size: calc(var(--u) * 2.2); }
+[data-shape='tall'] .t-new .when { grid-column: 1 / -1; justify-self: start; margin-left: -0.42em; }
+[data-shape='tall'] .t-new .txt h3 { margin-top: calc(var(--u) * 0.3); font-size: calc(var(--u) * 2.7); }
+/* there is no room for it next to the date, so it sits on the picture */
+[data-shape='tall'] .t-new .fresh { position: absolute; left: calc(var(--u) * -14.9); top: calc(var(--u) * 0.5); width: calc(var(--u) * 12.4); padding: 0.14em 0; text-align: center; font-size: calc(var(--u) * 2.2); }
+[data-shape='tall'] .t-new .rig { left: 0; right: 0; width: calc(var(--u) * 40); margin: auto; top: calc(var(--u) * -17.8); }
+[data-shape='tall'] .t-new .tag { height: calc(var(--u) * 29.8); }
+[data-shape='tall'] .t-new .tag-in { top: calc(var(--u) * 5.8); left: calc(var(--u) * 4.2); }
+[data-shape='tall'] .t-new .lead { margin-top: calc(var(--u) * 0.6); }
+[data-shape='tall'] .t-new .lead .now { font-size: calc(var(--u) * 2.8); }
+[data-shape='tall'] .t-new .amount { margin-top: calc(var(--u) * 0.6); }
+[data-shape='tall'] .t-new .was { margin-top: calc(var(--u) * 0.6); }
+[data-shape='tall'] .t-new .stamp { width: calc(var(--u) * 18.3); height: calc(var(--u) * 18.3); }
+[data-shape='tall'] .t-new .sign { left: 0; right: 0; width: fit-content; margin: auto; top: calc(var(--u) * 12); }
+[data-shape='tall'] .t-new .word { margin-top: 0; font-size: calc(var(--u) * 12.6); }
+[data-shape='tall'] .t-new .bye { top: calc(var(--u) * 7); }
+[data-shape='tall'] .t-new .bye .b1 { font-size: calc(var(--u) * 6.6); }
+[data-shape='tall'] .t-new .bye .b2 { margin-top: calc(var(--u) * 0.8); font-size: calc(var(--u) * 4); }
+[data-shape='tall'] .t-new .spot { left: 5%; width: 90%; }

@@ -1,0 +1,237 @@
+{
+ "id": "xiaomi-su7",
+ "brand": "xiaomi",
+ "name": "Xiaomi SU7",
+ "url": "https://gargashprimeautomotive.ae/buy/su7",
+ "body": "Sedan",
+ "size": "Large",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "grey only",
+ "uae_launch": "2026-10",
+ "price_aed": {
+  "from": 169900,
+  "to": 375900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://gargashprimeautomotive.ae/buy/su7",
+  "note": "The dealer's checkout shows the total with VAT, about 41% above the price in China, and the cars are built to order."
+ },
+ "trims": [
+  "Standard RWD 73 kWh LFP, 320 hp - AED 169,900 (Dec 2026)",
+  "Pro RWD 96.3 kWh, 320 hp - AED 189,900 (Feb 2027)",
+  "Max AWD 101.7 kWh, 690 hp - AED 229,900 (Feb 2027)",
+  "Ultra tri-motor 93.7 kWh, 1,548 hp - AED 375,900 (Dec 2026)"
+ ],
+ "battery_kwh": [
+  73,
+  93.7,
+  96.3,
+  101.7
+ ],
+ "range_km": {
+  "value": 902,
+  "cycle": "CLTC"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 529,
+ "v800": true,
+ "ac_kw": 11,
+ "power_hp": 1548,
+ "torque_nm": 1770,
+ "accel_0_100": 1.98,
+ "drive": "RWD/AWD",
+ "dims": {
+  "l": 4997,
+  "w": 1963,
+  "h": 1445,
+  "wb": 3000
+ },
+ "boot_l": 517,
+ "frunk_l": 105,
+ "ground_mm": 150,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2025,
+  "note": "Pre-facelift SU7 Max, 93.5%; 2026 facelift not yet rated",
+  "tested": "China tested the car before its 2026 update.",
+  "other": true
+ },
+ "f": {
+  "carplay": "wireless (China spec)",
+  "aa": null,
+  "hud": "some",
+  "massage": null,
+  "vent_seats": true,
+  "air_susp": "some",
+  "lidar": true,
+  "noa": null,
+  "v2l": null,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": null,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": null,
+  "awd": "some",
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "Ask which charging socket the car has. A Chinese socket needs an adapter, which limits fast charging here to about 90 kW. The car also needs a Xiaomi account and relies on servers in China. The Chinese crash test was done before the 2026 update.",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Xiaomi_SU7",
+  "https://data.carnewschina.com/database/xiaomi-auto/su7-ultra/2025/params",
+  "https://gargashprimeautomotive.ae/buy/su7",
+  "https://tbreak.com/xiaomi-cars-uae-launch-gargash-price/",
+  "https://carnewschina.com/2026/11/19/xiaomi-hits-global-market-as-su7-yu7-and-skynomad-open-uae-presales/",
+  "https://www.globalchinaev.com/post/uae-dealer-prices-xiaomi-su7-from-169900-aed-about-41-above-its-china-price",
+  "https://cnevpost.com/2026/03/19/xiaomi-launches-next-gen-su7-further-challenge-tesla/",
+  "https://carnewschina.com/2026/01/07/new-xiaomi-su7-starts-pre-sale-at-32800-usd-offers-902km-range-and-multiple-upgrades/",
+  "https://evsksa.com/en/blog/xiaomi-su7-maintenance-saudi-arabia/",
+  "https://automar.pt/en/electric/xiaomi/su7",
+  "https://cnevpost.com/2026/08/21/china-biggest-auto-recall-hits-tesla-xiaomi-leapmotor-others/",
+  "https://www.absolutegeeks.com/automotive/xiaomi-su7-yu7-and-skynomad-official-uae-prices-revealed/",
+  "https://evkx.net/models/xiaomi/su7/su7/specifications/",
+  "https://evkx.net/models/xiaomi/su7/"
+ ],
+ "added": "2026-12",
+ "variants": [
+  {
+   "name": "Standard",
+   "price": 169900,
+   "price_source": "https://gargashprimeautomotive.ae/buy/su7",
+   "battery_kwh": 73,
+   "range_km": {
+    "value": 720,
+    "cycle": "CLTC"
+   },
+   "power_hp": 315,
+   "torque_nm": 505,
+   "accel_0_100": 5.28,
+   "drive": "RWD",
+   "f": {
+    "air_susp": false,
+    "awd": false
+   },
+   "note": "The dealer lists this trim for December 2026. It charges from 30% to 80% in about 18 minutes on a suitable Chinese charger.",
+   "dc_kw": 220,
+   "adds": []
+  },
+  {
+   "name": "Pro",
+   "price": 189900,
+   "price_source": "https://gargashprimeautomotive.ae/buy/su7",
+   "battery_kwh": 96.3,
+   "range_km": {
+    "value": 902,
+    "cycle": "CLTC"
+   },
+   "power_hp": 315,
+   "torque_nm": 400,
+   "accel_0_100": 5.7,
+   "drive": "RWD",
+   "f": {
+    "air_susp": true,
+    "awd": false
+   },
+   "adds": [
+    "Larger 96.3 kWh battery",
+    "About 110 km more summer range",
+    "Air suspension"
+   ],
+   "note": "There is a waiting list for February 2027. The air suspension is taken from the Chinese specification.",
+   "dc_kw": 240
+  },
+  {
+   "name": "Max",
+   "price": 229900,
+   "price_source": "https://gargashprimeautomotive.ae/buy/su7",
+   "battery_kwh": 101.7,
+   "range_km": {
+    "value": 835,
+    "cycle": "CLTC"
+   },
+   "power_hp": 681,
+   "torque_nm": 866,
+   "accel_0_100": 3.08,
+   "drive": "AWD",
+   "f": {
+    "air_susp": true,
+    "awd": true
+   },
+   "adds": [
+    "Four-wheel drive and 681 hp",
+    "101.7 kWh battery",
+    "Shorter fast charging stops",
+    "Head-up display",
+    "Top speed of 265 km/h"
+   ],
+   "note": "There is a waiting list for February 2027. The head-up display is taken from the Chinese specification."
+  },
+  {
+   "name": "Ultra",
+   "price": 375900,
+   "price_source": "https://gargashprimeautomotive.ae/buy/su7",
+   "battery_kwh": 93.7,
+   "range_km": {
+    "value": 620,
+    "cycle": "CLTC"
+   },
+   "power_hp": 1526,
+   "torque_nm": 1770,
+   "accel_0_100": 1.98,
+   "drive": "AWD",
+   "f": {
+    "air_susp": true,
+    "awd": true
+   },
+   "adds": [
+    "Three motors and 1,526 hp",
+    "Brembo carbon-ceramic brakes",
+    "Top speed of 350 km/h"
+   ],
+   "note": "This is a 2025 model, listed for December 2026. Its summer range drops to about 390 km.",
+   "dc_kw": 480
+  }
+ ],
+ "refs": {
+  "price_vat": {
+   "url": "https://gargashprimeautomotive.ae/buy/su7",
+   "note": "The dealer's online configurator shows VAT as included for the Standard."
+  },
+  "uae_launch": {
+   "url": "https://www.absolutegeeks.com/automotive/xiaomi-su7-yu7-and-skynomad-official-uae-prices-revealed/",
+   "note": "This is a dealer selling cars made for China, and Xiaomi itself has not launched here."
+  },
+  "ground_mm": {
+   "url": "https://evkx.net/models/xiaomi/su7/su7/specifications/",
+   "note": "This is for the Standard, while the Max with air suspension ranges from 140 to 160 mm."
+  },
+  "dc_kw": {
+   "url": "https://evkx.net/models/xiaomi/su7/",
+   "note": "Peak figures are for the best trim on Chinese chargers, and charging with an adapter is far slower."
+  }
+ },
+ "summary": "An electric sedan made for China, for enthusiasts who accept the risks of an unofficial import. The Pro goes about 560 km in summer, more than its rivals. Xiaomi does not back these cars here and plans its own launch in 2027, so most buyers are safer with a BYD Seal.",
+ "good": [
+  "About 560 km in summer for the Pro",
+  "Laser sensors for driver assistance on every trim",
+  "Nine airbags",
+  "Air suspension from the Pro upwards",
+  "Boot of 517 litres, larger than average"
+ ],
+ "bad": [
+  "No Xiaomi warranty, only the dealer's own",
+  "Some online features do not work here",
+  "English and Arabic menus are not confirmed",
+  "May need an adapter that slows public charging",
+  "The SU7 has had large recalls"
+ ]
+}

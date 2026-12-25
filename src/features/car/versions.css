@@ -1,0 +1,3 @@
+/* the trim that is shown: its button reads as a line of text */
+.pick[aria-disabled='true']:is(.trims *, .trim-table *) { padding: 0; background: none; color: var(--ink); cursor: default; translate: 0; }
+@media (max-width: 1023px) { .trim-table .pick[aria-disabled='true'] { min-width: 0; } }

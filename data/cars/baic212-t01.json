@@ -1,0 +1,154 @@
+{
+ "id": "baic212-t01",
+ "brand": "baic212",
+ "name": "212 T01",
+ "url": "https://212uae.com/products/t01-adventurer",
+ "body": "Off-roader",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-10",
+ "price_aed": {
+  "from": 115000,
+  "to": 135000,
+  "as_of": "2026-12",
+  "vat_incl": false,
+  "source": "https://212uae.com/news/article10",
+  "note": "The Adventurer was announced at AED 115,000 before VAT, and the Navigator price is an estimate from a listing site."
+ },
+ "trims": [
+  "Adventurer",
+  "Navigator"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 80,
+ "fuel_l100": 10.9,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 228,
+ "torque_nm": 410,
+ "accel_0_100": 10.2,
+ "drive": "AWD",
+ "dims": {
+  "l": 4705,
+  "w": 1895,
+  "h": 1936,
+  "wb": 2860
+ },
+ "boot_l": null,
+ "frunk_l": 0,
+ "ground_mm": 235,
+ "tow_kg": 2500,
+ "ncap": null,
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": false,
+  "massage": null,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": null,
+  "pano_roof": false,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": false,
+  "audio": "8 speakers",
+  "awd": true,
+  "diff_lock": true,
+  "offroad_modes": true
+ },
+ "note": "The latest UAE sheet gives a little less power than the early launch reports. The boot size is not published.",
+ "sources": [
+  "https://212uae.com/products/t01-adventurer",
+  "https://212uae.com/brochure/Specs%20Sheet%20212%20Navigator%20and%20Adventurer%2014.pdf",
+  "https://212uae.com/products/212-Navigator",
+  "https://212uae.com/news/article1",
+  "https://212uae.com/news/article10",
+  "https://www.dubicars.com/news/212-t01-navigator-2027-adventurer-uae-launch.html",
+  "https://www.drivearabia.com/carprices/uae/212/212-t01/2027/",
+  "https://www.dubicars.com/news/new-212-t01-launched-in-uae.html",
+  "https://motorclash.com/cars/212-t01-adventurer/",
+  "https://motorclash.com/cars/212-t01-navigator/",
+  "https://www.oto-drive.com/reviews/212-t01-review",
+  "https://www.arabwheels.ae/new-cars/212/t01/specifications/"
+ ],
+ "variants": [
+  {
+   "name": "Adventurer",
+   "price": 115000,
+   "vat_incl": false,
+   "price_source": "https://212uae.com/news/article10",
+   "adds": [],
+   "note": "It has four-wheel drive that you switch on when needed, 17-inch wheels and locking differentials front and rear. It can wade through 850 mm of water."
+  },
+  {
+   "name": "Navigator",
+   "price": 135000,
+   "vat_incl": "unclear",
+   "price_source": "https://www.drivearabia.com/carprices/uae/212/212-t01/2027/",
+   "ground_mm": 256,
+   "dims": {
+    "l": 4749,
+    "w": 1945,
+    "h": 1999,
+    "wb": 2860
+   },
+   "adds": [
+    "Nitrogen-filled dampers",
+    "Snorkel",
+    "Larger tyres",
+    "Wades through 910 mm of water",
+    "Front protection bar"
+   ],
+   "note": "The dealer gave no separate price at launch. DriveArabia quotes AED 135,000 to AED 140,000."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.dubicars.com/news/new-212-t01-launched-in-uae.html",
+   "note": "This is the figure from the official test, and three sources agree on it."
+  },
+  "f.vent_seats": {
+   "url": "https://212uae.com/products/t01-adventurer",
+   "note": "Only the driver's seat is cooled."
+  },
+  "f.pano_roof": {
+   "url": "https://212uae.com/brochure/Specs%20Sheet%20212%20Navigator%20and%20Adventurer%2014.pdf"
+  },
+  "f.hud": {
+   "url": "https://www.arabwheels.ae/new-cars/212/t01/specifications/",
+   "note": "The official sheet lists no head-up display, although one listing site mentions it."
+  },
+  "price_vat": {
+   "url": "https://212uae.com/news/article10"
+  }
+ },
+ "summary": "A tough petrol off-roader for people who spend their weekends on sand and rock. Both trims have locking differentials front and rear and can tow 2,500 kg. The Tank 300 costs about the same as the Navigator and is the safer choice, because this brand is new here and has one service centre.",
+ "good": [
+  "Locking differentials front and rear",
+  "Up to 256 mm off the ground",
+  "Tows up to 2,500 kg",
+  "Cameras that show under the car",
+  "Cooled driver's seat"
+ ],
+ "bad": [
+  "No crash test found",
+  "Only one service centre in the UAE",
+  "Apple CarPlay not confirmed, a tester found none",
+  "228 hp, low among off-roaders",
+  "Slow, 0 to 100 km/h in 10.2 seconds"
+ ]
+}

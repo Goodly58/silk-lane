@@ -1,0 +1,137 @@
+{
+ "id": "lynk-03",
+ "brand": "lynk",
+ "name": "Lynk & Co 03",
+ "url": "https://lynkco.ae/model/co-03",
+ "body": "Sedan",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-12",
+ "price_aed": {
+  "from": 94500,
+  "to": 105500,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/lynk-and-co/lynk-and-co-03/2026/",
+  "note": "DriveArabia calls the cheaper trim simply Hyper."
+ },
+ "trims": [
+  "Hyper Plus",
+  "Hyper Pro"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 50,
+ "fuel_l100": 5.88,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 215,
+ "torque_nm": 325,
+ "accel_0_100": 7.2,
+ "drive": "FWD",
+ "dims": {
+  "l": 4684,
+  "w": 1843,
+  "h": 1460,
+  "wb": 2730
+ },
+ "boot_l": 414,
+ "frunk_l": 0,
+ "ground_mm": 147,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "8 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The dealer's website calls the two trims 03 Plus and 03 Pro. The 03 Plus is not the faster 03+, which is a separate car.",
+ "sources": [
+  "https://lynkco.ae/model/co-03",
+  "https://lynkco.ae/assets/brochures/03.pdf",
+  "https://lynkco.ae/brochure",
+  "https://lynkco.ae/special-offers",
+  "https://lynkco.ae/model/co-03-plus",
+  "https://www.drivearabia.com/carprices/uae/lynk-and-co/lynk-and-co-03/2026/",
+  "https://www.khaleejtimes.com/business/auto/lynk-co-officially-launches-in-the-uae-with-a-unique-lifestyle-and-performance-experience",
+  "https://uae.yallamotor.com/new-cars/lynk-co/03/2-0t-hyper",
+  "https://www.carbuy.ae/en/lynk-and-co/03/",
+  "https://www.c-ncap.org.cn/evaluation/1564915468207177730",
+  "https://detail.zol.com.cn/2105/2104268/param.shtml"
+ ],
+ "variants": [
+  {
+   "name": "Hyper Plus",
+   "price": 94500,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/lynk-and-co/lynk-and-co-03/2026/",
+   "adds": [],
+   "note": "It has 18-inch wheels and ordinary cruise control, which does not keep its distance from the car ahead."
+  },
+  {
+   "name": "Hyper Pro",
+   "price": 105500,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/lynk-and-co/lynk-and-co-03/2026/",
+   "f": {
+    "vent_seats": true,
+    "audio": "Infinity, 10 speakers"
+   },
+   "adds": [
+    "Automatic emergency braking and lane assist",
+    "Adaptive cruise control",
+    "Cooled driver's seat with memory",
+    "Infinity sound system",
+    "Wireless phone charger",
+    "Front parking sensors"
+   ],
+   "note": "It also warns of traffic crossing behind you. The safety equipment alone makes it worth the extra AED 11,000."
+  }
+ ],
+ "refs": {
+  "ground_mm": {
+   "url": "https://detail.zol.com.cn/2105/2104268/param.shtml",
+   "note": "This is for an empty car and falls to 120 mm when fully loaded. It comes from a Chinese table for the same body, because no UAE figure is published."
+  }
+ },
+ "summary": "A small petrol sedan for drivers who want something lively and well equipped for around AED 100,000. It reaches 100 km/h in 7.2 seconds and uses little petrol. But the Geely Preface costs AED 98,000, has a bigger boot and does better on crash safety and warranty, so try that first.",
+ "good": [
+  "Reaches 100 km/h in 7.2 seconds",
+  "Low petrol use, about 5.9 litres per 100 km",
+  "Panoramic roof and 360 degree camera on both trims",
+  "Wireless Apple CarPlay and Android Auto",
+  "Seven service centres in the UAE"
+ ],
+ "bad": [
+  "No crash test found",
+  "No automatic emergency braking on the Hyper Plus",
+  "Boot of 414 litres, small for a sedan",
+  "Likely to lose value fast",
+  "Warranty length not confirmed by the official site"
+ ]
+}

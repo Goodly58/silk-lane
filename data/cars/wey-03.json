@@ -1,0 +1,147 @@
+{
+ "id": "wey-03",
+ "brand": "gwm",
+ "name": "WEY 03",
+ "url": "https://www.wey-uae.com/wey03/",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "PHEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-07",
+ "price_aed": {
+  "from": 100000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.wey-uae.com/2026-wey-03-price-in-uae-features-variants-buying-guide/",
+  "note": "The dealer quotes roughly AED 100,000 to AED 139,900, so get a written price for the exact car."
+ },
+ "trims": [
+  "Hi4 4WD"
+ ],
+ "battery_kwh": [
+  27.54,
+  27.88
+ ],
+ "range_km": {
+  "value": 130,
+  "cycle": "WLTC"
+ },
+ "ev_range_km": 130,
+ "total_range_km": 1000,
+ "fuel_tank_l": 55,
+ "fuel_l100": 5.68,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 378,
+ "torque_nm": 750,
+ "accel_0_100": 6,
+ "drive": "AWD",
+ "dims": {
+  "l": 4685,
+  "w": 1890,
+  "h": 1730,
+  "wb": 2745
+ },
+ "boot_l": 520,
+ "frunk_l": null,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": {
+  "body": null,
+  "stars": null,
+  "year": null,
+  "note": "Not counted: Euro NCAP 5★ 2022 exists, but it was for the European Coffee 02; the UAE 1.5T Hi4 has different styling and hardware."
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": true,
+  "massage": null,
+  "vent_seats": null,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "10 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "WEY is sold by Smart Mobility International, not by the Haval and Tank dealer, and has not published its warranty terms. Ask for them in writing, and ask where it is serviced. Euro NCAP's five stars from 2022 are for a different European car.",
+ "sources": [
+  "https://www.wey-uae.com/wey03/",
+  "https://www.wey-uae.com/wey-03-specifications-engine-battery-power-dimensions/",
+  "https://www.wey-uae.com/2026-wey-03-price-in-uae-features-variants-buying-guide/",
+  "https://www.wey-uae.com/wey-03-smart-cabin-displays-and-connectivity/",
+  "https://www.wey-uae.com/wey-03-features-smart-premium-suv-in-uae/",
+  "https://www.wey-uae.com/about/",
+  "https://www.omnesmedia.com/en/media-news/smart-mobility-international-opens-first-wey-showroom-in-dubai-and-launches-the-new-plug-in-hybrid-wey-03",
+  "https://www.drivearabia.com/carprices/uae/wey/wey-03/2026/",
+  "https://news.euroncap.com/safercars/wey-coffee-02---euro-ncap-2022-results---5-stars/s/f5ba9e15-48c7-4bc9-8b9f-15f76fe95be1",
+  "https://www.wey-uae.com/wp-content/uploads/2026/06/Brochure-2026-MAY-New-copy.pdf"
+ ],
+ "variants": [
+  {
+   "name": "Hi4 4WD",
+   "price": 100000,
+   "vat_incl": null,
+   "price_source": "https://www.wey-uae.com/2026-wey-03-price-in-uae-features-variants-buying-guide/",
+   "adds": [],
+   "note": "The price is an approximate starting figure. Ask which battery type the car has, as two are listed."
+  }
+ ],
+ "ev_cycle": "WLTC",
+ "refs": {
+  "boot_l": {
+   "url": "https://www.wey-uae.com/wp-content/uploads/2026/06/Brochure-2026-MAY-New-copy.pdf"
+  }
+ },
+ "warranty": {
+  "years": null,
+  "km": null,
+  "text": "WEY has its own seller here, Smart Mobility International, which has not published the terms. Ask for them in writing"
+ },
+ "warranty_battery": {
+  "years": null,
+  "km": null,
+  "text": "Not published. Ask the seller"
+ },
+ "summary": "A quick plug-in hybrid SUV for five, good for short daily trips on electricity and long ones on petrol. It drives about 104 km on electricity in summer and has 378 hp with four-wheel drive, from about AED 100,000. There is no clear price list and we found no crash test.",
+ "good": [
+  "About 104 km of electric driving in summer",
+  "378 hp, 0 to 100 km/h in 6 seconds",
+  "Four-wheel drive as standard",
+  "About 900 km with a full tank",
+  "Can power appliances from its battery"
+ ],
+ "bad": [
+  "No crash test found",
+  "Warranty terms not published",
+  "No clear price for each trim",
+  "Two battery types sold without clear names",
+  "Cooled seats not confirmed"
+ ],
+ "brand_uae": {
+  "distributor": "Smart Mobility International, which also sells Avatr and IM.",
+  "exit_risk": 3,
+  "service_centres": null,
+  "showrooms": null,
+  "emirates": []
+ },
+ "calib": {
+  "reliability": 5.0,
+  "reliability_why": "We found little about how WEY cars last here. The good reports are about Tank, which has the same maker.",
+  "resale": 4.5,
+  "resale_why": "We found few used prices for WEY cars. YallaMotor says Chinese brands keep about 50% to 55% of their value after three years."
+ }
+}

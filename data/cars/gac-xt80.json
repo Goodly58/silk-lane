@@ -1,0 +1,129 @@
+{
+ "id": "gac-xt80",
+ "brand": "gac",
+ "name": "GAC XT80 PHEV",
+ "url": "https://www.gargashgacmotor.com/new-vehicles/xt80/",
+ "body": "Off-roader",
+ "size": "Large",
+ "powertrain": "PHEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-11",
+ "price_aed": {
+  "from": 169900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.gargashgacmotor.com/new-vehicles/xt80/",
+  "note": "This is the dealer's starting price, which does not say if VAT is included."
+ },
+ "trims": [
+  "4WD Long-Range Premium L2"
+ ],
+ "battery_kwh": [
+  44.5
+ ],
+ "range_km": {
+  "value": 168,
+  "cycle": "NEDC"
+ },
+ "ev_range_km": 168,
+ "total_range_km": 1300,
+ "fuel_tank_l": 60,
+ "fuel_l100": 6.49,
+ "dc_kw": null,
+ "v800": null,
+ "ac_kw": 6.6,
+ "power_hp": 738,
+ "torque_nm": 990,
+ "accel_0_100": 4.4,
+ "drive": "AWD",
+ "dims": {
+  "l": 5045,
+  "w": 2030,
+  "h": 1916,
+  "wb": 2900
+ },
+ "boot_l": 905,
+ "frunk_l": null,
+ "ground_mm": 210,
+ "tow_kg": 1200,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": true,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": true,
+  "audio": "Adigo Sound, 20 speakers",
+  "awd": true,
+  "diff_lock": true,
+  "offroad_modes": true
+ },
+ "note": "First deliveries were planned for the end of December 2026, so there is no word yet from UAE owners. The dealer claims 1,300 km in total without naming the test, and we expect about 1,000 km in summer.",
+ "sources": [
+  "https://www.gargashgacmotor.com/new-vehicles/xt80/",
+  "https://www.gargashgacmotor.com/static/images/xt80-product-brochure.jpeg",
+  "https://www.gargashgacmotor.com/offers/xt80/",
+  "https://www.prnewswire.com/ae/news-releases/gacs-first-off-road-model-xt80-makes-its-overseas-debut-alongside-gs7-phev-at-adihex-2026-302864815.html",
+  "https://motorclash.com/offer/starting-from-aed-169900/",
+  "https://arabgt.com/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AD%D8%B1%D8%B1%D9%8A%D9%86/gac-xt80-2027-%D8%AA%D8%AD%D8%AA-%D8%A7%D9%84%D9%85%D8%AC%D9%87%D8%B1-%D9%87%D9%84-%D8%AA%D8%AC%D9%85%D8%B9-%D8%A7%D9%84%D9%81%D8%AE%D8%A7%D9%85%D8%A9-%D9%88%D9%82%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D9%85%D8%B1%D8%A9-%D8%A8%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%D8%9F/",
+  "https://chejiahao.autohome.com.cn/info/26517900"
+ ],
+ "variants": [
+  {
+   "name": "4WD Long-Range Premium L2",
+   "price": 169900,
+   "vat_incl": "unclear",
+   "price_source": "https://www.gargashgacmotor.com/new-vehicles/xt80/",
+   "f": {},
+   "adds": [],
+   "note": "The only trim sold here. All-terrain tyres on 18-inch wheels and a cover for the full-size spare are optional."
+  }
+ ],
+ "ev_cycle": "NEDC",
+ "refs": {
+  "price_vat": {
+   "url": "https://arabgt.com/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AD%D8%B1%D8%B1%D9%8A%D9%86/gac-xt80-2027-%D8%AA%D8%AD%D8%AA-%D8%A7%D9%84%D9%85%D8%AC%D9%87%D8%B1-%D9%87%D9%84-%D8%AA%D8%AC%D9%85%D8%B9-%D8%A7%D9%84%D9%81%D8%AE%D8%A7%D9%85%D8%A9-%D9%88%D9%82%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D9%85%D8%B1%D8%A9-%D8%A8%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%D8%9F/",
+   "note": "The price comes from a UAE test drive published on 25 November 2026."
+  },
+  "ac_kw": {
+   "url": "https://www.gargashgacmotor.com/static/images/xt80-product-brochure.jpeg",
+   "note": "This is the rating of the car's onboard power unit. Fast charging is fitted, but its speed is not published."
+  },
+  "fuel_l100": {
+   "url": "https://chejiahao.autohome.com.cn/info/26517900",
+   "note": "This is the Chinese figure for the same car with a slightly larger battery."
+  },
+  "uae_launch": {
+   "url": "https://arabgt.com/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AD%D8%B1%D8%B1%D9%8A%D9%86/gac-xt80-2027-%D8%AA%D8%AD%D8%AA-%D8%A7%D9%84%D9%85%D8%AC%D9%87%D8%B1-%D9%87%D9%84-%D8%AA%D8%AC%D9%85%D8%B9-%D8%A7%D9%84%D9%81%D8%AE%D8%A7%D9%85%D8%A9-%D9%88%D9%82%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D9%85%D8%B1%D8%A9-%D8%A8%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%D8%9F/",
+   "note": "It was shown in Abu Dhabi in August 2026, with first deliveries planned for the end of December 2026."
+  }
+ },
+ "summary": "A very quick five-seat plug-in hybrid off-roader for people who want road comfort and real ability in sand. It has 738 hp, locking differentials front and rear, and about 116 km of electric driving in summer. It is brand new here, with no crash test found.",
+ "good": [
+  "Locking differentials front and rear",
+  "738 hp, 0 to 100 km/h in 4.4 seconds",
+  "About 116 km of electric driving in summer",
+  "Boot of 905 litres, large for its kind",
+  "Air suspension, massage and cooled seats"
+ ],
+ "bad": [
+  "No crash test found",
+  "Fast charging speed not published",
+  "Towing limit of only 1,200 kg",
+  "210 mm off the ground, below average",
+  "GAC cars lose value fast"
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "id": "gac-gs3-emzoom",
+ "brand": "gac",
+ "name": "GAC GS3 Emzoom",
+ "url": "https://www.gargashgacmotor.com/new-vehicles/gs3emzoom/",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2023-08",
+ "price_aed": {
+  "from": 65900,
+  "to": 89800,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.gargashgacmotor.com/new-vehicles/gs3emzoom/",
+  "note": "The starting price comes from the dealer, and the dearer trims are priced by car sites."
+ },
+ "trims": [
+  "1.5T GS AT",
+  "1.5T GB AT",
+  "1.5T GL",
+  "1.5T R-Sport"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 47,
+ "fuel_l100": 6.0,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 174,
+ "torque_nm": 270,
+ "accel_0_100": 7.5,
+ "drive": "FWD",
+ "dims": {
+  "l": 4410,
+  "w": 1850,
+  "h": 1600,
+  "wb": 2650
+ },
+ "boot_l": 341,
+ "frunk_l": 0,
+ "ground_mm": 145,
+ "tow_kg": null,
+ "ncap": {
+  "body": "ASEAN NCAP",
+  "stars": 5,
+  "year": 2024,
+  "note": "Malaysian GAC7151HCW6B, 88.39 points under the 2021–25 protocol.",
+  "tested": "Tested in Malaysia, and the safety equipment here can differ."
+ },
+ "f": {
+  "carplay": true,
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": null,
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "UAE car sites disagree on trim names and equipment, so go by the actual car. The Southeast Asian crash test is easier than the European one.",
+ "sources": [
+  "https://www.gargashgacmotor.com/new-vehicles/gs3emzoom/",
+  "https://www.gargashgacmotor.com/static/pdf/emzoom-middle-east-version-vatalogue.pdf",
+  "https://www.gargashgacmotor.com/news/gs3-emzoom/",
+  "https://www.zigwheels.ae/new-cars/gac/gs3-emzoom",
+  "https://www.zigwheels.ae/new-cars/gac/gs3-emzoom/gs-at",
+  "https://www.zigwheels.ae/new-cars/gac/gs3-emzoom/r-sport",
+  "https://www.drivearabia.com/carprices/uae/gac/gac-gs3-emzoom/2027/",
+  "https://gackuwait.com/uploads/specs/EMZOOM.pdf",
+  "https://www.aseancap.org/x/result.php?slug=gac-emzoom",
+  "https://www.gargashgacmotor.com/new-stock/21809271-gac-emzoom-1.5-gb/",
+  "https://www.gacgroup.com/en-au/configuration/emzoom/2025"
+ ],
+ "variants": [
+  {
+   "name": "1.5T GS AT",
+   "price": 65900,
+   "vat_incl": null,
+   "price_source": "https://www.gargashgacmotor.com/new-vehicles/gs3emzoom/",
+   "f": {},
+   "adds": [],
+   "note": "This is the entry trim, without a reversing camera or panoramic roof."
+  },
+  {
+   "name": "1.5T GB AT",
+   "price": 69900,
+   "vat_incl": "unclear",
+   "price_source": "https://www.gargashgacmotor.com/new-stock/21809271-gac-emzoom-1.5-gb/",
+   "f": {
+    "pano_roof": true
+   },
+   "adds": [
+    "Reversing camera",
+    "Panoramic roof",
+    "Folding mirrors"
+   ],
+   "note": "The reversing camera alone makes it worth the small extra cost. The price is a car site's estimate."
+  },
+  {
+   "name": "1.5T GL",
+   "price": 79000,
+   "vat_incl": "unclear",
+   "price_source": "https://www.drivearabia.com/carprices/uae/gac/gac-gs3-emzoom/2027/",
+   "f": {
+    "pano_roof": true,
+    "cam360": true
+   },
+   "adds": [
+    "360 degree camera"
+   ],
+   "note": "Only one of the two car sites lists this trim, so ask whether it is sold here."
+  },
+  {
+   "name": "1.5T R-Sport",
+   "price": 89800,
+   "vat_incl": "unclear",
+   "price_source": "https://www.zigwheels.ae/new-cars/gac/gs3-emzoom",
+   "f": {
+    "aa": true,
+    "pano_roof": true,
+    "cam360": true
+   },
+   "adds": [
+    "Automatic emergency braking",
+    "Adaptive cruise control",
+    "Android Auto",
+    "Sporty styling"
+   ],
+   "note": "The dealer calls the sports package R-Style, and another site calls the top trim Sport Plus."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/gac/gac-gs3-emzoom/2027/",
+   "note": "The source does not name the test, and GAC Australia gives 6.6 for the same engine."
+  },
+  "price_vat": {
+   "url": "https://www.gargashgacmotor.com/new-stock/21809271-gac-emzoom-1.5-gb/",
+   "note": "The dealer pays the VAT as part of an offer, so the listed price only holds while that offer runs."
+  },
+  "ground_mm": {
+   "url": "https://www.gacgroup.com/en-au/configuration/emzoom/2025",
+   "note": "This is measured fully loaded, while UAE car sites give 160 and 170 mm without saying how."
+  },
+  "price.from": {
+   "url": "https://www.gargashgacmotor.com/new-vehicles/gs3emzoom/"
+  },
+  "trims.1.5T GS AT": {
+   "url": "https://www.gargashgacmotor.com/new-vehicles/gs3emzoom/",
+   "note": "This is the entry trim, at the starting price on the dealer's page."
+  },
+  "trims.1.5T GB AT": {
+   "url": "https://www.gargashgacmotor.com/new-stock/21809271-gac-emzoom-1.5-gb/"
+  }
+ },
+ "summary": "A small, lively petrol SUV for first-time buyers and city couples, priced from AED 65,900. It has 174 hp and cooled seats on every trim. The 341-litre boot is tight for a family, and the Omoda C5 has a better warranty, so compare both.",
+ "good": [
+  "Prices start at AED 65,900",
+  "0 to 100 km/h in 7.5 seconds",
+  "Cooled seats on every trim",
+  "Five stars in the 2024 Southeast Asian crash test",
+  "Four GAC service centres in the UAE"
+ ],
+ "bad": [
+  "341-litre boot, smaller than its rivals",
+  "Cheapest trim has no reversing camera",
+  "Emergency braking listed only on the top trim",
+  "GAC cars lose over half their price in three years"
+ ]
+}

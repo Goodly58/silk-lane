@@ -1,0 +1,143 @@
+{
+ "id": "jetour-t2-idm",
+ "brand": "jetour",
+ "name": "Jetour T2 i-DM",
+ "url": "https://www.jetouruae.com/en/new-models/jetour-t2-idm/",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "PHEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-04",
+ "price_aed": {
+  "from": 144000,
+  "to": 159000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.yallamotor.com/news/jetour-t2-2026-uae-price-specs-interior-review-detailed-55165",
+  "note": "Prices come from UAE listing sites and none says whether VAT is included."
+ },
+ "trims": [
+  "Standard 4WD",
+  "Flagship 4WD"
+ ],
+ "battery_kwh": [
+  43.24
+ ],
+ "range_km": {
+  "value": 160,
+  "cycle": "WLTC"
+ },
+ "ev_range_km": 160,
+ "total_range_km": 800,
+ "fuel_tank_l": 70,
+ "fuel_l100": 5.4,
+ "dc_kw": "~35",
+ "v800": false,
+ "ac_kw": 6.6,
+ "power_hp": 600,
+ "torque_nm": 915,
+ "accel_0_100": 5.5,
+ "drive": "AWD",
+ "dims": {
+  "l": 4785,
+  "w": 2006,
+  "h": 1875,
+  "wb": 2800
+ },
+ "boot_l": 580,
+ "frunk_l": 0,
+ "ground_mm": 200,
+ "tow_kg": 1600,
+ "ncap": {
+  "body": "ASEAN NCAP",
+  "stars": 5,
+  "year": 2025,
+  "note": "T2 petrol variants tested (86.50 pts); PHEV not separately rated",
+  "tested": "The petrol T2 was tested, not this plug-in hybrid.",
+  "other": true
+ },
+ "f": {
+  "carplay": "listed",
+  "aa": "listed",
+  "hud": false,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "Sony, 12 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "The fuel figure comes from an old, generous test. Some early UAE adverts were for a car with a smaller 26.7 kWh battery, so check you get the 43 kWh one.",
+ "sources": [
+  "https://www.jetouruae.com/en/new-models/jetour-t2-idm/",
+  "https://www.jetouruae.com/static/pdfs/t2-idm-compressed.pdf",
+  "https://www.yallamotor.com/news/jetour-t2-2026-uae-price-specs-interior-review-detailed-55165",
+  "https://www.zigwheels.ae/new-cars/jetour/t2-i-dm",
+  "https://www.drivearabia.com/carprices/uae/jetour/jetour-t2/2027/",
+  "https://carswitch.com/uae/new-cars/jetour/t2",
+  "http://www.aseancap.org/x/result.php?slug=jetour-t2",
+  "https://drive-ev.ae/cars/jetour-t2-i-dm/",
+  "https://www.jetouruae.com/en/blog/elite-group-holding-fuels-jetour-uaes-remarkable-growth/"
+ ],
+ "variants": [
+  {
+   "name": "Standard 4WD",
+   "price": 144000,
+   "price_source": "https://www.yallamotor.com/news/jetour-t2-2026-uae-price-specs-interior-review-detailed-55165",
+   "f": {
+    "carplay": "listed",
+    "aa": "listed"
+   },
+   "note": "The brochure gives it the full equipment, including the Sony sound and a household power outlet.",
+   "adds": []
+  },
+  {
+   "name": "Flagship 4WD",
+   "price": 159000,
+   "price_source": "https://uae.yallamotor.com/new-cars/jetour/t2",
+   "f": {
+    "carplay": "listed",
+    "aa": "listed"
+   },
+   "note": "The UAE brochure lists exactly the same equipment as the Standard. Ask the dealer what the extra AED 15,000 buys.",
+   "adds": []
+  }
+ ],
+ "refs": {
+  "ac_kw": {
+   "url": "https://drive-ev.ae/cars/jetour-t2-i-dm/",
+   "note": "Jetour's claim of a full home charge in 3 hours does not fit this speed, so expect longer."
+  },
+  "uae_launch": {
+   "url": "https://www.jetouruae.com/en/blog/elite-group-holding-fuels-jetour-uaes-remarkable-growth/",
+   "note": "It was first listed here in May 2025 with a smaller battery."
+  }
+ },
+ "summary": "A fast plug-in hybrid SUV with four-wheel drive for people who can charge at home. It covers about 130 km on battery in summer, more than similar plug-in hybrids, and has 600 hp. Take the Standard, because the brochure shows the same equipment on the dearer Flagship.",
+ "good": [
+  "About 130 km on battery in summer",
+  "600 hp and 5.5 seconds to 100 km/h",
+  "Four-wheel drive with 200 mm of clearance",
+  "Sony sound with 12 speakers included",
+  "6-year warranty with no km limit"
+ ],
+ "bad": [
+  "Flagship costs AED 15,000 more without a listed reason",
+  "Fast charging is slow, 37 minutes from 30% to 80%",
+  "No locking axles for serious off-road driving",
+  "Some owners report screen faults and parts delays",
+  "Crash test is regional and was done on the petrol T2"
+ ]
+}

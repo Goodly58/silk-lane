@@ -1,0 +1,208 @@
+{
+ "id": "bestune-b70",
+ "brand": "bestune",
+ "name": "Bestune B70",
+ "url": "https://bestuneae.com/b70/",
+ "body": "Sedan",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": null,
+ "price_aed": {
+  "from": 79500,
+  "to": 105000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://bestuneae.com/b70-financial-calculator/",
+  "note": "The dealer's calculator does not say which engine its Limousine price is for, and the Deluxe and 1.5T Limousine prices come from UAE listings, so get a written quote."
+ },
+ "trims": [
+  "1.5T Comfort",
+  "1.5T Deluxe",
+  "1.5T Premium",
+  "1.5T Limousine",
+  "2.0T Limousine"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 50,
+ "fuel_l100": 5.9,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 166,
+ "torque_nm": 258,
+ "accel_0_100": 9,
+ "drive": "FWD",
+ "dims": {
+  "l": 4810,
+  "w": 1840,
+  "h": 1455,
+  "wb": 2800
+ },
+ "boot_l": 440,
+ "frunk_l": 0,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "year": 2021,
+  "stars": 5,
+  "note": "Third-generation 1.5T in China, 90.3%. Published March 2022. UAE safety kit varies.",
+  "tested": "China tested its own car, and the safety equipment here can differ."
+ },
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The five crash test stars are from China in 2021, an easier test than the European one. Try your own phone in the car before you sign.",
+ "sources": [
+  "https://bestuneae.com/b70/",
+  "https://bestuneae.com/wp-content/uploads/2024/12/B70-Brochure-Eng_Arabic-UAE.pdf",
+  "https://bestuneae.com/b70-financial-calculator/",
+  "https://bestuneae.com/blog/chinese-car-prices-in-uae/",
+  "https://bestuneae.com/",
+  "https://bestuneae.com/wp-content/uploads/2026/04/Copy-of-B70-1080-x-1080-ENG-1024x1024.png",
+  "https://www.suparide.ae/Bestune/B70",
+  "https://www.driveninja.com/provider/al-khalid-auto-bestune/",
+  "https://www.drivearabia.com/carprices/uae/bestune/bestune-b70/2026/",
+  "https://www.arabwheels.ae/new-cars/bestune/b70/1-5t-limousine/",
+  "https://www.c-ncap.org.cn/news/db082190d016441bb2687815c828102b",
+  "https://admin.gulfgreatsands.com/public/storage/product-manuals/KSA-GGS-Bestune__B70_Brochure_web_1_1738069274.pdf",
+  "https://bestunebarcelona.com/pdfs/b70.pdf",
+  "https://www.bestune-qatar.com/en/car/b70"
+ ],
+ "variants": [
+  {
+   "name": "1.5T Comfort",
+   "price": 79500,
+   "vat_incl": null,
+   "price_source": "https://bestuneae.com/b70-financial-calculator/",
+   "f": {},
+   "adds": [],
+   "note": "It has a reversing camera, an electric driver's seat, 18-inch wheels and keyless entry."
+  },
+  {
+   "name": "1.5T Deluxe",
+   "price": 91000,
+   "vat_incl": null,
+   "price_source": "https://www.driveninja.com/provider/al-khalid-auto-bestune/",
+   "f": {
+    "cam360": true
+   },
+   "adds": [
+    "360 degree camera",
+    "Front parking sensors",
+    "More advanced rear suspension",
+    "Phone app for remote control"
+   ],
+   "note": "The price comes from a listing site, so check that this trim is still available."
+  },
+  {
+   "name": "1.5T Premium",
+   "price": 93500,
+   "vat_incl": null,
+   "price_source": "https://bestuneae.com/b70-financial-calculator/",
+   "f": {
+    "cam360": true
+   },
+   "adds": [
+    "Adaptive cruise control",
+    "Automatic emergency braking",
+    "Lane keeping",
+    "Blind spot warning",
+    "Rain sensor"
+   ],
+   "note": "The best value here, because the safety systems cost only AED 2,500 more than the Deluxe."
+  },
+  {
+   "name": "1.5T Limousine",
+   "price": 98500,
+   "vat_incl": null,
+   "price_source": "https://www.suparide.ae/Bestune/B70",
+   "f": {
+    "cam360": true
+   },
+   "adds": [
+    "19-inch wheels",
+    "Automatic parking",
+    "Wireless phone charging",
+    "Phone as a key"
+   ],
+   "note": "Its price comes from listing sites, not from the dealer."
+  },
+  {
+   "name": "2.0T Limousine",
+   "price": 105000,
+   "vat_incl": null,
+   "price_source": "https://bestuneae.com/b70-financial-calculator/",
+   "power_hp": 214,
+   "torque_nm": 340,
+   "accel_0_100": 7.8,
+   "f": {
+    "cam360": true
+   },
+   "adds": [
+    "Larger 2.0 litre engine with 214 hp",
+    "Six-speed automatic gearbox"
+   ],
+   "note": "The stronger engine cuts the sprint to 100 km/h from 9 to 7.8 seconds, according to a listing site.",
+   "unknown": [
+    "fuel_l100"
+   ]
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://bestunebarcelona.com/pdfs/b70.pdf",
+   "note": "The 440 litres comes from a Spanish brochure for the same car, and a UAE site gives 440 to 500 litres."
+  },
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/bestune/bestune-b70/2026/",
+   "note": "On a tougher test, a Spanish brochure gives 6.8 litres per 100 km for the 1.5 litre engine, so expect to use more than 5.9."
+  },
+  "f.pano_roof": {
+   "url": "https://www.bestune-qatar.com/en/car/b70",
+   "note": "The panoramic roof is on the official Qatar sheet, but the UAE dealer's sheet does not say which trims have it."
+  }
+ },
+ "summary": "A simple petrol sedan with a hatchback-style boot lid, for buyers who want a long warranty at a modest price. The cover runs six years or 200,000 km. The brand has one service centre here, and the Geely Preface has a stronger brand, more boot space and confirmed phone support.",
+ "good": [
+  "Warranty of six years or 200,000 km",
+  "Electric driver's seat and keyless entry as standard",
+  "Large tailgate makes loading easy",
+  "Starts at AED 79,500",
+  "About 720 km on a tank"
+ ],
+ "bad": [
+  "Only one service centre in the UAE",
+  "Apple CarPlay and Android Auto not confirmed",
+  "No cooled seats on any trim",
+  "Automatic emergency braking missing on two cheapest trims",
+  "Used Bestunes lose value quickly"
+ ]
+}

@@ -1,0 +1,237 @@
+{
+ "id": "kaiyi-x7-petrol",
+ "brand": "kaiyi",
+ "name": "Kaiyi X7 (petrol)",
+ "url": "https://www.kaiyi.ae/models/x7",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5,
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-02",
+ "price_aed": {
+  "from": 78000,
+  "to": 105000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.dubicars.com/news/2026-kaiyi-x7-x3-pro-price-reveal-new-showroom-dubai.html",
+  "note": "The four-wheel-drive price includes VAT and registration when you pay cash. For the other prices it is not clear whether VAT is included."
+ },
+ "trims": [
+  "1.6T Luxury 5-seat",
+  "1.6T Luxury 7-seat",
+  "2.0T Flagship 5-seat",
+  "2.0T Flagship 7-seat",
+  "2.0T Limited AWD 7-seat"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 60,
+ "fuel_l100": 7.5,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 194,
+ "torque_nm": 290,
+ "accel_0_100": 8.5,
+ "drive": "FWD",
+ "dims": {
+  "l": 4738,
+  "w": 1968,
+  "h": 1708,
+  "wb": 2800
+ },
+ "boot_l": 546,
+ "frunk_l": 0,
+ "ground_mm": 210,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The brochure and the price list use different trim names for the same cars, so compare the equipment and not the name.",
+ "sources": [
+  "https://www.kaiyi.ae/models/x7",
+  "https://www.kaiyi.ae/downloads/KAIYI%20X7%20Specs.pdf",
+  "https://www.kaiyi.ae/models",
+  "https://www.prnewswire.co.uk/news-releases/kaiyi-auto-brand-is-launched-in-the-uae-under-the-burj-khalifa-302054767.html",
+  "https://www.globenewswire.com/news-release/2026/07/17/3329257/0/en/kaiyi-x7-hybrid-and-x7-awd-launch-in-the-uae-as-brand-expands-its-global-footprint.html",
+  "https://www.dubicars.com/news/2026-kaiyi-x7-x3-pro-price-reveal-new-showroom-dubai.html",
+  "https://www.drivearabia.com/news/2026/07/02/kaiyi-x7-awd-and-x7-phev-in-the-uae/",
+  "https://www.dubicars.com/2026-kaiyi-x7-all-wheel-drive-987746.html",
+  "https://www.zigwheels.ae/new-cars/kaiyi/x7/2-0l-awd",
+  "https://www.zigwheels.ae/new-cars/kaiyi/x7/specifications",
+  "https://www.drivearabia.com/carprices/uae/kaiyi/kaiyi-x7/2026/",
+  "https://www.auto-mgn.ru/catalog/kaiyi/x7_kunlun/",
+  "https://www.dubicars.com/news/kaiyi-x7-review-design-specs-features-details.html"
+ ],
+ "variants": [
+  {
+   "name": "1.6T Luxury 5-seat",
+   "price": 78000,
+   "vat_incl": null,
+   "price_source": "https://www.dubicars.com/news/2026-kaiyi-x7-x3-pro-price-reveal-new-showroom-dubai.html",
+   "seats": [
+    5
+   ],
+   "f": {},
+   "adds": [],
+   "note": "The brochure calls it 1.6T Flagship. The seats are adjusted by hand."
+  },
+  {
+   "name": "1.6T Luxury 7-seat",
+   "price": 81000,
+   "vat_incl": null,
+   "price_source": "https://www.dubicars.com/news/2026-kaiyi-x7-x3-pro-price-reveal-new-showroom-dubai.html",
+   "seats": [
+    7
+   ],
+   "f": {},
+   "adds": [
+    "Third row of seats"
+   ],
+   "note": "The rest is the same as in the five-seater.",
+   "unknown": [
+    "boot_l"
+   ]
+  },
+  {
+   "name": "2.0T Flagship 5-seat",
+   "price": 94000,
+   "vat_incl": null,
+   "price_source": "https://www.dubicars.com/news/2026-kaiyi-x7-x3-pro-price-reveal-new-showroom-dubai.html",
+   "seats": [
+    5
+   ],
+   "power_hp": 251,
+   "torque_nm": 390,
+   "accel_0_100": 7.3,
+   "f": {
+    "audio": "10 speakers",
+    "vent_seats": true
+   },
+   "adds": [
+    "Stronger engine with 251 hp",
+    "Cooled front seats",
+    "Larger 14.6-inch screen",
+    "Powered tailgate",
+    "Wireless phone charger",
+    "Ten speakers"
+   ],
+   "note": "The brochure calls it 2.0T Ultimate.",
+   "unknown": [
+    "fuel_l100"
+   ]
+  },
+  {
+   "name": "2.0T Flagship 7-seat",
+   "price": 97000,
+   "vat_incl": null,
+   "price_source": "https://www.dubicars.com/news/2026-kaiyi-x7-x3-pro-price-reveal-new-showroom-dubai.html",
+   "seats": [
+    7
+   ],
+   "power_hp": 251,
+   "torque_nm": 390,
+   "accel_0_100": 7.3,
+   "f": {
+    "audio": "10 speakers",
+    "vent_seats": true
+   },
+   "adds": [
+    "Third row of seats"
+   ],
+   "note": "The rest is the same as in the five-seat Flagship.",
+   "unknown": [
+    "boot_l",
+    "fuel_l100"
+   ]
+  },
+  {
+   "name": "2.0T Limited AWD 7-seat",
+   "price": 105000,
+   "vat_incl": true,
+   "price_source": "https://www.dubicars.com/2026-kaiyi-x7-all-wheel-drive-987746.html",
+   "seats": [
+    7
+   ],
+   "power_hp": 251,
+   "torque_nm": 390,
+   "accel_0_100": 6.9,
+   "drive": "AWD",
+   "f": {
+    "audio": "10 speakers",
+    "vent_seats": true,
+    "awd": true,
+    "offroad_modes": null
+   },
+   "adds": [
+    "Four-wheel drive",
+    "6.9 seconds to 100 km/h"
+   ],
+   "note": "It joined the range in June 2026.",
+   "unknown": [
+    "boot_l",
+    "fuel_l100"
+   ]
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://www.dubicars.com/news/kaiyi-x7-review-design-specs-features-details.html",
+   "note": "For the five-seater. No figure is published for the seven-seater."
+  },
+  "ground_mm": {
+   "url": "https://www.dubicars.com/news/kaiyi-x7-review-design-specs-features-details.html",
+   "note": "Probably measured empty. A Russian catalogue lists 186 mm."
+  },
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/kaiyi/kaiyi-x7/2026/",
+   "note": "For the 1.6 litre engine, and the test is not named. A Chinese test gives 8.4 litres."
+  },
+  "dims": {
+   "url": "https://www.kaiyi.ae/models/x7",
+   "note": "From the UAE website for both engines. The older brochure says 4,710 mm long."
+  }
+ },
+ "summary": "A well-equipped petrol SUV with five or seven seats, for families who want a lot of features for the money. A surround camera, panoramic roof and Apple CarPlay come on every trim, from AED 78,000. We found no crash test, and Kaiyi has one service centre. Jetour has seven, and its X70 costs about the same.",
+ "good": [
+  "Five or seven seats",
+  "Surround camera and panoramic roof on every trim",
+  "Apple CarPlay and Android Auto on every trim",
+  "210 mm off the ground",
+  "Four-wheel drive on the top trim"
+ ],
+ "bad": [
+  "No crash test found",
+  "Only one service centre in the UAE",
+  "No cooled seats with the smaller engine",
+  "Boot of the seven-seater not published",
+  "Likely to lose value quickly"
+ ]
+}

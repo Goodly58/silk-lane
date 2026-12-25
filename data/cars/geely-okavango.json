@@ -1,0 +1,160 @@
+{
+ "id": "geely-okavango",
+ "brand": "geely",
+ "name": "Geely Okavango",
+ "url": "https://www.geely.ae/en/car/okavango",
+ "body": "SUV",
+ "size": "Large",
+ "powertrain": "ICE",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-03",
+ "price_aed": {
+  "from": 100000,
+  "to": 110000,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://uae.yallamotor.com/new-cars/geely/prices",
+  "note": "The prices include VAT according to a UAE listing site, but other guides differ."
+ },
+ "trims": [
+  "GK",
+  "GF"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 60,
+ "fuel_l100": 7.7,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 215,
+ "torque_nm": 325,
+ "accel_0_100": 7.9,
+ "drive": "FWD",
+ "dims": {
+  "l": 4860,
+  "w": 1910,
+  "h": 1770,
+  "wb": 2825
+ },
+ "boot_l": 1200,
+ "frunk_l": 0,
+ "ground_mm": 194,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": false,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The dealer's web page and equipment table give different airbag counts. We use the table, so count them on the actual car's papers.",
+ "sources": [
+  "https://www.geely.ae/en/car/okavango",
+  "https://cdn.sanity.io/files/8aq74th9/production/7a7d6404c4860ee61491196aee100682535dc39f.pdf",
+  "https://www.geely.ae/en/fleet-sales",
+  "https://www.suparide.ae/Geely/Okavango",
+  "https://carswitch.com/uae/new-cars/geely/okavango",
+  "https://www.dubicars.com/new-cars/geely/okavango/gk",
+  "https://www.drivearabia.com/news/2024/03/16/2024-geely-okavango-launched-in-the-uae/",
+  "https://uae.yallamotor.com/new-cars/geely/prices",
+  "https://geely.kz/userdata/cars/cars_37/file_ru.pdf?1789563188",
+  "https://integratormedia.com/2025/10/24/2025-geely-okavango-first-drive-review-three-rows-of-comfort/",
+  "https://www.autodeal.com.ph/articles/car-reviews/2021-geely-okavango-urban-plus-review",
+  "https://www.geely.ae/en/offers/Okavango-Offer"
+ ],
+ "variants": [
+  {
+   "name": "GK",
+   "price": 100000,
+   "vat_incl": true,
+   "price_source": "https://uae.yallamotor.com/new-cars/geely/prices",
+   "adds": [],
+   "note": "It has a 12.3-inch screen, rear parking sensors and a 360 degree camera."
+  },
+  {
+   "name": "GF",
+   "price": 110000,
+   "vat_incl": true,
+   "price_source": "https://uae.yallamotor.com/new-cars/geely/prices",
+   "f": {
+    "pano_roof": true,
+    "vent_seats": true
+   },
+   "adds": [
+    "Ten airbags",
+    "Cooled seats",
+    "Panoramic roof",
+    "Driver's seat memory",
+    "Wireless phone charger",
+    "Front parking sensors"
+   ],
+   "note": "The better choice for a family, for the airbags and the cooler seats."
+  }
+ ],
+ "refs": {
+  "f.carplay": {
+   "url": "https://integratormedia.com/2025/10/24/2025-geely-okavango-first-drive-review-three-rows-of-comfort/",
+   "note": "It works only with a cable."
+  },
+  "f.aa": {
+   "url": "https://integratormedia.com/2025/10/24/2025-geely-okavango-first-drive-review-three-rows-of-comfort/",
+   "note": "A UAE review also says Android Auto is missing."
+  },
+  "boot_l": {
+   "url": "https://www.autodeal.com.ph/articles/car-reviews/2021-geely-okavango-urban-plus-review",
+   "note": "This comes from the Philippines for the earlier car with the same body, and was probably measured up to the roof."
+  },
+  "boot_l_third": {
+   "url": "https://carswitch.com/uae/new-cars/geely/okavango",
+   "note": "Geely in Kazakhstan gives a lower 227 litres for a car of the same length."
+  },
+  "warranty": {
+   "url": "https://www.geely.ae/en/offers/Okavango-Offer",
+   "note": "Geely's UAE warranty page gives the same cover for its petrol cars."
+  }
+ },
+ "boot_l_third": 257,
+ "warranty": {
+  "years": 7,
+  "km": 250000,
+  "text": "7 years or 250,000 km, whichever comes first"
+ },
+ "summary": "A practical seven-seat petrol SUV for families who stay on the road and watch their budget. It costs from AED 100,000 and has a warranty of 7 years or 250,000 km. The GK has only four airbags, so spend AED 10,000 more on the GF, which lists ten.",
+ "good": [
+  "Seven seats from AED 100,000",
+  "Warranty of 7 years or 250,000 km",
+  "Ten airbags listed for the GF",
+  "360 degree camera on both trims",
+  "2,360 litres with both rear rows folded"
+ ],
+ "bad": [
+  "No crash test found for the UAE car",
+  "Only four airbags listed for the GK",
+  "No Android Auto",
+  "No adaptive cruise control",
+  "No four-wheel drive"
+ ]
+}

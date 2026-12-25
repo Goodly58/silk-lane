@@ -1,0 +1,137 @@
+{
+ "id": "byd-seal6",
+ "brand": "byd",
+ "name": "BYD Seal 6 DM-i",
+ "url": "https://www.byduae.ae/en/new-cars/seal6/",
+ "body": "Sedan",
+ "size": "Mid",
+ "powertrain": "PHEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": null,
+ "price_aed": {
+  "from": 92900,
+  "to": 100900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.byduae.ae/en/new-cars/seal6/",
+  "note": "The Premium costs AED 8,000 more than the Design, and the safety equipment alone is worth that."
+ },
+ "trims": [
+  "Design 92,900",
+  "Premium 100,900"
+ ],
+ "battery_kwh": [
+  11.75
+ ],
+ "range_km": {
+  "value": 1100,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": 65,
+ "total_range_km": 1100,
+ "fuel_tank_l": 65,
+ "fuel_l100": 5.9,
+ "dc_kw": 0,
+ "v800": false,
+ "ac_kw": 3.3,
+ "power_hp": 174,
+ "torque_nm": 210,
+ "accel_0_100": 8.8,
+ "drive": "FWD",
+ "dims": {
+  "l": 4830,
+  "w": 1875,
+  "h": 1495,
+  "wb": 2790
+ },
+ "boot_l": 491,
+ "frunk_l": null,
+ "ground_mm": 120,
+ "tow_kg": null,
+ "ncap": {
+  "body": "Euro NCAP",
+  "stars": 5,
+  "year": 2025,
+  "note": "Seal 6 DM-i (EU spec), Dec-2025: AOP 92%, COP 90%"
+ },
+ "f": {
+  "carplay": "listed",
+  "aa": "listed",
+  "hud": false,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "8 speakers on Premium, 6 on Design",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "Home charging tops out at 3.3 kW, so plan on charging overnight. The Chery Arrizo 8 plug-in hybrid costs AED 79,900 and goes further on electricity, but does worse on crash safety and equipment.",
+ "sources": [
+  "https://www.byduae.ae/en/new-cars/seal6/",
+  "https://dam.alfuttaim.com/wps/wcm/connect/f5c78ead-8395-4259-83b3-f3403d9fcd35/2113211498+BYD+Leaflet+Enhancement+Brief+for+Web+%26+Showroom+Integration+SEAL6+21x29.7cm+E-2+%281%29+%282%29.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-f5c78ead-8395-4259-83b3-f3403d9fcd35-pSV8CbY",
+  "https://press.bydauto.be/byd-seal-6-dm-i-and-seal-6-dm-i-touring-awarded-five-star-euro-ncap-safety-rating"
+ ],
+ "variants": [
+  {
+   "name": "Design",
+   "price": 92900,
+   "vat_incl": true,
+   "price_source": "https://www.byduae.ae/en/configure/?material=BYSEAL6DF027&modelName=afubyev11-2027&step=model",
+   "f": {
+    "vent_seats": false,
+    "pano_roof": false,
+    "cam360": false,
+    "audio": "6 speakers"
+   },
+   "note": "It has no curtain airbags, no driver assistance systems and no panoramic roof. You get a reversing camera and ordinary cruise control.",
+   "adds": []
+  },
+  {
+   "name": "Premium",
+   "price": 100900,
+   "vat_incl": true,
+   "price_source": "https://www.byduae.ae/en/configure/?material=BYSEAL6DF027&modelName=afubyev11-2027&step=model",
+   "f": {
+    "vent_seats": true,
+    "pano_roof": true,
+    "cam360": true,
+    "audio": "8 speakers"
+   },
+   "adds": [
+    "Curtain airbags and full driver assistance",
+    "Panoramic roof and 17-inch alloy wheels",
+    "360 degree camera and front parking sensors",
+    "Cooled front seats",
+    "50 W wireless phone charger",
+    "Two more speakers"
+   ]
+  }
+ ],
+ "summary": "An affordable plug-in hybrid sedan for commuters who can charge at home and want low petrol bills. It covers about 50 km on electricity in summer and about 990 km in total. Choose the Premium, because the cheaper Design leaves out curtain airbags and the driver assistance systems.",
+ "good": [
+  "Five stars from Euro NCAP in 2025",
+  "About 990 km on a full tank and battery",
+  "Uses about 5.9 litres per 100 km on petrol",
+  "Cooled seats and panoramic roof for AED 100,900",
+  "BYD has four service centres in the UAE"
+ ],
+ "bad": [
+  "Design trim has no curtain airbags",
+  "No fast charging, and slow charging at home",
+  "Rivals go about 80 km on electricity",
+  "Slow, 8.8 seconds to 100 km/h",
+  "Other BYD models have lost value quickly here"
+ ]
+}

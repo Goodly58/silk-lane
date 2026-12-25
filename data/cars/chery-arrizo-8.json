@@ -1,0 +1,139 @@
+{
+ "id": "chery-arrizo-8",
+ "brand": "chery",
+ "name": "Chery Arrizo 8 Plug-in Hybrid",
+ "url": "https://www.cheryuae.com/en/models/arrizo-8-hybrid",
+ "body": "Sedan",
+ "size": "Mid",
+ "powertrain": "PHEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-08",
+ "price_aed": {
+  "from": 79900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.cheryuae.com/en/models/arrizo-8-hybrid",
+  "note": "This is the dealer's list price, and it does not say whether VAT is included."
+ },
+ "trims": [
+  "1.5T Comfort"
+ ],
+ "battery_kwh": [
+  18.4
+ ],
+ "range_km": {
+  "value": 118,
+  "cycle": "UAE-claimed"
+ },
+ "ev_range_km": 118,
+ "ev_cycle": "UAE-claimed",
+ "total_range_km": 1200,
+ "fuel_tank_l": 60,
+ "fuel_l100": 4.2,
+ "dc_kw": null,
+ "v800": null,
+ "ac_kw": null,
+ "power_hp": 355,
+ "torque_nm": 530,
+ "accel_0_100": 7.8,
+ "drive": "FWD",
+ "dims": {
+  "l": 4757,
+  "w": 1832,
+  "h": 1489,
+  "wb": 2770
+ },
+ "boot_l": 455,
+ "frunk_l": null,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": null,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "Sony, 6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The boot, tank and battery sizes come from Chery's sheet for Argentina, which describes the same car. The 355 hp is the dealer's maximum figure, and the petrol engine alone makes 154 hp.",
+ "sources": [
+  "https://www.cheryuae.com/en/models/arrizo-8-hybrid",
+  "https://hotwheels-chery.awrdigital.io/content/Arrizo_8_PHEV_2026_1185ac46b2/Arrizo_8_PHEV_2026_1185ac46b2.pdf",
+  "https://www.cheryuae.com/en/fleet",
+  "https://www.marklines.com/en/news/334254?sitesearchKey=Chery+Automobile",
+  "https://drive-ev.ae/cars/chery-arrizo-8-plug-in-hybrid/",
+  "https://www.zigwheels.ae/car-news/chery-arrizo-8-overview-a-plug-in-hybrid-sedan-with-a-24-6-inch-cockpit-and-18-driver-aids-for-aed-79900",
+  "https://www.zigwheels.ae/car-news/chery-uae-introduces-advanced-plug-in-hybrid-models-across-emirates",
+  "https://tbreak.com/chery-tiggo-9-arrizo-8-phev-uae-launch/",
+  "https://www.drivearabia.com/carprices/uae/chery/chery-arrizo-8/2026/",
+  "https://chery.com.ar/ficha_tecnica/arrizo8csh"
+ ],
+ "variants": [
+  {
+   "name": "1.5T Comfort",
+   "price": 79900,
+   "vat_incl": null,
+   "price_source": "https://www.cheryuae.com/en/models/arrizo-8-hybrid",
+   "f": {},
+   "adds": [],
+   "note": "The only trim has 18-inch wheels, two 12.3-inch screens, navigation with Gulf maps that works offline, and a Qibla compass."
+  }
+ ],
+ "refs": {
+  "accel_0_100": {
+   "url": "https://www.drivearabia.com/carprices/uae/chery/chery-arrizo-8/2026/"
+  },
+  "torque_nm": {
+   "url": "https://www.drivearabia.com/carprices/uae/chery/chery-arrizo-8/2026/",
+   "note": "This is for the engine and motor together, while the UAE brochure gives only the motor, at 310 Nm."
+  },
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/chery/chery-arrizo-8/2026/",
+   "note": "The source does not name the test, and this is not the very low figure quoted for driving with a charged battery."
+  },
+  "boot_l": {
+   "url": "https://chery.com.ar/ficha_tecnica/arrizo8csh",
+   "note": "This comes from Chery's sheet for Argentina, because no UAE figure is published."
+  },
+  "fuel_tank_l": {
+   "url": "https://chery.com.ar/ficha_tecnica/arrizo8csh",
+   "note": "This comes from Chery's sheet for Argentina, because no UAE figure is published."
+  },
+  "battery_kwh": {
+   "url": "https://chery.com.ar/ficha_tecnica/arrizo8csh",
+   "note": "This comes from Chery's sheet for Argentina, because no UAE figure is published."
+  }
+ },
+ "summary": "A cheap plug-in hybrid sedan for people who can charge at home and drive short distances daily. At AED 79,900 it costs far less than the average sedan, and it should cover about 80 km on electricity in summer. No crash test was found, and it has only four airbags.",
+ "good": [
+  "About 80 km electric in a UAE summer",
+  "Far cheaper than the average sedan",
+  "About 920 km with a full tank and battery",
+  "Wireless phone connection and Arabic voice commands",
+  "Dealer advertises 8 years on the battery"
+ ],
+ "bad": [
+  "No crash test found",
+  "Four airbags only",
+  "Fast charging is not confirmed",
+  "Rear camera only, no 360 degree view",
+  "Battery size not published for the UAE"
+ ]
+}

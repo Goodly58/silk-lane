@@ -1,0 +1,149 @@
+{
+ "id": "rox-01",
+ "brand": "rox",
+ "name": "ROX 01",
+ "url": "https://rox-uae.com/",
+ "body": "SUV",
+ "size": "Large",
+ "powertrain": "EREV",
+ "seats": [
+  6,
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-04",
+ "price_aed": {
+  "from": 257000,
+  "to": 265000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://rox-uae.com/",
+  "note": "The dealer does not publish prices, and UAE car sites list between AED 250,000 and AED 265,000. Cars made for China sell from about AED 181,000."
+ },
+ "trims": [
+  "7-seat (2-2-3)",
+  "6-seat VIP (2-2-2)"
+ ],
+ "battery_kwh": [
+  56
+ ],
+ "range_km": {
+  "value": 235,
+  "cycle": "WLTC"
+ },
+ "ev_range_km": 235,
+ "total_range_km": 1115,
+ "fuel_tank_l": 70,
+ "fuel_l100": 7.95,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": 7,
+ "power_hp": 469,
+ "torque_nm": 740,
+ "accel_0_100": 5.5,
+ "drive": "AWD",
+ "dims": {
+  "l": 5295,
+  "w": 1980,
+  "h": 1869,
+  "wb": 3010
+ },
+ "boot_l": 1404,
+ "frunk_l": null,
+ "ground_mm": 205,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2024,
+  "note": "C-NCAP 5 stars 2024-08; C-IASI all-Good 2024-05"
+ },
+ "f": {
+  "carplay": "standard",
+  "aa": "no",
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": true,
+  "heat_pump": null,
+  "audio": "14 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "China replaced this car with the Adamas in December 2025, but the UAE still sells it. The dealer's warranty offer is not on the official website, so ask for it in writing.",
+ "sources": [
+  "https://www.roxmotor.com/en/rox01/configuration",
+  "https://rox-uae.com/",
+  "https://www.drivearabia.com/carprices/uae/rox/rox-01/2026/",
+  "https://www.zigwheels.ae/new-cars/rox/01/price",
+  "https://www.ithome.com/0/714/129.htm",
+  "https://www.autohome.com.cn/news/202408/1299815.html",
+  "https://data.carnewschina.com/database/rox-motor/polaris-01/2024/params"
+ ],
+ "variants": [
+  {
+   "name": "7 seats",
+   "price": 257000,
+   "price_source": "https://uae.yallamotor.com/new-cars/rox/01/2026",
+   "seats": [
+    7
+   ],
+   "note": "Only this one lets the second and third rows fold into a wide bed. Its second row has heating and massage.",
+   "adds": [],
+   "boot_l_third": 535
+  },
+  {
+   "name": "VIP 6 seats",
+   "price": 265000,
+   "price_source": "https://carswitch.com/uae/new-cars/rox/1",
+   "seats": [
+    6
+   ],
+   "adds": [
+    "Reclining lounge seats in the second row",
+    "Cooled second-row seats",
+    "Heated powered leg rests",
+    "Easier way into the third row"
+   ],
+   "note": "You lose the seventh seat and the bed layout. One dealer lists it at AED 262,000."
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://data.carnewschina.com/database/rox-motor/polaris-01/2024/params",
+   "note": "Read as the space behind the second row with the third row folded, probably to the roof. ROX only publishes a range of figures."
+  },
+  "boot_l_third": {
+   "url": "https://data.carnewschina.com/database/rox-motor/polaris-01/2024/params",
+   "note": "Figure for the Chinese car with the same body. The seven-seater has 535 litres."
+  },
+  "range_km": {
+   "url": "https://www.roxmotor.com/en/rox01/configuration",
+   "note": "ROX uses a Chinese test here, which is less strict than the European one."
+  }
+ },
+ "boot_l_third": 548,
+ "summary": "A very large SUV for families who camp and drive in the desert, running on electricity with a petrol generator. It covers about 190 km on electricity in summer and roughly 1,000 km with a full tank. Imports made for China sell for much less, which pulls down its resale value, so negotiate hard or lease.",
+ "good": [
+  "About 190 km on electricity in summer",
+  "Boot of at least 535 litres with every seat in use",
+  "Seats of the seven-seat trim fold into a bed",
+  "Five stars in the Chinese crash test, 2024",
+  "Arabic menus and Apple CarPlay"
+ ],
+ "bad": [
+  "Loses value quickly, 33% in two years",
+  "The brand may not last here",
+  "No Android Auto and no head-up display",
+  "No air suspension",
+  "Fast charging speed not published"
+ ]
+}

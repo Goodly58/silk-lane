@@ -1,0 +1,214 @@
+{
+ "id": "xpeng-g9",
+ "brand": "xpeng",
+ "name": "Xpeng G9",
+ "url": "https://www.xpeng.com/ae/g9.html",
+ "body": "SUV",
+ "size": "Large",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-10",
+ "price_aed": {
+  "from": 192500,
+  "to": 232000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.xpeng.com/ae/g9.html",
+  "note": "The prices come from the price tool on Xpeng's UAE site, and one car site still shows higher ones for the earlier model."
+ },
+ "trims": [
+  "RWD Standard Range AED 192,500",
+  "RWD Long Range AED 212,500",
+  "AWD Performance AED 232,000"
+ ],
+ "battery_kwh": [
+  79,
+  93.1
+ ],
+ "range_km": {
+  "value": 502,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 525,
+ "v800": true,
+ "ac_kw": 11,
+ "power_hp": 567,
+ "torque_nm": 695,
+ "accel_0_100": 4.2,
+ "drive": "RWD/AWD",
+ "dims": {
+  "l": 4891,
+  "w": 1937,
+  "h": 1680,
+  "wb": 2998
+ },
+ "boot_l": 660,
+ "frunk_l": null,
+ "ground_mm": 145,
+ "tow_kg": null,
+ "ncap": {
+  "body": "Euro NCAP",
+  "stars": 5,
+  "year": 2023,
+  "note": "Pre-facelift G9 tested",
+  "tested": "Europe tested the car before its update.",
+  "other": true
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": true,
+  "lidar": false,
+  "noa": false,
+  "v2l": null,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": null,
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "Xpeng does not publish the power for the UAE. Our figures come from the official German sheet, while other published figures are lower. The crash test was done on the G9 before its facelift.",
+ "sources": [
+  "https://www.xpeng.com/ae/g9.html",
+  "https://www.drivearabia.com/carprices/uae/xpeng/xpeng-g9/2026/",
+  "https://www.tipranks.com/news/press-releases/xpeng-g9-achieves-a-five-star-2023-safety-rating-from-euro-ncap",
+  "https://s-cdn.xpeng.com/commoncms/prod/2026-11-06/1c654ffc82e9482998d66dd73529f8be.pdf?name=Germany_Austria_G9_TechSpecs_112026",
+  "https://www.dubicars.com/news/xpeng-g9-review-uae.html",
+  "https://www.oto-drive.com/reviews/first-drives/2026-xpeng-g9-performance",
+  "https://evkx.net/models/xpeng/g9/g9_awd_performance/specifications/",
+  "https://www.dubicars.com/news/new-xpeng-g6-g9-launched-in-uae.html"
+ ],
+ "variants": [
+  {
+   "name": "RWD Standard Range",
+   "price": 192500,
+   "price_source": "https://www.xpeng.com/ae/g9.html",
+   "range_km": {
+    "value": 502,
+    "cycle": "WLTP"
+   },
+   "dc_kw": 445,
+   "power_hp": 346,
+   "accel_0_100": 6.6,
+   "drive": "RWD",
+   "f": {
+    "air_susp": false,
+    "awd": false
+   },
+   "note": "The official range is 502 km, and we expect about 400 km in summer.",
+   "battery_kwh": 79,
+   "adds": []
+  },
+  {
+   "name": "RWD Long Range",
+   "price": 212500,
+   "price_source": "https://www.xpeng.com/ae/g9.html",
+   "range_km": {
+    "value": 585,
+    "cycle": "WLTP"
+   },
+   "dc_kw": 525,
+   "power_hp": 346,
+   "accel_0_100": 6.4,
+   "drive": "RWD",
+   "f": {
+    "air_susp": false,
+    "awd": false
+   },
+   "adds": [
+    "About 65 km more summer range",
+    "Fast charging at up to 525 kW"
+   ],
+   "battery_kwh": 93.1
+  },
+  {
+   "name": "AWD Performance",
+   "price": 232000,
+   "price_source": "https://www.xpeng.com/ae/g9.html",
+   "range_km": {
+    "value": 540,
+    "cycle": "WLTP"
+   },
+   "dc_kw": 525,
+   "power_hp": 567,
+   "accel_0_100": 4.2,
+   "drive": "AWD",
+   "f": {
+    "air_susp": true,
+    "awd": true
+   },
+   "adds": [
+    "Four-wheel drive",
+    "0 to 100 km/h in 4.2 seconds",
+    "Air suspension that adapts to the road"
+   ],
+   "note": "Its summer range is about 35 km shorter than the Long Range.",
+   "battery_kwh": 93.1
+  }
+ ],
+ "refs": {
+  "accel_0_100": {
+   "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-06/1c654ffc82e9482998d66dd73529f8be.pdf?name=Germany_Austria_G9_TechSpecs_112026",
+   "note": "The official German sheet gives these times, and 4.2 seconds is for the four-wheel-drive trim."
+  },
+  "battery_kwh": {
+   "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-06/1c654ffc82e9482998d66dd73529f8be.pdf?name=Germany_Austria_G9_TechSpecs_112026"
+  },
+  "ac_kw": {
+   "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-06/1c654ffc82e9482998d66dd73529f8be.pdf?name=Germany_Austria_G9_TechSpecs_112026",
+   "note": "This comes from the official German sheet, whose range and charging figures match the UAE trims."
+  },
+  "f.carplay": {
+   "url": "https://www.dubicars.com/news/xpeng-g9-review-uae.html",
+   "note": "It is standard on the official German sheet too."
+  },
+  "f.aa": {
+   "url": "https://www.dubicars.com/news/xpeng-g9-review-uae.html",
+   "note": "It is standard on the official German sheet too."
+  },
+  "f.cam360": {
+   "url": "https://www.oto-drive.com/reviews/first-drives/2026-xpeng-g9-performance",
+   "note": "It is standard on every trim in the official German sheet."
+  },
+  "f.hud": {
+   "url": "https://evkx.net/models/xpeng/g9/g9_awd_performance/specifications/",
+   "note": "The official German sheet does not list one either."
+  },
+  "ground_mm": {
+   "url": "https://www.dubicars.com/news/new-xpeng-g6-g9-launched-in-uae.html",
+   "note": "A UAE car site says 160 mm, and the air suspension of the four-wheel-drive trim moves between 95 and 195 mm."
+  },
+  "power_hp": {
+   "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-06/1c654ffc82e9482998d66dd73529f8be.pdf?name=Germany_Austria_G9_TechSpecs_112026"
+  }
+ },
+ "summary": "A roomy electric SUV for families who drive between emirates and want short charging stops. The Long Range covers about 470 km in summer, has a 660 litre boot and five Euro NCAP stars. The Zeekr 7X goes slightly further for less money, so choose the G9 mainly for its space.",
+ "good": [
+  "About 470 km in summer for the Long Range",
+  "Very fast charging, up to 525 kW",
+  "Boot of 660 litres, larger than average",
+  "Five Euro NCAP stars in 2023",
+  "Massage and cooled seats on every trim"
+ ],
+ "bad": [
+  "Loses value quickly",
+  "Warranty terms are not published by Xpeng UAE",
+  "Air suspension only on the four-wheel-drive trim",
+  "Low ground clearance of about 145 mm",
+  "No head-up display"
+ ]
+}

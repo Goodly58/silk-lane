@@ -1,0 +1,116 @@
+{
+ "id": "arcfox-alpha-s",
+ "brand": "arcfox",
+ "name": "Arcfox Alpha S",
+ "url": "https://arcfoxuae.com/alpha-s/",
+ "body": "Sedan",
+ "size": "Large",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-02",
+ "price_aed": {
+  "from": 179900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/arcfox/arcfox-alpha-s/2026/",
+  "note": "The price is for the 2026 model, and a listing site shows the 2025 Max at AED 124,900, so ask which year you are being offered."
+ },
+ "trims": [
+  "Max"
+ ],
+ "battery_kwh": [
+  94.5
+ ],
+ "range_km": {
+  "value": 735,
+  "cycle": "CLTC"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": null,
+ "v800": null,
+ "ac_kw": null,
+ "power_hp": 215,
+ "torque_nm": 360,
+ "accel_0_100": 8.2,
+ "drive": "FWD",
+ "dims": {
+  "l": 4930,
+  "w": 1940,
+  "h": 1599,
+  "wb": 2915
+ },
+ "boot_l": 560,
+ "frunk_l": null,
+ "ground_mm": 140,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2022,
+  "note": "China HI high-spec car, 89.0% under the 2021 protocol. Released March 2023. UAE Max equipment differs.",
+  "tested": "China tested a Chinese Alpha S with other equipment."
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": null,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": true,
+  "audio": "Harman Infinity, 12 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The 735 km in the adverts comes from the Chinese test, which is generous. Ask for the warranty on the car itself in writing, because the dealer's page only gives a term for the battery.",
+ "sources": [
+  "https://arcfoxuae.com/alpha-s/",
+  "https://arcfoxuae.com/wp-content/uploads/2026/07/Arcfox-Brochure-Low-Resolation-1.pdf",
+  "https://arcfoxuae.com/charge/",
+  "https://ngmuae.com/2025/02/27/next-generation-mobility-introduces-arcfoxs-advanced-evs-to-the-uae-market/",
+  "https://www.drivearabia.com/carprices/uae/arcfox/arcfox-alpha-s/2026/",
+  "https://motorclash.com/cars/arcfox-alpha-s/",
+  "https://www.c-ncap.org.cn/evaluation/ad4ae103dd47dcef8bd250f45a0ca450",
+  "https://www.c-ncap.org.cn/article-detail/1638351871838105602?type=2"
+ ],
+ "variants": [
+  {
+   "name": "Max",
+   "price": 179900,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/arcfox/arcfox-alpha-s/2026/",
+   "adds": [],
+   "note": "The only trim here, with one motor driving the front wheels. The UAE sheet gives 30 minutes to go from 30 to 80% on a fast charger, and 10 hours from 20 to 80% on a home charger."
+  }
+ ],
+ "summary": "A long, comfortable electric sedan for relaxed drivers who live near Dubai, where its only service centre is. It goes about 460 km on a charge in summer and has massage seats. The BYD Seal costs AED 25,000 less, goes about as far and has four service centres.",
+ "good": [
+  "About 460 km on a charge in summer",
+  "Boot of 560 litres, large for a sedan",
+  "Front seats that cool and massage",
+  "Battery covered for up to ten years, with conditions",
+  "Home charger included"
+ ],
+ "bad": [
+  "Only one service centre in the UAE, in Dubai",
+  "Costs more than the BYD Seal and Xpeng P7+",
+  "Slow for the price, 8.2 seconds to 100 km/h",
+  "Top fast charging speed not published",
+  "Few used ones, so resale is hard to predict"
+ ]
+}

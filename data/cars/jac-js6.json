@@ -1,0 +1,152 @@
+{
+ "id": "jac-js6",
+ "brand": "jac",
+ "name": "JAC JS6",
+ "url": "https://jacuae.com/js6.html",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2023-12",
+ "price_aed": {
+  "from": 70900,
+  "to": 88095,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.drivearabia.com/carprices/uae/jac/jac-js6/2026/",
+  "note": "The Flagship price is the dealer's, while the Comfort price comes from a review site that does not mention VAT."
+ },
+ "trims": [
+  "Comfort 1.5T 6DCT",
+  "Flagship 1.5T 6DCT"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 55,
+ "fuel_l100": 8.0,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 181,
+ "torque_nm": 280,
+ "accel_0_100": 9.8,
+ "drive": "FWD",
+ "dims": {
+  "l": 4605,
+  "w": 1890,
+  "h": 1700,
+  "wb": 2720
+ },
+ "boot_l": 490,
+ "frunk_l": 0,
+ "ground_mm": 160,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2021,
+  "note": "Chinese Sehol QX 300T DCT scored 91.9% under the 2018 protocol. Result released January 2022.",
+  "tested": "China tested its own car, sold there as the Sehol QX."
+ },
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": null,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": null,
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The dealer's own sheet shows only the Flagship. If you are offered a Comfort, check its airbags, camera and phone connection, because we could not confirm them.",
+ "sources": [
+  "https://jacuae.com/js6.html",
+  "https://jacuae.com/en/wp-content/uploads/2025/11/js6-specs.jpg",
+  "https://jacuae.com/en/offers_lp/tacticaldsf26/",
+  "https://www.drivearabia.com/carprices/uae/jac/jac-js6/2026/",
+  "https://carswitch.com/uae/new-cars/jac/js6",
+  "https://www.zigwheels.ae/car-news/jac-js6-overview-exploring-its-performance-technology-and-family-friendly-features",
+  "https://thecorneaimpression.com/jac-js6-launched-in-the-uae/",
+  "https://www.tradearabia.com/News/281260/JAC-Motors-introduces-the-intelligent-JS6-SUV-in-the-UAE",
+  "https://www.yallamotor.com/news/al-habtoor-motors-releases-a-new-offer-on-the-jac-js6-suv-9417",
+  "https://www.c-ncap.org.cn/news/8baa77e23887495f9a64ec92de64af0d",
+  "https://www.c-ncap.org.cn/evaluation/b3ec380a6a9c47cba7960c87d15cf19b",
+  "https://en.wikipedia.org/wiki/JAC_QX"
+ ],
+ "variants": [
+  {
+   "name": "Comfort 1.5T 6DCT",
+   "price": 70900,
+   "vat_incl": "unclear",
+   "price_source": "https://www.drivearabia.com/carprices/uae/jac/jac-js6/2026/",
+   "f": {},
+   "adds": [],
+   "note": "It has halogen headlights and keyless entry. Ask the dealer whether it is in stock and which safety equipment it has."
+  },
+  {
+   "name": "Flagship 1.5T 6DCT",
+   "price": 88095,
+   "vat_incl": null,
+   "price_source": "https://jacuae.com/js6.html",
+   "f": {
+    "carplay": true,
+    "aa": true,
+    "pano_roof": true,
+    "cam360": true,
+    "audio": "8 speakers"
+   },
+   "adds": [
+    "Six airbags",
+    "Adaptive cruise control",
+    "Panoramic roof",
+    "Hands-free electric tailgate",
+    "LED headlights",
+    "Wireless phone charging"
+   ],
+   "note": "A listing site shows it for AED 78,900, so there may be room to bargain."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/jac/jac-js6/2026/",
+   "note": "The source does not say which test the fuel figure comes from."
+  },
+  "price_vat": {
+   "url": "https://jacuae.com/en/offers_lp/tacticaldsf26/",
+   "note": "The dealer confirms VAT for its monthly offers, but the source of the Comfort price does not mention it."
+  }
+ },
+ "summary": "A mid-size petrol family SUV that makes sense only if it costs clearly less than the JS6 Pro. The Flagship has six airbags, adaptive cruise control and a panoramic roof. The Pro costs the same and adds cooled front seats and a newer gearbox, so ask for a discount or buy that one.",
+ "good": [
+  "Six airbags and adaptive cruise on the Flagship",
+  "Panoramic roof and hands-free tailgate on the Flagship",
+  "Seven service centres across the UAE",
+  "Warranty of 5 years with no km limit",
+  "Costs well below the average Chinese SUV"
+ ],
+ "bad": [
+  "JS6 Pro offers more for the same price",
+  "Comfort may no longer be available",
+  "Slow, at 9.8 seconds to 100 km/h",
+  "Crash test is Chinese and dates from 2021",
+  "Only about 580 km on a tank"
+ ]
+}

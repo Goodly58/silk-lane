@@ -1,0 +1,116 @@
+{
+ "id": "exeed",
+ "name": "Exeed",
+ "group": "Chery, a carmaker listed in Hong Kong and controlled by the city government of Wuhu. Exeed is its premium brand",
+ "ownership": "mixed",
+ "founded": 2017,
+ "global_sales_2025": 120369,
+ "sales_2026_ytd": "Exeed sold 42% fewer cars from January to November 2026 than a year earlier. Its parent, Chery Group, sold about 2.2 million vehicles from January to September, up 9.9%.",
+ "countries": null,
+ "markets_note": "Sold in China, in the Gulf and in other countries that Chery exports to. Al Ghurair sells it in both the UAE and Saudi Arabia.",
+ "financial_health": [
+  "2026-11: Exeed sold only 4,698 cars in November, 61% fewer than a year earlier.",
+  "2026-10: Chery Group sold about 2.2 million vehicles from January to September, up 9.9%, of which about 1.55 million were exports.",
+  "2026-06: A showroom with a service centre opened in Sharjah and became the sixth Exeed site in the UAE.",
+  "2025: Chery Group sold 2,806,393 vehicles, up 7.8%, including 903,847 electric cars and plug-in hybrids, up 54.9%.",
+  "2025-01: Al Ghurair also became the Exeed dealer for Saudi Arabia."
+ ],
+ "exit_risk": 2,
+ "exit_risk_why": [
+  "Chery Group, its parent, sold 2.8 million vehicles in 2025 and is still growing.",
+  "Al Ghurair, its dealer, is a major UAE group.",
+  "Its UAE network grew in 2026.",
+  "Exeed itself is small, with about 120,000 sales in 2025 and far fewer in 2026."
+ ],
+ "uae": {
+  "distributor": "Al Ghurair Mobility, the only official dealer in the UAE",
+  "since": "2023-06",
+  "showrooms": 6,
+  "service_centres": null,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ras Al Khaimah"
+  ],
+  "warranty_vehicle": {
+   "years": 7,
+   "km": 200000,
+   "text": "The car is covered for 7 years or 200,000 km."
+  },
+  "warranty_battery": {
+   "years": 8,
+   "km": 160000,
+   "text": "The battery is covered for 8 years or 160,000 km, according to the ET brochure and the announcement at the 2025 launch."
+  },
+  "service_plan": "The car needs a service every 10,000 km. We found no prepaid service plan.",
+  "roadside": null,
+  "home_charger": null,
+  "offers": null,
+  "ota_updates": "no",
+  "ota_note": "Exeed UAE describes updates over the air as something for the future. Owners say they have to visit the workshop for an update.",
+  "carplay": "yes",
+  "android_auto": "yes",
+  "arabic_ui": "yes",
+  "app": "The Exeed app can run the air conditioning, show where the car is and manage charging. UAE owners say the app is unreliable.",
+  "website": "https://exeed-uae.com"
+ },
+ "resale_evidence": [
+  "2026-12: Fully electric Exeed ES cars from 2026 with 9,500 to 25,700 km are advertised at AED 128,000 to 133,500, 39% to 42% below new.",
+  "2026-12: Petrol VX cars from 2024 are advertised at AED 70,000 to 78,000, which is 46% to 52% below new.",
+  "2026-12: Petrol RX cars from 2024 and 2025 are advertised at AED 77,500 to 108,000, which is 20% to 44% below new.",
+  "2026-12: We found no used VX plug-in hybrid for sale.",
+  "YallaMotor estimated in 2026 that Chinese brands keep about 50% to 55% of their price after three years."
+ ],
+ "reliability_evidence": [
+  "2026-12: One UAE owner went 60 days without the car during a warranty repair of the air conditioning.",
+  "2026-12: UAE owners report waits of more than two months for body parts.",
+  "2026-12: Owners of the RX plug-in hybrid report new faults after software updates, and an engine that will not switch off in summer heat.",
+  "2026-12: Owners of the VX plug-in hybrid are happy with daily driving on battery power.",
+  "Exeed says that the RX plug-in hybrid and the ET got five stars in the Chinese crash test.",
+  "We found no Exeed recalls in our searches for 2025 and 2026."
+ ],
+ "pros": [
+  "7-year or 200,000 km warranty on the car",
+  "Backed by Al Ghurair, a major UAE group",
+  "Well equipped for the price",
+  "Arabic voice control and navigation in the RX"
+ ],
+ "cons": [
+  "Small network of six sites",
+  "Used prices fall very fast",
+  "No software updates over the air",
+  "Owners report long waits for repairs"
+ ],
+ "sources": [
+  "https://exeed-uae.com/en",
+  "https://exeed-uae.com/en/news/exeed-opens-first-sharjah-showroom-as-sixth-uae-location",
+  "https://www.khaleejtimes.com/business/exeed-by-al-ghurair-launches-its-first-sharjah-showroom-as-part-of-its-uae-expansion-network",
+  "https://al-ghurair.com/en/newsroom-hub/newsdetailen/Al+Ghurair+Launches+Unique+Pop-up+Showroom+Concept+For+Exeed+UAE+Debut",
+  "https://exeed-uae.com/brochures/EXEED_ET-EV_Brochure_Vertical_v1.5.pdf",
+  "https://gulfnews.com/auto/exeed-by-al-ghurair-launches-ev-and-hybrid-fleet-in-the-uae-1.500096769",
+  "https://autonews.gasgoo.com/articles/news/chery-automobile-2025-full-year-sales-exceed-263-million-vehicles-up-8-2007843507027062785",
+  "https://autonews.gasgoo.com/articles/news/chery-group-sells-over-22-million-vehicles-in-q1-q3-2026-exports-surpass-2025-total-2108188324371320833",
+  "https://www.wapcar.my/news/chery-group-sets-ambitious-2026-sales-target-of-3-2-million-vehicles-after-selling-2-81-million-in-2025-749296",
+  "https://www.yallamotor.com/news/how-do-chinese-cars-perform-in-resale-value-55049",
+  "https://www.dubicars.com/2026-exeed-es-guaranteed-warranty-0-down-payment-1033503.html",
+  "https://carswitch.com/dubai/used-car/exeed/es/2026/920619",
+  "https://www.dubicars.com/2024-exeed-vx-2024-aed-1209month-0-dp-30-day-return-warranty-1056403.html",
+  "https://www.dubicars.com/2024-exeed-rx-guaranteed-warranty-0-down-payment-1058482.html",
+  "https://exeed-uae.com/en/faq",
+  "https://www.reddit.com/r/DubaiPetrolHeads/comments/1vecirp/sixty_days_without_my_car/",
+  "https://www.reddit.com/r/DubaiPetrolHeads/comments/1t1prat/exeed_rx_phev_software_update/",
+  "https://gulfnews.com/auto/al-ghurair-mobility-opens-sixth-exeed-showroom-in-sharjah-as-part-of-uae-expansion-1.500587787"
+ ],
+ "calib": {
+  "name": "Exeed",
+  "flagship": "exeed-rx",
+  "group_short": "Chery's premium brand",
+  "dealer_short": "Al Ghurair Mobility",
+  "resale": 3.5,
+  "resale_why": "Adverts put the electric ES 39% to 42% below new in its first year, and the petrol VX 46% to 52% after two.",
+  "reliability": 5.0,
+  "reliability_why": "UAE owners report a 60-day repair of the air conditioning, waits of over two months for body parts, and updates only at the workshop.",
+  "bottom_line": "Good for buyers who want a 7-year warranty and a well-equipped plug-in hybrid from about AED 130,000. The main worry is its short history here, with slow repairs reported and used prices that fall fast."
+ }
+}

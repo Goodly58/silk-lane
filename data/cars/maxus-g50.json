@@ -1,0 +1,161 @@
+{
+ "id": "maxus-g50",
+ "brand": "maxus",
+ "name": "Maxus G50",
+ "url": "https://maxus.ae/MPV/G50",
+ "body": "MPV",
+ "size": "Large",
+ "powertrain": "ICE",
+ "seats": [
+  8,
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": null,
+ "price_aed": {
+  "from": 72000,
+  "to": 87844,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "http://web.archive.org/web/20260819141409/https://maxus.ae/MPV/G50",
+  "note": "The prices are from UAE car guides, because the dealer now shows only a monthly payment, and it is not clear whether VAT is included."
+ },
+ "trims": [
+  "Max Elite 8-seat",
+  "Max Executive 7-seat"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 50,
+ "fuel_l100": 7.5,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 169,
+ "torque_nm": 285,
+ "accel_0_100": 10.5,
+ "drive": "FWD",
+ "dims": {
+  "l": 4825,
+  "w": 1825,
+  "h": 1778,
+  "wb": 2800
+ },
+ "boot_l": 1162,
+ "frunk_l": 0,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "4 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The warranty is 5 years or 130,000 km, so check it suits you if you plan heavy work use. The dealer's equipment sheet calls the two trims G50 Max and G50 Plus.",
+ "sources": [
+  "https://maxus.ae/MPV/G50",
+  "https://maxus.ae/Static/pdf/G50.pdf",
+  "https://www.drivearabia.com/carprices/uae/maxus/maxus-g50/2026/",
+  "https://www.zigwheels.ae/new-cars/maxus/g50/1-5l-elite-at",
+  "https://www.zigwheels.ae/new-cars/maxus/g50/executive",
+  "https://motorclash.com/cars/maxus-g50/",
+  "https://www.bitauto.com/wiki/100219316201/",
+  "https://www.drivearabia.com/carprices/uae/maxus/maxus-g50-plus/2026/",
+  "http://web.archive.org/web/20260819141409/https://maxus.ae/MPV/G50",
+  "https://hontoauto.com/en/car/maxus-g50/"
+ ],
+ "variants": [
+  {
+   "name": "Max Elite 8-seat",
+   "price": 72000,
+   "vat_incl": null,
+   "price_source": "https://www.zigwheels.ae/new-cars/maxus/g50/1-5l-elite-at",
+   "adds": [],
+   "note": "It has fabric seats for two, three and three people, steel wheels, cruise control and rear parking sensors."
+  },
+  {
+   "name": "Max Executive 7-seat",
+   "price": 87844,
+   "vat_incl": null,
+   "price_source": "https://www.zigwheels.ae/new-cars/maxus/g50/executive",
+   "seats": [
+    7
+   ],
+   "adds": [
+    "Two separate armchairs in the middle row",
+    "Imitation leather seats",
+    "Powered driver's seat",
+    "Wireless phone charging",
+    "Alloy wheels"
+   ],
+   "note": "ZigWheels, which gives this price, still describes an older engine. Ask the dealer for the current price."
+  }
+ ],
+ "warranty": {
+  "years": 5,
+  "km": 130000,
+  "text": "5 years or 130,000 km, whichever comes first"
+ },
+ "refs": {
+  "boot_l": {
+   "url": "https://hontoauto.com/en/car/maxus-g50/",
+   "note": "This is a Chinese figure from an exporter, probably measured to the roof with the third row folded."
+  },
+  "boot_l_third": {
+   "url": "https://hontoauto.com/en/car/maxus-g50/"
+  },
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/maxus/maxus-g50-plus/2026/",
+   "note": "This is for the engine with the dual-clutch automatic gearbox, and the test is not named."
+  },
+  "price_vat": {
+   "url": "http://web.archive.org/web/20260819141409/https://maxus.ae/MPV/G50",
+   "note": "This comes from an archived dealer page, because the live page shows only a monthly payment."
+  },
+  "price.from": {
+   "url": "http://web.archive.org/web/20260819141409/https://maxus.ae/MPV/G50"
+  },
+  "trims.Max Elite 8-seat": {
+   "url": "https://www.zigwheels.ae/new-cars/maxus/g50/1-5l-elite-at"
+  },
+  "warranty": {
+   "url": "https://maxus.ae/MPV/G50"
+  }
+ },
+ "boot_l_third": 406,
+ "summary": "A cheap people carrier with seven or eight seats, for large families and small businesses that need space above all. From AED 72,000 it costs far less than most cars of its kind, and it has rear air conditioning. The big worry is safety, because it has front airbags only and we found no crash test.",
+ "good": [
+  "Up to eight seats from AED 72,000",
+  "Boot of about 1,162 litres behind two rows",
+  "Rear air conditioning",
+  "Six service centres in the UAE",
+  "Easier to park than most people carriers"
+ ],
+ "bad": [
+  "Front airbags only",
+  "No crash test found",
+  "Android Auto not confirmed",
+  "Only about 570 km on a tank",
+  "Tailgate opens by hand only"
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "id": "xiaomi-yu7",
+ "brand": "xiaomi",
+ "name": "Xiaomi YU7",
+ "url": "https://gargashprimeautomotive.ae/buy/yu7",
+ "body": "SUV",
+ "size": "Large",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "grey only",
+ "uae_launch": "2026-10",
+ "price_aed": {
+  "from": 184900,
+  "to": 289900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://gargashprimeautomotive.ae/buy/yu7",
+  "note": "The dealer's checkout shows the total with VAT, about 44% above the price in China."
+ },
+ "trims": [
+  "Standard RWD 73 kWh LFP, 320 hp - AED 184,900 (Dec 2026)",
+  "Long Range RWD 96.3 kWh - AED 194,900",
+  "Pro AWD 96.3 kWh, 496 hp - AED 209,900",
+  "Max AWD 101.7 kWh, 690 hp - AED 249,900",
+  "GT AWD 101.7 kWh, 1,003 hp - AED 289,900"
+ ],
+ "battery_kwh": [
+  73,
+  96.3,
+  101.7
+ ],
+ "range_km": {
+  "value": 835,
+  "cycle": "CLTC"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 507,
+ "v800": true,
+ "ac_kw": 11,
+ "power_hp": 1003,
+ "torque_nm": 1068,
+ "accel_0_100": 2.92,
+ "drive": "RWD/AWD",
+ "dims": {
+  "l": 4999,
+  "w": 1996,
+  "h": 1600,
+  "wb": 3000
+ },
+ "boot_l": 678,
+ "frunk_l": 141,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2026,
+  "note": "5-star+ 93.5% (Jun 2026, 2024 protocol); C-IASI top rating (Aug 2026)"
+ },
+ "f": {
+  "carplay": "supported (China spec)",
+  "aa": null,
+  "hud": true,
+  "massage": "some",
+  "vent_seats": true,
+  "air_susp": "some",
+  "lidar": true,
+  "noa": null,
+  "v2l": null,
+  "fridge": "optional",
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": true,
+  "audio": "14 speakers, or 25 on the GT",
+  "awd": "some",
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "Ask which charging socket the car has. A Chinese socket needs an adapter, which limits fast charging here to about 90 kW. Xiaomi plans its own launch in 2027, which could bring lower prices.",
+ "sources": [
+  "https://gargashprimeautomotive.ae/buy/yu7",
+  "https://tbreak.com/xiaomi-cars-uae-launch-gargash-price/",
+  "https://carnewschina.com/2026/11/19/xiaomi-hits-global-market-as-su7-yu7-and-skynomad-open-uae-presales/",
+  "https://www.globalchinaev.com/post/uae-dealer-prices-xiaomi-su7-from-169900-aed-about-41-above-its-china-price",
+  "https://en.wikipedia.org/wiki/Xiaomi_YU7",
+  "https://news.qq.com/rain/a/20260827A091LH00",
+  "https://evsksa.com/en/blog/xiaomi-su7-maintenance-saudi-arabia/",
+  "https://automar.pt/en/electric/xiaomi/su7",
+  "https://china.jdpower.com/press-releases/2026-china-new-energy-vehicle-initial-quality-study-nev-iqs",
+  "https://www.absolutegeeks.com/automotive/xiaomi-su7-yu7-and-skynomad-official-uae-prices-revealed/",
+  "https://evkx.net/models/xiaomi/yu7/"
+ ],
+ "added": "2026-12",
+ "variants": [
+  {
+   "name": "Standard",
+   "price": 184900,
+   "price_source": "https://gargashprimeautomotive.ae/buy/yu7",
+   "battery_kwh": 73,
+   "range_km": {
+    "value": 643,
+    "cycle": "CLTC"
+   },
+   "power_hp": 315,
+   "torque_nm": 528,
+   "accel_0_100": 5.9,
+   "drive": "RWD",
+   "f": {
+    "air_susp": false,
+    "awd": false
+   },
+   "note": "The dealer lists this trim for December 2026. It charges from 30% to 80% in about 20 minutes on a suitable Chinese charger.",
+   "dc_kw": 330,
+   "adds": []
+  },
+  {
+   "name": "Long Range",
+   "price": 194900,
+   "price_source": "https://gargashprimeautomotive.ae/buy/yu7",
+   "battery_kwh": 96.3,
+   "range_km": {
+    "value": 835,
+    "cycle": "CLTC"
+   },
+   "power_hp": 315,
+   "torque_nm": 528,
+   "accel_0_100": 5.88,
+   "drive": "RWD",
+   "f": {
+    "air_susp": false,
+    "awd": false
+   },
+   "adds": [
+    "Larger 96.3 kWh battery",
+    "About 120 km more summer range",
+    "Top speed of 240 km/h"
+   ],
+   "note": "There is a waiting list for February 2027.",
+   "dc_kw": 330
+  },
+  {
+   "name": "Pro",
+   "price": 209900,
+   "price_source": "https://gargashprimeautomotive.ae/buy/yu7",
+   "battery_kwh": 96.3,
+   "range_km": {
+    "value": 770,
+    "cycle": "CLTC"
+   },
+   "power_hp": 489,
+   "torque_nm": 690,
+   "accel_0_100": 4.27,
+   "drive": "AWD",
+   "f": {
+    "air_susp": true,
+    "awd": true
+   },
+   "adds": [
+    "Four-wheel drive and 489 hp",
+    "Air suspension"
+   ],
+   "note": "There is a waiting list for February 2027. The air suspension is taken from the Chinese specification.",
+   "dc_kw": 330
+  },
+  {
+   "name": "Max",
+   "price": 249900,
+   "price_source": "https://gargashprimeautomotive.ae/buy/yu7",
+   "battery_kwh": 101.7,
+   "range_km": {
+    "value": 760,
+    "cycle": "CLTC"
+   },
+   "power_hp": 681,
+   "torque_nm": 866,
+   "accel_0_100": 3.23,
+   "drive": "AWD",
+   "f": {
+    "air_susp": true,
+    "awd": true
+   },
+   "adds": [
+    "681 hp instead of 489 hp",
+    "101.7 kWh battery",
+    "Shorter fast charging stops",
+    "Stronger Brembo brakes",
+    "Top speed of 253 km/h"
+   ],
+   "note": "There is a waiting list for February 2027."
+  },
+  {
+   "name": "GT",
+   "price": 289900,
+   "price_source": "https://gargashprimeautomotive.ae/buy/yu7",
+   "battery_kwh": 101.7,
+   "range_km": {
+    "value": 705,
+    "cycle": "CLTC"
+   },
+   "power_hp": 990,
+   "torque_nm": 1068,
+   "accel_0_100": 2.92,
+   "drive": "AWD",
+   "f": {
+    "air_susp": true,
+    "awd": true
+   },
+   "adds": [
+    "990 hp instead of 681 hp",
+    "Top speed of 300 km/h",
+    "Chassis tuned for track driving"
+   ],
+   "note": "There is a waiting list for February 2027. Its summer range drops to about 440 km."
+  }
+ ],
+ "refs": {
+  "price_vat": {
+   "url": "https://gargashprimeautomotive.ae/buy/yu7",
+   "note": "The dealer's online configurator shows VAT as included for the Standard."
+  },
+  "uae_launch": {
+   "url": "https://www.absolutegeeks.com/automotive/xiaomi-su7-yu7-and-skynomad-official-uae-prices-revealed/",
+   "note": "This is a dealer selling cars made for China, and Xiaomi itself has not launched here."
+  },
+  "dc_kw": {
+   "url": "https://evkx.net/models/xiaomi/yu7/",
+   "note": "This is for the Max and GT on Chinese chargers, while the other trims peak at 330 kW and an adapter is far slower."
+  },
+  "ac_kw": {
+   "url": "https://evkx.net/models/xiaomi/yu7/",
+   "note": "This is the figure for the Chinese car."
+  }
+ },
+ "summary": "This long electric SUV is made for China and suits buyers who value range and equipment over official support. The Long Range covers about 520 km in summer and has a 678 litre boot. Because Xiaomi does not stand behind it here, the Zeekr 7X is the safer choice at a similar price.",
+ "good": [
+  "About 520 km in summer for the Long Range",
+  "Boot of 678 litres, plus 141 litres in front",
+  "Head-up display and cooled seats on every trim",
+  "Surround camera and laser sensors on every trim",
+  "Five stars in the Chinese crash test"
+ ],
+ "bad": [
+  "No Xiaomi warranty, only the dealer's own",
+  "Some online features do not work here",
+  "English and Arabic menus are not confirmed",
+  "May need an adapter that slows public charging",
+  "Resale value here is unknown"
+ ]
+}

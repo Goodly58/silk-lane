@@ -1,0 +1,151 @@
+{
+ "id": "avatr-06t",
+ "brand": "avatr",
+ "name": "Avatr 06T",
+ "url": "https://avatruae.com/model/avatr-06t/",
+ "body": "Wagon",
+ "size": "Mid",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "pre-order",
+ "uae_launch": "2026-08",
+ "price_aed": {
+  "from": 245000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://avatruae.com/wp-content/uploads/2026/10/06T-2.pdf",
+  "note": "The price comes from the official UAE brochure and includes three years or 60,000 km of free maintenance."
+ },
+ "trims": [
+  "Tri-motor AWD"
+ ],
+ "battery_kwh": [
+  89.3
+ ],
+ "range_km": {
+  "value": 680,
+  "cycle": "CLTC"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 240,
+ "v800": true,
+ "ac_kw": 7,
+ "power_hp": 955,
+ "torque_nm": 996,
+ "accel_0_100": 2.7,
+ "drive": "AWD",
+ "dims": {
+  "l": 4940,
+  "w": 1960,
+  "h": 1455,
+  "wb": 2940
+ },
+ "boot_l": 517,
+ "frunk_l": 70,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "Not yet rated"
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": true,
+  "lidar": true,
+  "noa": null,
+  "v2l": null,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": true,
+  "audio": "Meridian, 25 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": null
+ },
+ "note": "Its cover is shorter than for other Avatr cars: 5 years or 200,000 km for the car, and 7 years or 200,000 km for the battery.",
+ "sources": [
+  "https://avatruae.com/model/avatr-06t/",
+  "https://avatruae.com/avatr-06t-ownership/",
+  "https://data.carnewschina.com/database/avatr/avatr-06t/2026/params",
+  "https://carnewschina.com/2026/04/23/avatr-launches-06t-wagon-with-up-to-955-hp-and-1250-km-range-starting-from-31900-usd/",
+  "https://avatruae.com/ownership/",
+  "https://evkx.net/models/avatr/06/06t_89_kwh_performance_awd/"
+ ],
+ "variants": [
+  {
+   "name": "Tri-Motor Edition",
+   "price": 245000,
+   "price_source": "https://avatruae.com/wp-content/uploads/2026/10/06T-2.pdf",
+   "range_km": {
+    "value": 680,
+    "cycle": "CLTC"
+   },
+   "f": {
+    "carplay": true,
+    "aa": true,
+    "massage": true,
+    "vent_seats": true,
+    "lidar": true,
+    "audio": "Meridian, 25 speakers"
+   },
+   "note": "It comes with digital side mirrors, a sport pack, performance tyres and seats that cool, heat and massage in both rows.",
+   "adds": []
+  }
+ ],
+ "warranty": {
+  "years": 5,
+  "km": 200000,
+  "text": "5 years or 200,000 km, whichever comes first"
+ },
+ "warranty_battery": {
+  "years": 7,
+  "km": 200000,
+  "text": "7 years or 200,000 km, whichever comes first"
+ },
+ "refs": {
+  "warranty": {
+   "url": "https://avatruae.com/ownership/"
+  },
+  "ac_kw": {
+   "url": "https://evkx.net/models/avatr/06/06t_89_kwh_performance_awd/",
+   "note": "Figure for the Chinese car. The UAE offer includes an 11 kW wall charger, but nobody states the limit of the car itself."
+  },
+  "f.pano_roof": {
+   "url": "https://data.carnewschina.com/database/avatr/avatr-06t/2026/params",
+   "note": "Taken from the Chinese car."
+  },
+  "frunk_l": {
+   "url": "https://data.carnewschina.com/database/avatr/avatr-06t/2026/params",
+   "note": "Taken from the Chinese car."
+  }
+ },
+ "summary": "An extremely fast electric estate car with three motors, for drivers who want supercar speed and room for luggage. It has 955 hp and reaches 100 km/h in 2.7 seconds, with a 517 litre boot. You can only pre-order it, nobody has published a crash test, and the Zeekr 001 costs less from a stronger brand.",
+ "good": [
+  "2.7 seconds to 100 km/h",
+  "Boot of 517 litres and a front boot",
+  "About 420 km in summer",
+  "Fast charging up to 240 kW",
+  "Air suspension and massage in every seat"
+ ],
+ "bad": [
+  "Pre-order only, delivery dates not confirmed",
+  "No crash test found",
+  "The brand may not last here",
+  "Only one service centre in the UAE",
+  "Likely to lose value quickly"
+ ]
+}

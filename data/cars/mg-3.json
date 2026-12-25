@@ -1,0 +1,162 @@
+{
+ "id": "mg-3",
+ "brand": "mg",
+ "name": "MG 3",
+ "url": "https://www.mg-uae.com/models/mg-3/",
+ "body": "Hatch",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-03",
+ "price_aed": {
+  "from": 45893,
+  "to": 54000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.mg-uae.com/models/mg-3/",
+  "note": "The starting price is from the dealer, the dearer trims are from ZigWheels, and it is not stated whether VAT is included."
+ },
+ "trims": [
+  "Standard",
+  "Comfort",
+  "Luxury"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 45,
+ "fuel_l100": 6.1,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 109,
+ "torque_nm": 140,
+ "accel_0_100": 10.9,
+ "drive": "FWD",
+ "dims": {
+  "l": 4113,
+  "w": 1797,
+  "h": 1502,
+  "wb": 2570
+ },
+ "boot_l": 293,
+ "frunk_l": 0,
+ "ground_mm": 149,
+ "tow_kg": null,
+ "ncap": {
+  "body": null,
+  "stars": null,
+  "year": null,
+  "note": "Not counted: Euro NCAP 4★ 2025 exists, but it was for the European MG3 Hybrid+; the UAE 1.5 petrol lists no curtain airbags."
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "2 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The hybrid MG 3 sold in other countries is not offered here. Its reviews and its four stars from Euro NCAP do not apply to this car.",
+ "sources": [
+  "https://www.mg-uae.com/models/mg-3/",
+  "https://media-hub-prod.mgmotor.me/brochures/en/mg_3_brochure_english_v1.8.pdf",
+  "https://www.mg-uae.com/compare/",
+  "https://logisticsgulf.com/2024/04/inter-emirates-motors-launches-the-all-new-mg3/",
+  "https://www.drivearabia.com/carprices/uae/mg/mg-3-hatchback/2026/",
+  "https://www.zigwheels.ae/new-cars/mg/3",
+  "https://www.euroncap.com/press-media/mg-3-receives-four-stars-but-suffers-rare-and-serious-seat-failure-in-euro-ncap-crash-test/",
+  "https://www.euroncap.com/press-media/euro-ncap-urges-mg-3-owners-to-complete-free-safety-recall-repair/",
+  "https://mgmotor.com.au/brochures/MG3_2027_v1.pdf"
+ ],
+ "variants": [
+  {
+   "name": "Standard",
+   "price": 45893,
+   "vat_incl": null,
+   "price_source": "https://www.mg-uae.com/models/mg-3/",
+   "adds": [],
+   "note": "It has steel wheels, rear parking sensors, two front airbags and older-style drum brakes at the back."
+  },
+  {
+   "name": "Comfort",
+   "price": 50000,
+   "vat_incl": null,
+   "price_source": "https://www.zigwheels.ae/new-cars/mg/3",
+   "f": {
+    "audio": "4 speakers"
+   },
+   "adds": [
+    "Side airbags",
+    "Rear camera",
+    "Rear air vents",
+    "Disc brakes at the back",
+    "16-inch alloy wheels",
+    "Rear wiper"
+   ],
+   "note": "The airbags, camera and better brakes are well worth the extra AED 4,100 or so."
+  },
+  {
+   "name": "Luxury",
+   "price": 54000,
+   "vat_incl": null,
+   "price_source": "https://www.zigwheels.ae/new-cars/mg/3",
+   "f": {
+    "cam360": true,
+    "audio": "6 speakers"
+   },
+   "adds": [
+    "360 degree camera",
+    "Adaptive cruise control",
+    "Lane assist",
+    "Sunroof",
+    "LED headlights"
+   ],
+   "note": "The sunroof is an ordinary one and not a panoramic roof."
+  }
+ ],
+ "refs": {
+  "ground_mm": {
+   "url": "https://mgmotor.com.au/brochures/MG3_2027_v1.pdf",
+   "note": "This is for an empty car, from the Australian figures for the same model. The UAE owner's manual gives 120 mm fully loaded."
+  },
+  "fuel_l100": {
+   "url": "https://media-hub-prod.mgmotor.me/brochures/en/mg_3_brochure_english_v1.8.pdf",
+   "note": "This is from the UAE brochure, which does not name the test. Australian figures for the same engine are almost the same."
+  }
+ },
+ "summary": "A small, cheap petrol hatchback for a first car or for short trips around town. It starts at AED 45,893 with a warranty of 6 years or 200,000 km that passes to the next owner. The cheapest trim has only two airbags, so pay for at least the Comfort, and note that we found no crash test.",
+ "good": [
+  "Starts at AED 45,893",
+  "Warranty of 6 years or 200,000 km",
+  "Wireless Apple CarPlay and Android Auto",
+  "Easy to park at 4.11 m long",
+  "Five service centres in the UAE"
+ ],
+ "bad": [
+  "No crash test found",
+  "Only two airbags on the Standard",
+  "Curtain airbags not listed on any trim",
+  "Slow, 10.9 seconds to 100 km/h",
+  "No rear camera listed on the Standard"
+ ]
+}

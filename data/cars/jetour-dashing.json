@@ -1,0 +1,173 @@
+{
+ "id": "jetour-dashing",
+ "brand": "jetour",
+ "name": "Jetour Dashing (petrol)",
+ "url": "https://www.jetouruae.com/en/new-models/jetour-dashing/",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2023-03",
+ "price_aed": {
+  "from": 89000,
+  "to": 109000,
+  "as_of": "2026-12",
+  "vat_incl": false,
+  "source": "https://www.drivearabia.com/carprices/uae/jetour/jetour-dashing/2026/",
+  "note": "Jetour advertises only monthly payments, so these prices come from a listing site and a Jetour brochure, with VAT added."
+ },
+ "trims": [
+  "1.5T Standard",
+  "1.6T Luxury"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 57,
+ "fuel_l100": 8.0,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 154,
+ "torque_nm": 210,
+ "accel_0_100": 11.7,
+ "drive": "FWD",
+ "dims": {
+  "l": 4590,
+  "w": 1900,
+  "h": 1685,
+  "wb": 2720
+ },
+ "boot_l": 486,
+ "frunk_l": 0,
+ "ground_mm": 160,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": true,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "4 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The MG HS costs less than the Luxury and did well in crash tests. Our fuel figure is for the smaller engine as sold in Russia. Jetour's 6-year cover is confirmed for other models, so get the Dashing's terms in writing.",
+ "sources": [
+  "https://www.jetouruae.com/en/new-models/jetour-dashing/",
+  "https://www.jetouruae.com/static/pdfs/dashing-1-5-updated-eng.pdf",
+  "https://www.jetouruae.com/static/pdfs/dashing-1-6-updated-eng.pdf",
+  "https://www.drivearabia.com/carprices/uae/jetour/jetour-dashing/2026/",
+  "https://www.yallamotor.com/news/jetour-dashing-2025-review-price-specs-features-uae-55167",
+  "https://www.jetouruae.com/en/blog/jetour-dashing-luxury-suv-in-the-uae/",
+  "https://jetour-ru.com/models/dashing"
+ ],
+ "variants": [
+  {
+   "name": "1.5T Standard",
+   "price": 89000,
+   "vat_incl": false,
+   "price_source": "https://www.drivearabia.com/carprices/uae/jetour/jetour-dashing/2026/",
+   "power_hp": 154,
+   "torque_nm": 210,
+   "drive": "FWD",
+   "f": {
+    "pano_roof": false,
+    "cam360": false,
+    "vent_seats": false,
+    "audio": "4 speakers"
+   },
+   "note": "It has only a reversing camera, manual air conditioning and a 12.8-inch screen. Lane assist and adaptive cruise control are missing.",
+   "adds": []
+  },
+  {
+   "name": "1.6T Luxury",
+   "price": 109000,
+   "vat_incl": false,
+   "price_source": "https://www.jetouruae.com/static/pdfs/dashing-1-5-updated-eng.pdf",
+   "power_hp": 188,
+   "torque_nm": 275,
+   "drive": "FWD",
+   "f": {
+    "pano_roof": true,
+    "cam360": true,
+    "vent_seats": true,
+    "audio": "8 speakers",
+    "hud": "optional"
+   },
+   "adds": [
+    "188 hp instead of 154 hp",
+    "Emergency braking and adaptive cruise control",
+    "Curtain airbags and blind-spot warning",
+    "360 degree camera and panoramic roof",
+    "Cooled and heated seats with memory",
+    "Eight speakers"
+   ],
+   "note": "It also has a 15.6-inch screen and 20-inch wheels.",
+   "accel_0_100": 8.5,
+   "unknown": [
+    "fuel_l100"
+   ]
+  }
+ ],
+ "added": "2026-12",
+ "refs": {
+  "uae_launch": {
+   "url": "https://www.jetouruae.com/en/blog/jetour-dashing-luxury-suv-in-the-uae/",
+   "note": "It was first shown in Dubai in March 2023 with the larger engine."
+  },
+  "boot_l": {
+   "url": "https://jetour-ru.com/models/dashing",
+   "note": "This comes from Jetour's sites in Russia and South Africa, for the same body."
+  },
+  "accel_0_100": {
+   "url": "https://jetour-ru.com/models/dashing",
+   "note": "This is for the smaller engine, and one review site gives 8.5 seconds for the Luxury."
+  },
+  "fuel_l100": {
+   "url": "https://jetour-ru.com/models/dashing",
+   "note": "This is for the smaller engine as sold in Russia."
+  }
+ },
+ "summary": "A sporty-looking petrol SUV for style on a budget, sold by a dealer with a wide network. The Luxury has cooled seats, a panoramic roof and proper safety equipment. Avoid the Standard, which has four airbags and no automatic emergency braking.",
+ "good": [
+  "Luxury has cooled, heated front seats",
+  "Jetour is common here, so easier to resell",
+  "Arabic menus on the screen",
+  "Seven service centres across the UAE",
+  "Cooled storage box between the front seats"
+ ],
+ "bad": [
+  "No emergency braking on the Standard",
+  "Only four airbags on the Standard",
+  "No crash test found",
+  "Slow with the smaller engine, 11.7 seconds to 100 km/h",
+  "No four-wheel drive"
+ ],
+ "brand_uae": {
+  "ota_updates": "unknown"
+ },
+ "warranty": {
+  "years": null,
+  "km": null,
+  "text": "Not published, apart from 10 years or 1 million km on the engine. Ask the dealer in writing"
+ }
+}

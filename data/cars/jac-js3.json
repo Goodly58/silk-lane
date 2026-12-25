@@ -1,0 +1,152 @@
+{
+ "id": "jac-js3",
+ "brand": "jac",
+ "name": "JAC JS3",
+ "url": "https://jacuae.com/js3.html",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-04",
+ "price_aed": {
+  "from": 55545,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://jacuae.com/js3.html",
+  "note": "This is the dealer's starting price, which we take to be the Comfort, and no separate Flagship price is published."
+ },
+ "trims": [
+  "Comfort",
+  "Flagship"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 45,
+ "fuel_l100": 6.1,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 118,
+ "torque_nm": 150,
+ "accel_0_100": 11.5,
+ "drive": "FWD",
+ "dims": {
+  "l": 4345,
+  "w": 1765,
+  "h": 1640,
+  "wb": 2560
+ },
+ "boot_l": 600,
+ "frunk_l": 0,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2015,
+  "note": "Chinese S3 scored 55.4 points before the JS3 facelift. UAE equipment differs.",
+  "tested": "China tested it in 2015, before its update.",
+  "other": true
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "4 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "This is an updated S3, a car JAC has sold here since 2016, and it was called S3 Pro until 2025. Ask for the Flagship price, because it adds side and curtain airbags.",
+ "sources": [
+  "https://jacuae.com/js3.html",
+  "https://jacuae.com/en/wp-content/uploads/2025/11/js3-specs.jpg",
+  "https://jacuae.com/en/wp-content/uploads/2025/06/js3-jac-brochure.pdf",
+  "https://www.madena.ae/cars/jac/js3",
+  "https://www.dubicars.com/new-cars/jac/s3/specifications",
+  "https://www.suparide.ae/JAC/JS3/Flagship/HYP001568",
+  "https://jacen.jac.com.cn/models/js3/",
+  "https://www.c-ncap.org.cn/news/108ab9060a9148a3a92d4de679523580",
+  "https://www.cnegypt.com/2015/05/jac-s3-gets-five-stars-in-this-years.html",
+  "https://www.drivearabia.com/carprices/uae/jac/jac-js3/2026/",
+  "https://web.archive.org/web/20250425230534/https://jacuae.com/",
+  "https://jacuae.com/en/offers_lp/tacticaldsf26/"
+ ],
+ "variants": [
+  {
+   "name": "Comfort",
+   "price": 55545,
+   "vat_incl": null,
+   "price_source": "https://jacuae.com/js3.html",
+   "f": {},
+   "adds": [],
+   "note": "It has cloth seats, an 8-inch screen, front airbags only and a reversing camera."
+  },
+  {
+   "name": "Flagship",
+   "price": null,
+   "vat_incl": null,
+   "price_source": null,
+   "f": {
+    "audio": "6 speakers"
+   },
+   "adds": [
+    "Side and curtain airbags",
+    "Electric sunroof",
+    "10.25-inch screen",
+    "Artificial leather seats",
+    "Keyless entry and start"
+   ],
+   "note": "One listing site quotes the same starting price for it, but the dealer has not confirmed that."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/jac/jac-js3/2026/",
+   "note": "The source does not say which test this comes from, though a listing site gives a similar figure."
+  },
+  "uae_launch": {
+   "url": "https://web.archive.org/web/20250425230534/https://jacuae.com/",
+   "note": "The same car was sold as the S3 Pro before JAC renamed it the JS3 in 2025."
+  },
+  "price_vat": {
+   "url": "https://jacuae.com/en/offers_lp/tacticaldsf26/",
+   "note": "The dealer confirms VAT for its monthly offers, and the list price fits that too."
+  }
+ },
+ "summary": "One of the cheapest new petrol SUVs here, for city drivers who want a warranty instead of a used car. The 600-litre boot is remarkable for a car this short. Its crash test dates from 2015 and automatic emergency braking is missing.",
+ "good": [
+  "Very low price of AED 55,545",
+  "Boot of 600 litres in a short car",
+  "Seven service centres across the UAE",
+  "Warranty of 5 years with no km limit",
+  "Apple CarPlay and Android Auto on both trims"
+ ],
+ "bad": [
+  "No automatic emergency braking",
+  "Crash test is Chinese and dates from 2015",
+  "Slow, at 11.5 seconds to 100 km/h",
+  "No curtain airbags on the Comfort",
+  "No published price for the Flagship"
+ ]
+}

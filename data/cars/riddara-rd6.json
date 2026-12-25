@@ -1,0 +1,159 @@
+{
+ "id": "riddara-rd6",
+ "brand": "geely",
+ "name": "Riddara RD6",
+ "url": "https://www.riddara.ae/en/rd6",
+ "body": "Pickup",
+ "size": "Large",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-10",
+ "price_aed": {
+  "from": 139500,
+  "to": 169500,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://uae.yallamotor.com/new-cars/riddara/prices",
+  "note": "Prices come from a UAE listing site and include VAT."
+ },
+ "trims": [
+  "Air 4WD",
+  "Ultra X 4WD"
+ ],
+ "battery_kwh": [
+  73,
+  86
+ ],
+ "range_km": {
+  "value": 424,
+  "cycle": "NEDC"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 110,
+ "v800": false,
+ "ac_kw": 6.6,
+ "power_hp": 422,
+ "torque_nm": 585,
+ "accel_0_100": 4.5,
+ "drive": "AWD",
+ "dims": {
+  "l": 5260,
+  "w": 1900,
+  "h": 1880,
+  "wb": 3120
+ },
+ "boot_l": 1200,
+ "frunk_l": 70,
+ "ground_mm": 221,
+ "tow_kg": 3000,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "6 speakers",
+  "awd": true,
+  "diff_lock": null,
+  "offroad_modes": true
+ },
+ "note": "The 1,200 litres are the open load bed, not a closed boot. Fast charging speeds come from a Thai brochure and are provisional.",
+ "sources": [
+  "https://www.riddara.ae/en/rd6",
+  "https://www.geely.ae/en/vehicles",
+  "https://www.geely.ae/en/fleet-sales",
+  "https://www.riddara.ae/en/newsroom/agmc-launches-the-riddara-rd6-high-performance-fully-electric-4x4-pickup-bringing-more-choice-in",
+  "https://www.riddara.ae/en/fleet-sales",
+  "https://uae.yallamotor.com/new-cars/riddara/prices",
+  "https://www.drivearabia.com/carprices/uae/riddara/riddara-rd6/2026/",
+  "https://www.dubicars.com/news/?p=78458",
+  "https://uae.icartea.com/en/newcars/geely/riddara/specifications-comparison",
+  "https://www.madena.ae/cars/riddara/rd6",
+  "https://thailand.riddara.com/-/media/files/th/riddara-rd6-brochure.pdf",
+  "https://thailand.riddara.com/en/riddara-rd6"
+ ],
+ "variants": [
+  {
+   "name": "Air 4WD",
+   "price": 139500,
+   "vat_incl": true,
+   "price_source": "https://uae.yallamotor.com/new-cars/riddara/prices",
+   "battery_kwh": 73,
+   "adds": [],
+   "note": "The 424 km official range comes from an old, generous test. Fast charging from 30% to 80% takes 30 minutes."
+  },
+  {
+   "name": "Ultra X 4WD",
+   "price": 169500,
+   "vat_incl": true,
+   "price_source": "https://uae.yallamotor.com/new-cars/riddara/prices",
+   "battery_kwh": 86,
+   "range_km": {
+    "value": 455,
+    "cycle": "NEDC"
+   },
+   "dc_kw": 100,
+   "f": {
+    "pano_roof": true,
+    "vent_seats": true,
+    "hud": null,
+    "audio": "8 speakers"
+   },
+   "adds": [
+    "Larger 86 kWh battery",
+    "Six airbags instead of four",
+    "Adaptive cruise control",
+    "Cooled front seats",
+    "Panoramic roof",
+    "Eight speakers"
+   ],
+   "note": "The bigger battery adds only about 20 km in summer. A listing site mentions a head-up display without confirming it, so check the car."
+  }
+ ],
+ "refs": {
+  "ac_kw": {
+   "url": "https://thailand.riddara.com/en/riddara-rd6",
+   "note": "Sources disagree on home charging speed for the UAE car, so ask the dealer."
+  },
+  "warranty": {
+   "url": "https://www.riddara.ae/en/fleet-sales",
+   "note": "The official UAE site gives 5 years or 150,000 km, but a launch report said 4 years or 100,000 km, so get it in writing."
+  }
+ },
+ "warranty": {
+  "years": 5,
+  "km": 150000,
+  "text": "Up to 5 years or 150,000 km, whichever comes first"
+ },
+ "summary": "An electric pickup for people who drive mostly in town and can charge at home or work. It is quicker than its closest rivals and can power tools from its battery. Expect only about 290 to 310 km in summer, and less when towing.",
+ "good": [
+  "Reaches 100 km/h in 4.5 seconds",
+  "Tows up to 3,000 kg",
+  "Four-wheel drive with 221 mm of clearance",
+  "Powers tools and appliances from its battery",
+  "Extra 70-litre boot under the bonnet"
+ ],
+ "bad": [
+  "Only about 290 to 310 km in summer",
+  "No crash test found",
+  "Costs far more than the average pickup",
+  "Only four airbags on the Air",
+  "Warranty terms differ between sources"
+ ]
+}

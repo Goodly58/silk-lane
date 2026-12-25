@@ -1,0 +1,121 @@
+{
+ "id": "icaur-03t",
+ "brand": "icaur",
+ "name": "iCAUR 03T REEV",
+ "url": "https://icaurdubai.ae/en/product/03t/",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "EREV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026",
+ "price_aed": {
+  "from": 134999,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://icaurdubai.ae/en/financing-calculator/",
+  "note": "This is the cash price of the Dubai dealer, with VAT included."
+ },
+ "trims": [
+  "Luxury AWD"
+ ],
+ "battery_kwh": [
+  34.31
+ ],
+ "range_km": {
+  "value": 171,
+  "cycle": "NEDC"
+ },
+ "ev_range_km": 171,
+ "ev_cycle": "NEDC",
+ "total_range_km": 801,
+ "fuel_tank_l": 45,
+ "fuel_l100": 6.7,
+ "dc_kw": 60,
+ "v800": null,
+ "ac_kw": 6.6,
+ "power_hp": 422,
+ "torque_nm": 505,
+ "accel_0_100": 5.5,
+ "drive": "AWD",
+ "dims": {
+  "l": 4503,
+  "w": 1950,
+  "h": 1815,
+  "wb": 2783
+ },
+ "boot_l": 450,
+ "frunk_l": null,
+ "ground_mm": 225,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "8 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "The dealer's guide says 171 km of electric range and its website says 144 km, because they use different tests. Boot size and charging speed come from the Saudi car with the same battery.",
+ "sources": [
+  "https://icaurdubai.ae/en/product/03t/",
+  "https://icaurdubai.ae/wp-content/uploads/2026/11/03T-Brochure.pdf",
+  "https://icaurdubai.ae/en/financing-calculator/",
+  "https://www.icauruae.com/model/icaur-03t/",
+  "https://icaurdubai.ae/en/blog/buying-guides/everything-about-the-icaur-03t-reev-range-performance-technology-and-uae-driving/",
+  "https://www.icauruae.com/blogs/icaur-marinamall-new-showroom-opening-abudhabi/",
+  "https://www.asianmotors.com.sa/iCAUR03TREEV.html",
+  "https://www.dubicars.com/news/icaur-sharjah-showroom-galadari-brothers.html"
+ ],
+ "variants": [
+  {
+   "name": "Luxury AWD",
+   "price": 134999,
+   "vat_incl": true,
+   "price_source": "https://icaurdubai.ae/en/financing-calculator/",
+   "f": {},
+   "adds": [],
+   "note": "The dealer quotes about 20 minutes to charge from 30% to 80% on a fast charger."
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://www.dubicars.com/news/icaur-sharjah-showroom-galadari-brothers.html",
+   "note": "It was listed at the Dubai showroom in June 2026, but the exact month sales began is not published."
+  },
+  "fuel_l100": {
+   "url": "https://icaurdubai.ae/wp-content/uploads/2026/11/03T-Brochure.pdf",
+   "note": "This is with a low battery, and the test is not named."
+  }
+ },
+ "summary": "A short five-seat SUV for drivers who want four-wheel drive and mostly electric commuting. It has 225 mm of ground clearance, 422 hp and about 120 km of electric range in summer. No crash test was found, and the cheaper Jaecoo J7 SHS has one if you can do without four-wheel drive.",
+ "good": [
+  "Four-wheel drive with 225 mm ground clearance",
+  "Reaches 100 km/h in 5.5 seconds",
+  "About 120 km on electricity in summer",
+  "Battery covered for 8 years or 200,000 km",
+  "Five service centres in the UAE"
+ ],
+ "bad": [
+  "No crash test found",
+  "Boot of 450 litres, smaller than average",
+  "No head-up display",
+  "Brand has sold cars here for under a year"
+ ]
+}

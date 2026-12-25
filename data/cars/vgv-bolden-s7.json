@@ -1,0 +1,121 @@
+{
+ "id": "vgv-bolden-s7",
+ "brand": "vgv",
+ "name": "Sinotruk Bolden S7 Passenger",
+ "url": "https://www.vgvuae.com/cyx.html",
+ "body": "Pickup",
+ "size": "Large",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-10",
+ "price_aed": {
+  "from": 105000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://autolevel.ae/search/sinotruk/",
+  "note": "This is an asking price from the seller AutoLevel for new 2025 trucks made for the Gulf, so check what is left."
+ },
+ "trims": [
+  "Luxury 4WD"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 80,
+ "fuel_l100": null,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 188,
+ "torque_nm": 420,
+ "accel_0_100": null,
+ "drive": "AWD",
+ "dims": {
+  "l": 5365,
+  "w": 1945,
+  "h": 1890,
+  "wb": 3230
+ },
+ "boot_l": null,
+ "frunk_l": null,
+ "ground_mm": 220,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "8 speakers",
+  "awd": true,
+  "diff_lock": true,
+  "offroad_modes": false
+ },
+ "note": "It has no locks for the front or rear axle, only the centre one. The warranty is advertised as five years plus five more, so ask what the second five depend on.",
+ "sources": [
+  "https://www.vgvuae.com/cyx.html",
+  "https://www.mysinotruk.ae/models/bolden-s7-passenger",
+  "https://www.mysinotruk.ae/assets/brochure/bolden-passenger-spec.pdf",
+  "https://www.mysinotruk.ae/assets/brochure/bolden-passenger-brochure.pdf",
+  "https://autolevel.ae/search/sinotruk/",
+  "https://autolevel.ae/listing/brand-new-2025-bolden-s7-passenger-volcanic-grey/",
+  "https://truckandfleetme.com/magazines/sinotruk-enters-uae-lcv-and-car-market-via-vgv/"
+ ],
+ "variants": [
+  {
+   "name": "Luxury 4WD",
+   "price": 105000,
+   "vat_incl": null,
+   "price_source": "https://autolevel.ae/listing/brand-new-2025-bolden-s7-passenger-volcanic-grey/",
+   "f": {},
+   "adds": [],
+   "note": "The only trim with a confirmed UAE price. It is a double cab with two-zone air conditioning."
+  }
+ ],
+ "warranty": {
+  "years": 5,
+  "km": null,
+  "text": "5 years, with 5 more on some terms. The distance limit is not published, so get the terms in writing."
+ },
+ "refs": {
+  "uae_launch": {
+   "url": "https://truckandfleetme.com/magazines/sinotruk-enters-uae-lcv-and-car-market-via-vgv/",
+   "note": "The date is not exact, but the UAE dealer's site showed this pickup by 10 November 2024."
+  }
+ },
+ "summary": "A four-wheel-drive diesel pickup for buyers who want comfort, with cooled seats and a surround camera. It also has an eight-speed automatic and six airbags for AED 105,000. The brand may not last here, and the diesel Great Wall Poer costs AED 89,145 from a brand more likely to stay.",
+ "good": [
+  "Cooled seats and two-zone air conditioning",
+  "Surround camera for parking a 5.37-metre truck",
+  "Four-wheel drive with a centre lock",
+  "Six airbags",
+  "220-volt socket in the rear"
+ ],
+ "bad": [
+  "High risk of the brand leaving the UAE",
+  "No crash test found",
+  "Less power than the average pickup",
+  "Costs more than the average pickup",
+  "Fuel use and CarPlay not confirmed"
+ ],
+ "diesel": true
+}

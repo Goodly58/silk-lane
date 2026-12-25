@@ -1,0 +1,141 @@
+{
+ "id": "kaiyi-x3-pro",
+ "brand": "kaiyi",
+ "name": "Kaiyi X3 Pro",
+ "url": "https://www.kaiyi.ae/models/x3-pro",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-02",
+ "price_aed": {
+  "from": 62000,
+  "to": 65000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.dubicars.com/news/2026-kaiyi-x7-x3-pro-price-reveal-new-showroom-dubai.html",
+  "note": "These are launch prices for the 2026 model reported by UAE car sites. Older guides start lower."
+ },
+ "trims": [
+  "1.5T Luxury",
+  "1.5T Flagship"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 51,
+ "fuel_l100": 8.0,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 154,
+ "torque_nm": 230,
+ "accel_0_100": 8,
+ "drive": "FWD",
+ "dims": {
+  "l": 4400,
+  "w": 1831,
+  "h": 1653,
+  "wb": 2632
+ },
+ "boot_l": 360,
+ "frunk_l": 0,
+ "ground_mm": 158,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": false,
+  "aa": false,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "4 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "Your phone connects through an app called Carbit instead of CarPlay. The dealer's page labels the power wrongly, and the matching export engine makes 154 hp.",
+ "sources": [
+  "https://www.kaiyi.ae/models/x3-pro",
+  "https://www.kaiyi.ae/downloads/KAIYI%20X3%20Pro%20Specs.pdf",
+  "https://www.prnewswire.co.uk/news-releases/kaiyi-auto-brand-is-launched-in-the-uae-under-the-burj-khalifa-302054767.html",
+  "https://www.dubicars.com/news/2026-kaiyi-x7-x3-pro-price-reveal-new-showroom-dubai.html",
+  "https://www.zigwheels.ae/new-cars/kaiyi/x3-pro/specifications",
+  "https://arion.ae/kaiyi/",
+  "https://arion.ae/inventory/",
+  "https://www.drivearabia.com/carprices/uae/kaiyi/kaiyi-x3-pro/2026/",
+  "https://www.kaiyi.ly/Kaiyi-X3-Pro.php?lan=En",
+  "https://www.auto-data.net/en/kaiyi-x3-pro-1.5t-147hp-cvt-55911",
+  "https://carprices.ae/brands/kaiyi/2026/x3-pro"
+ ],
+ "variants": [
+  {
+   "name": "1.5T Luxury",
+   "price": 62000,
+   "vat_incl": null,
+   "price_source": "https://www.dubicars.com/news/2026-kaiyi-x7-x3-pro-price-reveal-new-showroom-dubai.html",
+   "f": {},
+   "adds": [],
+   "note": "Older UAE guides still show AED 57,000 for it, which was the price before the update."
+  },
+  {
+   "name": "1.5T Flagship",
+   "price": 65000,
+   "vat_incl": null,
+   "price_source": "https://www.dubicars.com/news/2026-kaiyi-x7-x3-pro-price-reveal-new-showroom-dubai.html",
+   "f": {
+    "pano_roof": true,
+    "cam360": true,
+    "audio": "6 speakers"
+   },
+   "adds": [
+    "Side airbags",
+    "360 degree camera",
+    "Panoramic roof",
+    "LED headlights",
+    "Two more speakers"
+   ],
+   "note": "It costs little more, so take this one."
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://www.auto-data.net/en/kaiyi-x3-pro-1.5t-147hp-cvt-55911",
+   "note": "Figure for the export car with the same body. One UAE car site shows three different numbers on different pages."
+  },
+  "fuel_l100": {
+   "url": "https://carprices.ae/brands/kaiyi/2026/x3-pro",
+   "note": "The test is not named. A Chinese test gives 7.4 litres for the same engine and the Russian figure is 7.8."
+  }
+ },
+ "summary": "A small petrol SUV with a turbo engine, for buyers with about AED 65,000 to spend. The Flagship costs AED 3,000 more than the Luxury and adds a panoramic roof, surround camera and side airbags. It has no Apple CarPlay and we found no crash test. The MG ZS has CarPlay and a crash test, from about AED 59,500.",
+ "good": [
+  "Quicker than a Jaecoo J5 or Changan CS35 Plus",
+  "Arabic on the displays",
+  "Panoramic roof and surround camera on the Flagship",
+  "Keyless entry and 18-inch wheels"
+ ],
+ "bad": [
+  "No crash test found",
+  "No Apple CarPlay or Android Auto",
+  "No side airbags on the Luxury",
+  "Only one service centre in the UAE",
+  "Boot of 360 litres, smaller than average"
+ ]
+}

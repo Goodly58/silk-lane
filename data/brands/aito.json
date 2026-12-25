@@ -1,0 +1,132 @@
+{
+ "id": "aito",
+ "name": "AITO",
+ "group": "Seres Group, a private carmaker listed in Shanghai and Hong Kong. Huawei handed the design, sales and service of AITO over to Seres in September 2026",
+ "ownership": "private",
+ "founded": 2021,
+ "global_sales_2025": 420000,
+ "sales_2026_ytd": "AITO sold 21,326 cars in November 2026, 58.7% fewer than a year earlier and the second month in a row with a fall of about half. Its owner Seres sold 305,535 electric and plug-in cars from January to November, 25.7% fewer than a year earlier.",
+ "countries": 2,
+ "markets_note": "China is its main market, and the UAE became its first market abroad on 28 November 2026. Nearby Middle East countries are planned, and Europe is confirmed for autumn 2027.",
+ "financial_health": [
+  "2026-12: Seres blamed the 58.7% fall in AITO sales in November on a very strong 2025 and on the move out of Huawei's shops.",
+  "2026-10: Seres made a net profit of 1.42 billion yuan in the third quarter, while revenue fell 41.7% year on year to 28.08 billion yuan.",
+  "2026-10: A news report says AITO cars for other countries will use driver assistance, cabin and chassis technology from Bosch.",
+  "2026-09: Seres took over the design, brand, sales and service of AITO from Huawei, and the two signed a new five-year deal.",
+  "2026-03: Seres made a net profit of 5.96 billion yuan in 2025, almost the same as in 2024, but profit fell 66% in the last quarter.",
+  "2025: AITO sold more than 420,000 cars, including over 150,000 of the M8 and over 110,000 of the M9."
+ ],
+ "exit_risk": 3,
+ "exit_risk_why": [
+  "Its owner Seres made a profit of 5.96 billion yuan in 2025.",
+  "Sales in China were about 58% lower in November 2026 than a year earlier.",
+  "Huawei is stepping back, and cars for other countries will move to Bosch technology.",
+  "The UAE is its first market outside China.",
+  "Its dealer belongs to Abu Dhabi Motors and also sells the rival brand Voyah."
+ ],
+ "uae": {
+  "distributor": "Performance Plus Motors, part of the Abu Dhabi Motors group, which also sells Voyah",
+  "since": "2026-11",
+  "showrooms": 2,
+  "service_centres": 1,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "warranty_vehicle": {
+   "years": 4,
+   "km": 100000,
+   "text": "4 years or 100,000 km from the day of delivery. Replacement parts have 1 year or 10,000 km.",
+   "extra": [
+    {
+     "label": "Replacement parts",
+     "years": 1,
+     "km": 10000
+    }
+   ]
+  },
+  "warranty_battery": {
+   "years": 8,
+   "km": 160000,
+   "text": "8 years or 160,000 km on the main battery, the motors and the electric drive."
+  },
+  "service_plan": null,
+  "roadside": "Help at any hour across the UAE, with towing, tyres, fuel, jump starts, lockouts and desert recovery. The dealer does not say for how many years.",
+  "home_charger": null,
+  "offers": "No offers were running on 11 December 2026, according to the dealer's website.",
+  "ota_updates": "yes",
+  "ota_note": "Cars sold here use driver assistance software from Huawei, but later cars for other countries will use Bosch technology, so long-term software support is not proven. The dealer also lists remote checks of the car.",
+  "carplay": "unknown",
+  "android_auto": "unknown",
+  "arabic_ui": "yes",
+  "app": "The My AITO app for iPhone and Android controls the climate, windows and seats, and can unlock and park the car. It also shows trip reports and books services.",
+  "website": "https://aitoppm.com"
+ },
+ "resale_evidence": [
+  "2026-12: Imported new AITO 9 cars, built for China and called M9 there, were advertised at AED 264,500 to AED 357,575.",
+  "2026-12: The AITO 9 from the official dealer was reported at AED 440,000.",
+  "2026-12: Seven used 2025 AITO cars, mostly private imports, were advertised at AED 135,000 to AED 295,999.",
+  "2026-12: Two dealers' adverts for the M9 built for China averaged AED 380,000 on the car site DubiCars.",
+  "2026-12: The official dealer's page for approved used cars was empty.",
+  "The AITO 9 sold here is the first generation of the M9, and the second is already on sale in China."
+ ],
+ "reliability_evidence": [
+  "2026: The M5 and the M9 each won their class in J.D. Power China's quality study of new electric and plug-in cars.",
+  "2025: AITO came first in J.D. Power China's quality ranking of electric and plug-in car brands.",
+  "2024: The electric M9 scored 93.9% in China's own crash test, a record at that time under its 2021 rules.",
+  "We found no recall of the M5 or M9 online, but we did not check China's official recall list.",
+  "The UAE has one service centre, in Dubai, and a parts centre in Jebel Ali, with more service promised soon."
+ ],
+ "pros": [
+  "1,191 km total WLTP range on the AITO 9",
+  "Highway driving assistance that works in the UAE",
+  "Voice control in Arabic and English",
+  "Strong quality scores in China",
+  "Its owner made a profit in 2025",
+  "Sold by a big local dealer group"
+ ],
+ "cons": [
+  "Only four years of warranty on the car",
+  "A newer AITO 9 already sells in China",
+  "No prices on the official website",
+  "Imported cars are far cheaper",
+  "Sales in China have fallen by about half",
+  "Only one service centre in the UAE"
+ ],
+ "sources": [
+  "https://aitoppm.com/",
+  "https://aitoppm.com/model/aito-9/",
+  "https://aitoppm.com/model/aito-5/",
+  "https://aitoppm.com/services/",
+  "https://aitoppm.com/find-us/",
+  "https://aitoppm.com/offers/",
+  "https://aitoppm.com/aito-app/",
+  "https://aitoppm.com/pre-owned/",
+  "https://www.drivearabia.com/news/2026/12/01/aito-makes-its-uae-debut-with-performance-plus-motors/",
+  "https://en.prnasia.com/releases/apac/aito-begins-deliveries-in-the-uae-advancing-global-expansion-through-localisation-558543.shtml",
+  "https://cnevpost.com/2026/11/30/aito-enters-uae-with-2-suvs/",
+  "https://cnevpost.com/2026/10/21/aito-use-bosch-inside-tech-overseas-models/",
+  "https://cnevpost.com/2026/10/01/huawei-seres-sign-5-year-deal-upgrade-aito/",
+  "https://en.seres.cn/en-company-news/1382.html",
+  "https://finance.sina.com.cn/tech/digi/2026-03-30/doc-inhsuvas6234533.shtml",
+  "https://el7.ai/en/news/2026-10-30-seres-returns-to-profitability-in-q3-2026-as-aito-m9-sales-surge",
+  "https://post.smzdm.com/p/al34ngeg/",
+  "https://finance.sina.com.cn/roll/2026-12-02/doc-inkauaaz2511431.shtml",
+  "https://china.jdpower.com/press-releases/2026-china-new-energy-vehicle-initial-quality-study-nev-iqs",
+  "https://carnewschina.com/2026/01/31/2025-j-d-power-nev-quality-ranking-byd-below-average-tesla-and-aito-in-top-3/",
+  "https://carnewschina.com/2024/07/15/aito-m9-from-huawei-seres-becomes-the-safest-car-in-china/",
+  "https://uae.yallamotor.com/new-cars/aito/9",
+  "https://www.dubicars.com/uae/new/aito",
+  "https://en.wikipedia.org/wiki/AITO_(marque)"
+ ],
+ "calib": {
+  "flagship": "aito-9",
+  "group_short": "Seres Group, which works with Huawei",
+  "dealer_short": "Performance Plus Motors",
+  "resale": 3.0,
+  "resale_why": "It is new here, and imported AITO 9s are listed at AED 265,000 to AED 380,000, against a reported AED 440,000 at the dealer.",
+  "reliability": 6.0,
+  "reliability_why": "The M5 and M9 won their classes in J.D. Power China's 2026 quality study, and we found no recalls.",
+  "bottom_line": "Good for buyers who want a luxury SUV with Huawei technology, Arabic menus and highway driving assistance. The main worry is the short 4-year warranty, and the AITO 9 is an older generation at a high price."
+ }
+}

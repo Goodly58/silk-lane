@@ -1,0 +1,194 @@
+{
+ "id": "maxus-t70",
+ "brand": "maxus",
+ "name": "Maxus T70",
+ "url": "https://maxus.ae/PICKUP/T70",
+ "body": "Pickup",
+ "size": "Full-size",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": null,
+ "price_aed": {
+  "from": 73900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.zigwheels.ae/new-cars/maxus/t70",
+  "note": "Two car sites give the same starting price for the diesel, but the petrol price is missing and it is not clear whether VAT is included."
+ },
+ "trims": [
+  "2.0 diesel Deluxe 4x2 AT",
+  "2.0 diesel Deluxe 4x4 AT",
+  "2.0T petrol double cab 4x2 AT",
+  "2.0T petrol double cab 4x4 AT"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 75,
+ "fuel_l100": null,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 161,
+ "torque_nm": 375,
+ "accel_0_100": null,
+ "drive": "RWD",
+ "dims": {
+  "l": 5365,
+  "w": 1900,
+  "h": 1814,
+  "wb": 3155
+ },
+ "boot_l": null,
+ "frunk_l": 0,
+ "ground_mm": 215,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "4 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "One car site lists phone mirroring, but the UAE sheet confirms only Bluetooth and USB. The dealer also mentions a single cab without giving its details.",
+ "sources": [
+  "https://maxus.ae/PICKUP/T70",
+  "https://maxus.ae/Static/pdf/T70.pdf",
+  "https://www.zigwheels.ae/new-cars/maxus/t70",
+  "https://motorclash.com/cars/maxus-t70/",
+  "https://carprices.ae/brands/maxus/2026/t70/delux-4wd",
+  "https://uae.yallamotor.com/new-cars/maxus/t70-pro/2026/2-0t-dc-diesel-4x2-at",
+  "http://web.archive.org/web/20260817194114/http://www.maxus.ae/PICKUP/T70"
+ ],
+ "variants": [
+  {
+   "name": "2.0 diesel Deluxe 4x2 AT",
+   "price": 73900,
+   "vat_incl": null,
+   "price_source": "https://www.zigwheels.ae/new-cars/maxus/t70",
+   "adds": [],
+   "note": "It has leather seats, air conditioning and rear parking sensors. Check whether the advertised starting price is for this trim or the four-wheel-drive one."
+  },
+  {
+   "name": "2.0 diesel Deluxe 4x4 AT",
+   "price": 73900,
+   "vat_incl": null,
+   "price_source": "https://carprices.ae/brands/maxus/2026/t70/delux-4wd",
+   "drive": "AWD",
+   "f": {
+    "awd": true,
+    "diff_lock": true
+   },
+   "adds": [
+    "Four-wheel drive",
+    "Locking differential"
+   ],
+   "note": "A car site shows the same price as for two-wheel drive. Ask the dealer what four-wheel drive really adds to the bill."
+  },
+  {
+   "name": "2.0T petrol double cab 4x2 AT",
+   "price": null,
+   "vat_incl": null,
+   "price_source": null,
+   "power_hp": 257,
+   "torque_nm": 410,
+   "dims": {
+    "l": 5365,
+    "w": 1900,
+    "h": 1820,
+    "wb": 3155
+   },
+   "adds": [
+    "257 hp turbo petrol engine",
+    "Reversing camera",
+    "Keyless start"
+   ],
+   "note": "This trim drives two wheels only. It has three road modes and a payload of 1,125 kg.",
+   "unknown": [
+    "ground_mm"
+   ]
+  },
+  {
+   "name": "2.0T petrol double cab 4x4 AT",
+   "price": null,
+   "vat_incl": null,
+   "price_source": null,
+   "drive": "AWD",
+   "power_hp": 257,
+   "torque_nm": 410,
+   "dims": {
+    "l": 5365,
+    "w": 1900,
+    "h": 1820,
+    "wb": 3155
+   },
+   "f": {
+    "awd": true,
+    "diff_lock": true
+   },
+   "adds": [
+    "Four-wheel drive",
+    "Locking rear differential"
+   ],
+   "note": "The payload is 1,085 kg, and it has 17-inch alloy wheels.",
+   "unknown": [
+    "ground_mm"
+   ]
+  }
+ ],
+ "warranty": {
+  "years": 5,
+  "km": null,
+  "text": "5 years. Ask about the km limit"
+ },
+ "refs": {
+  "fuel_tank_l": {
+   "url": "https://uae.yallamotor.com/new-cars/maxus/t70-pro/2026/2-0t-dc-diesel-4x2-at"
+  },
+  "price_vat": {
+   "url": "http://web.archive.org/web/20260817194114/http://www.maxus.ae/PICKUP/T70",
+   "note": "This comes from an older copy of the dealer's page, as the current page shows only a monthly instalment."
+  },
+  "warranty": {
+   "url": "https://maxus.ae/PICKUP/T70",
+   "note": "The km limit is not published."
+  }
+ },
+ "summary": "A diesel or petrol work pickup with an eight-speed automatic, for buyers who want local service more than gadgets. Six UAE service centres are its main strength. Phone support and safety equipment are thinly documented, so compare the Great Wall Poer, which costs more but does better in several areas.",
+ "good": [
+  "Six service centres in the UAE",
+  "Eight-speed automatic gearbox",
+  "Diesel or turbo petrol engine",
+  "Locking rear differential with four-wheel drive",
+  "Air vents for the rear seats"
+ ],
+ "bad": [
+  "No crash test found",
+  "Only front airbags listed",
+  "CarPlay and Android Auto not confirmed",
+  "The warranty's km limit is not published",
+  "No clear price for the petrol trims"
+ ]
+}

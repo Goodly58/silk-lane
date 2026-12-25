@@ -1,0 +1,140 @@
+{
+ "id": "forthing-s7-reev",
+ "brand": "forthing",
+ "name": "Forthing S7 REEV",
+ "url": "https://www.forthing-uae.com/en/forthing_s7-reev.html",
+ "body": "Sedan",
+ "size": "Large",
+ "powertrain": "EREV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-10",
+ "price_aed": {
+  "from": 119900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.forthing-uae.com/",
+  "note": "The dealer's advert says this price includes VAT."
+ },
+ "trims": [
+  "Exclusive"
+ ],
+ "battery_kwh": [
+  28.4
+ ],
+ "range_km": {
+  "value": 168,
+  "cycle": "WLTC"
+ },
+ "ev_range_km": 168,
+ "ev_cycle": "WLTC",
+ "total_range_km": 1250,
+ "fuel_tank_l": 45,
+ "fuel_l100": 5.3,
+ "dc_kw": null,
+ "v800": null,
+ "ac_kw": 6.6,
+ "power_hp": 207,
+ "torque_nm": 310,
+ "accel_0_100": 7.5,
+ "drive": "RWD",
+ "dims": {
+  "l": 4935,
+  "w": 1915,
+  "h": 1495,
+  "wb": 2915
+ },
+ "boot_l": 540,
+ "frunk_l": null,
+ "ground_mm": 140,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": null,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": null,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "8 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "Most figures come from export cars sold in Egypt and Chile. Confirm the battery, the driven wheels and the cameras for the UAE car before you order.",
+ "sources": [
+  "https://www.forthing-uae.com/en/forthing_s7-reev.html",
+  "https://www.forthing-uae.com/",
+  "https://motorclash.com/offer/s7-reev-pre-sale-starting-at-aed-119900-vat-included/",
+  "https://drive-ev.ae/cars/forthing-s7-reev/",
+  "https://forthing-egypt.com/brochure/S7-REEV-Brochure.pdf",
+  "https://d225s1cqe3bdch.cloudfront.net/media/make/Forthing/S7_REEV_2027/brochure-NSMvAN.pdf",
+  "https://www.hyp-mobility.com/Forthing/S7-REEV/Exclusive/HYP001845",
+  "https://www.khaleejtimes.com/kt-network/forthing-hosts-landmark-gala-showcases-new-models-and-ramadan-offers",
+  "https://www.forthing-uae.com/en/newsroom.html",
+  "https://forthingindumotora.cl/content/dam/forthing/general/fichas-tecnicas/Ficha%20T%C3%A9cnica%20-%20Forthing%20S7.pdf",
+  "https://data.carnewschina.com/database/dongfeng-forthing/star-ocean-s7/2025/params"
+ ],
+ "variants": [
+  {
+   "name": "Exclusive",
+   "price": 119900,
+   "vat_incl": true,
+   "price_source": "https://www.forthing-uae.com/",
+   "f": {},
+   "adds": [],
+   "note": "This is the only trim listed. A 1.5-litre petrol engine works as a generator."
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://www.forthing-uae.com/en/newsroom.html",
+   "note": "It appeared on the dealer's site with a price between mid-September and early October 2025."
+  },
+  "ground_mm": {
+   "url": "https://forthingindumotora.cl/content/dam/forthing/general/fichas-tecnicas/Ficha%20T%C3%A9cnica%20-%20Forthing%20S7.pdf",
+   "note": "This is the official Chilean figure without a load, and the maker's manual gives 115 mm fully loaded."
+  },
+  "accel_0_100": {
+   "url": "https://forthingindumotora.cl/content/dam/forthing/general/fichas-tecnicas/Ficha%20T%C3%A9cnica%20-%20Forthing%20S7.pdf",
+   "note": "This comes from the official Chilean sheet for a car with the same power and battery."
+  },
+  "fuel_l100": {
+   "url": "https://forthingindumotora.cl/content/dam/forthing/general/fichas-tecnicas/Ficha%20T%C3%A9cnica%20-%20Forthing%20S7.pdf",
+   "note": "This is worked out from the Chilean sheet, which does not name the test."
+  },
+  "f.cam360": {
+   "url": "https://d225s1cqe3bdch.cloudfront.net/media/make/Forthing/S7_REEV_2027/brochure-NSMvAN.pdf",
+   "note": "This comes from an export brochure, so check it on the UAE car."
+  },
+  "f.hud": {
+   "url": "https://data.carnewschina.com/database/dongfeng-forthing/star-ocean-s7/2025/params",
+   "note": "Neither the Chinese sheet nor the export brochure lists a head-up display."
+  }
+ },
+ "summary": "A large sedan for high-mileage drivers on a budget, electric for the commute with petrol for long trips. It covers about 134 km on electricity in summer and about 1,125 km in all. The Dongfeng 007 almost matches that electric range for AED 10,000 less and has a crash rating.",
+ "good": [
+  "About 1,125 km in all in summer",
+  "About 134 km on electricity in summer",
+  "Boot of 540 litres, large for a sedan",
+  "About 5.3 litres per 100 km on petrol"
+ ],
+ "bad": [
+  "No crash test found",
+  "Fast-charging speed is not confirmed",
+  "Camera equipment is unclear",
+  "In the UAE only since 2023, little resale history",
+  "Car warranty for this model not confirmed"
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "id": "soueast-s06-dm",
+ "brand": "soueast",
+ "name": "Soueast S06 DM",
+ "url": "https://soueastuae.com/s06",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "PHEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-01",
+ "price_aed": {
+  "from": 109900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/soueast/soueast-s06dm/2027/",
+  "note": "This is a starting price from a UAE car site for the 2027 model year."
+ },
+ "trims": [
+  "1.5DT + 1DHT"
+ ],
+ "battery_kwh": [
+  19.43
+ ],
+ "range_km": {
+  "value": 114,
+  "cycle": "NEDC"
+ },
+ "ev_range_km": 114,
+ "ev_cycle": "NEDC",
+ "total_range_km": 1000,
+ "fuel_tank_l": 57,
+ "fuel_l100": 4.9,
+ "dc_kw": 40,
+ "v800": false,
+ "ac_kw": 6.6,
+ "power_hp": 355,
+ "torque_nm": 530,
+ "accel_0_100": 6,
+ "drive": "FWD",
+ "dims": {
+  "l": 4616,
+  "w": 1908,
+  "h": 1690,
+  "wb": 2720
+ },
+ "boot_l": null,
+ "frunk_l": null,
+ "ground_mm": 190,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "Sony, 9 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The electric range of 114 km comes from an older, generous test, so expect less in daily use. The acceleration time comes from a car site, not from Soueast.",
+ "sources": [
+  "https://soueastuae.com/s06",
+  "https://soueastuae.com/front-asset/brochure/Brochure-S06DM.pdf",
+  "https://soueastuae.com/blog/elite-group-holding-unveils-soueast-motor-in-the-uae-redefining-the-future-of-mobility",
+  "https://www.drivearabia.com/carprices/uae/soueast/soueast-s06dm/2027/",
+  "https://soueastuae.com/blog/best-hybrid-suv-cars-uae",
+  "https://www.dubicars.com/new-cars/soueast/s06/dm-15t"
+ ],
+ "variants": [
+  {
+   "name": "1.5DT + 1DHT",
+   "price": 109900,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/soueast/soueast-s06dm/2027/",
+   "f": {},
+   "adds": [],
+   "note": "This is the only trim in the UAE, and it uses the European type of fast charging plug."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://soueastuae.com/front-asset/brochure/Brochure-S06DM.pdf",
+   "note": "This is with the battery empty, while a UAE car site says 5.7 litres without naming the test."
+  },
+  "ground_mm": {
+   "url": "https://www.dubicars.com/new-cars/soueast/s06/dm-15t",
+   "note": "This is without a load, and Soueast's table for the S06 gives 160 mm with one."
+  }
+ },
+ "summary": "A powerful plug-in hybrid SUV for drivers who charge at home and enjoy quick acceleration. It reaches 100 km/h in 6 seconds, supports fast charging and can power appliances from its battery. We found no crash test, so also see the Jaecoo J7 SHS, which has five stars and costs AED 5,000 more.",
+ "good": [
+  "Reaches 100 km/h in 6 seconds",
+  "About 80 km on electricity in summer",
+  "Fast charging at up to 40 kW",
+  "Powers appliances at up to 3.3 kW",
+  "Cooled seats and Sony sound system"
+ ],
+ "bad": [
+  "No crash test found",
+  "Boot size is not published",
+  "Battery warranty for this model is unconfirmed",
+  "Shorter than the average SUV"
+ ]
+}

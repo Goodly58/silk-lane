@@ -1,0 +1,53 @@
+---
+/** Warranty and service: how long each part is covered, and who looks after the car here. */
+import { ArrowRight, TriangleAlert } from 'lucide-react';
+import { phrase, sentence } from '@/features/brands/plain';
+import { answer } from '@/lib/engine';
+import { listOf, num, plural } from '@/lib/format';
+import { brandUrl, url } from '@/lib/pictures';
+import type { Car } from '@/lib/types';
+import { coverBars, termWords } from './cover';
+interface Props { car: Car }
+const { car } = Astro.props;
+const b = car.brand, u = b.uae || {}, name = b.name.replace(/ \(.*/, '');
+const grey = car.status === 'grey', electric = (car.trims ?? [car]).some((t) => t.pt !== 'ICE');
+// a private import is not covered by the brand's own dealer here, so its bars would mislead
+const official = !grey || /dealer warranty/i.test(u.warranty_vehicle?.text || ''), { bars, warning } = official ? coverBars(car) : { bars: [], warning: null };
+const longest = Math.max(8, ...bars.map((x) => x.years));
+const shows = num(u.showrooms), centres = num(u.service_centres), places = u.emirates ?? [];
+const where = [shows ? plural(shows, 'showroom') : '', centres ? plural(centres, 'service centre') : ''].filter(Boolean);
+/** The first full thought of a longer note. Never stops inside brackets or after "e.g.". */
+const short = (s?: string | null) => {
+  const t = sentence(s).replace(/(\d) h\b/g, '$1 hours');
+  for (const m of t.matchAll(/[.;](?=\s)/g)) {
+    const head = t.slice(0, m.index);
+    if (m.index >= 40 && !/e\.g$/.test(head) && head.split('(').length === head.split(')').length) return `${head}.`;
+  }
+  return t;
+};
+const ota = { yes: 'Yes, the car updates itself over the air here.', some: 'Partly.', no: 'No. Updates are done at the service centre.', unknown: 'Not confirmed for UAE cars.' }[answer(u.ota_updates)];
+const unsaid = (s?: string | null) => !s || /^(null|none published|not (stated|published)|n\/a)\b/i.test(s.trim());
+const facts: [string, string][] = [
+  [!grey ? 'Dealer' : official ? 'Seller' : 'Official dealer', unsaid(u.distributor) ? 'None in the UAE.' : grey && !official ? `${sentence(u.distributor)} It did not sell this car, so it may not service it.` : sentence(u.distributor)],
+  ...(where.length ? [['Where', `${listOf(where)}${places.length ? ` in ${listOf(places)}` : ''}.${centres === null && !grey ? ' The number of service centres is not published.' : ''}`] as [string, string]] : []),
+  ['Service plan', unsaid(u.service_plan) ? 'Not published. Ask what the first services cost.' : short(u.service_plan)],
+  ['Help on the road', unsaid(u.roadside) ? 'Not published. Ask before you sign.' : short(u.roadside)],
+  ['Software updates', `${ota}${u.ota_note && !/^(not stated|uae update policy unconfirmed)/i.test(u.ota_note) ? ` ${short(u.ota_note)}` : ''}`],
+  ...(electric && !unsaid(u.home_charger) ? [['Home charger', short(u.home_charger)] as [string, string]] : []),
+];
+const small = [u.warranty_vehicle?.text ? ['Terms for the car', phrase(u.warranty_vehicle.text)] : null, electric && u.warranty_battery?.text ? ['Terms for the battery', phrase(u.warranty_battery.text)] : null].filter((x): x is string[] => !!x);
+---
+<section class="section wrap" id="warranty" aria-labelledby="warranty-h">
+  <div class="section-head"><h2 id="warranty-h">Warranty and service</h2><p>{bars.length ? 'Each part is covered until the years or the distance run out, whichever comes first.' : 'We found no clear warranty for this car here. Ask for the full terms in writing before you pay.'}</p></div>
+  <div class="cover">
+    <div>
+      {grey && <p class="note-box"><TriangleAlert className="icon" aria-hidden /><span>This car is an import. {official ? 'Its warranty comes from the seller, not from the maker.' : `The ${name} warranty for UAE cars usually does not cover it.`} Get the terms in writing, and ask who does the repairs. <a href={url('/guide/imports/')}>What to know about imports</a></span></p>}
+      {bars.length > 0 && <ul class="years">{bars.map((x) => <li class:list={{ partial: x.partial }}><span>{x.label}</span><div class="bar-y" style={`--y:${(x.years / longest * 100).toFixed(1)}%`}><b>{plural(x.years, 'year')}</b><small>{x.km}</small></div></li>)}</ul>}
+      {warning && <p class="note-box"><TriangleAlert className="icon" aria-hidden /><span>{warning}</span></p>}
+      {!grey && termWords(u.warranty_vehicle) === null && <p class="note-box"><TriangleAlert className="icon" aria-hidden /><span>No years or km have been published for the car itself.</span></p>}
+      {small.length > 0 && !(grey && !official) && <dl class="terms">{small.map(([k, v]) => <div><dt>{k}</dt><dd>{v}.</dd></div>)}</dl>}
+      <div class="link-row"><a class="link" href={url('/guide/warranty/')}>What a warranty really covers<ArrowRight className="icon" aria-hidden /></a><a class="link" href={url('/guide/service-contract/')}>Is a service contract worth it?<ArrowRight className="icon" aria-hidden /></a></div>
+    </div>
+    <div><dl class="svc">{facts.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl><a class="link" href={brandUrl(b.id)}>More about {name}<ArrowRight className="icon" aria-hidden /></a></div>
+  </div>
+</section>

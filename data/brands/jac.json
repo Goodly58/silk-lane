@@ -1,0 +1,131 @@
+{
+ "id": "jac",
+ "name": "JAC",
+ "group": "Anhui Jianghuai Automobile Group, a Shanghai-listed carmaker controlled by the Chinese province of Anhui. Volkswagen bought half of its parent company in 2020",
+ "ownership": "state",
+ "founded": 1964,
+ "global_sales_2025": 384071,
+ "sales_2026_ytd": "JAC sold 319,308 vehicles from January to November 2026, 7.92% fewer than a year earlier, including 62,247 pickups. These are early company figures.",
+ "countries": 132,
+ "markets_note": "JAC says it sells cars and commercial vehicles in at least 132 countries and regions, and has 19 assembly plants abroad. Its 2025 total includes 149,038 passenger cars and 235,033 commercial vehicles.",
+ "financial_health": [
+  "2026-12: Sales fell 5.09% to 31,834 vehicles in November.",
+  "2026-12: From January to November, pickup sales rose 15.61% while SUV sales fell 27.80%.",
+  "2026-10: Revenue for the first nine months rose 11.33% to 34.37 billion yuan, and the loss narrowed from 1.43 billion yuan to 1.14 billion yuan.",
+  "2026-10: In the first nine months, the daily business used up 4.88 billion yuan more cash than it brought in.",
+  "2026-04: JAC lost 1.70 billion yuan in 2025, after 1.78 billion yuan in 2024, although revenue rose 10.35% to 46.48 billion yuan.",
+  "2026-04: Vehicle sales fell 4.72% in 2025."
+ ],
+ "exit_risk": 2,
+ "exit_risk_why": [
+  "The government of Anhui province controls it, and it has a large commercial vehicle business.",
+  "Al Habtoor has been the only UAE dealer since 2013, with branches in five emirates.",
+  "It lost money in 2024 and 2025, and its business used up cash in 2026.",
+  "SUV and sedan sales are falling, although pickups are doing better.",
+  "It added new models in the UAE in December 2025."
+ ],
+ "uae": {
+  "distributor": "Al Habtoor Motors, the only official dealer",
+  "since": "2013",
+  "showrooms": 8,
+  "service_centres": 7,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "warranty_vehicle": {
+   "years": 5,
+   "km": null,
+   "text": "5 years with no km limit on the advertised JS3, J7, JS4, JS6, JS6 Pro and RF8. Some models have other limits, so confirm the terms for your car or your company fleet.",
+   "unlimited": true
+  },
+  "warranty_battery": {
+   "years": 8,
+   "km": 200000,
+   "text": "A 2024 news report gives 8 years or 200,000 km for the battery of the electric E30X. Confirm the current cover with the dealer."
+  },
+  "service_plan": "The December 2026 offers include up to 2 years or 30,000 km of servicing on the JS3, J7, JS4 and JS6. The JS6 Pro gets up to 3 years or 50,000 km, and the RF8 up to 2 years or 45,000 km.",
+  "roadside": null,
+  "home_charger": "The E30X brochure lists a home cable with a UK plug for the Comfort trim and a smart charging box for the Flagship. It does not explain the installation terms.",
+  "offers": "In December 2026, monthly offers start at AED 680 for the JS3, AED 725 for the J7, AED 870 for the JS4 and AED 1,100 for the JS6. Cash offers start at AED 69,900 for the E30X and AED 141,900 for the RF8, both without VAT.",
+  "ota_updates": "unknown",
+  "ota_note": null,
+  "carplay": "some",
+  "android_auto": "some",
+  "arabic_ui": "unknown",
+  "app": "The Al Habtoor Motors app handles service bookings, service history, warranty and service contracts. The dealer also offers to collect and return your car.",
+  "website": "https://jacuae.com/"
+ },
+ "resale_evidence": [
+  "2026-12: On the car site CarSwitch, 2023 J7s cost AED 26,000 with 96,300 km and AED 36,600 with 45,000 km, against AED 66,570 new.",
+  "Six 2023 JS4s on CarSwitch cost AED 27,000 to AED 41,990, about 41% to 63% of the starting price for a new one, AED 66,570.",
+  "Two 2024 JS6 Flagships with 13,900 km and 35,892 km were advertised for AED 58,000 and AED 59,995, and a Comfort with 30,600 km for AED 40,000.",
+  "These are asking prices for cars built for the Gulf, and mileage, earlier discounts and different trims affect the comparison.",
+  "The car guide DriveArabia rates 2026 resale value at 3 out of 5 for the JS4 and 3.5 for the J7, JS3 and JS6.",
+  "DriveArabia has too little data to rate the resale value of the electric E30X."
+ ],
+ "reliability_evidence": [
+  "The car guide DriveArabia rates the 2026 J7, JS3, JS4 and JS6 at 4 out of 5 for reliability, but does not say how often they need repairs.",
+  "DriveArabia says there is too little UAE history to judge the reliability of the electric E30X.",
+  "There is also little long-term UAE evidence for the new RF8 and JS6 Pro.",
+  "Al Habtoor lists seven JAC service centres and a separate body repair shop in Dubai Industrial City.",
+  "The UAE recall page shows no public history for each model, and we did not check individual cars."
+ ],
+ "pros": [
+  "Eight showrooms in the UAE",
+  "Seven service centres in the UAE",
+  "Five years of warranty on advertised cars",
+  "A small electric car and a nine-seater",
+  "Pickups with manual or automatic gearbox"
+ ],
+ "cons": [
+  "Low used prices for the J7 and JS4",
+  "Little known about owning the electric E30X",
+  "Cheapest trims have only two airbags",
+  "Pickup prices are not clear",
+  "The company keeps making losses"
+ ],
+ "sources": [
+  "https://jacuae.com/",
+  "https://jacuae.com/locations.html",
+  "https://habtoormotors.com/celebrating-excellence-on-a-global-scale/",
+  "https://jacuae.com/en/al-habtoor-motors-propels-jac-to-new-heights-in-the-uae-with-launch-of-three-next-generation-models/",
+  "https://jacuae.com/en/offers_lp/tacticaldsf26/",
+  "https://jacuae.com/en/offers_lp/dsf26-js6-pro/",
+  "https://jacuae.com/en/offers_lp/dsf26-e30x/",
+  "https://jacuae.com/en/offers_lp/dsf26-rf8/",
+  "https://jacuae.com/en/offers_lp/dsf26-t8-pro/",
+  "https://jacuae.com/e30x/documents/J01822-AHM-TF-JAC-E30X-Brochure-V3.pdf",
+  "https://jacuae.com/en/ahm-mobile-app/",
+  "https://jacuae.com/en/jac-pickup-dropoff-service/",
+  "https://jacuae.com/recall-campaigns.html",
+  "https://www.dubaiweek.ae/al-habtoor-motors-expands-jac-line-up-in-the-uae-with-three-new-vehicle-launches/",
+  "https://www.drivearabia.com/news/2024/09/11/new-electric-vehicles-under-aed-200000-in-the-uae/",
+  "https://www.drivearabia.com/carprices/uae/jac/jac-js3/2026/",
+  "https://www.drivearabia.com/carprices/uae/jac/jac-j7/2026/",
+  "https://www.drivearabia.com/carprices/uae/jac/jac-js4/2026/",
+  "https://www.drivearabia.com/carprices/uae/jac/jac-js6/2026/",
+  "https://www.drivearabia.com/carprices/uae/jac/jac-e30x/2026/",
+  "https://carswitch.com/uae/new-cars/jac/j7",
+  "https://carswitch.com/uae/new-cars/jac/js4",
+  "https://carswitch.com/uae/new-cars/jac/js6",
+  "https://jacen.jac.com.cn/brand/company/",
+  "https://www.jac.com.cn/u/cms/www/202612/070913314qma.pdf",
+  "https://static.cninfo.com.cn/finalpage/2026-10-31/1225648639.PDF",
+  "https://static.cninfo.com.cn/finalpage/2026-04-04/1225079663.PDF",
+  "https://www.volkswagen-group.com/en/press-releases/volkswagen-inaugurates-randd-center-for-e-mobility-in-china-16729"
+ ],
+ "calib": {
+  "flagship": "jac-rf8",
+  "group_short": "Controlled by China's Anhui province",
+  "dealer_short": "Al Habtoor Motors",
+  "resale": 3.5,
+  "resale_why": "Used 2023 J7s and JS4s cost about 39% to 63% of today's starting price, while low-mileage JS6 Flagships hold up better.",
+  "reliability": 5.5,
+  "reliability_why": "DriveArabia rates four petrol models 4 out of 5, but there is little long-term UAE evidence for the E30X and newer models.",
+  "bottom_line": "Good for families who want an affordable car with service in five emirates. The main worry is how much value it loses, and the cheapest trims have only two airbags."
+ }
+}

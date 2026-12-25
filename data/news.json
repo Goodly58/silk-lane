@@ -1,0 +1,283 @@
+{
+  "checked": "2026-12-23",
+  "items": [
+    {
+      "date": "2026-12",
+      "kind": "market",
+      "title": "Petrol is 26% cheaper than in October",
+      "text": "Special 95 costs AED 3.16 a litre in December. It was AED 4.28 in October."
+    },
+    {
+      "date": "2026-12-12",
+      "noted": true,
+      "kind": "arrival",
+      "car": "lynk-08",
+      "title": "Lynk & Co 08 can be reserved",
+      "text": "Galadari takes orders for the 08 Pro (front-wheel drive) and the 08 Halo (four-wheel drive). Prices are not out yet."
+    },
+    {
+      "date": "2026-12",
+      "kind": "price",
+      "car": "omoda-c7",
+      "title": "The Omoda C7 plug-in is now called the O7",
+      "text": "It costs AED 124,900, up from AED 119,900 in November, and it has a 5-star Euro NCAP result."
+    },
+    {
+      "date": "2026-12",
+      "kind": "brand",
+      "brand": "jetour",
+      "title": "Jetour now has 8 showrooms and 7 service centres",
+      "text": "Fujairah and Ras Al Khaimah are the newest."
+    },
+    {
+      "date": "2026-12",
+      "kind": "price",
+      "brand": "jetour",
+      "title": "Jetour gives up to AED 17,000 off",
+      "text": "The dealer does not say how much each model gets.",
+      "until": "2026-12-31"
+    },
+    {
+      "date": "2026-12",
+      "noted": true,
+      "kind": "gone",
+      "car": "nio-et5",
+      "title": "NIO no longer sells the ET5 and EC6 here",
+      "text": "The EL8 is the only NIO left in the UAE."
+    },
+    {
+      "date": "2026-12",
+      "noted": true,
+      "kind": "gone",
+      "car": "byd-han",
+      "title": "The BYD Han has left the UAE line-up",
+      "text": "Some dealers may still have one in stock."
+    },
+    {
+      "date": "2026-12",
+      "noted": true,
+      "kind": "gone",
+      "car": "hyptec-ht",
+      "title": "The Hyptec HT and Aion V are being sold off",
+      "text": "GAC took their pages down. The last Hyptec HT cars are AED 124,900."
+    },
+    {
+      "date": "2026-12",
+      "noted": true,
+      "kind": "brand",
+      "brand": "rox",
+      "title": "ROX delivered its first 100 UAE-built cars",
+      "text": "The Adamas is assembled at KEZAD in Abu Dhabi."
+    },
+    {
+      "date": "2026-12",
+      "noted": true,
+      "kind": "price",
+      "car": "deepal-s07",
+      "title": "The Deepal S07 range extender is AED 139,900",
+      "text": "The AED 119,900 launch offer has ended."
+    },
+    {
+      "date": "2026-12",
+      "noted": true,
+      "kind": "price",
+      "car": "avatr-06t",
+      "title": "Avatr 06T prices are out",
+      "text": "AED 245,000 for the electric car and AED 215,000 for the range extender."
+    },
+    {
+      "date": "2026-12",
+      "noted": true,
+      "kind": "price",
+      "car": "avatr-12",
+      "title": "Avatr 12: AED 255,000 or AED 295,000",
+      "text": "The lower price is rear-wheel drive, the higher one is four-wheel drive."
+    },
+    {
+      "date": "2026-12",
+      "noted": true,
+      "kind": "price",
+      "car": "geely-ex5",
+      "title": "The 2027 Geely EX5 starts at AED 114,900",
+      "text": "It was AED 99,900. The new one has a bigger 68 kWh battery. The dealer does not say if VAT is included."
+    },
+    {
+      "date": "2026-12",
+      "noted": true,
+      "kind": "price",
+      "car": "geely-ex5-emi",
+      "title": "The Geely EX5 EM-i starts at AED 102,900",
+      "text": "It was AED 89,900."
+    },
+    {
+      "date": "2026-12",
+      "noted": true,
+      "kind": "price",
+      "car": "xpeng-gx",
+      "title": "The Xpeng GX starts at AED 245,000",
+      "text": "That is a China-spec Ultra sold by the official dealer. The Flagship is AED 299,000."
+    },
+    {
+      "date": "2026-12",
+      "noted": true,
+      "kind": "price",
+      "car": "deepal-g318",
+      "title": "The 2027 Deepal G318 comes in three trims",
+      "text": "Pro, Ultra and Adventure, from AED 144,900 to AED 159,900."
+    },
+    {
+      "date": "2026-12",
+      "noted": true,
+      "kind": "price",
+      "car": "jaecoo-j7",
+      "title": "The Jaecoo J7 plug-in has one trim left, at AED 114,900",
+      "text": "The AED 99,900 Trend is gone."
+    },
+    {
+      "date": "2026-12",
+      "noted": true,
+      "kind": "price",
+      "car": "xpeng-p7plus",
+      "title": "The Xpeng P7+ has one trim, at AED 169,000"
+    },
+    {
+      "date": "2026-12",
+      "noted": true,
+      "kind": "price",
+      "car": "mg-cyberster",
+      "title": "The MG Cyberster starts at AED 237,803"
+    },
+    {
+      "date": "2026-12",
+      "noted": true,
+      "kind": "brand",
+      "brand": "xiaomi",
+      "title": "Gargash sells the Xiaomi SU7 and YU7",
+      "text": "They are China-spec imports. The official launch is planned for 2027."
+    },
+    {
+      "date": "2026-11-28",
+      "kind": "brand",
+      "car": "aito-9",
+      "title": "AITO arrives with two range extenders",
+      "text": "The AITO 5 is about AED 260,000 and the AITO 9 about AED 440,000. Seres builds them with Huawei."
+    },
+    {
+      "date": "2026-11-18",
+      "kind": "arrival",
+      "car": "zeekr-9x",
+      "title": "The Zeekr 9X is on sale",
+      "text": "A six-seat plug-in hybrid from AED 369,900 to AED 439,900. New orders arrive from about February 2027."
+    },
+    {
+      "date": "2026-11",
+      "kind": "soon",
+      "car": "denza-z9gt",
+      "title": "The Denza Z9 GT and Yangwang Altior were shown in the UAE",
+      "text": "There is no price or date yet."
+    },
+    {
+      "date": "2026-11",
+      "kind": "risk",
+      "brand": "avatr",
+      "title": "Avatr sales halved and Changan found no buyer for its stake",
+      "text": "The Hong Kong share listing has stalled too, so we raised the risk for this brand."
+    },
+    {
+      "date": "2026-11-04",
+      "kind": "price",
+      "car": "li-l9",
+      "title": "Li Auto opened its first Dubai showroom",
+      "text": "The L9 now costs AED 335,000 to AED 370,000."
+    },
+    {
+      "date": "2026-11-02",
+      "kind": "arrival",
+      "car": "xpeng-g9l",
+      "title": "The Xpeng GX and G9L can be ordered",
+      "text": "Both are range extenders with six or seven seats. The G9L starts at AED 259,000."
+    },
+    {
+      "date": "2026-11",
+      "noted": true,
+      "kind": "arrival",
+      "car": "jetour-f700",
+      "title": "The Jetour F700 pickup can be ordered",
+      "text": "A plug-in hybrid with about 890 hp and 75 km on battery, for AED 169,000 plus VAT."
+    },
+    {
+      "date": "2026-10-30",
+      "kind": "arrival",
+      "car": "geely-monjaro-emi",
+      "title": "The Geely Monjaro EM-i plug-in is on sale",
+      "text": "It launched at AED 130,900 and now starts at AED 133,200. It has 5 stars from Euro NCAP."
+    },
+    {
+      "date": "2026-10-27",
+      "kind": "brand",
+      "car": "lepas-l8",
+      "title": "LEPAS, a new Chery brand, arrives",
+      "text": "Al Ghurair sells it. The first car is the L8 plug-in hybrid."
+    },
+    {
+      "date": "2026-09",
+      "kind": "arrival",
+      "car": "gac-gs7",
+      "title": "The GAC GS7 plug-in is on sale",
+      "text": "AED 159,900."
+    },
+    {
+      "date": "2026-08",
+      "kind": "arrival",
+      "car": "xpeng-x9",
+      "title": "The Xpeng X9 seven-seat van is on sale",
+      "text": "From AED 297,000 plus VAT."
+    },
+    {
+      "date": "2026-02",
+      "kind": "arrival",
+      "car": "jaecoo-j8",
+      "title": "The Jaecoo J8 seven-seat plug-in is on sale",
+      "text": "AED 144,900 to AED 169,900."
+    },
+    {
+      "date": "2027-01",
+      "kind": "market",
+      "title": "From 1 January one person can register at most five cars",
+      "text": "It is part of the new traffic rules.",
+      "from": "2027-01-01"
+    },
+    {
+      "date": "2027-01",
+      "kind": "soon",
+      "car": "geely-m9",
+      "title": "The six-seat Geely M9 lands in January or February",
+      "text": "From AED 159,900, perhaps before VAT. More than 1,000 people have reserved one.",
+      "until": "2027-02-28"
+    },
+    {
+      "date": "2027-01",
+      "kind": "soon",
+      "car": "li-l8",
+      "title": "The Li Auto L6 and L8 can be reserved",
+      "text": "Expected between late December and March 2027.",
+      "until": "2027-03-31"
+    },
+    {
+      "date": "2027-02",
+      "kind": "soon",
+      "car": "jetour-g700-topfire",
+      "title": "Jetour G700 TopFire deliveries",
+      "text": "Expected by March 2027, at AED 229,000 to AED 259,000 plus VAT.",
+      "until": "2027-03-31"
+    },
+    {
+      "date": "2027-03",
+      "kind": "soon",
+      "car": "zeekr-8x",
+      "title": "The Zeekr 8X plug-in is coming",
+      "text": "Expected in the first half of 2027. The price is not out yet.",
+      "until": "2027-06-30"
+    }
+  ]
+}

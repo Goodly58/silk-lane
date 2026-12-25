@@ -1,0 +1,155 @@
+{
+ "id": "haval-h6",
+ "brand": "gwm",
+ "name": "Haval H6",
+ "url": "https://gwmuae.com/Haval/H6",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": null,
+ "price_aed": {
+  "from": 89900,
+  "to": 101700,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://alnaboodah.com/en/Media/gwm-accelerates-uae-growth-with-expanding-suv-and-off-road-line-up-with-al-naboodah-group",
+  "note": "Sources disagree on whether the starting price includes VAT, and the Deluxe price is only a guide from a UAE car site."
+ },
+ "trims": [
+  "Medium 2WD",
+  "Deluxe 4WD"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 61,
+ "fuel_l100": 7.7,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 235,
+ "torque_nm": 385,
+ "accel_0_100": 7.2,
+ "drive": "FWD",
+ "dims": {
+  "l": 4703,
+  "w": 1886,
+  "h": 1730,
+  "wb": 2738
+ },
+ "boot_l": 560,
+ "frunk_l": 0,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": {
+  "body": "ANCAP",
+  "stars": 5,
+  "year": 2022,
+  "note": "Australian H6 petrol, hybrid and PHEV family. UAE specification may differ.",
+  "tested": "Tested in Australia, and the safety equipment here can differ."
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": null,
+  "massage": null,
+  "vent_seats": null,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": null,
+  "cam360": null,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": null,
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The boot, tank and wheelbase figures come from the Australian car. The UAE equipment sheet covers only the Deluxe, so check the Medium in the showroom.",
+ "sources": [
+  "https://gwmuae.com/Haval/H6",
+  "https://gwmuae.com/Static/pdf/NewH6.pdf",
+  "https://alnaboodah.com/en/Media/gwm-accelerates-uae-growth-with-expanding-suv-and-off-road-line-up-with-al-naboodah-group",
+  "https://www.drivearabia.com/carprices/uae/haval/haval-h6/2026/",
+  "https://www.ancap.com.au/safety-ratings/great-wall-motors/haval-h6/b7830d",
+  "https://assets.gwmanz.com/f/256395/x/499a57bc4d/gwma0307_gwm-h6-brochure-au_20261009.pdf",
+  "https://www.dubicars.com/news/largest-gwm-showroom-opens-dubai.html"
+ ],
+ "variants": [
+  {
+   "name": "Medium 2WD",
+   "price": 89900,
+   "vat_incl": true,
+   "price_source": "https://alnaboodah.com/en/Media/gwm-accelerates-uae-growth-with-expanding-suv-and-off-road-line-up-with-al-naboodah-group",
+   "adds": [],
+   "note": "The name and sprint time come from a UAE car site. Ask which airbags, cameras and seats it has.",
+   "fuel_l100": 6.7
+  },
+  {
+   "name": "Deluxe 4WD",
+   "price": 101700,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/haval/haval-h6/2026/",
+   "drive": "AWD",
+   "accel_0_100": 7.1,
+   "f": {
+    "awd": true,
+    "hud": true,
+    "vent_seats": true,
+    "pano_roof": true,
+    "cam360": true,
+    "audio": "DTS sound system",
+    "offroad_modes": true
+   },
+   "adds": [
+    "Four-wheel drive",
+    "Head-up display",
+    "Cooled seats",
+    "Panoramic roof",
+    "360 degree camera"
+   ],
+   "note": "One UAE car site calls this trim Supreme."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://gwmuae.com/Static/pdf/NewH6.pdf",
+   "note": "This is for the four-wheel-drive Deluxe, while the Medium is listed at 6.7 litres, and the test is not named."
+  },
+  "price_vat": {
+   "url": "https://www.dubicars.com/news/largest-gwm-showroom-opens-dubai.html",
+   "note": "The dealer's article and the brand's own pages disagree on VAT, so allow for 5% on top until you have a quote."
+  }
+ },
+ "summary": "A sensible five-seat petrol family SUV from a brand that has been in the UAE since 2003. It earned five stars in the 2022 Australian crash test and has a 560 litre boot. Four-wheel drive and most of the comfort features are confirmed only on the Deluxe at AED 101,700.",
+ "good": [
+  "Five stars in the Australian crash test, 2022",
+  "Boot of 560 litres, larger than average",
+  "Warranty of 6 years or 200,000 km",
+  "Six service centres in the UAE",
+  "Cooled seats and panoramic roof on the Deluxe"
+ ],
+ "bad": [
+  "Equipment on the Medium is largely unconfirmed",
+  "No four-wheel drive on the Medium",
+  "Less power than most similar SUVs, 235 hp",
+  "Unclear if prices include VAT"
+ ],
+ "calib": {
+  "reliability": 5.0,
+  "reliability_why": "We found little about how Haval cars last here. The good reports are about Tank, which has the same maker.",
+  "resale": 4.5,
+  "resale_why": "We found few used prices for Haval cars. YallaMotor says Chinese brands keep about 50% to 55% of their value after three years."
+ }
+}

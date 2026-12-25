@@ -1,0 +1,182 @@
+{
+ "id": "hongqi-guoya",
+ "brand": "hongqi",
+ "name": "Hongqi Guoya",
+ "url": "https://www.hongqi-ae.com/en/car/guoya",
+ "body": "Sedan",
+ "size": "Full-size",
+ "powertrain": "HEV",
+ "seats": [
+  4
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-11",
+ "price_aed": {
+  "from": 1070000,
+  "to": 1249000,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.hongqi-ae.com/en/car/guoya",
+  "note": "The four prices differ only by paint finish and rear privacy glass, and include VAT."
+ },
+ "trims": [
+  "Sunflower Guoya Single Color",
+  "Sunflower Guoya Two-Tone",
+  "Sunflower Guoya Single Color with privacy glass",
+  "Sunflower Guoya Two-Tone with privacy glass"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 75,
+ "fuel_l100": null,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 577,
+ "torque_nm": 800,
+ "accel_0_100": 4.3,
+ "drive": "AWD",
+ "dims": {
+  "l": 5353,
+  "w": 1998,
+  "h": 1511,
+  "wb": 3260
+ },
+ "boot_l": 380,
+ "frunk_l": 0,
+ "ground_mm": 125,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": true,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": true,
+  "heat_pump": false,
+  "audio": "Red Flag, 32 speakers with Dolby Atmos",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "It is over 5.3 metres long, so measure your parking space. The UAE brochure does not name Apple CarPlay, Android Auto or a head-up display, so check them in the car.",
+ "sources": [
+  "https://www.hongqi-ae.com/en/car/guoya",
+  "https://www.hongqi-ae.com/assets/guoya/guoya.pdf",
+  "https://www.globenewswire.com/news-release/2025/12/01/3196826/0/en/master-the-storm-celebrate-the-legend-hongqi-golden-sunflower-guoya-honoured-as-sailgp-trophy-partner-launches-middle-east-pre-sales.html",
+  "https://www.drivearabia.com/news/2025/12/25/hongqi-introduces-the-golden-sunflower-guoya-as-a-new-expression-of-flagship-luxury/",
+  "https://hongqi.ru/models/guoya",
+  "https://www.zigwheels.ae/new-cars/hongqi/guoya/specifications",
+  "https://www.arabwheels.ae/new-cars/hongqi/guoya/",
+  "https://www.hongqi-ae.com/en/warranty"
+ ],
+ "variants": [
+  {
+   "name": "Sunflower Guoya Single Color",
+   "price": 1070000,
+   "vat_incl": true,
+   "price_source": "https://www.hongqi-ae.com/en/car/guoya",
+   "f": {},
+   "adds": [],
+   "note": "It has a 4.0-litre V8 hybrid, an eight-speed automatic and four separate seats."
+  },
+  {
+   "name": "Sunflower Guoya Two-Tone",
+   "price": 1107000,
+   "vat_incl": true,
+   "price_source": "https://www.hongqi-ae.com/en/car/guoya",
+   "f": {},
+   "adds": [
+    "Two-tone paint"
+   ],
+   "note": "The engine and cabin are the same, so you pay AED 37,000 for paint."
+  },
+  {
+   "name": "Sunflower Guoya Single Color with privacy glass",
+   "price": 1149000,
+   "vat_incl": true,
+   "price_source": "https://www.hongqi-ae.com/en/car/guoya",
+   "f": {},
+   "adds": [
+    "Rear privacy glass",
+    "Rear windows that dim"
+   ],
+   "note": "The paint is a single colour."
+  },
+  {
+   "name": "Sunflower Guoya Two-Tone with privacy glass",
+   "price": 1249000,
+   "vat_incl": true,
+   "price_source": "https://www.hongqi-ae.com/en/car/guoya",
+   "f": {},
+   "adds": [
+    "Two-tone paint"
+   ],
+   "note": "It has the same privacy glass as the trim before."
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://hongqi.ru/models/guoya",
+   "note": "Hongqi's Russian site and a UAE listing site both say 380 litres."
+  },
+  "ground_mm": {
+   "url": "https://hongqi.ru/models/guoya",
+   "note": "The air suspension can raise or lower the car."
+  },
+  "f.carplay": {
+   "url": "https://www.zigwheels.ae/new-cars/hongqi/guoya/specifications",
+   "note": "This comes from a sales guide, and the UAE brochure does not name it."
+  },
+  "f.aa": {
+   "url": "https://www.zigwheels.ae/new-cars/hongqi/guoya/specifications",
+   "note": "This comes from a sales guide, and the UAE brochure does not name it."
+  },
+  "f.hud": {
+   "url": "https://www.arabwheels.ae/new-cars/hongqi/guoya/",
+   "note": "It is standard on the V8 in Russia, but the UAE brochure does not list it."
+  },
+  "warranty": {
+   "url": "https://www.hongqi-ae.com/en/warranty"
+  }
+ },
+ "warranty": {
+  "years": 7,
+  "km": null,
+  "text": "7 years with unlimited km",
+  "unlimited": true
+ },
+ "warranty_battery": {
+  "years": null,
+  "km": null,
+  "text": ""
+ },
+ "summary": "A four-seat V8 hybrid limousine for owners who ride in the back and want something rare. All four seats massage, and the car reaches 100 km/h in 4.3 seconds. At over AED 1 million, one service centre and weak resale are a lot to accept.",
+ "good": [
+  "Four separate seats, all with massage",
+  "V8 hybrid with 577 hp",
+  "Rear wheels steer, which helps when turning",
+  "Air suspension and 32-speaker sound",
+  "Warranty of 7 years with no km limit"
+ ],
+ "bad": [
+  "Only one service centre, in Abu Dhabi",
+  "Hongqi cars lose value fast",
+  "No crash test found",
+  "Boot of 380 litres, small for its length",
+  "No Arabic menus or updates over the air"
+ ]
+}

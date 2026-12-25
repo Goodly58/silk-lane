@@ -1,0 +1,150 @@
+{
+ "id": "forthing-t5-evo",
+ "brand": "forthing",
+ "name": "Forthing T5 EVO",
+ "url": "https://www.forthing-uae.com/en/forthing_t5-evo.html",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2023-03",
+ "price_aed": {
+  "from": 89900,
+  "to": 109900,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://uae.icartea.com/en/newcars/forthing/t5-evo",
+  "note": "The dealer advertises only the AED 109,900 price, so the cheaper Luxury may no longer be in stock."
+ },
+ "trims": [
+  "Luxury",
+  "Exclusive"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 55,
+ "fuel_l100": 6.6,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 194,
+ "torque_nm": 285,
+ "accel_0_100": 9.7,
+ "drive": "FWD",
+ "dims": {
+  "l": 4565,
+  "w": 1860,
+  "h": 1690,
+  "wb": 2715
+ },
+ "boot_l": 480,
+ "frunk_l": null,
+ "ground_mm": 195,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2021,
+  "note": "China 1.5T DCT Diamond, 89.3% under the 2018 protocol."
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": null,
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The Chinese crash test is easier than the European one. The acceleration figure comes from a car site.",
+ "sources": [
+  "https://www.forthing-uae.com/en/forthing_t5-evo.html",
+  "https://forthing-uae.com/wp-content/uploads/2025/05/Forthing-T5-EVO-2025-Final.pdf",
+  "https://www.forthing-uae.com/",
+  "https://forthing-uae.com/wp-content/uploads/2025/01/T5-Evo-2025.pdf",
+  "https://motorclash.com/offer/t5-evo-pre-sale-starting-from-aed-109900-vat-included/",
+  "https://www.drivearabia.com/carprices/uae/forthing/forthing-t5-evo/2026/",
+  "https://www.c-ncap.org.cn/article-detail/ada5103575484dd296ba0ea04a5cbf6f?type=2",
+  "https://www.zigwheels.ae/new-cars/forthing/t5-evo",
+  "https://uae.icartea.com/en/newcars/forthing/t5-evo",
+  "https://uae.icartea.com/en/newcars/forthing/t5-evo/specifications-comparison",
+  "https://www.c-ncap.org.cn/evaluation/e0c7ceb4c7ed43f495cabf0c2299005c",
+  "https://www.suparide.ae/Forthing/T5-Evo/T5-EVO/HYP000362",
+  "https://www.youtube.com/watch?v=skqoMhi0ID4",
+  "http://web.archive.org/web/20260113004244/https://forthing-uae.com/t5-evo/"
+ ],
+ "variants": [
+  {
+   "name": "Luxury",
+   "price": 89900,
+   "vat_incl": null,
+   "price_source": "https://uae.icartea.com/en/newcars/forthing/t5-evo",
+   "f": {},
+   "adds": [],
+   "note": "It does without automatic emergency braking, cooled seats and the 360 degree camera. Ask whether any are left."
+  },
+  {
+   "name": "Exclusive",
+   "price": 109900,
+   "vat_incl": null,
+   "price_source": "https://uae.icartea.com/en/newcars/forthing/t5-evo",
+   "f": {
+    "massage": true,
+    "vent_seats": true,
+    "cam360": true,
+    "audio": "6 speakers"
+   },
+   "adds": [
+    "Automatic emergency braking",
+    "Adaptive cruise control",
+    "360 degree camera",
+    "Massage front seats",
+    "Cooled seats"
+   ],
+   "note": "The safety equipment alone makes this the trim to choose. The dealer's advert does not name the trim, but the price matches."
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://www.youtube.com/watch?v=skqoMhi0ID4"
+  },
+  "fuel_l100": {
+   "url": "http://web.archive.org/web/20260113004244/https://forthing-uae.com/t5-evo/",
+   "note": "The source does not name the test, and a second car site gives the same figure."
+  }
+ },
+ "summary": "A compact petrol SUV for small families, with massage and cooled seats on the dearer trim. It has 194 hp and goes about 708 km on a tank. The MG HS is the safer choice for less money, with a better warranty and a stronger crash-test record.",
+ "good": [
+  "About 708 km on a tank",
+  "Massage and cooled seats on the Exclusive",
+  "Panoramic roof and Apple CarPlay on both trims",
+  "Five stars in the 2021 Chinese crash test",
+  "Three service centres in the UAE"
+ ],
+ "bad": [
+  "Automatic emergency braking only on the Exclusive",
+  "9.7 seconds to 100 km/h, slower than most SUVs",
+  "Shorter than most similar SUVs",
+  "Warranty terms for this car not confirmed"
+ ]
+}

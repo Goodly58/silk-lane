@@ -1,0 +1,617 @@
+{
+  "checked": "2026-12-24",
+  "items": [
+    {
+      "k": "vat",
+      "label": "VAT",
+      "emirate": "all",
+      "pct": 5,
+      "what": "Standard rate on new cars sold by a dealer. Ask if the quoted price already includes it.",
+      "source": "https://mof.gov.ae/en/public-finance/tax/value-added-tax-vat/",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "reg_new_dubai",
+      "label": "First registration, new car",
+      "emirate": "Dubai",
+      "aed": 400,
+      "what": "Private light vehicle, one year. The AED 20 Knowledge and Innovation fee is extra. RTA page updated 18 December 2026.",
+      "source": "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=516",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "knowledge_innovation_dubai",
+      "label": "Knowledge and Innovation fee",
+      "emirate": "Dubai",
+      "aed": 20,
+      "what": "Added by RTA to each registration, renewal, transfer or inspection.",
+      "source": "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=516",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "plate_short_dubai",
+      "label": "Short number plate, each",
+      "emirate": "Dubai",
+      "aed": 35,
+      "what": "Price per plate. A car needs two.",
+      "source": "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=516",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "plate_long_dubai",
+      "label": "Long number plate, each",
+      "emirate": "Dubai",
+      "aed": 50,
+      "what": "Price per plate. A car needs two.",
+      "source": "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=516",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "plate_brand_dubai",
+      "label": "Dubai branded plate",
+      "emirate": "Dubai",
+      "aed": 200,
+      "what": "Optional design with the Dubai logo.",
+      "source": "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=516",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "plate_luxury_dubai",
+      "label": "Luxury plate, each",
+      "emirate": "Dubai",
+      "aed": 500,
+      "what": "Optional design. Price per plate.",
+      "source": "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=516",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "dealer_sale_dubai",
+      "label": "Selling fee on a dealer sale",
+      "emirate": "Dubai",
+      "aed": 100,
+      "what": "RTA says it applies when the car is bought from an authorised dealer, plus the AED 20 Knowledge and Innovation fee. Ask the dealer who pays it.",
+      "source": "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=516",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "traffic_file_dubai",
+      "label": "Traffic file, first-time owner",
+      "emirate": "Dubai",
+      "aed": 220,
+      "what": "Paid once, only if you do not have a traffic file yet. Guide price from YallaMotor. We did not find it on an RTA page.",
+      "source": "https://www.yallamotor.com/news/complete-car-registration-guide-uae-2026-steps-fees-55008",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "renew_dubai",
+      "label": "Yearly renewal",
+      "emirate": "Dubai",
+      "aed": 350,
+      "what": "Private light vehicle. The AED 20 Knowledge and Innovation fee is extra. RTA page updated 30 November 2026.",
+      "source": "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=582",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "inspection_dubai",
+      "label": "Technical inspection",
+      "emirate": "Dubai",
+      "aed": 170,
+      "what": "Light vehicle: AED 150 plus AED 20 Knowledge and Innovation fee. Needed for any change of owner. A new car from a UAE dealer is exempt for three years from the year it was made or registered, whichever comes first. Certificate lasts 30 days.",
+      "source": "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=454",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "reinspection_dubai",
+      "label": "Second inspection after a fail",
+      "emirate": "Dubai",
+      "aed": 50,
+      "what": "Light vehicle. The AED 20 Knowledge and Innovation fee is listed separately.",
+      "source": "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=454",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "transfer_dubai",
+      "label": "Change of owner, used car",
+      "emirate": "Dubai",
+      "aed": 350,
+      "what": "Private light vehicle. Plates, sale agreement, inspection and AED 20 Knowledge and Innovation fee are extra. RTA page updated 14 December 2026.",
+      "source": "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=600",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "sale_agreement_dubai",
+      "label": "Sale and purchase agreement",
+      "emirate": "Dubai",
+      "aed": 50,
+      "what": "Added to a change of owner.",
+      "source": "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=600",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "salik_tag",
+      "label": "Salik tag",
+      "emirate": "Dubai",
+      "aed": 102.5,
+      "what": "AED 52.50 for the tag with VAT, plus AED 50 of toll credit.",
+      "source": "https://www.salik.ae/en/support/FAQs",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "salik_tag_delivery",
+      "label": "Salik tag delivery",
+      "emirate": "Dubai",
+      "aed": 20,
+      "what": "Extra if you order the tag online. VAT included.",
+      "source": "https://www.salik.ae/en/support/FAQs",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "salik_peak",
+      "label": "Salik, busy hours",
+      "emirate": "Dubai",
+      "aed": 6.3,
+      "what": "Per gate: AED 6 plus 5% VAT, which was added on 1 June 2026. Monday to Saturday, 6am to 10am and 4pm to 8pm. Different hours in Ramadan.",
+      "source": "https://www.salik.ae/en/support/FAQs",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "salik_low_peak",
+      "label": "Salik, other paid hours",
+      "emirate": "Dubai",
+      "aed": 4.2,
+      "what": "Per gate: AED 4 plus 5% VAT. Monday to Saturday 10am to 4pm and 8pm to 1am, and all paid hours on Sunday.",
+      "source": "https://www.salik.ae/en/support/FAQs",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "salik_night",
+      "label": "Salik, 1am to 6am",
+      "emirate": "Dubai",
+      "aed": 0,
+      "what": "No charge. Different hours in Ramadan.",
+      "source": "https://www.salik.ae/en/support/FAQs",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "reg_new_abudhabi",
+      "label": "First registration, new car",
+      "emirate": "Abu Dhabi",
+      "aed": 400,
+      "what": "Private light vehicle. No plate price is shown on the TAMM page.",
+      "source": "https://www.tamm.abudhabi/en/life-events/individual/DriveTransport/Manage-your-Vehicle/requesttoissueanewvehiclelicence",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "renew_abudhabi",
+      "label": "Yearly renewal",
+      "emirate": "Abu Dhabi",
+      "aed": 350,
+      "what": "Private light vehicle.",
+      "source": "https://www.tamm.abudhabi/en/life-events/individual/DriveTransport/Manage-your-Vehicle/requesttorenewvehiclelicence",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "transfer_cert_abudhabi",
+      "label": "Certificate to move a car to another emirate",
+      "emirate": "Abu Dhabi",
+      "aed": 100,
+      "what": "Light vehicle, transfer certificate within the UAE. This is separate from a change of owner.",
+      "source": "https://www.tamm.abudhabi/en/life-events/individual/DriveTransport/Manage-your-Vehicle/requestforissuingcertificateofvehiclefiletransferwithintheuae",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "darb_crossing",
+      "label": "Darb toll",
+      "emirate": "Abu Dhabi",
+      "aed": 4,
+      "what": "Per crossing, with no daily or monthly limit for private cars since September 2025. The four older gates charge Monday to Saturday, 7am to 9am and 3pm to 7pm, except on public holidays. The Ghantoot and Al Qurm gates have charged 24 hours a day since 4 May 2026.",
+      "source": "https://admobility.gov.ae/en/news/amendments-to-road-toll-executive-regulations-in-abu-dhabi",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "darb_signup",
+      "label": "Darb sign-up",
+      "emirate": "Abu Dhabi",
+      "aed": 100,
+      "what": "Per vehicle. AED 50 of it becomes toll credit. Figure from August 2025.",
+      "source": "https://gulfnews.com/uae/transport/new-darb-toll-tariff-adjustments-to-take-effect-in-abu-dhabi-tomorrow-1.500251353",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "reg_new_sharjah",
+      "label": "First registration, new car",
+      "emirate": "Sharjah",
+      "aed": 400,
+      "what": "Light vehicle, federal fee. Plate, card delivery and service charges can be added.",
+      "source": "https://blog.oneclickdrive.com/car-registration-sharjah/",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "renew_sharjah",
+      "label": "Yearly renewal",
+      "emirate": "Sharjah",
+      "aed": 350,
+      "what": "Light vehicle, federal fee.",
+      "source": "https://blog.oneclickdrive.com/car-registration-sharjah/",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "inspection_sharjah",
+      "label": "Technical test",
+      "emirate": "Sharjah",
+      "aed": 150,
+      "what": "Light vehicle. Needed at three years or older.",
+      "source": "https://blog.oneclickdrive.com/car-registration-sharjah/",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "transfer_sharjah",
+      "label": "Change of owner, used car",
+      "emirate": "Sharjah",
+      "aed": 350,
+      "what": "Light vehicle, federal fee under Cabinet Resolution No. 30 of 2017. Local service charges can be added, so check the total in the MOI app.",
+      "source": "https://blog.oneclickdrive.com/car-registration-sharjah/",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "ins_min_saloon",
+      "label": "Comprehensive insurance, lowest price, sedan",
+      "emirate": "all",
+      "aed": 1300,
+      "what": "Official minimum for a 13-month policy, before VAT and any no-claims discount.",
+      "source": "https://rulebook.centralbank.ae/en/rulebook/table2",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "ins_max_saloon",
+      "label": "Comprehensive insurance, highest rate, sedan",
+      "emirate": "all",
+      "pct": 5,
+      "what": "Official maximum, as a share of the car's value.",
+      "source": "https://rulebook.centralbank.ae/en/rulebook/table2",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "ins_min_4wd",
+      "label": "Comprehensive insurance, lowest price, four-wheel drive",
+      "emirate": "all",
+      "aed": 2000,
+      "what": "Official minimum for a 13-month policy, before VAT and any no-claims discount.",
+      "source": "https://rulebook.centralbank.ae/en/rulebook/table2",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "ins_max_4wd",
+      "label": "Comprehensive insurance, highest rate, four-wheel drive",
+      "emirate": "all",
+      "pct": 7,
+      "what": "Official maximum, as a share of the car's value.",
+      "source": "https://rulebook.centralbank.ae/en/rulebook/table2",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "ins_driver_cover",
+      "label": "Personal cover for the driver",
+      "emirate": "all",
+      "aed": 120,
+      "what": "Official add-on price.",
+      "source": "https://rulebook.centralbank.ae/en/rulebook/table2",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "ins_vat",
+      "label": "VAT on motor insurance",
+      "emirate": "all",
+      "pct": 5,
+      "what": "Added to the premium.",
+      "source": "https://carprices.ae/buying-guide/car-insurance-uae-law-and-cost",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "ins_rate_chinese_low",
+      "label": "Usual comprehensive rate, Chinese car, low end",
+      "emirate": "all",
+      "pct": 4,
+      "what": "Shory's budget figure, share of the car's value a year. The same guide says real prices run from 1.25% to 4.5%.",
+      "source": "https://www.shory.com/car-insurance/blog/chinese-car-insurance-uae-guide/",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "ins_rate_chinese_high",
+      "label": "Usual comprehensive rate, Chinese car, high end",
+      "emirate": "all",
+      "pct": 4.5,
+      "what": "Shory's budget figure, share of the car's value a year.",
+      "source": "https://www.shory.com/car-insurance/blog/chinese-car-insurance-uae-guide/",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "ins_rate_toyota_low",
+      "label": "Usual comprehensive rate, similar Toyota, low end",
+      "emirate": "all",
+      "pct": 3,
+      "what": "Shory's budget figure, share of the car's value a year.",
+      "source": "https://www.shory.com/car-insurance/blog/chinese-car-insurance-uae-guide/",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "ins_rate_toyota_high",
+      "label": "Usual comprehensive rate, similar Toyota, high end",
+      "emirate": "all",
+      "pct": 3.5,
+      "what": "Shory's budget figure, share of the car's value a year.",
+      "source": "https://www.shory.com/car-insurance/blog/chinese-car-insurance-uae-guide/",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "ins_petrol_low",
+      "label": "Yearly insurance, petrol car, low end",
+      "emirate": "all",
+      "aed": 3000,
+      "what": "Industry range, October 2025.",
+      "source": "https://gulfnews.com/business/banking/uaeevinsurancepremiums-20-35higherthanother-carsdespitemarketstability-1.500321825",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "ins_petrol_high",
+      "label": "Yearly insurance, petrol car, high end",
+      "emirate": "all",
+      "aed": 6000,
+      "what": "Industry range, October 2025.",
+      "source": "https://gulfnews.com/business/banking/uaeevinsurancepremiums-20-35higherthanother-carsdespitemarketstability-1.500321825",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "ins_ev_low",
+      "label": "Yearly insurance, electric car, low end",
+      "emirate": "all",
+      "aed": 3500,
+      "what": "Industry range, October 2025, for cars of similar value.",
+      "source": "https://gulfnews.com/business/banking/uaeevinsurancepremiums-20-35higherthanother-carsdespitemarketstability-1.500321825",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "ins_ev_high",
+      "label": "Yearly insurance, electric car, high end",
+      "emirate": "all",
+      "aed": 8000,
+      "what": "Industry range, October 2025, for cars of similar value.",
+      "source": "https://gulfnews.com/business/banking/uaeevinsurancepremiums-20-35higherthanother-carsdespitemarketstability-1.500321825",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "ins_ev_extra_low",
+      "label": "Extra for electric over petrol, low end",
+      "emirate": "all",
+      "pct": 10,
+      "what": "Policybazaar, March 2026: 10% to 30% on average, and up to 72% in some cases. Gulf News gave 20% to 35% in October 2025.",
+      "source": "https://www.khaleejtimes.com/business/auto/uae-insurers-introduce-chinese-ev-specific-policies-as-demand-grows",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "ins_ev_extra_high",
+      "label": "Extra for electric over petrol, high end",
+      "emirate": "all",
+      "pct": 30,
+      "what": "Policybazaar, March 2026: top of the average range.",
+      "source": "https://www.khaleejtimes.com/business/auto/uae-insurers-introduce-chinese-ev-specific-policies-as-demand-grows",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "ins_ev_average",
+      "label": "Average electric car premium",
+      "emirate": "all",
+      "aed": 4992,
+      "what": "Policybazaar, March 2026.",
+      "source": "https://www.khaleejtimes.com/business/auto/uae-insurers-introduce-chinese-ev-specific-policies-as-demand-grows",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "ins_ev_renewal_discount",
+      "label": "Largest official discount for electric cars at renewal",
+      "emirate": "all",
+      "pct": 25,
+      "what": "The insurer may give up to this much off at renewal, depending on claims. The insurer decides.",
+      "source": "https://rulebook.centralbank.ae/en/entiresection/4246",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "ins_no_claims_1",
+      "label": "No-claims discount after one year",
+      "emirate": "all",
+      "pct": 10,
+      "what": "Allowed share of the official minimum premium. After two years 15%, after three years 20%.",
+      "source": "https://rulebook.centralbank.ae/en/entiresection/4246",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "excess_50k",
+      "label": "Highest standard excess, car worth up to AED 50,000",
+      "emirate": "all",
+      "aed": 350,
+      "what": "Most you pay per accident you cause, private car with up to nine passengers.",
+      "source": "https://rulebook.centralbank.ae/en/rulebook/schedule-no-3",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "excess_100k",
+      "label": "Highest standard excess, car worth AED 50,001 to 100,000",
+      "emirate": "all",
+      "aed": 700,
+      "what": "Most you pay per accident you cause, private car with up to nine passengers.",
+      "source": "https://rulebook.centralbank.ae/en/rulebook/schedule-no-3",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "excess_250k",
+      "label": "Highest standard excess, car worth AED 100,001 to 250,000",
+      "emirate": "all",
+      "aed": 1000,
+      "what": "Most you pay per accident you cause, private car with up to nine passengers.",
+      "source": "https://rulebook.centralbank.ae/en/rulebook/schedule-no-3",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "excess_500k",
+      "label": "Highest standard excess, car worth AED 250,001 to 500,000",
+      "emirate": "all",
+      "aed": 1200,
+      "what": "Most you pay per accident you cause, private car with up to nine passengers.",
+      "source": "https://rulebook.centralbank.ae/en/rulebook/schedule-no-3",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "excess_over500k",
+      "label": "Highest standard excess, car worth over AED 500,000",
+      "emirate": "all",
+      "aed": 1400,
+      "what": "Most you pay per accident you cause, private car with up to nine passengers.",
+      "source": "https://rulebook.centralbank.ae/en/rulebook/schedule-no-3",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "excess_under25",
+      "label": "Extra excess, driver under 25",
+      "emirate": "all",
+      "pct": 10,
+      "what": "Up to this share of the claim, on top of the standard excess.",
+      "source": "https://rulebook.centralbank.ae/en/rulebook/unified-motor-vehicle-insurance-policy-against-loss-and-damage-issued-pursuant-regulation",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "excess_modified",
+      "label": "Extra excess, car modified outside the factory",
+      "emirate": "all",
+      "pct": 20,
+      "what": "Up to this share of the claim, on top of the standard excess.",
+      "source": "https://rulebook.centralbank.ae/en/rulebook/unified-motor-vehicle-insurance-policy-against-loss-and-damage-issued-pursuant-regulation",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "write_off_line",
+      "label": "Repair cost that makes a car a total loss",
+      "emirate": "all",
+      "pct": 50,
+      "what": "If repairs cost more than this share of the car's value before the accident, the insurer pays it out as a total loss.",
+      "source": "https://rulebook.centralbank.ae/en/rulebook/unified-motor-vehicle-insurance-policy-against-loss-and-damage-issued-pursuant-regulation",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "loan_down_min",
+      "label": "Smallest down payment",
+      "emirate": "all",
+      "pct": 20,
+      "what": "A bank may lend up to 80% of the car's value, new or used. The loan can run for 60 months at most.",
+      "source": "https://rulebook.centralbank.ae/en/rulebook/article-3-car-loan",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "loan_flat_low",
+      "label": "Bank loan, flat rate, low end",
+      "emirate": "all",
+      "pct": 1.99,
+      "what": "FAB's published range, December 2026. A flat rate is charged on the full loan for every year.",
+      "source": "https://www.bankfab.com/en-ae/personal/loans/car-loans",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "loan_flat_high",
+      "label": "Bank loan, flat rate, high end",
+      "emirate": "all",
+      "pct": 3.49,
+      "what": "FAB's published range, December 2026.",
+      "source": "https://www.bankfab.com/en-ae/personal/loans/car-loans",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "loan_reducing_low",
+      "label": "Bank loan, reducing rate, low end",
+      "emirate": "all",
+      "pct": 3.79,
+      "what": "The true yearly rate, charged on what you still owe. FAB, December 2026.",
+      "source": "https://www.bankfab.com/en-ae/personal/loans/car-loans",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "loan_reducing_high",
+      "label": "Bank loan, reducing rate, high end",
+      "emirate": "all",
+      "pct": 6.51,
+      "what": "The true yearly rate, charged on what you still owe. FAB, December 2026.",
+      "source": "https://www.bankfab.com/en-ae/personal/loans/car-loans",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "loan_flat_salaried",
+      "label": "Bank loan, flat rate for salaried buyers, from",
+      "emirate": "all",
+      "pct": 2.15,
+      "what": "FAB starting rate, equal to 4.10% reducing. Minimum salary AED 7,000 a month.",
+      "source": "https://www.bankfab.com/en-ae/personal/loans/car-loans",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "loan_flat_emirati",
+      "label": "Bank loan, flat rate for Emiratis, from",
+      "emirate": "all",
+      "pct": 1.99,
+      "what": "Emirates NBD special price, with one of its credit cards. December 2026.",
+      "source": "https://www.emiratesnbd.com/en/loans/auto-loans",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "loan_flat_market_high",
+      "label": "New-car flat rate, top of the market range",
+      "emirate": "all",
+      "pct": 4.5,
+      "what": "ZigWheels puts new-car flat rates at about 1.9% to 4.5%, and used-car rates at 3% to 7% (2026).",
+      "source": "https://www.zigwheels.ae/car-news/which-uae-banks-offer-the-cheapest-car-loans-in-2026",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "loan_fee",
+      "label": "Loan processing fee",
+      "emirate": "all",
+      "pct": 1,
+      "what": "FAB, share of the loan amount.",
+      "source": "https://www.bankfab.com/en-ae/personal/loans/car-loans",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "home_charger_low",
+      "label": "Home charger, fitted, low end",
+      "emirate": "all",
+      "aed": 2000,
+      "what": "ZigWheels, for a wall charger fitted in a normal villa. Some electric cars come with one, so ask first.",
+      "source": "https://www.zigwheels.ae/car-news/the-true-cost-is-an-ev-actually-cheaper-to-own-in-the-uae",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "home_charger_high",
+      "label": "Home charger, fitted, high end",
+      "emirate": "all",
+      "aed": 5000,
+      "what": "ZigWheels, for a wall charger fitted in a normal villa.",
+      "source": "https://www.zigwheels.ae/car-news/the-true-cost-is-an-ev-actually-cheaper-to-own-in-the-uae",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "loan_flat_used_low",
+      "label": "Used-car flat rate, low end of the market range",
+      "emirate": "all",
+      "pct": 3,
+      "what": "ZigWheels, 2026.",
+      "source": "https://www.zigwheels.ae/car-news/which-uae-banks-offer-the-cheapest-car-loans-in-2026",
+      "seen": "2026-12-24"
+    },
+    {
+      "k": "loan_flat_used_high",
+      "label": "Used-car flat rate, top of the market range",
+      "emirate": "all",
+      "pct": 7,
+      "what": "ZigWheels, 2026.",
+      "source": "https://www.zigwheels.ae/car-news/which-uae-banks-offer-the-cheapest-car-loans-in-2026",
+      "seen": "2026-12-24"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+ "id": "li-l8",
+ "brand": "li",
+ "name": "Li Auto L8",
+ "url": null,
+ "body": "SUV",
+ "size": "Large",
+ "powertrain": "EREV",
+ "seats": [
+  5
+ ],
+ "uae_status": "announced",
+ "uae_launch": null,
+ "price_aed": {
+  "from": null,
+  "to": null,
+  "as_of": "2026-09",
+  "vat_incl": null,
+  "source": "https://evlife.world/mena/ev-news/li-auto-l9-l8-l6-gulf-launch/",
+  "note": "The dealer has not announced a UAE price."
+ },
+ "trims": [],
+ "battery_kwh": [
+  72.7
+ ],
+ "range_km": {
+  "value": 353,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": 353,
+ "total_range_km": 1385,
+ "fuel_tank_l": 60,
+ "fuel_l100": 6.5,
+ "dc_kw": null,
+ "v800": null,
+ "ac_kw": null,
+ "power_hp": 563,
+ "torque_nm": 710,
+ "accel_0_100": 4.8,
+ "drive": null,
+ "dims": {
+  "l": 5135,
+  "w": 2000,
+  "h": 1800,
+  "wb": 3045
+ },
+ "boot_l": 820,
+ "frunk_l": null,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "No NCAP result found"
+ },
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": null,
+  "massage": null,
+  "vent_seats": null,
+  "air_susp": null,
+  "lidar": null,
+  "noa": null,
+  "v2l": null,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": null,
+  "rear_screen": null,
+  "heat_pump": null,
+  "audio": "27 speakers",
+  "awd": null,
+  "diff_lock": null,
+  "offroad_modes": null
+ },
+ "note": "The range and power are Li Auto's own Gulf figures. It is the five-seat sister of the new L9, so choose that one if you need a third row.",
+ "sources": [
+  "https://evlife.world/mena/ev-news/li-auto-l9-l8-l6-gulf-launch/",
+  "https://www.liauto.com/en_ae/l8",
+  "https://en.wikipedia.org/wiki/Li_L8",
+  "https://chinaevpro.com/models/li-auto-l8"
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.liauto.com/en_ae/l8"
+  },
+  "accel_0_100": {
+   "url": "https://www.liauto.com/en_ae/l8"
+  },
+  "power_hp": {
+   "url": "https://www.liauto.com/en_ae/l8"
+  },
+  "torque_nm": {
+   "url": "https://en.wikipedia.org/wiki/Li_L8",
+   "note": "This is the figure for the 2026 Chinese car, because the UAE page gives only the power."
+  },
+  "f.pano_roof": {
+   "url": "https://www.liauto.com/en_ae/l8"
+  },
+  "fuel_tank_l": {
+   "url": "https://chinaevpro.com/models/li-auto-l8",
+   "note": "This is the figure for the Chinese car. The UAE page still shows a tank size from the older car."
+  },
+  "dims": {
+   "url": "https://www.liauto.com/en_ae/l8"
+  },
+  "boot_l": {
+   "url": "https://www.liauto.com/en_ae/l8"
+  }
+ },
+ "summary": "A large five-seat SUV for long-distance families who want electric driving with a petrol engine as backup. The figures promise about 282 electric km in a UAE summer and a boot of about 820 litres. You can reserve one, but the price, warranty and safety result are not known, so wait before paying.",
+ "good": [
+  "About 282 electric km in a UAE summer",
+  "About 1,247 km in summer before refuelling",
+  "Boot of about 820 litres, very large",
+  "Quick, 4.8 seconds to 100 km/h",
+  "Reclining zero-gravity seats"
+ ],
+ "bad": [
+  "No UAE price yet",
+  "No crash test found",
+  "Length of the warranty not published",
+  "Apple CarPlay and Android Auto not confirmed",
+  "Four-wheel drive and fast charging not confirmed"
+ ]
+}

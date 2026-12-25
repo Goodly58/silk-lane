@@ -1,0 +1,198 @@
+{
+ "id": "rely-r8",
+ "brand": "rely",
+ "name": "Rely R8",
+ "url": "https://cherycommercialuae.com/en/rely-r8",
+ "body": "Pickup",
+ "size": "Large",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-02",
+ "price_aed": {
+  "from": 59900,
+  "to": 103900,
+  "as_of": "2026-12",
+  "vat_incl": false,
+  "source": "https://cherycommercialuae.com/en/rely-r8",
+  "note": "The dealer lists its prices before VAT, so we added the 5% tax."
+ },
+ "trims": [
+  "Standard Petrol",
+  "Standard Diesel",
+  "Comfort Petrol",
+  "Comfort Diesel",
+  "Limited Diesel"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 80,
+ "fuel_l100": null,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 158,
+ "torque_nm": 230,
+ "accel_0_100": null,
+ "drive": "RWD",
+ "dims": {
+  "l": 5370,
+  "w": 1960,
+  "h": 1880,
+  "wb": 3230
+ },
+ "boot_l": null,
+ "frunk_l": 0,
+ "ground_mm": 210,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": "some",
+  "aa": "some",
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "4 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "Advanced safety systems and locking differentials come only on the Limited. The ground clearance is measured with a load on board.",
+ "sources": [
+  "https://cherycommercialuae.com/en/rely-r8",
+  "https://development.al-ghurair.com/dx/api/dam/v1/collections/924f655a-3bef-4644-b608-7d5f5283a9c8/items/cd4cb6f9-e433-4f2c-9a5c-2bf7fd8e8cb7/renditions/b20fe3bd-1b2a-49ed-ac71-c46e0d20ae28?binary=true",
+  "https://www.drivearabia.com/carprices/uae/rely/rely-r8/2026/",
+  "https://cherycommercialuae.com/en/why-us",
+  "https://www.dubicars.com/news/rely-r8-uae-launch-price-specs-variants.html"
+ ],
+ "variants": [
+  {
+   "name": "Standard Petrol",
+   "price": 59900,
+   "vat_incl": false,
+   "price_source": "https://cherycommercialuae.com/en/rely-r8",
+   "f": {
+    "carplay": false,
+    "aa": false
+   },
+   "adds": [],
+   "note": "It has a five-speed manual gearbox, two-wheel drive, two airbags and rear parking sensors."
+  },
+  {
+   "name": "Standard Diesel",
+   "price": 63900,
+   "vat_incl": false,
+   "price_source": "https://cherycommercialuae.com/en/rely-r8",
+   "power_hp": 161,
+   "torque_nm": 420,
+   "f": {
+    "carplay": false,
+    "aa": false
+   },
+   "adds": [
+    "2.3-litre turbo diesel engine",
+    "Six-speed manual gearbox"
+   ],
+   "note": "It drives two wheels only."
+  },
+  {
+   "name": "Comfort Petrol",
+   "price": 69900,
+   "vat_incl": false,
+   "price_source": "https://cherycommercialuae.com/en/rely-r8",
+   "drive": "AWD",
+   "f": {
+    "awd": true,
+    "carplay": true,
+    "aa": true
+   },
+   "adds": [
+    "Four-wheel drive",
+    "12.3-inch screen",
+    "Reversing camera",
+    "Apple CarPlay and Android Auto",
+    "Side steps"
+   ],
+   "note": "It uses the 2.4-litre petrol engine with a five-speed manual gearbox."
+  },
+  {
+   "name": "Comfort Diesel",
+   "price": 72900,
+   "vat_incl": false,
+   "price_source": "https://cherycommercialuae.com/en/rely-r8",
+   "drive": "AWD",
+   "power_hp": 161,
+   "torque_nm": 420,
+   "f": {
+    "awd": true,
+    "carplay": true,
+    "aa": true
+   },
+   "adds": [
+    "2.3-litre turbo diesel engine",
+    "Six-speed manual gearbox",
+    "Tie-down points in the bed"
+   ]
+  },
+  {
+   "name": "Limited Diesel",
+   "price": 103900,
+   "vat_incl": false,
+   "price_source": "https://cherycommercialuae.com/en/rely-r8",
+   "power_hp": 161,
+   "torque_nm": 420,
+   "drive": "AWD",
+   "f": {
+    "awd": true,
+    "carplay": true,
+    "aa": true,
+    "vent_seats": true,
+    "cam360": true,
+    "audio": "6 speakers",
+    "diff_lock": true,
+    "offroad_modes": true
+   },
+   "adds": [
+    "Eight-speed automatic gearbox",
+    "Locking front and rear differentials",
+    "Cooled leather seats",
+    "Camera view all round the car",
+    "Adaptive cruise control",
+    "More airbags"
+   ],
+   "note": "This is the only automatic. It also has off-road modes and slow-speed crawl control."
+  }
+ ],
+ "summary": "A simple work pickup with petrol or diesel engines, for firms that want a low price. The four-wheel-drive Comfort Petrol, at AED 73,395, is the sensible middle choice. The Limited costs far more at AED 109,095, and the Maxus T60 has a stronger brand behind it.",
+ "good": [
+  "Warranty of 5 years or 200,000 km",
+  "Payload of 1,000 kg",
+  "Six service centres in the UAE",
+  "Four-wheel drive from AED 73,395",
+  "Locking front and rear differentials on the Limited"
+ ],
+ "bad": [
+  "No crash test found",
+  "Only two airbags on the Standard trims",
+  "No CarPlay or Android Auto on the Standard trims",
+  "Automatic gearbox only on the Limited",
+  "New brand here, with little resale evidence"
+ ]
+}

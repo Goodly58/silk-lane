@@ -1,0 +1,209 @@
+{
+ "id": "zeekr-001",
+ "brand": "zeekr",
+ "name": "Zeekr 001",
+ "url": "https://www.zeekrlife.com/en-ae/models/001",
+ "body": "Wagon",
+ "size": "Large",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-03",
+ "price_aed": {
+  "from": 225900,
+  "to": 269900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.zeekrlife.com/en-ae/offers",
+  "note": "These are Zeekr's own list prices with VAT."
+ },
+ "trims": [
+  "Long Range RWD - AED 225,900",
+  "Performance AWD - AED 259,900",
+  "Flagship AWD - AED 269,900"
+ ],
+ "battery_kwh": [
+  100
+ ],
+ "range_km": {
+  "value": 620,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 200,
+ "v800": false,
+ "ac_kw": 22,
+ "power_hp": 544,
+ "torque_nm": 686,
+ "accel_0_100": 3.8,
+ "drive": "RWD/AWD",
+ "dims": {
+  "l": 4955,
+  "w": 1999,
+  "h": 1560,
+  "wb": 2999
+ },
+ "boot_l": 539,
+ "frunk_l": 31,
+ "ground_mm": 174,
+ "tow_kg": 2000,
+ "ncap": {
+  "body": "Euro NCAP",
+  "stars": 5,
+  "year": 2024,
+  "note": "AOP 89%, COP 88%, VRU 84%, SA 83% (Long Range RWD)"
+ },
+ "f": {
+  "carplay": "standard",
+  "aa": "standard",
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": true,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "Yamaha, 12 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The UAE gets an export car with older hardware. The brochure and the website also disagree on which trims have cooled and massage seats.",
+ "sources": [
+  "https://www.zeekrlife.com/en-ae/models/001",
+  "https://www.datocms-assets.com/144541/1765854846-64991-zeekr-001-brochure-2025-lowres.pdf",
+  "https://www.zeekrlife.com/en-ae/offers",
+  "https://www.euroncap.com/assessments/zeekr/1/1037/",
+  "https://cnevpost.com/2026/10/01/zeekr-plans-001-update-q1-2027-incentives-current-model/",
+  "https://www.zeekr.eu/en-nl/models/001",
+  "https://www.dubicars.com/new-cars/zeekr/001/specifications",
+  "https://www.datocms-assets.com/128969/1782894473-zeekr-001-a4-product-leaflet-12-05-26-1.pdf"
+ ],
+ "promo": "Promo from AED 179,900 (35 cars)",
+ "variants": [
+  {
+   "name": "Long Range RWD",
+   "price": 225900,
+   "vat_incl": true,
+   "price_source": "https://conf.zeekrlife.com/en-ae/?linkCode=4",
+   "range_km": {
+    "value": 620,
+    "cycle": "WLTP"
+   },
+   "power_hp": 272,
+   "torque_nm": 343,
+   "accel_0_100": 7.2,
+   "drive": "RWD",
+   "f": {
+    "air_susp": false,
+    "vent_seats": "optional",
+    "massage": false,
+    "awd": false
+   },
+   "note": "It is the best value of the three and goes furthest. The brochure lists cooled front seats as an extra, so check the car.",
+   "adds": []
+  },
+  {
+   "name": "Performance AWD",
+   "price": 259900,
+   "vat_incl": true,
+   "price_source": "https://conf.zeekrlife.com/en-ae/?linkCode=4",
+   "range_km": {
+    "value": 580,
+    "cycle": "WLTP"
+   },
+   "power_hp": 544,
+   "torque_nm": 686,
+   "accel_0_100": 3.8,
+   "drive": "AWD",
+   "f": {
+    "air_susp": false,
+    "vent_seats": "optional",
+    "massage": false,
+    "awd": true
+   },
+   "adds": [
+    "Four-wheel drive and 544 hp",
+    "3.8 seconds to 100 km/h",
+    "22-inch wheels",
+    "Stronger front brakes"
+   ],
+   "note": "Air suspension and cooled front seats are extras, according to the brochure."
+  },
+  {
+   "name": "Flagship AWD",
+   "price": 269900,
+   "vat_incl": true,
+   "price_source": "https://conf.zeekrlife.com/en-ae/?linkCode=4",
+   "range_km": {
+    "value": 580,
+    "cycle": "WLTP"
+   },
+   "power_hp": 544,
+   "torque_nm": 686,
+   "accel_0_100": 3.8,
+   "drive": "AWD",
+   "f": {
+    "air_susp": true,
+    "vent_seats": true,
+    "massage": true,
+    "awd": true
+   },
+   "adds": [
+    "Air suspension",
+    "Cooled and massage front seats",
+    "Climate panel for the back seats",
+    "Forged 22-inch wheels",
+    "Contrast roof"
+   ],
+   "note": "Take this one if comfort matters, because the air suspension and cooled seats are included.",
+   "ground_mm": 162
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://www.zeekr.eu/en-nl/models/001",
+   "note": "From Zeekr's European site, and a UAE car site agrees. The UAE site only gives the size with the seats folded."
+  },
+  "ground_mm": {
+   "url": "https://www.dubicars.com/new-cars/zeekr/001/specifications",
+   "note": "For the cars without air suspension. With it, the figure is 162 mm, and a newer European leaflet gives about 156 mm."
+  },
+  "f.cam360": {
+   "url": "https://www.dubicars.com/new-cars/zeekr/001/specifications",
+   "note": "A UAE car site and the European leaflet both list it on every trim."
+  },
+  "frunk_l": {
+   "url": "https://www.datocms-assets.com/128969/1782894473-zeekr-001-a4-product-leaflet-12-05-26-1.pdf",
+   "note": "From the European leaflet of May 2026."
+  },
+  "tow_kg": {
+   "url": "https://www.datocms-assets.com/128969/1782894473-zeekr-001-a4-product-leaflet-12-05-26-1.pdf",
+   "note": "From the European leaflet for four-wheel drive. The rear-wheel-drive car may tow 1,500 kg."
+  }
+ },
+ "summary": "A low, elegant electric estate for families who love driving and want proven safety. It has five Euro NCAP stars and a 539 litre boot, and the Long Range covers about 500 km in summer. Used 2024 cars are advertised at least a third below list price, so ask for a discount or buy used.",
+ "good": [
+  "Five stars from Euro NCAP, 2024",
+  "About 500 km in summer with rear-wheel drive",
+  "Boot of 539 litres",
+  "Head-up display and surround camera on every trim",
+  "Two service centres in the UAE"
+ ],
+ "bad": [
+  "Loses value very quickly",
+  "Cooled seats confirmed only on the Flagship",
+  "China already has a faster-charging car",
+  "Updates arrive months later than in Europe"
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "id": "omoda-c7",
+ "brand": "omoda-jaecoo",
+ "name": "Omoda O7 SHS (C7 SHS)",
+ "url": null,
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "PHEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-02",
+ "price_aed": {
+  "from": 124900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://omodajaecoo-dubai.ae/en/product/omoda/o7-shs/",
+  "note": "It started at AED 114,900 in February 2026, then rose to AED 119,900 and now AED 124,900."
+ },
+ "trims": [
+  "SHS"
+ ],
+ "battery_kwh": [
+  18.4
+ ],
+ "range_km": {
+  "value": 105,
+  "cycle": "UAE-claimed"
+ },
+ "ev_range_km": 105,
+ "total_range_km": null,
+ "fuel_tank_l": 60,
+ "fuel_l100": 4.9,
+ "dc_kw": 40,
+ "v800": false,
+ "ac_kw": 6.6,
+ "power_hp": 347,
+ "torque_nm": 515,
+ "accel_0_100": 8.4,
+ "drive": "FWD",
+ "dims": {
+  "l": 4660,
+  "w": 1875,
+  "h": 1670,
+  "wb": 2720
+ },
+ "boot_l": 614,
+ "frunk_l": null,
+ "ground_mm": 157,
+ "tow_kg": null,
+ "ncap": {
+  "body": "Euro NCAP",
+  "stars": 5,
+  "year": 2026,
+  "note": "Omoda 7 SHS-P, Dec 2026: 61% / 81% / 87% / 95%"
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": null,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": null,
+  "audio": "Sony, 12 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": null
+ },
+ "note": "This is the car sold as the Omoda C7 SHS until late 2026, so older reviews use that name. The seven-year car and ten-year battery warranties were announced for the Jaecoo J7, so ask for them in writing here.",
+ "sources": [
+  "https://www.khaleejtimes.com/kt-network/omoda-stages-fashion-night-middle-east-debut-as-all-new-c7-arrives-in-the-uae",
+  "https://www.zigwheels.ae/new-cars/omoda/c7/shs",
+  "https://omodajaecoo-dubai.ae/wp-content/uploads/2026/10/OMODA-O7-SHS.pdf",
+  "https://motorclash.com/cars/omoda-o7-shs/",
+  "https://omodaauto.co.uk/omoda-7/"
+ ],
+ "variants": [
+  {
+   "name": "O7 SHS Flagship",
+   "price": 124900,
+   "vat_incl": true,
+   "price_source": "https://omodajaecoo-dubai.ae/en/installment-calculator/",
+   "battery_kwh": 18.4,
+   "range_km": {
+    "value": 105,
+    "cycle": "UAE-claimed"
+   },
+   "ev_range_km": 105,
+   "ev_cycle": "UAE-claimed",
+   "total_range_km": 1250,
+   "dc_kw": 40,
+   "ac_kw": 6.6,
+   "power_hp": 347,
+   "torque_nm": 515,
+   "drive": "FWD",
+   "boot_l": 614,
+   "f": {
+    "carplay": "wireless",
+    "aa": "wireless",
+    "massage": true,
+    "vent_seats": true,
+    "pano_roof": true,
+    "cam360": true,
+    "audio": "Sony, 12 speakers"
+   },
+   "note": "The only trim sold here. It has seven airbags and a 15.6-inch sliding screen, and fast charging from 30 to 80 percent takes 20 minutes.",
+   "adds": []
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://omodajaecoo-dubai.ae/wp-content/uploads/2026/10/OMODA-O7-SHS.pdf"
+  },
+  "fuel_tank_l": {
+   "url": "https://omodajaecoo-dubai.ae/wp-content/uploads/2026/10/OMODA-O7-SHS.pdf"
+  },
+  "fuel_l100": {
+   "url": "https://omodajaecoo-dubai.ae/wp-content/uploads/2026/10/OMODA-O7-SHS.pdf",
+   "note": "The brochure does not name the test, but this is the figure for driving as a hybrid."
+  },
+  "battery_kwh": {
+   "url": "https://omodajaecoo-dubai.ae/wp-content/uploads/2026/10/OMODA-O7-SHS.pdf"
+  },
+  "dc_kw": {
+   "url": "https://omodajaecoo-dubai.ae/wp-content/uploads/2026/10/OMODA-O7-SHS.pdf"
+  },
+  "ac_kw": {
+   "url": "https://omodajaecoo-dubai.ae/wp-content/uploads/2026/10/OMODA-O7-SHS.pdf"
+  },
+  "accel_0_100": {
+   "url": "https://motorclash.com/cars/omoda-o7-shs/",
+   "note": "Omoda in the UK gives the same time, while the 4.9 seconds on DriveArabia looks like a mix-up with the petrol figure."
+  },
+  "f.hud": {
+   "url": "https://omodajaecoo-dubai.ae/wp-content/uploads/2026/10/OMODA-O7-SHS.pdf",
+   "note": "The official UAE tables do not list a head-up display, though the car site MotorClash says it has one."
+  },
+  "ground_mm": {
+   "url": "https://omodaauto.co.uk/omoda-7/",
+   "note": "This comes from the official UK page for the same car, as no UAE figure is published."
+  },
+  "ev_range_km": {
+   "url": "https://omodajaecoo-dubai.ae/wp-content/uploads/2026/10/OMODA-O7-SHS.pdf"
+  },
+  "range_km": {
+   "url": "https://omodajaecoo-dubai.ae/wp-content/uploads/2026/10/OMODA-O7-SHS.pdf"
+  }
+ },
+ "ev_cycle": "UAE-claimed",
+ "summary": "A five-seat plug-in hybrid SUV with a big boot, for families who can charge at home. You get 614 litres of luggage space, five stars from Euro NCAP and about 71 km on electricity in summer. Compare the Jetour T1 i-DM first, which goes further on electricity for AED 129,000.",
+ "good": [
+  "Five stars from Euro NCAP in 2026",
+  "Boot of 614 litres, larger than average",
+  "Heated and cooled front seats",
+  "Massage and leg rest for the front passenger",
+  "Panoramic roof and surround camera included"
+ ],
+ "bad": [
+  "Price has risen twice in 2026",
+  "Front-wheel drive only",
+  "Low to the ground at 157 mm",
+  "Fast charging tops out at 40 kW",
+  "No used prices yet to judge resale"
+ ]
+}

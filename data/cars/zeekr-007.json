@@ -1,0 +1,204 @@
+{
+ "id": "zeekr-007",
+ "brand": "zeekr",
+ "name": "Zeekr 007",
+ "url": null,
+ "body": "Sedan",
+ "size": "Mid",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "grey only",
+ "uae_launch": null,
+ "price_aed": {
+  "from": 152000,
+  "to": 175000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://uae.dubizzle.com/motors/used-cars/zeekr/007/",
+  "note": "The prices come from single adverts for cars that have already driven 2,000 and 10,000 km."
+ },
+ "trims": [],
+ "battery_kwh": [
+  75,
+  100
+ ],
+ "range_km": {
+  "value": 870,
+  "cycle": "CLTC"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": null,
+ "v800": true,
+ "ac_kw": null,
+ "power_hp": 646,
+ "torque_nm": 710,
+ "accel_0_100": 2.84,
+ "drive": "RWD/AWD",
+ "dims": {
+  "l": 4865,
+  "w": 1900,
+  "h": 1450,
+  "wb": 2920
+ },
+ "boot_l": 462,
+ "frunk_l": 31,
+ "ground_mm": 141,
+ "tow_kg": null,
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "Sedan untested; 7GT wagon (export 007 GT) Euro NCAP 5-star 2026"
+ },
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": true,
+  "massage": null,
+  "vent_seats": "some",
+  "air_susp": null,
+  "lidar": true,
+  "noa": null,
+  "v2l": null,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "21 speakers, in the Chinese car",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The official Zeekr dealer does not sell this car. Before you pay, check the language, the apps and who will repair it.",
+ "sources": [
+  "https://uae.dubizzle.com/motors/used-cars/zeekr/",
+  "https://en.wikipedia.org/wiki/Zeekr_007",
+  "https://www.euroncap.com/assessments/zeekr/7gt/1229/",
+  "https://data.carnewschina.com/database/zeekr/zeekr-007/2025/params",
+  "https://www.autohome.com.cn/config/spec/69463.html"
+ ],
+ "variants": [
+  {
+   "name": "75 kWh RWD",
+   "price": 152000,
+   "price_source": "https://uae.dubizzle.com/motors/used-cars/zeekr/007/2026/03/25/zeekr-007-2024-chinese-specs-2-895---95c7a782000749f39c9349f968393707/",
+   "battery_kwh": 75,
+   "range_km": {
+    "value": 688,
+    "cycle": "CLTC"
+   },
+   "power_hp": 421,
+   "torque_nm": 440,
+   "accel_0_100": 5.6,
+   "drive": "RWD",
+   "f": {
+    "awd": false
+   },
+   "note": "The price comes from an advert for a car with 2,000 km on it.",
+   "adds": []
+  },
+  {
+   "name": "100 kWh AWD Performance",
+   "price": 175000,
+   "price_source": "https://uae.dubizzle.com/motors/used-cars/zeekr/007/2025/11/13/zeekr-007-2024-2-579---9d42600294e040108c72cd4115c399b4/",
+   "battery_kwh": 100,
+   "range_km": {
+    "value": 660,
+    "cycle": "CLTC"
+   },
+   "power_hp": 646,
+   "torque_nm": 710,
+   "accel_0_100": 2.84,
+   "drive": "AWD",
+   "f": {
+    "awd": true
+   },
+   "adds": [
+    "Larger 100 kWh battery",
+    "Four-wheel drive and 646 hp",
+    "2.8 seconds to 100 km/h",
+    "Stronger brakes"
+   ],
+   "note": "The price comes from an advert for a car with 10,000 km on it, and the same advert also mentions AED 165,000."
+  },
+  {
+   "name": "100 kWh RWD Long Range",
+   "battery_kwh": 100,
+   "range_km": {
+    "value": 870,
+    "cycle": "CLTC"
+   },
+   "power_hp": 421,
+   "torque_nm": 440,
+   "accel_0_100": 5.4,
+   "drive": "RWD",
+   "f": {
+    "awd": false
+   },
+   "adds": [
+    "Longest range, about 540 km in summer"
+   ],
+   "note": "We found none for sale in the UAE."
+  }
+ ],
+ "warranty": {
+  "years": 0,
+  "km": null,
+  "text": "None from the maker for an imported car. Any cover comes from the seller"
+ },
+ "warranty_battery": {
+  "years": 0,
+  "km": null,
+  "text": "None from the maker for an imported car. Any cover comes from the seller"
+ },
+ "refs": {
+  "torque_nm": {
+   "url": "https://data.carnewschina.com/database/zeekr/zeekr-007/2025/params",
+   "note": "Chinese figure for the four-wheel-drive car. The rear-wheel-drive car has 440 Nm."
+  },
+  "boot_l": {
+   "url": "https://data.carnewschina.com/database/zeekr/zeekr-007/2025/params",
+   "note": "Chinese figure, and a second Chinese site agrees."
+  },
+  "ground_mm": {
+   "url": "https://www.autohome.com.cn/config/spec/69463.html",
+   "note": "Chinese figure for an empty car. The Performance has 138 mm, and a full load takes off more than 20 mm."
+  },
+  "f.cam360": {
+   "url": "https://www.autohome.com.cn/config/spec/69463.html",
+   "note": "Taken from the Chinese car."
+  },
+  "f.pano_roof": {
+   "url": "https://www.autohome.com.cn/config/spec/69463.html",
+   "note": "Taken from the Chinese car. The glass is fixed and does not open."
+  },
+  "f.vent_seats": {
+   "url": "https://www.autohome.com.cn/config/spec/69463.html",
+   "note": "In China, the Performance has heated seats only and the other trims have cooled ones."
+  },
+  "frunk_l": {
+   "url": "https://www.autohome.com.cn/config/spec/69463.html",
+   "note": "Taken from the Chinese car."
+  }
+ },
+ "summary": "A quick electric sedan, sold here only as an unofficial import from China, for buyers who accept the risk. The cheapest one covers about 430 km in summer and the fastest reaches 100 km/h in 2.8 seconds. Zeekr's dealer here gives no warranty on it, and a BYD Seal costs about the same with full local cover.",
+ "good": [
+  "Very quick, up to 646 hp",
+  "About 430 km in summer with the small battery",
+  "Head-up display and surround camera",
+  "Boot of 462 litres and a front boot"
+ ],
+ "bad": [
+  "No warranty from the maker in the UAE",
+  "No crash test found",
+  "Software and menus made for China",
+  "Not serviced by the official dealer",
+  "Apple CarPlay not confirmed"
+ ]
+}

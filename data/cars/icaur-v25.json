@@ -1,0 +1,187 @@
+{
+ "id": "icaur-v25",
+ "brand": "icaur",
+ "name": "iCAUR V25 REEV",
+ "url": "https://icaurdubai.ae/en/product/v25/",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "EREV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-11",
+ "price_aed": {
+  "from": 124900,
+  "to": 146900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://icaurdubai.ae/en/financing-calculator/",
+  "note": "The dealer's website shows two different starting prices for the Comfort, AED 124,900 and AED 139,999, so ask which one applies."
+ },
+ "trims": [
+  "Comfort",
+  "Premium",
+  "Flagship"
+ ],
+ "battery_kwh": [
+  20.476
+ ],
+ "range_km": {
+  "value": 100,
+  "cycle": "UAE-claimed"
+ },
+ "ev_range_km": 100,
+ "ev_cycle": "UAE-claimed",
+ "total_range_km": null,
+ "fuel_tank_l": 58,
+ "fuel_l100": 6.6,
+ "dc_kw": null,
+ "v800": null,
+ "ac_kw": null,
+ "power_hp": 248,
+ "torque_nm": 300,
+ "accel_0_100": 8.9,
+ "drive": "RWD",
+ "dims": {
+  "l": 4756,
+  "w": 1920,
+  "h": 1850,
+  "wb": 2820
+ },
+ "boot_l": null,
+ "frunk_l": null,
+ "ground_mm": 197,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": null,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "8 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "The dealer's papers do not agree on the electric range, so ask which test their figures come from. The ground clearance and tank size are for the Chinese car.",
+ "sources": [
+  "https://icaurdubai.ae/en/product/v25/",
+  "https://icaurdubai.ae/wp-content/uploads/2026/12/V25-Brochure-9Dec.pdf",
+  "https://icaurdubai.ae/en/financing-calculator/",
+  "https://www.icauruae.com/model/icaur-v25/",
+  "https://icaurdubai.ae/en/blog/news/icaur-v25-launches-in-dubai-with-reev-power-and-classic-suv-character/",
+  "https://carnewschina.com/2026/11/04/chery-icaur-v25-erev-set-for-november-19-launch-with-pre-sales-from-19650-usd/"
+ ],
+ "variants": [
+  {
+   "name": "Comfort",
+   "price": 124900,
+   "vat_incl": true,
+   "price_source": "https://icaurdubai.ae/en/financing-calculator/",
+   "f": {},
+   "adds": [],
+   "note": "It has rear-wheel drive, six airbags, a reversing camera and parking sensors at both ends. Ask if it can power appliances.",
+   "unknown": [
+    "fuel_l100"
+   ]
+  },
+  {
+   "name": "Premium",
+   "price": 134900,
+   "vat_incl": true,
+   "price_source": "https://icaurdubai.ae/en/financing-calculator/",
+   "f": {
+    "pano_roof": true,
+    "vent_seats": true,
+    "cam360": true,
+    "audio": "15 speakers",
+    "v2l": true
+   },
+   "adds": [
+    "Automatic emergency braking",
+    "Lane keeping assistance",
+    "Camera view all round the car",
+    "Panoramic roof",
+    "Cooled seats",
+    "Powers appliances at up to 6 kW"
+   ],
+   "note": "It also adds memory for the seats.",
+   "unknown": [
+    "fuel_l100"
+   ]
+  },
+  {
+   "name": "Flagship",
+   "price": 146900,
+   "vat_incl": true,
+   "price_source": "https://icaurdubai.ae/en/financing-calculator/",
+   "drive": "AWD",
+   "accel_0_100": 6.5,
+   "power_hp": 449,
+   "torque_nm": 505,
+   "battery_kwh": 34.317,
+   "ev_range_km": 150,
+   "ev_cycle": "NEDC",
+   "range_km": {
+    "value": 150,
+    "cycle": "NEDC"
+   },
+   "total_range_km": 800,
+   "fuel_l100": 6.6,
+   "f": {
+    "pano_roof": true,
+    "vent_seats": true,
+    "cam360": true,
+    "audio": "15 speakers",
+    "v2l": true,
+    "awd": true
+   },
+   "adds": [
+    "Four-wheel drive and 449 hp",
+    "Larger 34.3 kWh battery",
+    "21-inch wheels",
+    "Subwoofer"
+   ]
+  }
+ ],
+ "refs": {
+  "ground_mm": {
+   "url": "https://carnewschina.com/2026/11/04/chery-icaur-v25-erev-set-for-november-19-launch-with-pre-sales-from-19650-usd/",
+   "note": "This is the figure for the Chinese car, which has a different battery from the UAE one."
+  },
+  "fuel_tank_l": {
+   "url": "https://carnewschina.com/2026/11/04/chery-icaur-v25-erev-set-for-november-19-launch-with-pre-sales-from-19650-usd/",
+   "note": "This is the figure for the Chinese car, which has a different battery from the UAE one."
+  },
+  "fuel_l100": {
+   "url": "https://www.icauruae.com/model/icaur-v25/",
+   "note": "This appears beside the four-wheel-drive car, and China lists slightly higher figures with an empty battery."
+  }
+ },
+ "summary": "A five-seat SUV for people who want electric weekday driving and a petrol engine for longer trips. The Premium is the sensible trim, because the cheaper Comfort lacks automatic emergency braking, but it does only about 70 km on electricity in summer. The Jetour T1 i-DM costs less than the Premium, goes further on electricity and has a crash test.",
+ "good": [
+  "Warranty of 6 years or 200,000 km",
+  "Five service centres in the UAE",
+  "Apple CarPlay and Android Auto on every trim",
+  "Surround camera and cooled seats from the Premium",
+  "Four-wheel drive and 449 hp on the Flagship"
+ ],
+ "bad": [
+  "No crash test found",
+  "No automatic emergency braking on the Comfort",
+  "Only about 70 km on electricity below the Flagship",
+  "Boot size is not published",
+  "Fast charging speed is not confirmed"
+ ]
+}

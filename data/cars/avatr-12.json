@@ -1,0 +1,173 @@
+{
+ "id": "avatr-12",
+ "brand": "avatr",
+ "name": "Avatr 12",
+ "url": "https://avatruae.com/model/avatr-12/",
+ "body": "Sedan",
+ "size": "Large",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-11",
+ "price_aed": {
+  "from": 255000,
+  "to": 295000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://avatruae.com/wp-content/uploads/2026/11/12-RWD.pdf",
+  "note": "These are official prices from the November 2026 brochures."
+ },
+ "trims": [
+  "RWD: 308 hp, 0-100 6.7 s, 700 km",
+  "AWD: 570 hp, 0-100 3.9 s, 570 km - AED 255,000"
+ ],
+ "battery_kwh": [
+  94.5
+ ],
+ "range_km": {
+  "value": 650,
+  "cycle": "NEDC"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 240,
+ "v800": true,
+ "ac_kw": 11,
+ "power_hp": 570,
+ "torque_nm": 650,
+ "accel_0_100": 3.9,
+ "drive": "RWD/AWD",
+ "dims": {
+  "l": 5020,
+  "w": 1999,
+  "h": 1450,
+  "wb": 3020
+ },
+ "boot_l": 490,
+ "frunk_l": 65,
+ "ground_mm": 130,
+ "tow_kg": null,
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "No published NCAP result found"
+ },
+ "f": {
+  "carplay": "dealer-listed",
+  "aa": "dealer-listed",
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": true,
+  "lidar": true,
+  "noa": null,
+  "v2l": true,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": true,
+  "audio": "Meridian, 25 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": null
+ },
+ "note": "The UAE gets the car as it was in China in 2023 and 2024. The 2026 update with a bigger battery and faster charging is not offered here.",
+ "sources": [
+  "https://avatruae.com/model/avatr-12/",
+  "https://avatruae.com/avatr-12-electric-car-range-performance-technology/",
+  "https://avatruae.com/avatr-12-for-sale-in-uae-features-pricing-buying-guide/",
+  "https://avatruae.com/chinese-electric-cars-in-dubai-models-features-market-guide/",
+  "https://data.carnewschina.com/database/avatr/avatr-12/2024/params",
+  "https://en.wikipedia.org/wiki/Avatr_12",
+  "https://www.drivearabia.com/carprices/uae/avatr/avatr-12/2026/",
+  "https://avatruae.com/wp-content/uploads/2024/12/AVATR-12-Spec-Sheet.pdf",
+  "https://www.dubicars.com/new-cars/avatr/12/specifications"
+ ],
+ "variants": [
+  {
+   "name": "Gran Coupé RWD",
+   "price": 255000,
+   "price_source": "https://avatruae.com/wp-content/uploads/2026/11/12-RWD.pdf",
+   "battery_kwh": 94.5,
+   "range_km": {
+    "value": 700,
+    "cycle": "NEDC"
+   },
+   "ac_kw": 11,
+   "power_hp": 308,
+   "torque_nm": 370,
+   "accel_0_100": 6.7,
+   "drive": "RWD",
+   "f": {
+    "massage": true,
+    "vent_seats": true,
+    "air_susp": false,
+    "lidar": false,
+    "audio": "Meridian, 25 speakers",
+    "awd": false
+   },
+   "note": "It is the sensible choice of the two, with more range for AED 40,000 less.",
+   "adds": []
+  },
+  {
+   "name": "Gran Coupé AWD",
+   "price": 295000,
+   "price_source": "https://avatruae.com/wp-content/uploads/2026/11/12-AWD.pdf",
+   "battery_kwh": 94.5,
+   "range_km": {
+    "value": 650,
+    "cycle": "NEDC"
+   },
+   "ac_kw": 11,
+   "power_hp": 570,
+   "torque_nm": 650,
+   "accel_0_100": 3.9,
+   "drive": "AWD",
+   "f": {
+    "massage": true,
+    "vent_seats": true,
+    "air_susp": true,
+    "lidar": false,
+    "audio": "Meridian, 25 speakers",
+    "awd": true
+   },
+   "adds": [
+    "Four-wheel drive and 570 hp",
+    "3.9 seconds to 100 km/h",
+    "Air suspension",
+    "Digital side mirrors"
+   ],
+   "note": "The brochure promises 650 km and the dealer's website 570 km, both from a generous test."
+  }
+ ],
+ "refs": {
+  "ac_kw": {
+   "url": "https://avatruae.com/wp-content/uploads/2024/12/AVATR-12-Spec-Sheet.pdf"
+  },
+  "ground_mm": {
+   "url": "https://www.dubicars.com/new-cars/avatr/12/specifications",
+   "note": "Figure for a Chinese rear-wheel-drive car. A Russian catalogue gives the same for the four-wheel-drive car."
+  }
+ },
+ "summary": "A five-metre electric sedan with dramatic looks, for drivers who put comfort and design first. The rear-wheel-drive car covers about 480 km in summer and charges at up to 240 kW. There is no crash test and no rear window, and the Xpeng P7+ offers a larger boot for AED 86,000 less.",
+ "good": [
+  "About 480 km in summer with rear-wheel drive",
+  "Fast charging up to 240 kW",
+  "Cooled, heated and massage seats in both rows",
+  "Apple CarPlay and Android Auto",
+  "Five years of cover with no distance limit"
+ ],
+ "bad": [
+  "No crash test found",
+  "No rear window, only a camera view",
+  "The brand may not last here",
+  "Only one service centre in the UAE",
+  "China already sells an updated car"
+ ]
+}

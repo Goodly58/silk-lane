@@ -1,0 +1,128 @@
+{
+ "id": "changan-cs95",
+ "brand": "changan",
+ "name": "Changan CS95",
+ "url": null,
+ "body": "SUV",
+ "size": "Large",
+ "powertrain": "ICE",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2023-07",
+ "price_aed": {
+  "from": 133350,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/changan/changan-cs95/2026/",
+  "note": "This is a listing site's price for the newer car with eight gears, and a dealer listing at AED 130,000 is for the older one with six."
+ },
+ "trims": [
+  "Royal"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 74,
+ "fuel_l100": 9.5,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 229,
+ "torque_nm": 390,
+ "accel_0_100": 9.8,
+ "drive": "AWD",
+ "dims": {
+  "l": 4949,
+  "w": 1930,
+  "h": 1790,
+  "wb": 2810
+ },
+ "boot_l": 465,
+ "frunk_l": 0,
+ "ground_mm": 190,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2017,
+  "note": "Chinese pre-facelift CS95 2.0T 2WD scored 54.1 points. The UAE Royal is a later AWD version.",
+  "tested": "China tested the car before its update, with two-wheel drive.",
+  "other": true
+ },
+ "f": {
+  "carplay": false,
+  "aa": true,
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "10 speakers with an amplifier",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "Websites disagree about the boot size and the ground clearance, so measure the boot yourself with the third row up and folded. The five-star crash test was done before the latest facelift.",
+ "sources": [
+  "https://www.drivearabia.com/carprices/uae/changan/changan-cs95/2026/",
+  "https://www.zigwheels.ae/new-cars/changan/cs95",
+  "https://www.autohome.com.cn/news/201707/904215.html",
+  "https://www.bitauto.com/en-ae/changan/cs95/config/",
+  "https://www.dubaiprnetwork.com/automobile-news/174368-the-new-2024-changan-cs95-a-perfect-7-seater-suv-for-adventures",
+  "https://www.c-ncap.org.cn/article-detail/20b512c3d3224118853fddc835d9003d?type=2",
+  "https://changanauto.ru/storage/model/booklet/changan/2025/%D0%9B%D0%B8%D1%81%D1%82%D0%BE%D0%B2%D0%BA%D0%B0%20CS95%202025.pdf",
+  "https://www.chinadaily.com.cn/a/202302/15/WS63ec8a21a31057c47ebaef49.html"
+ ],
+ "variants": [
+  {
+   "name": "Royal",
+   "price": 133350,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/changan/changan-cs95/2026/",
+   "adds": [],
+   "note": "The only trim here. It has 20-inch wheels, a panoramic roof, a 360 degree camera and a boot lid that opens hands-free."
+  }
+ ],
+ "refs": {
+  "ground_mm": {
+   "url": "https://changanauto.ru/storage/model/booklet/changan/2025/%D0%9B%D0%B8%D1%81%D1%82%D0%BE%D0%B2%D0%BA%D0%B0%20CS95%202025.pdf"
+  },
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/changan/changan-cs95/2026/",
+   "note": "The fuel figure comes from a listing site that does not name the test behind it."
+  },
+  "boot_l": {
+   "url": "https://www.chinadaily.com.cn/a/202302/15/WS63ec8a21a31057c47ebaef49.html",
+   "note": "The 465 litres is a Chinese figure for a closely related car, while UAE sites give 540 to about 700 litres without an official source."
+  }
+ },
+ "summary": "A large seven-seat petrol SUV for families who want four-wheel drive and plenty of comfort features. The front seats are cooled, the driver's seat massages and the air conditioning has three zones. There is no Apple CarPlay and the crash test dates from 2017, so look at the cheaper MG RX9 first.",
+ "good": [
+  "Seven seats and four-wheel drive",
+  "Cooled front seats and massage for the driver",
+  "Warranty of six years or 250,000 km",
+  "Three-zone air conditioning and a cool box",
+  "Three service centres in the UAE"
+ ],
+ "bad": [
+  "No Apple CarPlay",
+  "Crash test is Chinese and from 2017",
+  "Uses about 9.5 litres per 100 km",
+  "Slow, 9.8 seconds to 100 km/h",
+  "Other Changan models have lost value quickly"
+ ]
+}

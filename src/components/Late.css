@@ -1,0 +1,4 @@
+.late { display: grid; justify-items: start; gap: var(--s-4); }
+/* where the window would have been */
+.late-pop { position: fixed; left: 50%; top: 10vh; width: min(440px, calc(100vw - 24px)); margin-left: calc(min(440px, 100vw - 24px) / -2); grid-template-columns: minmax(0, 1fr) auto; align-items: start; }
+.late-pop .icon-btn { margin: -10px -10px 0 0; }

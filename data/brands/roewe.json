@@ -1,0 +1,115 @@
+{
+ "id": "roewe",
+ "name": "ROEWE",
+ "group": "SAIC Motor, a carmaker owned by the government of Shanghai",
+ "ownership": "state",
+ "founded": 2006,
+ "global_sales_2025": null,
+ "sales_2026_ytd": "SAIC's car division, which includes MG and ROEWE, sold 1,107,397 vehicles from January to November 2026, 40.21% more than a year earlier. We found no worldwide figure for ROEWE alone.",
+ "countries": null,
+ "markets_note": "China is the main market, with about 177,000 cars sold to customers there in 2025, 25% more than a year earlier. Al Fahim brought the ROEWE name to the UAE in 2026.",
+ "financial_health": [
+  "2026-12: SAIC sold 4,016,195 vehicles from January to November, 2.24% fewer than a year earlier.",
+  "2026-12: SAIC's car division, which includes MG and ROEWE, sold 40.21% more in the same eleven months.",
+  "2026-10: SAIC made a profit of 5.638 billion yuan in the first nine months, on revenue of 455.221 billion yuan.",
+  "2026-10: SAIC's daily business brought in 56.299 billion yuan in cash over the same nine months.",
+  "2026-04: SAIC's profit rose from 1.666 billion yuan in 2024 to 10.106 billion yuan in 2025.",
+  "2026-04: SAIC sold 4,507,518 vehicles in 2025 and had revenue of 656.244 billion yuan."
+ ],
+ "exit_risk": 3,
+ "exit_risk_why": [
+  "Its owner, SAIC, is state-owned and makes a profit.",
+  "The dealer, Al Fahim, lists four sales locations, but only two models, both plug-in hybrids.",
+  "The brand and its workshops are still new in the UAE."
+ ],
+ "uae": {
+  "distributor": "Al Fahim Motors, part of the Al Fahim Group.",
+  "since": "2026-02",
+  "showrooms": 4,
+  "service_centres": 2,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "warranty_vehicle": {
+   "years": 6,
+   "km": 150000,
+   "text": "The D5X spec sheet gives 6 years or 150,000 km, but an offer for the D5X and D7 advertises 6 years or 200,000 km. Check which limit is in your contract."
+  },
+  "warranty_battery": {
+   "years": 8,
+   "km": 200000,
+   "text": "The UAE offer for the D5X and D7 advertises 8 years or 200,000 km on the main battery. Ask whether the same cover applies without the offer."
+  },
+  "service_plan": "The offer on the two hybrids advertises 3 years or 60,000 km of servicing.",
+  "roadside": "The offer on the two hybrids advertises roadside help day and night.",
+  "home_charger": null,
+  "offers": "The December 2026 offers start at AED 75,000 for the D7 and AED 79,000 for the D5X. It is unclear which trim these prices are for, whether VAT is included and how long they last.",
+  "ota_updates": "unknown",
+  "ota_note": "We could not confirm any update plan or remote software support for UAE cars.",
+  "carplay": "yes",
+  "android_auto": "yes",
+  "arabic_ui": "unknown",
+  "app": null,
+  "website": "https://roewe.ae/"
+ },
+ "resale_evidence": [
+  "2026-12: DubiCars had no used D7 or D5X for sale in the UAE, so there is no fair figure for how they hold their value.",
+  "Offers on new cars are below the usual UAE price lists, which could keep used prices low later."
+ ],
+ "reliability_evidence": [
+  "2024: In a Chinese poll of 104 D7 owners, people were positive about running costs, and some complained about the air conditioning.",
+  "The 2024 poll, by the China Auto Quality Network, was small and says little about cars in the UAE.",
+  "Owners in China have also reported delays to software updates.",
+  "We found no long-term reliability figures for the UAE."
+ ],
+ "pros": [
+  "Owned by SAIC, a large state carmaker",
+  "Four showrooms in the UAE",
+  "Long battery cover advertised",
+  "Plug-in hybrids in two body styles"
+ ],
+ "cons": [
+  "Hardly any used cars to judge resale",
+  "Only two workshops listed, both in Dubai",
+  "Sources disagree on the km limit of the warranty",
+  "Software support in the UAE is unclear"
+ ],
+ "sources": [
+  "https://alfahim.com/businesses/automotive/al-fahim-motors-roewe/",
+  "https://roewe.ae/vehicles",
+  "https://roewe.ae/contact",
+  "https://roewe.ae/api/content/sections?page=contact&locale=en",
+  "https://api.roewe.ae/storage/media/AoOJadFBp5fkNecNW6dQMQOuK0TNvtTXuTpOzuRF.pdf",
+  "https://api.roewe.ae/storage/media/1B7eGSd4qRtT7wWci2aKn2F1uOB7F5Ku55lzShDr.pdf",
+  "https://roewe.ae/roewed5x",
+  "https://roewe.ae/roewed7",
+  "https://roewe.ae/launch-offer",
+  "https://www.saicmotor.com/english/history/q1.html",
+  "https://www.topchinacar.com/zh/chinese-car-brands/roewe",
+  "https://autozone-mag.com/news/11378/roy-roewe-d7-algdyd-fy-alamarat-almoasfat-alkaml",
+  "https://autozone-mag.com/news/11379/%D8%B1%D9%88%D9%8A-oewe-5-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B5%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9",
+  "https://www.autoyas.com/AE/Dubai/960079720527902/Roewe-UAE",
+  "https://motorclash.com/offer/roewe-d5x-d7-hybrid-from-aed-75000-with-warranty-and-service-contract/",
+  "https://motorclash.com/offer/roewe-d7-from-aed-75000-with-20-down-payment-and-up-to-5-years-financing/",
+  "https://motorclash.com/offer/starting-from-aed-79000-with-monthly-instalments-from-aed-1200/",
+  "https://www.dubicars.com/uae/used/roewe/d5x",
+  "https://www.dubicars.com/uae/used/roewe/d7",
+  "https://www.12365auto.com/dcbg/20240707/530326.shtml",
+  "https://www.12365auto.com/series/c-3803-5-0.shtml",
+  "https://www.saicmotor.com/english/investor_relations/financial_data/index.shtml",
+  "https://www.saicmotor.com/english/investor_relations/sales_volume/index.shtml",
+  "https://www.saicmotor.com/chinese/images/tzzgx/ggb/lsgg/2026nlsgg/2026/12/1/FF0C6BDECF4C496BB5DBD89AF88D3355.pdf",
+  "https://www.saicmotor.com/english/investor_relations/sales_volume/index_2.shtml"
+ ],
+ "calib": {
+  "flagship": "roewe-d5x",
+  "group_short": "SAIC, owned by the government of Shanghai",
+  "dealer_short": "Al Fahim Motors",
+  "resale": 3.0,
+  "resale_why": "The brand is new here, few used cars are for sale and new ones are heavily discounted, so this score is uncertain.",
+  "reliability": 5.0,
+  "reliability_why": "SAIC's experience and the advertised battery cover help, but resistance to heat, durability and parts supply here are still unproven.",
+  "bottom_line": "ROEWE is worth comparing if you want a low-priced plug-in hybrid. Before you pay a deposit, check the km limit of the warranty and where the car will be serviced."
+ }
+}

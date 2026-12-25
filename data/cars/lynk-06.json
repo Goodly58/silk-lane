@@ -1,0 +1,142 @@
+{
+ "id": "lynk-06",
+ "brand": "lynk",
+ "name": "Lynk & Co 06",
+ "url": "https://lynkco.ae/model/co-06",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-12",
+ "price_aed": {
+  "from": 77900,
+  "to": 91500,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/lynk-and-co/lynk-and-co-06/2026/",
+  "note": "These are DriveArabia's starting prices, without the optional Smart Driving Pack."
+ },
+ "trims": [
+  "Core Plus",
+  "Hyper Pro",
+  "Hyper Halo"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 51,
+ "fuel_l100": 6.4,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 178,
+ "torque_nm": 290,
+ "accel_0_100": 8.5,
+ "drive": "FWD",
+ "dims": {
+  "l": 4340,
+  "w": 1820,
+  "h": 1625,
+  "wb": 2640
+ },
+ "boot_l": 280,
+ "frunk_l": 0,
+ "ground_mm": 172,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": false,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "Apple CarPlay needs a cable. The dealer promises Android Auto as a later upgrade, so do not count on it if you have an Android phone.",
+ "sources": [
+  "https://lynkco.ae/model/co-06",
+  "https://lynkco.ae/assets/brochures/06.pdf",
+  "https://lynkco.ae/brochure",
+  "https://lynkco.ae/special-offers",
+  "https://www.drivearabia.com/carprices/uae/lynk-and-co/lynk-and-co-06/2026/",
+  "https://www.khaleejtimes.com/business/auto/lynk-co-officially-launches-in-the-uae-with-a-unique-lifestyle-and-performance-experience"
+ ],
+ "variants": [
+  {
+   "name": "Core Plus",
+   "price": 77900,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/lynk-and-co/lynk-and-co-06/2026/",
+   "adds": [],
+   "note": "It has a reversing camera, rear sensors, cruise control and a powered driver's seat, but no automatic emergency braking."
+  },
+  {
+   "name": "Hyper Pro",
+   "price": 83500,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/lynk-and-co/lynk-and-co-06/2026/",
+   "f": {
+    "cam360": true
+   },
+   "adds": [
+    "360 degree camera",
+    "Camera view under the car",
+    "Blind-spot warning",
+    "Two-zone air conditioning",
+    "Keyless entry"
+   ],
+   "note": "Automatic emergency braking, adaptive cruise control and lane keeping cost extra, in the Smart Driving Pack."
+  },
+  {
+   "name": "Hyper Halo",
+   "price": 91500,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/lynk-and-co/lynk-and-co-06/2026/",
+   "f": {
+    "cam360": true
+   },
+   "adds": [
+    "Automatic emergency braking",
+    "Adaptive cruise control and lane assist",
+    "Powered tailgate",
+    "Wireless phone charging",
+    "Powered passenger seat",
+    "Ambient lighting"
+   ],
+   "note": "This is the only trim with the driver assistance included in the price."
+  }
+ ],
+ "summary": "A small petrol SUV for one or two people who mostly drive in town. It is easy on petrol and has an opening panoramic roof from AED 77,900. The boot holds only 280 litres, and the Chery Tiggo 7 Champion gives you far more space for AED 74,500.",
+ "good": [
+  "Opening panoramic roof on every trim",
+  "Moderate petrol use, 6.4 litres per 100 km",
+  "Seven service centres in the UAE",
+  "Short 4.34 m body, easy to park"
+ ],
+ "bad": [
+  "Boot of only 280 litres",
+  "No crash test found",
+  "Emergency braking missing or optional on cheaper trims",
+  "Android Auto does not work yet",
+  "Likely to lose value fast"
+ ]
+}

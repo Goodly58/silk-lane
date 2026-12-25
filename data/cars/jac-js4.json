@@ -1,0 +1,117 @@
+{
+ "id": "jac-js4",
+ "brand": "jac",
+ "name": "JAC JS4",
+ "url": "https://jacuae.com/js4.html",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": null,
+ "price_aed": {
+  "from": 66570,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://jacuae.com/js4.html",
+  "note": "This is the dealer's starting price, and a listing site shows the same."
+ },
+ "trims": [
+  "Intelligent 1.5T CVT"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 50,
+ "fuel_l100": 7.1,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 148,
+ "torque_nm": 210,
+ "accel_0_100": 13,
+ "drive": "FWD",
+ "dims": {
+  "l": 4410,
+  "w": 1800,
+  "h": 1660,
+  "wb": 2620
+ },
+ "boot_l": 520,
+ "frunk_l": 0,
+ "ground_mm": 150,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The 13 seconds to 100 km/h comes from a listing site, so take a test drive on a fast road before deciding.",
+ "sources": [
+  "https://jacuae.com/js4.html",
+  "https://jacuae.com/en/wp-content/uploads/2025/11/js4-specs.jpg",
+  "https://jacuae.com/images/vehicles/passenger/js4/js4_brochure.pdf",
+  "https://jacuae.com/en/offers_lp/dsf26-js4/",
+  "https://www.dubicars.com/new-cars/jac/js4/15t-1",
+  "https://carswitch.com/uae/new-cars/jac/js4"
+ ],
+ "variants": [
+  {
+   "name": "Intelligent 1.5T CVT",
+   "price": 66570,
+   "vat_incl": null,
+   "price_source": "https://jacuae.com/js4.html",
+   "f": {},
+   "adds": [],
+   "note": "This is the only trim sold here. It has automatic climate control and ordinary cruise control."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://carswitch.com/uae/new-cars/jac/js4",
+   "note": "UAE sources disagree on fuel use, and none says which test was used."
+  },
+  "price_vat": {
+   "url": "https://jacuae.com/en/offers_lp/dsf26-js4/",
+   "note": "The dealer confirms VAT for its monthly offer, and the list price fits that too."
+  }
+ },
+ "summary": "A low-priced petrol SUV for town drivers who care more about boot space than speed. You get 520 litres, a sunroof and a 360 degree camera for AED 66,570. It is very slow and lacks automatic emergency braking, while the Omoda C5 starts at AED 69,900, is quicker and has a crash test result.",
+ "good": [
+  "Costs far less than most SUVs",
+  "Boot of 520 litres, bigger than close rivals",
+  "360 degree camera and electric sunroof included",
+  "Seven service centres across the UAE",
+  "Warranty of 5 years with no km limit"
+ ],
+ "bad": [
+  "Very slow, about 13 seconds to 100 km/h",
+  "No crash test found",
+  "No automatic emergency braking",
+  "No curtain airbags",
+  "Loses value fast, going by used JS4s on sale here"
+ ]
+}

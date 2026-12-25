@@ -1,0 +1,122 @@
+{
+ "id": "jac-rf8",
+ "brand": "jac",
+ "name": "JAC RF8",
+ "url": "https://jacuae.com/rf8.html",
+ "body": "MPV",
+ "size": "Full-size",
+ "powertrain": "ICE",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-12",
+ "price_aed": {
+  "from": 141900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": false,
+  "source": "https://jacuae.com/en/offers_lp/dsf26-rf8/",
+  "note": "This is the dealer's seasonal starting price with VAT added by us, so ask what it costs outside the offer."
+ },
+ "trims": [
+  "Flagship 2.0T 8AT"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 65,
+ "fuel_l100": 8.9,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 249,
+ "torque_nm": 400,
+ "accel_0_100": 9.8,
+ "drive": "FWD",
+ "dims": {
+  "l": 5215,
+  "w": 1895,
+  "h": 1830,
+  "wb": 3100
+ },
+ "boot_l": 2500,
+ "frunk_l": 0,
+ "ground_mm": 160,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "12 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The 2,500-litre boot figure is measured to the roof with seats folded. The Chinese car was rated Good for protecting its occupants in a 2024 insurance test.",
+ "sources": [
+  "https://jacuae.com/rf8.html",
+  "https://jacuae.com/en/wp-content/uploads/2025/12/rf8-specs-sheet-1.jpg",
+  "https://jacuae.com/en/offers_lp/dsf26-rf8/",
+  "https://jacuae.com/en/al-habtoor-motors-propels-jac-to-new-heights-in-the-uae-with-launch-of-three-next-generation-models/",
+  "https://www.dubaiweek.ae/al-habtoor-motors-expands-jac-line-up-in-the-uae-with-three-new-vehicle-launches/",
+  "https://www.zigwheels.ae/new-cars/jac/rf8",
+  "https://www.jac.com.cn/news/20250324/6080.html"
+ ],
+ "variants": [
+  {
+   "name": "Flagship 2.0T 8AT",
+   "price": 141900,
+   "vat_incl": false,
+   "price_source": "https://jacuae.com/en/offers_lp/dsf26-rf8/",
+   "f": {},
+   "adds": [],
+   "note": "This is the only trim on the UAE sheet. It has an eight-speed automatic."
+  }
+ ],
+ "refs": {
+  "accel_0_100": {
+   "url": "https://jacuae.com/rf8.html",
+   "note": "JAC says only that it takes less than 9.8 seconds."
+  },
+  "boot_l": {
+   "url": "https://jacuae.com/rf8.html",
+   "note": "This is measured to the roof, and one dealer says it is with the third row folded."
+  },
+  "boot_l_third": {
+   "url": "https://jacuae.com/rf8.html",
+   "note": "This is with all seven seats in use, from JAC's UAE site."
+  }
+ },
+ "boot_l_third": 700,
+ "summary": "A seven-seat petrol people carrier for big families, priced below most of its kind. The second row has massage seats and 700 litres of boot remain with every seat in use. It is not quick, and the only crash result we found is from a Chinese insurance test, which gives no stars.",
+ "good": [
+  "Boot of 700 litres with all seats up",
+  "Massage seats in the second row",
+  "Costs less than the average people carrier",
+  "Seven service centres across the UAE",
+  "Panoramic roof and three-zone air conditioning"
+ ],
+ "bad": [
+  "No star-rated crash test found",
+  "Takes nearly 10 seconds to 100 km/h",
+  "No rear entertainment screen",
+  "JAC cars tend to lose value fast"
+ ]
+}

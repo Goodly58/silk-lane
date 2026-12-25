@@ -1,0 +1,151 @@
+{
+ "id": "gac-aion-v",
+ "brand": "gac",
+ "name": "Aion V",
+ "url": "https://www.gargashgacmotor.com/new-vehicles/aionv/",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "discontinued",
+ "uae_launch": "2025-11",
+ "price_aed": {
+  "from": 115900,
+  "to": null,
+  "as_of": "2026-10",
+  "vat_incl": null,
+  "source": "https://www.gargashgacmotor.com/new-vehicles/aionv/",
+  "note": "This is the last dealer price we found, and one car site listed AED 134,900 earlier."
+ },
+ "trims": [],
+ "battery_kwh": [
+  75.26
+ ],
+ "range_km": {
+  "value": 650,
+  "cycle": "NEDC"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 180,
+ "v800": null,
+ "ac_kw": 6.6,
+ "power_hp": 201,
+ "torque_nm": 240,
+ "accel_0_100": 7.9,
+ "drive": "FWD",
+ "dims": {
+  "l": 4605,
+  "w": 1876,
+  "h": 1686,
+  "wb": 2775
+ },
+ "boot_l": 427,
+ "frunk_l": null,
+ "ground_mm": 171,
+ "tow_kg": null,
+ "ncap": {
+  "body": "Euro NCAP",
+  "stars": 5,
+  "year": 2025,
+  "note": "Tested as AION V Premium, LHD (88% adult, 85% child, 79% VRU, 78% assist). ANCAP also lists it as tested in 2025."
+ },
+ "f": {
+  "carplay": true,
+  "aa": false,
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": null,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": null,
+  "audio": "Hi-fi system with subwoofer",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The advertised 650 km comes from an older, generous test, so count on about 447 km in summer. The dealer removed the model page without an announcement.",
+ "sources": [
+  "https://www.gargashgacmotor.com/new-vehicles/aionv/",
+  "https://www.zigwheels.ae/new-cars/gac/aion-v",
+  "https://www.gargashgacmotor.com/static/pdf/aion-v-luxury-dubai.pdf",
+  "https://www.gacgroup.com/en-ae/configuration/aion-v/2024",
+  "https://www.euroncap.com/assessments/aion/v/1169/",
+  "https://www.instagram.com/reel/DQzBc4IgYZS/",
+  "https://motorclash.com/cars/gac-aion-v/"
+ ],
+ "refs": {
+  "ground_mm": {
+   "url": "https://www.gargashgacmotor.com/static/pdf/aion-v-luxury-dubai.pdf",
+   "note": "This is measured without a load."
+  },
+  "dims": {
+   "url": "https://www.gargashgacmotor.com/static/pdf/aion-v-luxury-dubai.pdf"
+  },
+  "dc_kw": {
+   "url": "https://www.gacgroup.com/en-ae/configuration/aion-v/2024",
+   "note": "This is for the 75.26 kWh car sold in the UAE, and the smaller battery charges at up to 150 kW."
+  },
+  "ac_kw": {
+   "url": "https://www.gacgroup.com/en-ae/configuration/aion-v/2024",
+   "note": "This is the UAE figure, although one car site lists 11 kW."
+  },
+  "f.carplay": {
+   "url": "https://www.gargashgacmotor.com/static/pdf/aion-v-luxury-dubai.pdf"
+  },
+  "f.vent_seats": {
+   "url": "https://www.gargashgacmotor.com/static/pdf/aion-v-luxury-dubai.pdf"
+  },
+  "f.pano_roof": {
+   "url": "https://www.gargashgacmotor.com/static/pdf/aion-v-luxury-dubai.pdf",
+   "note": "It is standard on the sheet the UAE dealer used, but optional in GAC's general table."
+  },
+  "f.hud": {
+   "url": "https://www.gargashgacmotor.com/static/pdf/aion-v-luxury-dubai.pdf",
+   "note": "The full UAE equipment list does not mention one, so we assume it has none."
+  },
+  "ncap": {
+   "url": "https://www.euroncap.com/assessments/aion/v/1169/"
+  },
+  "uae_launch": {
+   "url": "https://www.instagram.com/reel/DQzBc4IgYZS/",
+   "note": "This is the earliest sale notice we found from the dealer."
+  },
+  "f.aa": {
+   "url": "https://www.gargashgacmotor.com/static/pdf/aion-v-luxury-dubai.pdf",
+   "note": "The UAE list does not mention it, and European and Australian tables list only Apple CarPlay."
+  },
+  "accel_0_100": {
+   "url": "https://motorclash.com/cars/gac-aion-v/",
+   "note": "This comes from a UAE car site, because GAC does not publish it here."
+  },
+  "range_km": {
+   "url": "https://www.gargashgacmotor.com/static/pdf/aion-v-luxury-dubai.pdf"
+  }
+ },
+ "summary": "A comfortable electric family SUV that is no longer sold new here, so only a leftover car is an option. It covers about 447 km in summer, more than the Geely EX5. No new stock was found in December 2026, so ask how parts and service will work.",
+ "good": [
+  "About 447 km of range in summer",
+  "Five stars from Euro NCAP in 2025",
+  "Fast charging up to 180 kW",
+  "Massage and cooled seats included",
+  "Four GAC service centres in the UAE"
+ ],
+ "bad": [
+  "No longer sold new in the UAE",
+  "427-litre boot, smaller than most rivals",
+  "No Android Auto listed",
+  "GAC cars lose over half their price in three years",
+  "Battery warranty distance limit is not published"
+ ]
+}

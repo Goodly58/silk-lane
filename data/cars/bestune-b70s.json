@@ -1,0 +1,173 @@
+{
+ "id": "bestune-b70s",
+ "brand": "bestune",
+ "name": "Bestune B70S",
+ "url": "https://bestuneae.com/b70s/",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024",
+ "price_aed": {
+  "from": 87000,
+  "to": 98500,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://bestuneae.com/b70s-financial-calculator/",
+  "note": "The prices for the 2.0 litre trims come from a listing site, so get a written quote from the dealer."
+ },
+ "trims": [
+  "1.5T Premium",
+  "1.5T Limo",
+  "2.0T Premium",
+  "2.0T Limo"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 50,
+ "fuel_l100": 5.9,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 168,
+ "torque_nm": 258,
+ "accel_0_100": 7,
+ "drive": "FWD",
+ "dims": {
+  "l": 4555,
+  "w": 1850,
+  "h": 1515,
+  "wb": 2750
+ },
+ "boot_l": 440,
+ "frunk_l": 0,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The dealer does not publish everything. The boot size comes from an Algerian brochure and the acceleration from a listing site, so treat both as a guide.",
+ "sources": [
+  "https://bestuneae.com/b70s/",
+  "https://bestuneae.com/wp-content/uploads/2024/12/Bestune-B70S-UAE-Brochure.pdf",
+  "https://bestuneae.com/b70s-financial-calculator/",
+  "https://bestuneae.com/blog/chinese-car-prices-in-uae/",
+  "https://www.drivearabia.com/carprices/uae/bestune/bestune-b70s/2026/",
+  "https://www.suparide.ae/Bestune/B70s",
+  "https://www.bestune-oman.com/en/vehicle-details/b70s-1.5-l",
+  "https://bestune-algerie.com/public/catalogue/Catalogue-B70s.pdf",
+  "https://www.autoblog.com.uy/2024/04/lanzamiento-bestune-b70s.html",
+  "https://bestuneae.com/blog/bestune-b70s/"
+ ],
+ "variants": [
+  {
+   "name": "1.5T Premium",
+   "price": 87000,
+   "vat_incl": null,
+   "price_source": "https://bestuneae.com/b70s-financial-calculator/",
+   "f": {},
+   "adds": [],
+   "note": "Already has heated front seats, a driver's seat that remembers its position, adaptive cruise control and automatic emergency braking."
+  },
+  {
+   "name": "1.5T Limo",
+   "price": 93000,
+   "vat_incl": null,
+   "price_source": "https://bestuneae.com/b70s-financial-calculator/",
+   "f": {},
+   "adds": [
+    "19-inch wheels",
+    "Automatic parking",
+    "Wireless phone charging",
+    "Electric passenger seat"
+   ]
+  },
+  {
+   "name": "2.0T Premium",
+   "price": 95000,
+   "vat_incl": null,
+   "price_source": "https://www.suparide.ae/Bestune/B70s",
+   "power_hp": 224,
+   "torque_nm": 340,
+   "accel_0_100": 6.4,
+   "f": {},
+   "adds": [
+    "Larger 2.0 litre engine with 224 hp",
+    "Six-speed automatic gearbox"
+   ],
+   "note": "It goes back to 18-inch wheels and a passenger seat you adjust by hand.",
+   "unknown": [
+    "fuel_l100"
+   ]
+  },
+  {
+   "name": "2.0T Limo",
+   "price": 98500,
+   "vat_incl": null,
+   "price_source": "https://www.suparide.ae/Bestune/B70s",
+   "power_hp": 224,
+   "torque_nm": 340,
+   "accel_0_100": 6.4,
+   "f": {},
+   "adds": [
+    "19-inch wheels",
+    "Automatic parking",
+    "Wireless phone charging"
+   ],
+   "note": "The passenger seat is still adjusted by hand, according to the UAE sheet.",
+   "unknown": [
+    "fuel_l100"
+   ]
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://bestuneae.com/blog/bestune-b70s/",
+   "note": "The exact month of the UAE launch is not known, only that the first model year here is 2024."
+  },
+  "fuel_l100": {
+   "url": "https://bestuneae.com/wp-content/uploads/2024/12/Bestune-B70S-UAE-Brochure.pdf",
+   "note": "The 5.9 litres per 100 km is for the 1.5 litre engine, so expect the 2.0 litre to use more."
+  }
+ },
+ "summary": "A petrol SUV for buyers who want plenty of standard equipment and a long warranty at a modest price. Every trim has a panoramic roof and a 360 degree camera. We found no crash test, and the JAC JS6 Pro offers a much bigger boot and confirmed phone support for similar money.",
+ "good": [
+  "Panoramic roof and 360 degree camera on every trim",
+  "Warranty of six years or 200,000 km",
+  "Adaptive cruise control and automatic emergency braking",
+  "2.0 litre trims have 224 hp"
+ ],
+ "bad": [
+  "No crash test found",
+  "Only one service centre in the UAE",
+  "Apple CarPlay and Android Auto not confirmed",
+  "Boot of 440 litres, smaller than most rivals",
+  "No cooled seats on any trim"
+ ]
+}

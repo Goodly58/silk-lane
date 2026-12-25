@@ -1,0 +1,191 @@
+{
+ "id": "baic-x35",
+ "brand": "baic",
+ "name": "BAIC X35",
+ "url": "https://baicuae.com/model/X35",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2021",
+ "price_aed": {
+  "from": 62900,
+  "to": 68950,
+  "as_of": "2026-12",
+  "vat_incl": false,
+  "source": "https://carprices.ae/brands/baic/2026/x35",
+  "note": "The listed prices exclude VAT, so we added 5%. Another UAE car site shows much lower prices for the weaker engine."
+ },
+ "trims": [
+  "1.5L Elite",
+  "1.5T Fashion",
+  "1.5L Luxury",
+  "1.5T Fashion Plus"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 46,
+ "fuel_l100": 6.8,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 114,
+ "torque_nm": 148,
+ "accel_0_100": 12,
+ "drive": "FWD",
+ "dims": {
+  "l": 4325,
+  "w": 1830,
+  "h": 1640,
+  "wb": 2570
+ },
+ "boot_l": 390,
+ "frunk_l": 0,
+ "ground_mm": 180,
+ "tow_kg": null,
+ "ncap": {
+  "body": null,
+  "stars": null,
+  "year": null,
+  "note": "Not counted: C-NCAP 4★ 2016 exists, but it was for the previous Senova X35; the current car is untested."
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": null,
+  "pano_roof": "some",
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": null,
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The dealer promotes the turbo engine. The cars without a turbo appear only in UAE price guides, so ask whether they are in stock.",
+ "sources": [
+  "https://baicuae.com/model/X35",
+  "https://baicserver.baicuae.com/uploads/.tmp/569_56.jpg",
+  "https://baicserver.baicuae.com/model",
+  "https://baicuae.com/_nuxt/BB2OTR2A.js",
+  "https://carprices.ae/brands/baic/2026/x35",
+  "https://uae.yallamotor.com/new-cars/baic/prices",
+  "https://www.drivearabia.com/carprices/uae/baic/baic-x35/2026/",
+  "https://www.baicglobal.com/models/21",
+  "https://www.c-ncap.org.cn/news/e4e5fb3869aa47858bad1ace89f6804d",
+  "https://www.autohome.com.cn/news/201612/897267.html",
+  "https://www.drivearabia.com/carprices/uae/baic/baic-x35/2021/",
+  "https://www.arabwheels.ae/new-cars/baic/x35/"
+ ],
+ "variants": [
+  {
+   "name": "1.5L Elite",
+   "price": 62900,
+   "vat_incl": false,
+   "price_source": "https://carprices.ae/brands/baic/2026/x35",
+   "adds": [],
+   "note": "It has the 114 hp engine without a turbo and needs 12 seconds to reach 100 km/h."
+  },
+  {
+   "name": "1.5T Fashion",
+   "price": 66425,
+   "vat_incl": false,
+   "price_source": "https://carprices.ae/brands/baic/2026/x35",
+   "power_hp": 148,
+   "torque_nm": 210,
+   "accel_0_100": 10.84,
+   "f": {
+    "audio": "4 speakers",
+    "pano_roof": false
+   },
+   "adds": [
+    "Turbo engine with 148 hp",
+    "Smoother automatic gearbox",
+    "Cruise control"
+   ],
+   "note": "UAE price guides disagree on this engine, so check the papers of the car.",
+   "fuel_l100": 6.3
+  },
+  {
+   "name": "1.5L Luxury",
+   "price": 68200,
+   "vat_incl": false,
+   "price_source": "https://carprices.ae/brands/baic/2026/x35",
+   "adds": [],
+   "note": "It has the weaker engine again, for more money than the turbo Fashion."
+  },
+  {
+   "name": "1.5T Fashion Plus",
+   "price": 68950,
+   "vat_incl": false,
+   "price_source": "https://carprices.ae/brands/baic/2026/x35",
+   "power_hp": 148,
+   "torque_nm": 210,
+   "accel_0_100": 10.84,
+   "f": {
+    "audio": "4 speakers",
+    "pano_roof": false
+   },
+   "adds": [
+    "Turbo engine with 148 hp",
+    "Reversing camera",
+    "Sunroof",
+    "Keyless start"
+   ],
+   "note": "The equipment follows the export list on the dealer's page.",
+   "fuel_l100": 6.3
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://www.drivearabia.com/carprices/uae/baic/baic-x35/2021/",
+   "note": "A UAE price guide also starts with the 2021 model."
+  },
+  "accel_0_100": {
+   "url": "https://www.drivearabia.com/carprices/uae/baic/baic-x35/2026/",
+   "note": "This is for the weaker 1.5 litre engine. The turbo needs about 10.8 seconds."
+  },
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/baic/baic-x35/2026/",
+   "note": "This is for the weaker 1.5 litre engine, and the test is not named. The turbo is listed at 6.3 litres."
+  },
+  "f.carplay": {
+   "url": "https://www.arabwheels.ae/new-cars/baic/x35/"
+  },
+  "f.aa": {
+   "url": "https://www.arabwheels.ae/new-cars/baic/x35/"
+  },
+  "f.pano_roof": {
+   "url": "https://baicuae.com/model/X35",
+   "note": "Only the top turbo trim has a sunroof, according to the export list."
+  }
+ },
+ "summary": "A small petrol SUV for drivers who want a low price and an established dealer more than equipment. It costs about AED 66,000 to AED 72,000 with VAT and has Apple CarPlay. It is slow and has no crash test, while the GAC GS3 Emzoom starts at AED 65,900, is quicker and has five stars in a regional test.",
+ "good": [
+  "Low price for a new SUV",
+  "Apple CarPlay and Android Auto on every trim",
+  "Four service centres in the UAE",
+  "180 mm off the ground"
+ ],
+ "bad": [
+  "No crash test found",
+  "Slow with either engine",
+  "Boot of 390 litres, smaller than average",
+  "No four-wheel drive and no surround camera"
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "id": "nio-et5",
+ "brand": "nio",
+ "name": "NIO ET5",
+ "url": "https://www.nio.ae/en/models/et5",
+ "body": "Sedan",
+ "size": "Mid",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "discontinued",
+ "uae_launch": "2025-02",
+ "price_aed": {
+  "from": 199900,
+  "to": null,
+  "as_of": "2026-10",
+  "vat_incl": true,
+  "source": "https://www.nio.ae/en/models/et5",
+  "note": "The starting price includes VAT and the battery, but NIO did not publish a price for the 100 kWh battery."
+ },
+ "trims": [
+  "75 kWh",
+  "100 kWh Long Range"
+ ],
+ "battery_kwh": [
+  75,
+  100
+ ],
+ "range_km": {
+  "value": 615,
+  "cycle": "NEDC"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 180,
+ "v800": false,
+ "ac_kw": 11,
+ "power_hp": 483,
+ "torque_nm": 700,
+ "accel_0_100": 4.0,
+ "drive": "AWD",
+ "dims": {
+  "l": 4790,
+  "w": 1960,
+  "h": 1499,
+  "wb": 2888
+ },
+ "boot_l": 394,
+ "frunk_l": null,
+ "ground_mm": 155,
+ "tow_kg": null,
+ "ncap": {
+  "body": "Euro NCAP",
+  "stars": 5,
+  "year": 2023,
+  "note": "AOP 96%, COP 85%, VRU 83%, SA 81%"
+ },
+ "f": {
+  "carplay": false,
+  "aa": false,
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": true,
+  "noa": false,
+  "v2l": null,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "Surround sound, 23 speakers, 1,000 watts",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "It was gone from NIO's UAE website by December 2026, so any new one is leftover stock. The official 615 km is for the 100 kWh battery and comes from an older, generous test, so the real range is much lower.",
+ "sources": [
+  "https://www.nio.ae/en/models/et5",
+  "https://www.nio.ae/en/news/launch-of-et5-ec6",
+  "https://en.wikipedia.org/wiki/Nio_ET5",
+  "https://www.nio.com/news/NIO-ET5-and-EL7-Achieves-Five-Star-Rating-in-Euro-NCAP",
+  "https://cdn.sanity.io/files/lt8mlrnh/production/f73409bde96c5c831ce29c0df46d9b915971eb19.pdf",
+  "https://cdn.sanity.io/files/lt8mlrnh/production/0a8f0a3ce4f5d9aac8b5608156ce9df07e33d061.pdf"
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://cdn.sanity.io/files/lt8mlrnh/production/f73409bde96c5c831ce29c0df46d9b915971eb19.pdf",
+   "note": "It grows to 1,135 litres with the rear seats folded."
+  },
+  "ground_mm": {
+   "url": "https://cdn.sanity.io/files/lt8mlrnh/production/f73409bde96c5c831ce29c0df46d9b915971eb19.pdf"
+  },
+  "dc_kw": {
+   "url": "https://cdn.sanity.io/files/lt8mlrnh/production/f73409bde96c5c831ce29c0df46d9b915971eb19.pdf",
+   "note": "This is for the 100 kWh battery, while the 75 kWh one peaks at 170 kW."
+  },
+  "ac_kw": {
+   "url": "https://cdn.sanity.io/files/lt8mlrnh/production/f73409bde96c5c831ce29c0df46d9b915971eb19.pdf"
+  },
+  "f.carplay": {
+   "url": "https://cdn.sanity.io/files/lt8mlrnh/production/0a8f0a3ce4f5d9aac8b5608156ce9df07e33d061.pdf",
+   "note": "One car site lists CarPlay, but neither the UAE manual nor the UAE brochure mentions it."
+  },
+  "f.aa": {
+   "url": "https://cdn.sanity.io/files/lt8mlrnh/production/0a8f0a3ce4f5d9aac8b5608156ce9df07e33d061.pdf",
+   "note": "One car site lists Android Auto, but neither the UAE manual nor the UAE brochure mentions it."
+  },
+  "f.cam360": {
+   "url": "https://cdn.sanity.io/files/lt8mlrnh/production/f73409bde96c5c831ce29c0df46d9b915971eb19.pdf"
+  },
+  "f.hud": {
+   "url": "https://cdn.sanity.io/files/lt8mlrnh/production/f73409bde96c5c831ce29c0df46d9b915971eb19.pdf",
+   "note": "One car site claims a head-up display, but NIO lists one only for the EC6 and EL8."
+  }
+ },
+ "summary": "A fast electric sedan with massage seats, for keen drivers who do not mind buying a discontinued car. It reaches 100 km/h in 4 seconds and has five Euro NCAP stars. NIO no longer sells it here, and the BYD Seal offers more summer range and a stronger brand for less.",
+ "good": [
+  "Five Euro NCAP stars in 2023",
+  "Reaches 100 km/h in 4 seconds",
+  "About 420 km in summer",
+  "Cooled seats and massage seats",
+  "Sound system with 23 speakers"
+ ],
+ "bad": [
+  "No longer sold by NIO in the UAE",
+  "CarPlay and Android Auto not mentioned in NIO's UAE papers",
+  "Boot of 394 litres, smaller than average",
+  "No head-up display",
+  "Likely to lose value quickly"
+ ]
+}

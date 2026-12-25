@@ -1,0 +1,159 @@
+{
+ "id": "baic-bj40-c",
+ "brand": "baic",
+ "name": "BAIC BJ40 C",
+ "url": "https://baicuae.com/model/BJ40%20C",
+ "body": "Off-roader",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2020",
+ "price_aed": {
+  "from": 119000,
+  "to": 139750,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://carswitch.com/uae/new-cars/baic/bj40",
+  "note": "The prices come from a UAE car site, and other sites list the same car higher."
+ },
+ "trims": [
+  "Premium",
+  "Flagship",
+  "Champion"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 75,
+ "fuel_l100": 10,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 247,
+ "torque_nm": 350,
+ "accel_0_100": null,
+ "drive": "AWD",
+ "dims": {
+  "l": 4645,
+  "w": 1925,
+  "h": 1871,
+  "wb": 2745
+ },
+ "boot_l": 532,
+ "frunk_l": 0,
+ "ground_mm": 220,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": null,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "6 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "Two engines are sold under this name. Our figures are for the 2.3 litre turbo with 247 hp, and some UAE guides describe a 2.0 litre, so check the engine on the car.",
+ "sources": [
+  "https://baicuae.com/model/BJ40%20C",
+  "https://baicserver.baicuae.com/model",
+  "https://baicuae.com/_nuxt/BB2OTR2A.js",
+  "https://carswitch.com/uae/new-cars/baic/bj40",
+  "https://uae.yallamotor.com/new-cars/baic/prices",
+  "https://carprices.ae/brands/baic/2026/bj40-plus",
+  "https://www.drivearabia.com/carprices/uae/baic/baic-bj40/2026/",
+  "https://www.drivearabia.com/carprices/uae/baic/baic-bj40/2020/",
+  "https://uae.yallamotor.com/new-cars/baic/bj40-c/2026/2-0t-honor",
+  "https://www.dubicars.com/2027-baic-bj40-c-2027-23t-4x4-gcc-0km-2027-23t-4x4-gcc-0km-with-10-years-warranty-3-years-service-1042794.html"
+ ],
+ "variants": [
+  {
+   "name": "Premium",
+   "price": 119000,
+   "vat_incl": null,
+   "price_source": "https://carswitch.com/uae/new-cars/baic/bj40",
+   "adds": [],
+   "note": "It has a six-speed automatic gearbox and a rear camera. The rear differential lock costs extra."
+  },
+  {
+   "name": "Flagship",
+   "price": 129000,
+   "vat_incl": null,
+   "price_source": "https://carswitch.com/uae/new-cars/baic/bj40",
+   "adds": [
+    "Dashcam",
+    "Powered passenger seat",
+    "Automatic headlights",
+    "Rain sensor",
+    "Digital rear-view mirror"
+   ],
+   "note": "The rear differential lock is still an extra."
+  },
+  {
+   "name": "Champion",
+   "price": 139750,
+   "vat_incl": null,
+   "price_source": "https://carswitch.com/uae/new-cars/baic/bj40",
+   "f": {
+    "diff_lock": true
+   },
+   "adds": [
+    "Rear differential lock",
+    "Matt black wheels",
+    "Red springs and brake calipers"
+   ],
+   "note": "This is the trim for serious sand. Another UAE car site quotes AED 148,000 for it."
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://www.drivearabia.com/carprices/uae/baic/baic-bj40/2020/",
+   "note": "The same body and engine arrived as the BJ40 Plus in 2020. The C name came in May 2023."
+  },
+  "fuel_l100": {
+   "url": "https://uae.yallamotor.com/new-cars/baic/bj40-c/2026/2-0t-honor",
+   "note": "The test is not named, and another UAE car site lists 8.5 litres."
+  },
+  "f.carplay": {
+   "url": "https://www.dubicars.com/2027-baic-bj40-c-2027-23t-4x4-gcc-0km-2027-23t-4x4-gcc-0km-with-10-years-warranty-3-years-service-1042794.html",
+   "note": "From a dealer listing. BAIC UAE only mentions a 10-inch screen with phone mirroring."
+  },
+  "f.aa": {
+   "url": "https://www.dubicars.com/2027-baic-bj40-c-2027-23t-4x4-gcc-0km-2027-23t-4x4-gcc-0km-with-10-years-warranty-3-years-service-1042794.html",
+   "note": "From a dealer listing. BAIC UAE only mentions a 10-inch screen with phone mirroring."
+  }
+ },
+ "summary": "A traditional off-roader with a removable hard roof, for people who want a simple open-air desert car. It has low-speed gears you can engage, 220 mm of ground clearance and a 532 litre boot. The safety side is thin, with two airbags listed and no crash test, so compare it with the Tank 300.",
+ "good": [
+  "Roof panels you can take off",
+  "220 mm off the ground",
+  "Rear differential lock on the Champion",
+  "Four service centres in the UAE",
+  "Apple CarPlay and Android Auto in dealer listings"
+ ],
+ "bad": [
+  "No crash test found",
+  "Only two airbags listed",
+  "No 360 degree camera",
+  "No cooled seats",
+  "Uses about 10 litres per 100 km"
+ ]
+}

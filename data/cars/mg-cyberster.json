@@ -1,0 +1,170 @@
+{
+ "id": "mg-cyberster",
+ "brand": "mg",
+ "name": "MG Cyberster",
+ "url": "https://www.mg-uae.com/models/mg-cyberster/",
+ "body": "Coupe",
+ "size": "Mid",
+ "powertrain": "BEV",
+ "seats": [
+  2
+ ],
+ "uae_status": "on sale",
+ "uae_launch": null,
+ "price_aed": {
+  "from": 237803,
+  "to": 290000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.mg-uae.com/models/mg-cyberster/",
+  "note": "The Trophy price is from MG's UAE site, and the GT price is the top of the AED 280,000 to AED 290,000 that DriveArabia quotes."
+ },
+ "trims": [
+  "RWD",
+  "AWD dual-motor"
+ ],
+ "battery_kwh": [
+  64,
+  77
+ ],
+ "range_km": {
+  "value": 443,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 144,
+ "v800": false,
+ "ac_kw": 7,
+ "power_hp": 503,
+ "torque_nm": 725,
+ "accel_0_100": 3.2,
+ "drive": "RWD/AWD",
+ "dims": {
+  "l": 4535,
+  "w": 1913,
+  "h": 1329,
+  "wb": 2690
+ },
+ "boot_l": 249,
+ "frunk_l": null,
+ "ground_mm": 116,
+ "tow_kg": null,
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "No Euro NCAP/ANCAP rating found"
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": null,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": null,
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "Apple CarPlay and Android Auto need a cable, according to a UAE guide. Speed bumps and steep ramps need care, because the owner's manual puts the lowest point at about 106 mm.",
+ "sources": [
+  "https://media-hub-prod.mgmotor.me/brochures/en/mg_cyberster_brochure_en_v2.0.pdf",
+  "https://www.mg-uae.com/models/mg-cyberster/",
+  "https://www.drivearabia.com/carprices/uae/mg/mg-cyberster/2026/",
+  "https://en.wikipedia.org/wiki/MG_Cyberster",
+  "https://mgmotor.com.au/brochures/MG_CYBERSTER_2026_v2.pdf"
+ ],
+ "variants": [
+  {
+   "name": "Trophy RWD",
+   "price": 237803,
+   "price_source": "https://www.mg-uae.com/models/mg-cyberster/",
+   "battery_kwh": 77,
+   "power_hp": 335,
+   "torque_nm": 475,
+   "accel_0_100": 5.0,
+   "drive": "RWD",
+   "f": {
+    "awd": false
+   },
+   "note": "It has one motor with 335 hp and reaches 100 km/h in 5 seconds. Its UAE range is not published, so we show the GT's figure.",
+   "adds": []
+  },
+  {
+   "name": "GT Dual Motor AWD",
+   "price": 290000,
+   "price_source": "https://www.drivearabia.com/carprices/uae/mg/mg-cyberster/2026/",
+   "battery_kwh": 77,
+   "range_km": {
+    "value": 443,
+    "cycle": "WLTP"
+   },
+   "dc_kw": 144,
+   "ac_kw": 7,
+   "power_hp": 503,
+   "torque_nm": 725,
+   "accel_0_100": 3.2,
+   "drive": "AWD",
+   "f": {
+    "awd": true,
+    "audio": "Bose, 8 speakers"
+   },
+   "adds": [
+    "Four-wheel drive with two motors",
+    "503 hp",
+    "Brembo brakes and Pirelli tyres",
+    "20-inch alloy wheels"
+   ],
+   "note": "Fast charging from 10 to 80 percent takes 38 minutes, according to MG."
+  }
+ ],
+ "refs": {
+  "ground_mm": {
+   "url": "https://mgmotor.com.au/brochures/MG_CYBERSTER_2026_v2.pdf",
+   "note": "This is for an empty car, from the Australian figures. The UAE owner's manual gives a minimum of about 106 mm."
+  },
+  "f.carplay": {
+   "url": "https://media-hub-prod.mgmotor.me/brochures/en/mg_cyberster_brochure_en_v2.0.pdf",
+   "note": "It works through a cable, according to a UAE guide."
+  },
+  "f.aa": {
+   "url": "https://media-hub-prod.mgmotor.me/brochures/en/mg_cyberster_brochure_en_v2.0.pdf",
+   "note": "It works through a cable, according to a UAE guide."
+  },
+  "f.vent_seats": {
+   "url": "https://media-hub-prod.mgmotor.me/brochures/en/mg_cyberster_brochure_en_v2.0.pdf",
+   "note": "The owner's manual describes heated seats only. One listing site mentions cooled seats but gives no source."
+  },
+  "f.hud": {
+   "url": "https://media-hub-prod.mgmotor.me/brochures/en/mg_cyberster_brochure_en_v2.0.pdf",
+   "note": "The owner's manual does not mention a head-up display either."
+  }
+ },
+ "summary": "A two-seat electric convertible with doors that swing upwards, for someone who already has a practical car. It starts at AED 237,803, and the four-wheel-drive GT reaches 100 km/h in 3.2 seconds. Expect about 354 km in a UAE summer, a small boot and heavy loss of value, as with other electric MGs.",
+ "good": [
+  "Electric soft top and upward-opening doors",
+  "GT reaches 100 km/h in 3.2 seconds",
+  "Battery covered for 8 years or 200,000 km",
+  "Five service centres in the UAE",
+  "360 degree camera on both trims"
+ ],
+ "bad": [
+  "Only two seats",
+  "No crash test found",
+  "Electric MGs lose value fast",
+  "Heated seats but no confirmed cooled ones",
+  "Very low, 116 mm off the ground"
+ ]
+}

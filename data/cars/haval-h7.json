@@ -1,0 +1,130 @@
+{
+ "id": "haval-h7",
+ "brand": "gwm",
+ "name": "Haval H7",
+ "url": "https://gwmuae.com/Haval/H7",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-12",
+ "price_aed": {
+  "from": 89900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://gwmuae.com/static/images/offers/H7.jpg?a=1",
+  "note": "This is a year-end starting price that does not mention VAT, and the list price in May was AED 99,900 with VAT."
+ },
+ "trims": [
+  "Top"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 60,
+ "fuel_l100": 11.0,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 228,
+ "torque_nm": 380,
+ "accel_0_100": 7.3,
+ "drive": "AWD",
+ "dims": {
+  "l": 4705,
+  "w": 1908,
+  "h": 1780,
+  "wb": 2810
+ },
+ "boot_l": 392,
+ "frunk_l": 0,
+ "ground_mm": 210,
+ "tow_kg": null,
+ "ncap": {
+  "body": null,
+  "stars": null,
+  "year": null,
+  "note": "Not counted: ANCAP 5★ 2025 exists, but it covers the Australian hybrid; the UAE petrol is outside its scope."
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": true,
+  "massage": null,
+  "vent_seats": null,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "DTS, 10 speakers",
+  "awd": true,
+  "diff_lock": true,
+  "offroad_modes": true
+ },
+ "note": "The boot, tank and clearance figures come from the matching car sold in Peru. Ask about cooled seats, because we could not confirm them.",
+ "sources": [
+  "https://gwmuae.com/Haval/H7",
+  "https://gwmuae.com/Static/pdf/H7.pdf",
+  "https://gwmuae.com/Offers/Haval-Offer",
+  "https://gwmuae.com/static/images/offers/H7.jpg?a=1",
+  "https://alnaboodah.com/en/Media/gwm-accelerates-uae-growth-with-expanding-suv-and-off-road-line-up-with-al-naboodah-group",
+  "https://www.alnaboodah.com/Media/haval-h9-and-h7-launch-in-the-uae",
+  "https://www.ancap.com.au/safety-ratings/great-wall-motors/haval-h7/93729c",
+  "https://derco-pe-prod.s3.amazonaws.com/images/models/2025-06-14-FICHA%20TECNICA%20H7%20%281%29.pdf",
+  "https://www.drivearabia.com/carprices/uae/haval/haval-h7/2026/"
+ ],
+ "variants": [
+  {
+   "name": "Top",
+   "price": 89900,
+   "vat_incl": null,
+   "price_source": "https://gwmuae.com/static/images/offers/H7.jpg?a=1",
+   "adds": [],
+   "note": "The only trim sold here. A panoramic roof and automatic parking are optional."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://gwmuae.com/Static/pdf/H7.pdf",
+   "note": "The test is not named, and a UAE car site gives a lower 8.7 litres."
+  },
+  "accel_0_100": {
+   "url": "https://www.drivearabia.com/carprices/uae/haval/haval-h7/2026/",
+   "note": "Other sources range from under 7 seconds to about 9, so treat this as a guide."
+  }
+ },
+ "summary": "A low-priced five-seat petrol SUV for drivers who often go into the desert. For AED 89,900 you get four-wheel drive, a locking rear differential and 210 mm of clearance. It is thirsty at 11 litres per 100 km, and its boot is small at 392 litres.",
+ "good": [
+  "Four-wheel drive with a locking rear differential",
+  "210 mm off the ground, well above average",
+  "Head-up display and 360 degree camera",
+  "Adaptive cruise control",
+  "Warranty of 6 years or 200,000 km"
+ ],
+ "bad": [
+  "No crash test found for the petrol car",
+  "Only about 460 km on a tank",
+  "Boot of 392 litres, small for its class",
+  "Thirsty, 11 litres per 100 km",
+  "Panoramic roof and automatic parking cost extra"
+ ],
+ "calib": {
+  "reliability": 5.0,
+  "reliability_why": "We found little about how Haval cars last here. The good reports are about Tank, which has the same maker.",
+  "resale": 4.5,
+  "resale_why": "We found few used prices for Haval cars. YallaMotor says Chinese brands keep about 50% to 55% of their value after three years."
+ }
+}

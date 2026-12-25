@@ -1,0 +1,138 @@
+{
+ "id": "chery-tiggo-7-csh",
+ "brand": "chery",
+ "name": "Chery Tiggo 7 Super Hybrid",
+ "url": "https://www.cheryuae.com/en/models/tiggo-7-hybrid",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "PHEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026",
+ "price_aed": {
+  "from": 107000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.cheryuae.com/en/models/tiggo-7-hybrid",
+  "note": "This is the dealer's list price, and it does not say whether VAT is included."
+ },
+ "trims": [
+  "1.5 TGDI Premium"
+ ],
+ "battery_kwh": [
+  18.4
+ ],
+ "range_km": {
+  "value": 90,
+  "cycle": "UAE-claimed"
+ },
+ "ev_range_km": 90,
+ "ev_cycle": "UAE-claimed",
+ "total_range_km": 1200,
+ "fuel_tank_l": 60,
+ "fuel_l100": 5.0,
+ "dc_kw": 40,
+ "v800": null,
+ "ac_kw": 6.6,
+ "power_hp": 308,
+ "torque_nm": 525,
+ "accel_0_100": 8.5,
+ "drive": "FWD",
+ "dims": {
+  "l": 4553,
+  "w": 1862,
+  "h": 1696,
+  "wb": 2670
+ },
+ "boot_l": 475,
+ "frunk_l": null,
+ "ground_mm": 162,
+ "tow_kg": null,
+ "ncap": {
+  "body": "Euro NCAP",
+  "stars": 5,
+  "year": 2025,
+  "note": "October reassessment after curtain airbag fix. EU PHEV tested, UAE safety equipment varies.",
+  "tested": "Tested in Europe, and the safety equipment here can differ."
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "Sony, 8 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The crash test was done on the European car. The fast charging speed and the power outlet come from the car sold in other countries, so ask the dealer to confirm both. The boot and tank sizes come from the sheet for Aruba.",
+ "sources": [
+  "https://www.cheryuae.com/en/models/tiggo-7-hybrid",
+  "https://hotwheels-chery.awrdigital.io/content/Tiggo_7_CSH_5a582c9ed5/Tiggo_7_CSH_5a582c9ed5.pdf",
+  "https://www.cheryuae.com/en/fleet",
+  "https://www.euroncap.com/assessments/chery/tiggo%207/1222ra/",
+  "https://www.cheryinternational.com/global/models/tiggo/tiggo7_csh/index.html",
+  "https://www.cheryabc.com/wp-content/uploads/2026/03/Chery-Tiggo-7-Spec-Sheet-ARU.pdf",
+  "https://www.chery.my/2025/10/04/chery-malaysia-launches-tiggo-7-phev-and-tiggo-8-phev-expanding-its-new-energy-vehicle-line-up-in-malaysia/",
+  "https://www.chery.co.za/brochures/Tiggo-7-CSH-Specsheet.pdf",
+  "https://chery.kz/userdata/rubrics/rubrics_229/file_kk.pdf",
+  "https://www.chery.com.ec/hubfs/CHERY/CSH/CSH7/FICHA%20TEC/ficha-tecnica-tiggo-7-phev.pdf",
+  "https://web.archive.org/web/20260513090839/https://cheryuae.com/model/detail/tiggo8-pro-max"
+ ],
+ "variants": [
+  {
+   "name": "1.5 TGDI Premium",
+   "price": 107000,
+   "vat_incl": null,
+   "price_source": "https://www.cheryuae.com/en/models/tiggo-7-hybrid",
+   "f": {},
+   "adds": [],
+   "note": "The only trim has seven airbags, adaptive cruise control and a 50 W phone charger."
+  }
+ ],
+ "refs": {
+  "ground_mm": {
+   "url": "https://www.chery.co.za/brochures/Tiggo-7-CSH-Specsheet.pdf",
+   "note": "This comes from Chery's sheet for South Africa, and other countries give from 153 to 180 mm. No UAE figure is published."
+  },
+  "fuel_l100": {
+   "url": "https://chery.kz/userdata/rubrics/rubrics_229/file_kk.pdf",
+   "note": "This comes from Chery's sheet for Kazakhstan, using an older and easier test, because no UAE figure was found."
+  },
+  "torque_nm": {
+   "url": "https://www.chery.com.ec/hubfs/CHERY/CSH/CSH7/FICHA%20TEC/ficha-tecnica-tiggo-7-phev.pdf",
+   "note": "This comes from Chery's sheet for Ecuador, because the UAE brochure lists the engine and motor separately."
+  },
+  "uae_launch": {
+   "url": "https://web.archive.org/web/20260513090839/https://cheryuae.com/model/detail/tiggo8-pro-max",
+   "note": "The date comes from old copies of the dealer's website, which did not show the car on 10 February 2026."
+  }
+ },
+ "summary": "A five-seat plug-in hybrid SUV for families who can charge at home and want proven crash safety. It has five stars from Euro NCAP and covers about 60 km on electricity in a UAE summer. If you want more electric distance, the WEY 03 manages about 104 km for less money, but it has no crash test.",
+ "good": [
+  "Five stars from Euro NCAP in 2025",
+  "About 920 km with a full tank and battery",
+  "Cooled front seats",
+  "Panoramic roof and 360 degree camera",
+  "Dealer advertises 8 years on the battery"
+ ],
+ "bad": [
+  "Shorter electric distance than its closest rivals",
+  "Boot of 475 litres, below the SUV average",
+  "No four-wheel drive",
+  "Fast charging speed not published for the UAE"
+ ]
+}

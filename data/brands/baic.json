@@ -1,0 +1,120 @@
+{
+ "id": "baic",
+ "name": "BAIC",
+ "group": "BAIC Group, a carmaker owned by the city of Beijing. Its listed company BAIC Motor makes cars under the Beijing name and runs large joint ventures",
+ "ownership": "state",
+ "founded": 1958,
+ "global_sales_2025": 1752000,
+ "sales_2026_ytd": "The whole group sold more than 1.316 million vehicles from January to October 2026. Its Beijing Off-road brand sold more than 33,000 in November, 46.9% more than a year earlier.",
+ "countries": 60,
+ "markets_note": "BAIC said in 2025 that it sold cars in more than 60 countries. The group's sales include joint ventures, Arcfox and commercial vehicles, while Beijing Off-road alone sold more than 200,000 in 2025.",
+ "financial_health": [
+  "2026-12: The group's own passenger car brands sold nearly 80,000 cars in November, 45.7% more than a year earlier.",
+  "2026-09: The listed company BAIC Motor lost 1.59 billion yuan in the first half of 2026, on revenue of 57.73 billion yuan.",
+  "2026-09: BAIC Motor supplied 328,906 vehicles to dealers in that half year, down from 421,244.",
+  "2026-05: BAIC Motor's profit for 2025 fell 87.2% to 122.7 million yuan, and it supplied 868,000 vehicles to dealers.",
+  "2026-01: The whole group sold 1.752 million vehicles in 2025, 5.6% more than the year before, including 1.07 million of its own brands."
+ ],
+ "exit_risk": 2,
+ "exit_risk_why": [
+  "BAIC belongs to the city of Beijing and builds cars on a large scale.",
+  "The UAE has four showrooms and eight model lines.",
+  "The distributor has been active here since at least May 2021.",
+  "BAIC Motor made a loss in the first half of 2026."
+ ],
+ "uae": {
+  "distributor": "Al Shaali Moto, part of the Marwan Al Shaali Group",
+  "since": "2021",
+  "showrooms": 4,
+  "service_centres": 4,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ajman"
+  ],
+  "warranty_vehicle": {
+   "years": 6,
+   "km": 200000,
+   "text": "Six years or 200,000 km, as quoted for the BJ40 Pro and at the launch of the BJ30. Terms differ by model and offer, so check if they cover the whole car or only the engine and gearbox."
+  },
+  "warranty_battery": {
+   "years": null,
+   "km": null,
+   "text": "We could not confirm how long the hybrid battery of the BJ30 or the BJ60 is covered."
+  },
+  "service_plan": "At its launch the BJ30 came with 2 years or 35,000 km of service, but current contracts differ, so ask what is included.",
+  "roadside": "Three years were quoted at the launch of the BJ30, so ask the dealer what applies now.",
+  "home_charger": null,
+  "offers": "Adverts in December 2026 offer up to AED 15,000 cash back and a service contract on some models, and we do not know when they end. An earlier ten-year warranty was only a promotion.",
+  "ota_updates": "unknown",
+  "ota_note": "We found no schedule and no notes for software updates in the UAE.",
+  "carplay": "some",
+  "android_auto": "some",
+  "arabic_ui": "unknown",
+  "app": null,
+  "website": "https://baicuae.com/"
+ },
+ "resale_evidence": [
+  "A 2024 X55 made for the Gulf, with 23,000 km, was advertised on DubiCars at AED 44,000.",
+  "New X55 prices differ widely between trims, so its loss of value is hard to work out.",
+  "CarSwitch estimates AED 59,025 for a 2023 X7 and AED 86,000 for a 2026 one, but real sale prices are not known."
+ ],
+ "reliability_evidence": [
+  "The dealer's service page lists a fuse box recall for certain X7 cars from 2022 and 2023.",
+  "Saudi Arabia separately recalled 2,234 X7 cars from 2022 to 2024 because of a fuse box fault.",
+  "MotorClash read 36 reviews of the dealer's service and found that parts availability was the most common complaint.",
+  "Those reviews describe the dealer and do not show how often the cars break down.",
+  "The BJ30 hybrid and the second generation of the BJ40 are new, so there is little long-term evidence from the UAE."
+ ],
+ "pros": [
+  "Established UAE dealer, active since 2021",
+  "Showrooms in four emirates",
+  "Choice of petrol and hybrid cars",
+  "Real off-road gearing on some models"
+ ],
+ "cons": [
+  "Warranty terms differ between models and offers",
+  "Complaints about parts availability",
+  "No public UAE price list",
+  "Fuse box recall on some X7 cars"
+ ],
+ "sources": [
+  "https://baicuae.com/",
+  "https://baicuae.com/overview",
+  "https://baicuae.com/our-service",
+  "https://baicuae.com/_nuxt/B67usvXH.js",
+  "https://baicuae.com/after-sales-service",
+  "https://baicserver.baicuae.com/model",
+  "https://www.alshaalimoto.com/about.html",
+  "https://www.youtube.com/watch?v=9AMQuJPd8bQ",
+  "https://motorclash.com/dealers/uae/al-shaali-moto-baic/",
+  "https://motorclash.com/cars/baic-bj40-pro/",
+  "https://motorclash.com/offer/up-to-aed-15000-cashback-and-free-service-contract-10/",
+  "https://motorclash.com/offer/10-years-warranty-and-free-service/",
+  "https://www.linkedin.com/posts/gareth-burnett-jones_baicuae-alshaalimotogroup-alshaalimoto-activity-7275401760104415232-DaCk",
+  "https://www.dubicars.com/news/new-2025-baic-bj30-launched-in-uae.html",
+  "https://www.dubicars.com/2024-baic-x55-excellent-deal-for-our-baic-beijing-x55-2024-model-in-white-color-gcc-specs-985014.html",
+  "https://carswitch.com/uae/used-cars/baic/x7",
+  "https://www.spa.gov.sa/en/N2365863",
+  "https://www.baicglobal.com/about/history",
+  "https://epp.baicgroup.com.cn/homepage/bqjt/about-us.html",
+  "https://www.baicgroup.com.cn/baicgroup/News/NewsShort/2026/1/I1464293603709812736.html",
+  "https://www.baicglobal.com/news/newsRelease/detail/280",
+  "https://www.baicmotor.com/Uploads/file/20260527/20260527154414_79541.pdf",
+  "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0922/2026092200665.pdf",
+  "https://autonews.gasgoo.com/articles/market-industry/2118156661981863937",
+  "https://autonews.gasgoo.com/articles/news/baic-self-owned-passenger-vehicle-sales-approach-80000-in-november-2128110554660921344",
+  "https://www.youtube.com/watch?v=xEqEasmU8Hs"
+ ],
+ "calib": {
+  "flagship": "baic-bj60",
+  "group_short": "BAIC Group, owned by Beijing city",
+  "dealer_short": "Al Shaali Moto",
+  "resale": 4.0,
+  "resale_why": "An X55 advert and estimates for the X7 point to a sizeable loss of value, and there is less evidence for the off-roaders.",
+  "reliability": 5.0,
+  "reliability_why": "The dealer is established, but there are complaints about parts, an X7 recall and little long-term evidence on the hybrids.",
+  "bottom_line": "Good for buyers who want a family SUV or a serious off-roader, with dealers in four emirates. The main worries are unclear warranty terms and complaints about parts, so check both for the exact trim."
+ }
+}

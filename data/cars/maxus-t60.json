@@ -1,0 +1,235 @@
+{
+ "id": "maxus-t60",
+ "brand": "maxus",
+ "name": "Maxus T60",
+ "url": "https://maxus.ae/PICKUP/T60",
+ "body": "Pickup",
+ "size": "Full-size",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2018-05",
+ "price_aed": {
+  "from": 61900,
+  "to": 82000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "http://web.archive.org/web/20260712142215/http://www.maxus.ae/PICKUP/T60",
+  "note": "These are starting prices from a UAE car site, and it is not clear whether they include VAT."
+ },
+ "trims": [
+  "2.4 petrol double cab 4x2 MT",
+  "2.4 petrol double cab 4x4 MT",
+  "2.0 diesel double cab 4x2 MT",
+  "2.0 diesel single cab 4x4 MT",
+  "2.0 diesel double cab 4x4 MT",
+  "2.0T petrol double cab 4x2 AT",
+  "2.0T petrol double cab 4x4 AT"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 75,
+ "fuel_l100": null,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 140,
+ "torque_nm": 210,
+ "accel_0_100": null,
+ "drive": "RWD",
+ "dims": {
+  "l": 5365,
+  "w": 1900,
+  "h": 1809,
+  "wb": 3155
+ },
+ "boot_l": null,
+ "frunk_l": 0,
+ "ground_mm": 215,
+ "tow_kg": null,
+ "ncap": {
+  "body": null,
+  "stars": null,
+  "year": null,
+  "note": "Not counted: ANCAP 5★ 2017 exists, but the 2017 ANCAP rating has expired and the UAE truck lists only two front airbags."
+ },
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": null,
+  "awd": false,
+  "diff_lock": null,
+  "offroad_modes": false
+ },
+ "note": "The diesel comes with different figures in different dealer sheets: 150 hp and a 70 litre tank in one, 161 hp and 75 litres in another. Ask for the sheet that matches the pickup you are offered.",
+ "sources": [
+  "https://maxus.ae/PICKUP/T60",
+  "https://maxus.ae/Static/pdf/T60.pdf",
+  "https://www.maxus.ae/Static/pdf/T60-DC-Pickup-Specsheet.pdf",
+  "https://motorclash.com/cars/maxus-t60/",
+  "https://www.maxus.ae/Static/pdf/T60.pdf",
+  "https://www.drivearabia.com/carprices/uae/maxus/maxus-t60-pickup/2026/",
+  "https://www.zigwheels.ae/new-cars/maxus/t60/dc-pickup-4x2-dsl",
+  "https://www.zigwheels.ae/new-cars/maxus/t60/dc-pickup-4x2",
+  "https://www.ancap.com.au/safety-ratings/ldv/t60/d8ae5d",
+  "https://www.ancap.com.au/safety-ratings/ldv/t60/1515fb",
+  "https://www.alnaboodah.com/Media/the-new-maxus-t60-arrives-in-uae",
+  "https://maxus.danielachondo.cl/wp-content/uploads/2024/02/MAXUS_FT-T60-GSL-4.pdf",
+  "http://web.archive.org/web/20260712142215/http://www.maxus.ae/PICKUP/T60"
+ ],
+ "variants": [
+  {
+   "name": "2.4 petrol double cab 4x2 MT",
+   "price": 61900,
+   "vat_incl": null,
+   "price_source": "https://www.zigwheels.ae/new-cars/maxus/t60/dc-pickup-4x2",
+   "adds": [],
+   "note": "It has a five-speed manual gearbox, a 10.25-inch screen and a payload of 1,220 kg."
+  },
+  {
+   "name": "2.4 petrol double cab 4x4 MT",
+   "price": 64000,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/maxus/maxus-t60-pickup/2026/",
+   "drive": "AWD",
+   "f": {
+    "awd": true,
+    "carplay": true
+   },
+   "adds": [
+    "Four-wheel drive",
+    "Cruise control",
+    "Reversing camera",
+    "Air conditioning for the rear seats",
+    "Apple CarPlay"
+   ]
+  },
+  {
+   "name": "2.0 diesel double cab 4x2 MT",
+   "price": 67000,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/maxus/maxus-t60-pickup/2026/",
+   "power_hp": 150,
+   "torque_nm": 350,
+   "fuel_tank_l": 70,
+   "adds": [
+    "Turbo diesel engine",
+    "Six-speed manual gearbox"
+   ],
+   "note": "This trim drives two wheels only. Ask the dealer to confirm its equipment in writing."
+  },
+  {
+   "name": "2.0 diesel double cab 4x4 MT",
+   "price": 72000,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/maxus/maxus-t60-pickup/2026/",
+   "power_hp": 150,
+   "torque_nm": 350,
+   "fuel_tank_l": 70,
+   "drive": "AWD",
+   "f": {
+    "awd": true,
+    "carplay": true,
+    "offroad_modes": true
+   },
+   "adds": [
+    "Four-wheel drive",
+    "Low-range gears for rough ground",
+    "Reversing camera",
+    "Air conditioning for the rear seats",
+    "Apple CarPlay"
+   ],
+   "note": "Ask for the specification sheet of the exact pickup, because the diesel sheets differ."
+  },
+  {
+   "name": "2.0T petrol double cab 4x2 AT",
+   "price": 74000,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/maxus/maxus-t60-pickup/2026/",
+   "power_hp": 225,
+   "torque_nm": 360,
+   "f": {
+    "carplay": true,
+    "aa": true
+   },
+   "adds": [
+    "225 hp turbo petrol engine",
+    "Six-speed automatic gearbox",
+    "Automatic air conditioning",
+    "Android Auto"
+   ],
+   "note": "This trim drives two wheels only. Its payload is 1,220 kg."
+  },
+  {
+   "name": "2.0T petrol double cab 4x4 AT",
+   "price": 82000,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/maxus/maxus-t60-pickup/2026/",
+   "drive": "AWD",
+   "power_hp": 225,
+   "torque_nm": 360,
+   "f": {
+    "awd": true,
+    "carplay": true
+   },
+   "adds": [
+    "Four-wheel drive"
+   ],
+   "note": "The payload drops to 1,080 kg with four-wheel drive."
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://www.alnaboodah.com/Media/the-new-maxus-t60-arrives-in-uae"
+  },
+  "ground_mm": {
+   "url": "https://maxus.danielachondo.cl/wp-content/uploads/2024/02/MAXUS_FT-T60-GSL-4.pdf",
+   "note": "The figure comes from the official sheet in Chile for the same 2.4 petrol trim with two-wheel drive, and a UAE car site agrees."
+  },
+  "price_vat": {
+   "url": "http://web.archive.org/web/20260712142215/http://www.maxus.ae/PICKUP/T60",
+   "note": "This comes from an older copy of the dealer's page, as the current page shows only a monthly instalment."
+  },
+  "price.from": {
+   "url": "http://web.archive.org/web/20260712142215/http://www.maxus.ae/PICKUP/T60",
+   "note": "A UAE car site still listed AED 61,900 in December 2026."
+  },
+  "trims.2.4 petrol double cab 4x2 MT": {
+   "url": "https://www.zigwheels.ae/new-cars/maxus/t60/dc-pickup-4x2"
+  }
+ },
+ "summary": "A low-priced work pickup with petrol or diesel engines, for businesses that want an established dealer nearby. Six service centres and a warranty of 5 years or 200,000 km are the best reasons to choose it. Equipment is basic, and the dealer's sheet lists only two front airbags.",
+ "good": [
+  "Six service centres in the UAE",
+  "Warranty of 5 years or 200,000 km",
+  "Costs less than the average pickup here",
+  "Petrol or diesel, manual or automatic",
+  "Payload of 1,220 kg on two-wheel-drive petrol trims"
+ ],
+ "bad": [
+  "Only two front airbags listed",
+  "No valid crash test rating",
+  "No camera view all round the car",
+  "CarPlay not confirmed on the cheapest petrol and diesel trims",
+  "Fuel use is not published"
+ ]
+}

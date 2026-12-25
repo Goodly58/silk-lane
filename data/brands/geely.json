@@ -1,0 +1,129 @@
+{
+ "id": "geely",
+ "name": "Geely",
+ "group": "Zhejiang Geely Holding, a private group led by Li Shufu. It also owns Zeekr and Lynk & Co, and its car company, Geely Automobile, is listed in Hong Kong",
+ "ownership": "private",
+ "founded": 1986,
+ "global_sales_2025": 2449939,
+ "sales_2026_ytd": "The Geely brand sold 1,750,960 cars from January to September 2026, 1.9% fewer than a year earlier. The whole group sold 2,857,901 from January to November, 3% more.",
+ "countries": null,
+ "markets_note": "So far in 2026, about 64% of its cars were sold in China. It also sells in the Middle East, Southeast Asia, Australia, New Zealand, Europe, Latin America, Africa and former Soviet countries, and plans to enter Canada in 2027.",
+ "financial_health": [
+  "2026-11: The group sold 2,857,901 cars from January to November, 3% more than a year earlier, and its exports grew by 166%.",
+  "2026-11: It opened a showroom for electric and plug-in cars in Abu Dhabi, and plans 20 launches in the UAE in 2027.",
+  "2026-09: Geely agreed to take 30% of Nio Power, which runs Nio's battery-swap stations, in exchange for assets and cash.",
+  "2026-08: First-half revenue rose by 15% to a record 173.6 billion yuan, while profit fell by 2% to 9.09 billion yuan.",
+  "2026-08: Without one-off items, first-half profit rose by 46%.",
+  "2025: The group sold 3,024,567 cars, 39% more than in 2024, on revenue of 345.2 billion yuan."
+ ],
+ "exit_risk": 1,
+ "exit_risk_why": [
+  "The group sold more than 3 million cars in 2025.",
+  "It makes a profit: 9.1 billion yuan in the first half of 2026.",
+  "Its exports grew by 166% from January to November 2026.",
+  "The dealer, AGMC, added sites in the UAE in 2026."
+ ],
+ "uae": {
+  "distributor": "AGMC, short for Arabian Gulf Mechanical Centre. It is part of the Albatha group and also imports BMW and MINI.",
+  "since": "2023-03",
+  "showrooms": 7,
+  "service_centres": 4,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ras Al Khaimah"
+  ],
+  "warranty_vehicle": {
+   "years": 6,
+   "km": 150000,
+   "text": "6 years or 150,000 km on the EX5, EX5 EM-i and Monjaro EM-i. The dealer's used car page mentions up to 5 years or 150,000 km, so check your own contract."
+  },
+  "warranty_battery": {
+   "years": 8,
+   "km": 200000,
+   "text": "8 years or 200,000 km on the main battery, the electric motor and its control unit."
+  },
+  "service_plan": "Geely publishes no standard service plan for its electric and plug-in cars. In December 2026 the EX5 EM-i and Monjaro EM-i come with 3 years or 45,000 km of servicing.",
+  "roadside": "The offers on electric and plug-in cars include 5 years of free roadside help. It covers a jump-start, a flat tyre, fuel and a tow to one place, and the number is 800 43359.",
+  "home_charger": null,
+  "offers": "In December 2026 the EX5 comes with free insurance, 0% finance for up to 3 years and a \"pay in 6 months\" deal. The EX5 EM-i and Monjaro EM-i come with the same deal, free registration and servicing, and the pages give no end date.",
+  "ota_updates": "unknown",
+  "ota_note": "Geely has not published how UAE cars get updates. The screen runs software called Flyme Auto.",
+  "carplay": "yes",
+  "android_auto": "some",
+  "arabic_ui": "unknown",
+  "app": "The Geely app shows the car's status and location, sets the air conditioning in advance and schedules charging.",
+  "website": "https://www.geely.ae/en"
+ },
+ "resale_evidence": [
+  "2026-12: A petrol Monjaro is advertised 38% below new after 18 months, at AED 92,500 to AED 93,000.",
+  "2026-12: After two and a half years, a petrol Monjaro is advertised 43% to 53% below new, at AED 70,000 to AED 83,000.",
+  "2026-12: Only three used EX5 cars were for sale, at AED 94,500 to AED 111,000, 8% to 18% below new after less than a year.",
+  "2026-10: A 2026 EX5 Max with 79,000 km was advertised at AED 78,000 on Dubizzle, without saying whether it was electric or a plug-in hybrid.",
+  "2026-10: Geely's own used car shop had petrol cars only, with a 2025 Monjaro about 22% and a 2025 Starray about 17% below new.",
+  "We found no scheme that promises to buy the car back at a fixed price."
+ ],
+ "reliability_evidence": [
+  "2026-10: We found no recall of the EX5 or EX5 EM-i, but we could not search the UAE, European or Australian recall lists.",
+  "2026-10: DriveArabia lists no known problems for the EX5 and gives it 4 out of 5 for reliability.",
+  "2026-08: China recalled 18,878 Galaxy M9 cars because of a faulty part in the lidar, a laser sensor, which is replaced free of charge.",
+  "2025: The EX5 earned five stars from Euro NCAP and ANCAP, the European and Australian crash tests.",
+  "2025: The EX5 EM-i, tested under the name Starray EM-i, earned five stars from ANCAP."
+ ],
+ "pros": [
+  "Low prices for electric and plug-in cars",
+  "Six-year warranty, up to 150,000 km",
+  "Battery covered for 8 years or 200,000 km",
+  "Five stars in European and Australian crash tests",
+  "Very large and profitable owner"
+ ],
+ "cons": [
+  "Only four service centres",
+  "UAE cars cannot change highway lanes by themselves",
+  "Few used electric cars to judge resale",
+  "Small choice of electric and plug-in cars"
+ ],
+ "sources": [
+  "https://www.geely.ae/en",
+  "https://www.geely.ae/en/vehicles",
+  "https://www.geely.ae/en/geely-network",
+  "https://www.geely.ae/en/offers",
+  "https://www.geely.ae/en/offers/the-all-new-ex5",
+  "https://www.geely.ae/en/offers/ex5-emi",
+  "https://www.geely.ae/en/offers/m9_prebooking",
+  "https://www.geely.ae/en/offers/monjaro-emi-launch",
+  "https://www.geely.ae/en/road-side-assistance",
+  "https://www.geely.ae/en/geely-care",
+  "https://shop.geely.ae/en/certified-selection",
+  "https://www.marklines.com/en/news/285220",
+  "https://www.zawya.com/en/press-release/companies-news/agmc-appointed-as-the-official-distributor-of-geely-auto-in-the-uae-kswgkmst",
+  "https://www.zawya.com/en/press-release/companies-news/geely-agmc-expands-its-uae-network-to-sharjah-with-launch-of-contemporary-new-showroom-and-service-centre-b2ranrgg",
+  "https://tiresandparts.net/news/automotive/geely-uae-finds-impressive-new-home-in-dubai-with-the-launch-of-the-state-of-art-and-ev-centric-showroom-and-service-centre/",
+  "https://www.albatha.com/",
+  "https://www.zigwheels.ae/car-news/geely-uae-2026-full-model-guide-latest-prices-and-agmc-service-review",
+  "https://www.drivearabia.com/carprices/uae/geely/",
+  "https://cnevpost.com/2026/10/01/geely-sept-2026-sales/",
+  "https://cnevpost.com/2026/01/01/geely-auto-dec-2025-sales/",
+  "https://cnevpost.com/2026/08/17/geely-auto-lifts-2026-export-goal-920000/",
+  "https://cnevpost.com/tag/geely/",
+  "https://en.wikipedia.org/wiki/Geely_Auto",
+  "https://en.wikipedia.org/wiki/Zeekr",
+  "https://uae.dubizzle.com/motors/used-cars/geely/ex5/",
+  "https://www.ancap.com.au/safety-ratings/geely",
+  "https://carnewschina.com/2026/08/25/geely-recalls-nearly-93000-vehicles-due-to-lidar-failures-primarily-affecting-lynk-co-models/",
+  "https://www.dubicars.com/2024-geely-monjaro-1180month-gf-full-option-warranty-service-contract-1058000.html",
+  "https://carswitch.com/abudhabi/used-car/geely/monjaro/2025/921537",
+  "https://directcars.ae/used/geely/ex5"
+ ],
+ "calib": {
+  "flagship": "geely-ex5",
+  "group_short": "Geely Holding, private and profitable",
+  "dealer_short": "AGMC",
+  "resale": 3.8,
+  "resale_why": "Even the popular petrol Monjaro loses 38% in 18 months, and there are still few used EX5 cars to go by.",
+  "reliability": 5.5,
+  "reliability_why": "The EX5 did well in crash tests and gets 4 out of 5 from DriveArabia, but China recalled the M9 over a laser sensor.",
+  "bottom_line": "Geely suits buyers who want an affordable electric or plug-in car from a large, profitable company. The main worry is resale, because even the popular petrol Monjaro loses 38% in 18 months."
+ }
+}

@@ -1,0 +1,167 @@
+/* Find my car: question cards that fold into the bar, the real controls, a line of cars and three stands. */
+/* On a short phone the picture gets smaller and stands in the middle. Cars still drive in from the real edges. */
+[data-shape='tall'] .film.t-find { --u: min(2.05cqw, 1.64cqh); }
+[data-shape='tall'] .t-find .page { left: calc(50% - var(--u) * 24.39); right: auto; width: calc(var(--u) * 48.78); }
+.t-find .run-car { left: 0; bottom: 0; width: calc(var(--u) * 34); will-change: transform; }
+[data-shape='tall'] .t-find .run-car { width: calc(var(--u) * 28); }
+
+/* the eight questions: thin on the roof of the car, open in the air, thin again in the bar */
+.t-find .q { position: absolute; left: 0; top: 0; overflow: hidden; background: var(--surface); box-shadow: 0 calc(var(--u) * 0.5) calc(var(--u) * 1.6) oklab(0.15 0 0 / var(--sh, 0)); }
+.t-find .q > i { position: absolute; inset: 0; background: var(--soft); }
+.t-find .q > .done { background: var(--fill); transform-origin: left; }
+.t-find .q > .hot { background: var(--accent); }
+.t-find .q > p { position: absolute; inset: 0; display: grid; align-content: center; padding: calc(var(--u) * 0.7) calc(var(--u) * 1.8) 0; font-size: calc(var(--u) * 1.9); line-height: 1.35; white-space: nowrap; }
+.t-find .q > p b { font: 700 calc(var(--u) * 2.4) / 1.2 var(--font-display); }
+.t-find .q > p small { font-size: inherit; opacity: 0.8; }
+.t-find .q > span { position: absolute; left: 0; top: 50%; height: calc(var(--u) * 9); margin-top: calc(var(--u) * -4.5); display: grid; align-content: center; padding: 0 calc(var(--u) * 1.5); font: 700 calc(var(--u) * 2.4) / 1.12 var(--font-display); letter-spacing: -0.015em; }
+.t-find .nb { white-space: nowrap; }
+.t-find .now { position: absolute; z-index: 30; left: 0; top: 0; border-radius: 99px; background: var(--accent); }
+.t-find .step { position: absolute; left: 0; top: 0; line-height: 1.32; }
+.t-find .step :is(b, small) { display: block; font-size: calc(var(--u) * 1.45); letter-spacing: -0.02em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.t-find .step b { font-weight: 650; }
+.t-find .step small { color: var(--ink-2); }
+.t-find .head { position: absolute; left: 0; top: 0; right: 0; display: none; justify-content: space-between; padding: calc(var(--u) * 2.4) calc(var(--u) * 2.6) 0; font-size: calc(var(--u) * 2.6); font-weight: 600; }
+.t-find .head b { font: 700 calc(var(--u) * 2.9) / 1.2 var(--font-display); }
+[data-shape='tall'] .t-find .step { display: none; }
+[data-shape='tall'] .t-find .head { display: flex; }
+[data-shape='tall'] .t-find .q > span { font-size: calc(var(--u) * 2.4); }
+
+/* one question: the words on the left, the answer on the right */
+.t-find .quiz { position: absolute; z-index: 42; inset: 0; }
+.t-find .quiz h2 { position: absolute; left: calc(var(--u) * 5); top: calc(var(--u) * 11.6); width: calc(var(--u) * 37); font: 700 calc(var(--u) * 4.8) / 1.04 var(--font-display); letter-spacing: -0.025em; text-wrap: balance; }
+.t-find .ctl { position: absolute; left: calc(var(--u) * 45); right: calc(var(--u) * 5); top: calc(var(--u) * 11.6); }
+.t-find .lab { display: block; font: 600 calc(var(--u) * 2.3) / 1.2 var(--font-display); padding-bottom: calc(var(--u) * 1.2); }
+[data-shape='tall'] .t-find .quiz h2 { left: calc(var(--u) * 2.6); top: calc(var(--u) * 10); width: calc(var(--u) * 43.6); font-size: calc(var(--u) * 5); }
+[data-shape='tall'] .t-find .ctl { left: calc(var(--u) * 2.6); right: calc(var(--u) * 2.6); top: calc(var(--u) * 21.7); }
+[data-shape='tall'] .t-find .lab { font-size: calc(var(--u) * 2.7); }
+[data-shape='wide'] .t-find .a-driving .lab { font-size: calc(var(--u) * 2.8); }
+
+.t-find .sum { display: flex; align-items: center; gap: calc(var(--u) * 1.2); height: calc(var(--u) * 8.4); padding: 0 calc(var(--u) * 2.4); box-shadow: none; font: 700 calc(var(--u) * 4.6) / 1 var(--font-display); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.t-find .sum small { font-size: calc(var(--u) * 2.2); color: var(--ink-2); letter-spacing: 0; }
+.t-find .bars { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); align-items: end; height: calc(var(--u) * 7.9); margin: calc(var(--u) * 1) calc(var(--u) * -0.4) calc(var(--u) * -0.1); }
+.t-find .bars i { margin-inline: 8%; border-radius: calc(var(--u) * 0.3) calc(var(--u) * 0.3) 0 0; background: var(--soft); transform-origin: bottom; }
+.t-find .bars [data-on='1'] { background: var(--fill); }
+.t-find .slide { position: relative; height: calc(var(--u) * 1.3); border-radius: 99px; background: var(--soft); }
+.t-find .slide > i { position: absolute; inset: 0; border-radius: inherit; background: var(--fill); transform-origin: left; }
+.t-find .thumb { position: absolute; left: calc(var(--u) * -1.5); top: calc(var(--u) * -0.85); width: calc(var(--u) * 3); height: calc(var(--u) * 3); border-radius: calc(var(--u) * 1.1); background: var(--accent); border: calc(var(--u) * 0.36) solid var(--ground); }
+.t-find .axis { position: relative; height: calc(var(--u) * 2.4); margin-top: calc(var(--u) * 0.9); font-size: calc(var(--u) * 1.6); color: var(--ink-2); }
+.t-find .axis span { position: absolute; width: 5em; margin-left: -2.5em; text-align: center; }
+[data-shape='tall'] .t-find .sum { height: calc(var(--u) * 8); }
+[data-shape='tall'] .t-find .bars { height: calc(var(--u) * 6.4); }
+[data-shape='tall'] .t-find .axis { font-size: calc(var(--u) * 2.2); }
+
+.t-find .pk { position: relative; isolation: isolate; overflow: hidden; display: flex; align-items: center; gap: calc(var(--u) * 0.9); border-radius: calc(var(--u) * 1.6); background: var(--surface); }
+.t-find .pk .wash { position: absolute; inset: 0; z-index: -1; background: var(--accent); clip-path: circle(0% at 72% 66%); }
+.t-find .pk > span { flex: 1; min-width: 0; }
+.t-find .pk b { display: block; font: 650 calc(var(--u) * 1.95) / 1.1 var(--font-display); }
+.t-find .pk small { color: var(--ink-2); }
+.t-find .pk em { flex: none; display: grid; place-items: center; width: calc(var(--u) * 2.3); height: calc(var(--u) * 2.3); border-radius: calc(var(--u) * 0.75); background: var(--soft); box-shadow: inset 0 0 0 calc(var(--u) * 0.2) var(--fill); font-size: calc(var(--u) * 1.3); color: transparent; }
+.t-find .pk[data-on='1'] { color: var(--on-accent); }
+.t-find .pk[data-on='1'] small { color: inherit; opacity: 0.85; }
+.t-find .pk[data-on='1'] em { background: var(--on-accent); box-shadow: none; color: var(--accent); }
+.t-find .five { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: calc(var(--u) * 1); }
+.t-find .five .pk { height: calc(var(--u) * 11); padding: calc(var(--u) * 1.2) calc(var(--u) * 1.3); align-items: flex-end; }
+.t-find .five b { font-size: calc(var(--u) * 4.6); letter-spacing: -0.02em; white-space: nowrap; }
+.t-find .five [data-k='Up to 4'] b { font-size: calc(var(--u) * 2.15); padding-bottom: calc(var(--u) * 0.9); }
+.t-find .five small { font-size: calc(var(--u) * 1.6); white-space: nowrap; }
+.t-find .five em { position: absolute; right: calc(var(--u) * 1); top: calc(var(--u) * 1); }
+[data-shape='tall'] .t-find .five { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+[data-shape='tall'] .t-find .five .pk { grid-column: span 2; height: calc(var(--u) * 7.7); padding: calc(var(--u) * 1) calc(var(--u) * 1.4); }
+[data-shape='tall'] .t-find .five b { font-size: calc(var(--u) * 3.3); }
+[data-shape='tall'] .t-find .five .pk:is(:first-child, :last-child) { grid-column: span 3; order: 1; }
+[data-shape='tall'] .t-find .five small { font-size: calc(var(--u) * 2.2); }
+[data-shape='tall'] .t-find .five [data-k='Up to 4'] b { font-size: calc(var(--u) * 3.2); padding: 0; }
+
+.t-find .yn { position: relative; display: grid; grid-template-columns: 1fr 1fr; width: calc(var(--u) * 38); height: calc(var(--u) * 8.6); padding: calc(var(--u) * 0.7); border-radius: calc(var(--u) * 2.6); background: var(--surface); font: 650 calc(var(--u) * 3.6) / 1 var(--font-display); }
+.t-find .yn span { position: relative; display: grid; place-items: center; }
+.t-find .yn .yes { color: var(--on-accent); }
+.t-find .yn .on { position: absolute; left: calc(var(--u) * 0.7); top: calc(var(--u) * 0.7); bottom: calc(var(--u) * 0.7); width: calc(50% - var(--u) * 0.7); border-radius: calc(var(--u) * 2); background: var(--accent); }
+[data-shape='tall'] .t-find .yn { width: 100%; }
+.t-find .cable { position: absolute; z-index: 15; inset: 0; width: 100%; height: 100%; max-width: none; }
+.t-find .cable path { fill: none; stroke-linecap: round; }
+.t-find .wire { stroke: var(--accent); stroke-width: 0.85; }
+.t-find .flow { stroke: var(--on-accent); stroke-width: 0.42; stroke-dasharray: 0.01 2.2; }
+.t-find .plug { fill: var(--accent); stroke: var(--on-accent); stroke-width: 0.35; }
+.t-find .spark { fill: var(--on-accent); }
+
+.t-find .twelve { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: calc(var(--u) * 0.65); }
+.t-find .a-first .ctl { left: calc(var(--u) * 41); }
+.t-find .twelve .pk { height: calc(var(--u) * 4.1); gap: calc(var(--u) * 0.7); padding: 0 calc(var(--u) * 0.9) 0 calc(var(--u) * 1.1); border-radius: calc(var(--u) * 1.4); }
+.t-find .twelve .pk > svg { font-size: calc(var(--u) * 1.55); }
+.t-find .twelve .pk em { width: calc(var(--u) * 2); height: calc(var(--u) * 2); border-radius: calc(var(--u) * 0.65); font-size: calc(var(--u) * 1.15); }
+.t-find .twelve b { font-size: calc(var(--u) * 1.65); line-height: 1; }
+[data-shape='tall'] .t-find .a-first .ctl { left: calc(var(--u) * 2.6); }
+[data-shape='tall'] .t-find .twelve { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: calc(var(--u) * 0.4) calc(var(--u) * 0.8); }
+[data-shape='tall'] .t-find .twelve .pk { height: calc(var(--u) * 4.6); padding-left: calc(var(--u) * 1.5); }
+[data-shape='tall'] .t-find .twelve .pk > svg { display: none; }
+[data-shape='tall'] .t-find .twelve b { font-size: calc(var(--u) * 2.2); line-height: 0.94; }
+[data-shape='tall'] .t-find .a-first h2 { font-size: calc(var(--u) * 4.2); top: calc(var(--u) * 9); }
+[data-shape='tall'] .t-find .a-first .ctl { top: calc(var(--u) * 18.4); }
+[data-shape='tall'] .t-find .a-driving .ctl { top: calc(var(--u) * 18.5); }
+.t-find .best { position: absolute; left: calc(var(--u) * 5); top: calc(var(--u) * 22.6); z-index: 46; }
+[data-shape='tall'] .t-find .best { left: calc(var(--u) * 2.6); right: calc(var(--u) * 2.6); top: calc(var(--u) * 19.8); min-height: calc(var(--u) * 5.8); font-size: calc(var(--u) * 2.7); }
+
+/* the line of cars */
+.t-find .fits { position: absolute; z-index: 44; left: calc(var(--u) * 5); bottom: calc(var(--u) * 4); line-height: 1.25; }
+.t-find .fits strong { display: block; font: 700 calc(var(--u) * 7) / 0.9 var(--font-display); letter-spacing: -0.03em; }
+.t-find .fits b { display: block; font: 650 calc(var(--u) * 2) / 1.3 var(--font-display); }
+.t-find .fits small { font-size: calc(var(--u) * 1.6); color: var(--ink-2); }
+[data-shape='tall'] .t-find .fits { left: calc(var(--u) * 2.6); bottom: calc(var(--u) * 3.6); }
+[data-shape='tall'] .t-find .fits strong { font-size: calc(var(--u) * 6); }
+[data-shape='tall'] .t-find .fits b { font-size: calc(var(--u) * 2.5); }
+[data-shape='tall'] .t-find .fits small { display: none; }
+.t-find .who { position: absolute; z-index: 45; left: 0; top: 0; display: flex; align-items: flex-start; gap: calc(var(--u) * 0.8); transform-origin: 0 0; }
+.t-find .who .pot { width: calc(var(--u) * 3.8); height: calc(var(--u) * 3.8); border-radius: calc(var(--u) * 1.25); font-size: calc(var(--u) * 1.75); padding-bottom: calc(var(--u) * 0.55); }
+.t-find .who b { display: block; font: 650 calc(var(--u) * 1.75) / 1.1 var(--font-display); max-width: calc(var(--u) * 11.5); padding-top: calc(var(--u) * 0.2); }
+.t-find .who:not([data-place='0']) b { font-size: calc(var(--u) * 1.65); }
+.t-find .who[data-place='3'] b { max-width: calc(var(--u) * 10.4); }
+.t-find .who small { display: none; font-size: calc(var(--u) * 1.4); line-height: 1.35; white-space: nowrap; }
+.t-find .who[data-place='0'] :is(b, small) { display: block; max-width: none; }
+[data-shape='tall'] .t-find .who b { font-size: calc(var(--u) * 2.2); max-width: calc(var(--u) * 14.5); padding-top: 0; }
+[data-shape='tall'] .t-find .who[data-place='0'] { display: grid; gap: calc(var(--u) * 0.5); }
+[data-shape='tall'] .t-find .who[data-place='0'] b { font-size: calc(var(--u) * 1.86); max-width: calc(var(--u) * 12.6); }
+[data-shape='tall'] .t-find .who[data-place='0'] small { font-size: calc(var(--u) * 1.75); }
+
+/* the best three */
+.t-find .won { position: absolute; left: calc(var(--u) * 5); right: calc(var(--u) * 5); top: calc(var(--u) * 4); font: 700 calc(var(--u) * 5.2) / 1.06 var(--font-display); letter-spacing: -0.025em; }
+.t-find .won span { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: 0.12em; margin-right: 0.24em; }
+.t-find .won i { display: inline-block; font-style: normal; transform-origin: 0 100%; }
+[data-shape='tall'] .t-find .won { left: calc(var(--u) * 2.6); right: calc(var(--u) * 2.6); top: calc(var(--u) * 2); font-size: calc(var(--u) * 3.9); }
+.t-find .stand { position: absolute; z-index: 1; bottom: calc(var(--u) * -6); border-radius: calc(var(--u) * 2.8); background: var(--surface); color: var(--ink); padding: calc(var(--u) * 3) calc(var(--u) * 2.2) 0; }
+.t-find .st0 { left: calc(var(--u) * 5); width: calc(var(--u) * 34.6); top: calc(var(--u) * 28.6); }
+.t-find .st1 { left: calc(var(--u) * 41.3); width: calc(var(--u) * 26); top: calc(var(--u) * 32); }
+.t-find .st2 { left: calc(var(--u) * 69); width: calc(var(--u) * 26); top: calc(var(--u) * 35.2); }
+.t-find .st-top { display: flex; justify-content: space-between; align-items: flex-start; gap: calc(var(--u) * 1); }
+.t-find .st-top small { display: block; font-size: calc(var(--u) * 1.6); color: var(--ink-2); }
+.t-find .st-top strong { display: block; font: 700 calc(var(--u) * 2.3) / 1.12 var(--font-display); letter-spacing: -0.015em; }
+.t-find .st-top b { display: block; font: 600 calc(var(--u) * 1.75) / 1.5 var(--font-display); }
+.t-find .stand p { margin-top: calc(var(--u) * 0.7); font-size: calc(var(--u) * 1.75); line-height: 1.4; }
+.t-find .stand p { isolation: isolate; }
+.t-find .stand mark { color: inherit; background: none; font-weight: 600; }
+.t-find .ink { position: relative; white-space: nowrap; }
+.t-find .ink i { position: absolute; z-index: -1; left: -0.06em; right: -0.24em; top: 0.02em; bottom: 0.02em; background: var(--fill); transform-origin: 0 50%; }
+.t-find .ink:first-child i { left: -0.14em; border-radius: 0.22em 0 0 0.22em; }
+.t-find .ink:last-child i { right: -0.1em; border-radius: 0 0.22em 0.22em 0; }
+.t-find .stand .pot { width: calc(var(--u) * 5); height: calc(var(--u) * 5); border-radius: calc(var(--u) * 1.7); font-size: calc(var(--u) * 2.3); padding-bottom: calc(var(--u) * 0.75); }
+.t-find .st0 .st-top strong { font-size: calc(var(--u) * 3.6); }
+.t-find .st0 .st-top b { font-size: calc(var(--u) * 2.1); }
+.t-find .st0 p { font-size: calc(var(--u) * 1.95); }
+.t-find .st0 .pot { width: calc(var(--u) * 7); height: calc(var(--u) * 7); border-radius: calc(var(--u) * 2.4); font-size: calc(var(--u) * 3.3); padding-bottom: calc(var(--u) * 1.05); }
+[data-shape='tall'] .t-find .st0 { left: calc(var(--u) * 2.6); width: calc(var(--u) * 43.6); top: calc(var(--u) * 22.4); bottom: auto; height: calc(var(--u) * 19); padding-top: calc(var(--u) * 2.4); }
+[data-shape='tall'] .t-find .st1 { left: calc(var(--u) * 2.6); width: calc(var(--u) * 21.4); top: calc(var(--u) * 48.8); }
+[data-shape='tall'] .t-find .st2 { left: calc(var(--u) * 24.8); width: calc(var(--u) * 21.4); top: calc(var(--u) * 48.8); }
+[data-shape='tall'] .t-find .st-top small { font-size: calc(var(--u) * 2.2); }
+[data-shape='tall'] .t-find .st0 p { font-size: calc(var(--u) * 2.2); line-height: 1.32; }
+[data-shape='tall'] .t-find .stand b { display: none; }
+[data-shape='tall'] .t-find :is(.st1, .st2) { padding: calc(var(--u) * 1.7) calc(var(--u) * 1.8) 0; }
+[data-shape='tall'] .t-find :is(.st1, .st2) strong { font-size: calc(var(--u) * 2.4); }
+[data-shape='tall'] .t-find :is(.st1, .st2) .pot { position: absolute; right: calc(var(--u) * 1.2); top: calc(var(--u) * -4.6); width: calc(var(--u) * 4.4); height: calc(var(--u) * 4.4); }
+
+/* a phone lists the answers under the result */
+.t-find .list { position: absolute; z-index: 50; display: none; left: calc(var(--u) * 2.6); right: calc(var(--u) * 2.6); top: calc(var(--u) * 10.4); padding: calc(var(--u) * 1.6) calc(var(--u) * 1.7) calc(var(--u) * 0.6); }
+[data-shape='tall'] .t-find .list { display: block; }
+.t-find .list h3 { font: 700 calc(var(--u) * 3) / 1.2 var(--font-display); padding-bottom: calc(var(--u) * 0.5); }
+.t-find .li { display: grid; grid-template-columns: calc(var(--u) * 17.4) minmax(0, 1fr) auto; letter-spacing: -0.02em; white-space: nowrap; align-items: center; height: calc(var(--u) * 5); border-top: 1px solid var(--line); font-size: calc(var(--u) * 2.2); }
+.t-find .li b { font-weight: 650; }
+.t-find .li svg.i { font-size: calc(var(--u) * 1.8); }
+.t-find .f-cursor { z-index: 60; }

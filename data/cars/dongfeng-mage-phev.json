@@ -1,0 +1,128 @@
+{
+ "id": "dongfeng-mage-phev",
+ "brand": "dongfeng",
+ "name": "Dongfeng Mage PHEV",
+ "url": "https://dongfeng-uae.com/mage-phev/",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "PHEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-02",
+ "price_aed": {
+  "from": 94000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://motorclash.com/cars/dongfeng-mage-phev/",
+  "note": "The price comes from a listing site, because the dealer publishes only monthly payments."
+ },
+ "trims": [
+  "E1"
+ ],
+ "battery_kwh": [
+  17
+ ],
+ "range_km": {
+  "value": 89,
+  "cycle": "WLTC"
+ },
+ "ev_range_km": 89,
+ "ev_cycle": "WLTC",
+ "total_range_km": 1189,
+ "fuel_tank_l": 55,
+ "fuel_l100": 4.81,
+ "dc_kw": null,
+ "v800": null,
+ "ac_kw": 3.3,
+ "power_hp": 326,
+ "torque_nm": null,
+ "accel_0_100": 10.6,
+ "drive": "FWD",
+ "dims": {
+  "l": 4685,
+  "w": 1900,
+  "h": 1615,
+  "wb": 2775
+ },
+ "boot_l": 525,
+ "frunk_l": null,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": false,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": null,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "Sources disagree on the total power, and the UAE sheet lists only the engine and motor separately. The acceleration and boot size come from a listing site.",
+ "sources": [
+  "https://dongfeng-uae.com/mage-phev/",
+  "https://dongfeng-uae.com/wp-content/uploads/2026/10/MAGE-PHEV-2026.pdf",
+  "https://dongfeng-uae.com/models/",
+  "https://dongfeng-uae.com/offers/",
+  "https://motorclash.com/cars/dongfeng-mage-phev/",
+  "https://www.bizpreneurme.com/mahy-khoory-group-celebrates-96-years-as-mahy-khoory-automotive-launches-dongfeng-vigo-ev-and-mage-phev-in-the-uae/",
+  "https://dongfengja.com/brochures/Dongfeng-Mage-PHEV-Brochure.pdf"
+ ],
+ "variants": [
+  {
+   "name": "E1",
+   "price": 94000,
+   "vat_incl": null,
+   "price_source": "https://motorclash.com/cars/dongfeng-mage-phev/",
+   "f": {},
+   "adds": [],
+   "note": "It has a 14.6-inch screen and driver's displays in Arabic. The UAE sheet says charging from 30 to 80% takes 31 minutes."
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://www.bizpreneurme.com/mahy-khoory-group-celebrates-96-years-as-mahy-khoory-automotive-launches-dongfeng-vigo-ev-and-mage-phev-in-the-uae/"
+  },
+  "power_hp": {
+   "url": "https://www.bizpreneurme.com/mahy-khoory-group-celebrates-96-years-as-mahy-khoory-automotive-launches-dongfeng-vigo-ev-and-mage-phev-in-the-uae/",
+   "note": "This is the dealer's own launch figure. One listing site gives 299 hp, and the UAE sheet lists only the engine and the motor separately."
+  },
+  "fuel_l100": {
+   "url": "https://dongfeng-uae.com/wp-content/uploads/2026/10/MAGE-PHEV-2026.pdf",
+   "note": "This is the use with an empty battery."
+  },
+  "ac_kw": {
+   "url": "https://dongfengja.com/brochures/Dongfeng-Mage-PHEV-Brochure.pdf",
+   "note": "This comes from a dealer brochure in Jamaica, because the UAE sheet does not give it."
+  }
+ },
+ "summary": "A plug-in hybrid SUV for people with a short commute and a charger at home. It covers about 71 km on electricity in summer and about 1,070 km with a full tank and battery. The Deepal S05 costs less, goes about 110 km on electricity and is the better buy for most people.",
+ "good": [
+  "About 1,070 km with a full tank and battery",
+  "Panoramic roof and 360 degree camera",
+  "Cheaper than the average SUV",
+  "Electric tailgate",
+  "Boot of 525 litres, slightly above average"
+ ],
+ "bad": [
+  "No crash test found",
+  "Shorter electric distance than the Deepal S05",
+  "Android Auto needs an adapter",
+  "Slow, 10.6 seconds to 100 km/h",
+  "Battery warranty terms not confirmed"
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "jetour-f700",
+ "brand": "jetour",
+ "name": "Jetour F700",
+ "url": "https://www.jetouruae.com/en/new-models/jetour-f700/",
+ "body": "Pickup",
+ "size": "Large",
+ "powertrain": "PHEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "pre-order",
+ "uae_launch": "2026-11",
+ "price_aed": {
+  "from": 169000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": false,
+  "source": "https://gulfnews.com/auto/jetour-uae-hosts-exclusive-first-drive-experience-for-all-new-f700-1.500755326",
+  "note": "This is the launch starting price of AED 169,000 with VAT added, and it applies to the Luxury."
+ },
+ "trims": [
+  "Luxury (entry trim): from AED 169,000 excl. VAT",
+  "Flagship: price not published"
+ ],
+ "battery_kwh": [
+  34.13
+ ],
+ "range_km": {
+  "value": 75,
+  "cycle": "WLTC"
+ },
+ "ev_range_km": 75,
+ "ev_cycle": "WLTC",
+ "total_range_km": 900,
+ "fuel_tank_l": 100,
+ "fuel_l100": 7.95,
+ "dc_kw": 175,
+ "v800": true,
+ "ac_kw": null,
+ "power_hp": 892,
+ "torque_nm": 1135,
+ "accel_0_100": 5.0,
+ "drive": "AWD",
+ "dims": {
+  "l": 5495,
+  "w": 2050,
+  "h": 1985,
+  "wb": 3350
+ },
+ "boot_l": null,
+ "frunk_l": null,
+ "ground_mm": 215,
+ "tow_kg": 3500,
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "No NCAP rating found (2026-12)"
+ },
+ "f": {
+  "carplay": "listed",
+  "aa": "listed",
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": true,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "JAMO with 10 speakers on Flagship, unbranded on Luxury",
+  "awd": true,
+  "diff_lock": true,
+  "offroad_modes": true
+ },
+ "note": "The acceleration and fuel figures come from China, and fuel use is measured with the battery empty. It weighs about 3 tonnes and is 5.5 metres long, so check your parking.",
+ "sources": [
+  "https://www.jetouruae.com/en/new-models/jetour-f700/",
+  "https://www.jetouruae.com/static/pdfs/f700-2027-brochure-english.pdf",
+  "https://gulfnews.com/auto/jetour-uae-hosts-exclusive-first-drive-experience-for-all-new-f700-1.500755326",
+  "https://www.yallamotor.com/news/jetour-f700-uae-price-specs-features-55959",
+  "https://www.dubicars.com/news/jetour-f700-price-uae-phev-pickup.html",
+  "https://carnewschina.com/2026/08/06/chery-launches-jetour-f700-phev-pickup-with-892-hp-and-wading-depth-of-900mm/",
+  "https://www.jetouruae.com/static/pdfs/f700-brochure-2027-english.pdf"
+ ],
+ "added": "2026-12",
+ "variants": [
+  {
+   "name": "Luxury",
+   "price": 169000,
+   "vat_incl": false,
+   "price_source": "https://gulfnews.com/auto/jetour-uae-hosts-exclusive-first-drive-experience-for-all-new-f700-1.500755326",
+   "f": {
+    "audio": "10 speakers"
+   },
+   "note": "It has leather seats, a locking rear axle, a 360 degree camera and driver assistance.",
+   "adds": []
+  },
+  {
+   "name": "Flagship",
+   "vat_incl": false,
+   "f": {
+    "audio": "JAMO, 10 speakers"
+   },
+   "adds": [
+    "Locking front axle",
+    "Automatic parking",
+    "Airbag for the driver's knees",
+    "JAMO sound system",
+    "Cooled second-row seats",
+    "Steering wheel and driver's seat with memory"
+   ],
+   "note": "Jetour has not published a price. The AED 221,000 on a listing site is only a guess."
+  }
+ ],
+ "refs": {
+  "f.hud": {
+   "url": "https://www.jetouruae.com/static/pdfs/f700-brochure-2027-english.pdf",
+   "note": "The full UAE equipment table does not list one."
+  },
+  "warranty": {
+   "url": "https://www.jetouruae.com/static/pdfs/f700-brochure-2027-english.pdf",
+   "note": "The advertised 10 years or 1 million km covers only the engine."
+  }
+ },
+ "warranty": {
+  "years": 6,
+  "km": 200000,
+  "text": "6 years or 200,000 km, whichever comes first"
+ },
+ "summary": "A very powerful plug-in hybrid pickup for towing and serious off-road trips, open for pre-order. It has 892 hp, pulls 3.5 tonnes and starts at AED 177,450. There is no delivery date or crash test yet, so do not pay a large deposit.",
+ "good": [
+  "Tows up to 3.5 tonnes",
+  "892 hp, far more than other pickups",
+  "Low gears and a locking rear axle",
+  "Can drive through 900 mm of water",
+  "Fridge, panoramic roof and 360 degree camera"
+ ],
+ "bad": [
+  "Pre-order only, with no delivery date",
+  "No crash test found",
+  "Carries only 441 kg by European rules",
+  "Only about 60 km on battery in summer",
+  "No published price for the Flagship"
+ ]
+}

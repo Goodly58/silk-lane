@@ -1,0 +1,147 @@
+{
+ "id": "haval-jolion-max",
+ "brand": "gwm",
+ "name": "Haval Jolion Max",
+ "url": "https://gwmuae.com/Haval/JolionMax",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-06",
+ "price_aed": {
+  "from": 79900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": false,
+  "source": "https://www.dubicars.com/news/largest-gwm-showroom-opens-dubai.html",
+  "note": "This is the starting price from a UAE listing site with VAT added by us."
+ },
+ "trims": [
+  "High",
+  "Top"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 55,
+ "fuel_l100": 5.5,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 181,
+ "torque_nm": 275,
+ "accel_0_100": null,
+ "drive": "FWD",
+ "dims": {
+  "l": 4590,
+  "w": 1877,
+  "h": 1675,
+  "wb": 2710
+ },
+ "boot_l": 490,
+ "frunk_l": 0,
+ "ground_mm": 180,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The official fuel figure looks too good. The same body with a similar engine is rated at 7.2 litres in Chile, so expect fewer km on a tank than we show.",
+ "sources": [
+  "https://gwmuae.com/Haval/JolionMax",
+  "https://gwmuae.com/Static/pdf/JolionMax.pdf",
+  "https://www.dubicars.com/news/largest-gwm-showroom-opens-dubai.html",
+  "https://www.madena.ae/cars/haval/jolion-max",
+  "https://www.gwm.cl/media/iwklm3te/ficha-tecnica_jolion-max_nov-03112026.pdf",
+  "https://uaestories.com/al-naboodah-group-and-gwm-launch/",
+  "https://web.archive.org/web/20260816012610/https://gwmuae.com/Haval/JolionMax"
+ ],
+ "variants": [
+  {
+   "name": "High",
+   "price": 79900,
+   "vat_incl": false,
+   "price_source": "https://www.dubicars.com/news/largest-gwm-showroom-opens-dubai.html",
+   "adds": [],
+   "note": "The panoramic roof, curtain airbags and cooled driver's seat are optional. Ask for the curtain airbags."
+  },
+  {
+   "name": "Top",
+   "price": null,
+   "vat_incl": null,
+   "price_source": null,
+   "f": {
+    "pano_roof": true,
+    "vent_seats": true
+   },
+   "adds": [
+    "Panoramic roof",
+    "Power tailgate",
+    "Steering that keeps you in lane",
+    "Brakes for cars crossing behind you",
+    "Wireless phone charger",
+    "Cooled driver's seat"
+   ],
+   "note": "We found no UAE price for it."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://gwmuae.com/Static/pdf/JolionMax.pdf",
+   "note": "The brochure does not name the test and the figure looks optimistic, as Chile lists 7.2 litres for the same body."
+  },
+  "uae_launch": {
+   "url": "https://uaestories.com/al-naboodah-group-and-gwm-launch/",
+   "note": "The dealer launched it at its Sheikh Zayed Road showroom in June 2026."
+  },
+  "price_vat": {
+   "url": "https://web.archive.org/web/20260816012610/https://gwmuae.com/Haval/JolionMax",
+   "note": "The brand's own page and a UAE listing site both say VAT is extra."
+  }
+ },
+ "summary": "A plain five-seat petrol SUV for city families who want a known brand at a low price. The High starts at about AED 84,000 with VAT and has a 360 degree camera and adaptive cruise control. Curtain airbags are optional on it, and the JAC JS6 Pro has a bigger boot.",
+ "good": [
+  "360 degree camera on both trims",
+  "Adaptive cruise control",
+  "Low price for a car this size",
+  "Six service centres in the UAE",
+  "Warranty of 6 years or 200,000 km"
+ ],
+ "bad": [
+  "Curtain airbags are optional on the High",
+  "No crash test found",
+  "Price of the Top trim not published",
+  "Less power than most similar SUVs, 181 hp",
+  "No four-wheel drive"
+ ],
+ "calib": {
+  "reliability": 5.0,
+  "reliability_why": "We found little about how Haval cars last here. The good reports are about Tank, which has the same maker.",
+  "resale": 4.5,
+  "resale_why": "We found few used prices for Haval cars. YallaMotor says Chinese brands keep about 50% to 55% of their value after three years."
+ }
+}

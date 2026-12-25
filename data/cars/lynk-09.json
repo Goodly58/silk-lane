@@ -1,0 +1,162 @@
+{
+ "id": "lynk-09",
+ "brand": "lynk",
+ "name": "Lynk & Co 09",
+ "url": "https://lynkco.ae/model/co-09",
+ "body": "SUV",
+ "size": "Full-size",
+ "powertrain": "ICE",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-12",
+ "price_aed": {
+  "from": 157000,
+  "to": 177000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/lynk-and-co/lynk-and-co-09/2026/",
+  "note": "These are DriveArabia's starting prices, and it does not say whether VAT is included."
+ },
+ "trims": [
+  "Pro",
+  "Halo",
+  "Ultra"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 71,
+ "fuel_l100": 7.94,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 251,
+ "torque_nm": 350,
+ "accel_0_100": 8,
+ "drive": "AWD",
+ "dims": {
+  "l": 5042,
+  "w": 1977,
+  "h": 1780,
+  "wb": 2984
+ },
+ "boot_l": 862,
+ "frunk_l": 0,
+ "ground_mm": 221,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "10 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "It is a mild hybrid, which means a small battery helps the engine but the car never drives on electricity alone. If you can charge at home, the BYD Atto 8 DM seats seven and has a crash test result.",
+ "sources": [
+  "https://lynkco.ae/model/co-09",
+  "https://lynkco.ae/assets/brochures/09.pdf",
+  "https://lynkco.ae/brochure",
+  "https://lynkco.ae/special-offers",
+  "https://www.drivearabia.com/carprices/uae/lynk-and-co/lynk-and-co-09/2026/",
+  "https://www.khaleejtimes.com/business/auto/lynk-co-officially-launches-in-the-uae-with-a-unique-lifestyle-and-performance-experience",
+  "https://uae.yallamotor.com/tools/compare/lynk-co-09-2026-45015-vs-chevrolet-equinox-2026-46953",
+  "https://www.bitauto.com/en-ae/lynk-co/09/config/",
+  "https://www.lynkco.com.cn/cars/09mhev",
+  "https://www.drom.ru/catalog/lynk_and_co/09/specs/trunk/"
+ ],
+ "variants": [
+  {
+   "name": "Pro",
+   "price": 157000,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/lynk-and-co/lynk-and-co-09/2026/",
+   "adds": [],
+   "note": "It already has adaptive cruise control, 20-inch wheels, a powered tailgate and two-zone air conditioning."
+  },
+  {
+   "name": "Halo",
+   "price": 167000,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/lynk-and-co/lynk-and-co-09/2026/",
+   "f": {
+    "hud": true,
+    "vent_seats": true,
+    "audio": "Bose, 14 speakers"
+   },
+   "adds": [
+    "Cooled front seats",
+    "Head-up display",
+    "Blind-spot warning",
+    "Bose sound system",
+    "Automatic parking",
+    "Driver's seat memory"
+   ],
+   "note": "It also warns of traffic crossing behind you. For AED 10,000 more than the Pro, it is the trim that makes most sense in this heat."
+  },
+  {
+   "name": "Ultra",
+   "price": 177000,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/lynk-and-co/lynk-and-co-09/2026/",
+   "f": {
+    "hud": true,
+    "vent_seats": true,
+    "massage": true,
+    "audio": "Bose, 14 speakers"
+   },
+   "adds": [
+    "Heated front seats with massage",
+    "Four-zone air conditioning",
+    "Third row that folds electrically",
+    "Powered steering wheel adjustment",
+    "Comfort headrests"
+   ]
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://www.lynkco.com.cn/cars/09mhev",
+   "note": "This is a Chinese figure with the third row folded, probably measured to the roof. It grows to 1,522 litres with both rear rows folded."
+  },
+  "boot_l_third": {
+   "url": "https://www.drom.ru/catalog/lynk_and_co/09/specs/trunk/",
+   "note": "This is the space left when all seven seats are in use, from Chinese sources."
+  }
+ },
+ "boot_l_third": 269,
+ "summary": "A big seven-seat petrol SUV with four-wheel drive, for families who take long trips and never want to plug in. The boot holds 862 litres with the third row folded, and it goes about 760 km on a tank. We found no crash test, which matters in a family car.",
+ "good": [
+  "Seven seats and four-wheel drive on every trim",
+  "Boot of 862 litres with third row folded",
+  "High ground clearance of 221 mm",
+  "Air vents for the third row",
+  "Seven service centres in the UAE"
+ ],
+ "bad": [
+  "No crash test found",
+  "Likely to lose value fast",
+  "No blind-spot warning or cooled seats on the Pro",
+  "Only 269 litres of boot with all seats in use",
+  "Warranty length not confirmed by the official site"
+ ]
+}

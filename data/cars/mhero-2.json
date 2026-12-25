@@ -1,0 +1,157 @@
+{
+ "id": "mhero-2",
+ "brand": "mhero",
+ "name": "MHERO II",
+ "url": "https://www.mhero.ae/en/mhero-2",
+ "body": "Off-roader",
+ "size": "Large",
+ "powertrain": "PHEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-06",
+ "price_aed": {
+  "from": 199000,
+  "to": 215000,
+  "as_of": "2026-12",
+  "vat_incl": false,
+  "source": "https://carprices.ae/brands/mhero/2026/mhero-2/price",
+  "note": "Listing sites disagree on both trims and on whether VAT is included, so get a written quote with VAT from the dealer."
+ },
+ "trims": [
+  "Prime",
+  "Terrain"
+ ],
+ "battery_kwh": [
+  31.7
+ ],
+ "range_km": {
+  "value": 110,
+  "cycle": "WLTC"
+ },
+ "ev_range_km": 110,
+ "ev_cycle": "WLTC",
+ "total_range_km": 1113,
+ "fuel_tank_l": 84,
+ "fuel_l100": 8.37,
+ "dc_kw": null,
+ "v800": null,
+ "ac_kw": null,
+ "power_hp": 677,
+ "torque_nm": 848,
+ "accel_0_100": 5.2,
+ "drive": "AWD",
+ "dims": {
+  "l": 5100,
+  "w": 1998,
+  "h": 1899,
+  "wb": 3005
+ },
+ "boot_l": 828,
+ "frunk_l": null,
+ "ground_mm": 222,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": true,
+  "lidar": false,
+  "noa": false,
+  "v2l": null,
+  "fridge": true,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": null,
+  "audio": "Dynaudio, 18 speakers",
+  "awd": true,
+  "diff_lock": true,
+  "offroad_modes": true
+ },
+ "note": "The two trims are very different cars, one for comfort and one for trails. The advertised warranty is 10 years with no km limit, but conditions apply. The present dealer only started in June 2026, after a change of dealer.",
+ "sources": [
+  "https://www.mhero.ae/en/mhero-2",
+  "https://www.mhero.ae/en/mhero-2/specifications",
+  "https://www.drivearabia.com/carprices/uae/mhero/mhero-2/2026/",
+  "https://www.drivearabia.com/news/2026/06/28/mhero-2-launches-in-the-uae-with-over-1300-km-of-hybrid-range/",
+  "https://mheroqatar.com/m817/documents/configuration.pdf",
+  "https://carprices.ae/brands/mhero/2026/mhero-2/price",
+  "https://www.mheroksa.com/en/mhero-2/specifications",
+  "https://al-ghurair.com/en/newsroom-hub/newsdetail/Al%2BGhurair%2BLaunches%2BMHERO%2Bin%2Bthe%2BUAE%2C%2BIntroducing%2Ba%2BNew%2BStandard%2Bfor%2BPremium%2BSUVs%2Bwith%2BOff-Road%2BCapability",
+  "https://motorclash.com/offer/0-down-payment-and-delayed-payments-until-2027/",
+  "https://chinaevpro.com/models/m-hero-m817",
+  "https://www.arabwheels.ae/new-cars/mhero/ii/",
+  "https://uae.yallamotor.com/new-cars/mhero/prices"
+ ],
+ "variants": [
+  {
+   "name": "Prime",
+   "price": 215000,
+   "vat_incl": false,
+   "price_source": "https://uae.yallamotor.com/new-cars/mhero/prices",
+   "f": {},
+   "adds": [],
+   "note": "This is the comfortable one, with air suspension, a fridge, a panoramic roof and three-zone air conditioning. It has a locking centre differential and can move diagonally at low speed."
+  },
+  {
+   "name": "Terrain",
+   "price": 199000,
+   "vat_incl": false,
+   "price_source": "https://carprices.ae/brands/mhero/2026/mhero-2/price",
+   "f": {
+    "hud": false,
+    "massage": false,
+    "vent_seats": false,
+    "fridge": false,
+    "pano_roof": false,
+    "air_susp": false,
+    "audio": "M-Sound, 12 speakers"
+   },
+   "adds": [
+    "Three locking differentials",
+    "18-inch all-terrain tyres",
+    "Off-road bumper",
+    "Roof rack",
+    "Digital rear-view mirror"
+   ],
+   "note": "It gives up the cooled seats, head-up display and panoramic roof of the Prime. YallaMotor and DriveArabia list it from AED 220,000."
+  }
+ ],
+ "refs": {
+  "ground_mm": {
+   "url": "https://www.mheroksa.com/en/mhero-2/specifications",
+   "note": "This is for the Terrain, from the official Saudi sheet. The Prime sits at 228 mm and can rise to 333 mm."
+  },
+  "fuel_l100": {
+   "url": "https://chinaevpro.com/models/m-hero-m817",
+   "note": "This is the figure for the Chinese car with the same battery."
+  },
+  "price.to": {
+   "url": "https://www.arabwheels.ae/new-cars/mhero/ii/",
+   "note": "YallaMotor lists the Terrain at AED 220,000 and DriveArabia lists an off-road trim at AED 220,000 to AED 225,000, so you may be asked for more."
+  },
+  "trims.Prime": {
+   "url": "https://uae.yallamotor.com/new-cars/mhero/prices"
+  }
+ },
+ "summary": "A large plug-in hybrid off-roader for people who want luxury on the road and real ability in the sand. It has 677 hp and an 828-litre boot. The brand has one service centre here and we found no crash test. The GAC XT80 plug-in hybrid costs AED 169,900 and goes further on electricity, so try it first.",
+ "good": [
+  "Powerful, 677 hp and 5.2 seconds to 100 km/h",
+  "Boot of 828 litres, large for an off-roader",
+  "Three locking differentials on the Terrain",
+  "About 88 electric km in a UAE summer",
+  "Massage and cooled seats on the Prime"
+ ],
+ "bad": [
+  "Only one service centre in the UAE",
+  "No crash test found",
+  "Loses value fast",
+  "Listing sites disagree on the prices",
+  "Battery warranty terms not confirmed"
+ ]
+}

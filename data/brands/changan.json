@@ -1,0 +1,123 @@
+{
+ "id": "changan",
+ "name": "Changan",
+ "group": "Chongqing Changan Automobile, a listed carmaker controlled by the Chinese state",
+ "ownership": "state",
+ "founded": 1862,
+ "global_sales_2025": 2913042,
+ "sales_2026_ytd": "Changan sold 2,168,220 vehicles from January to November 2026, 18.4% fewer than a year earlier, and 1,796,935 of them were from its own brands. The totals for both years include joint ventures and partner companies.",
+ "countries": 149,
+ "markets_note": "Changan says it had entered 149 countries and regions by November 2026, including the Gulf, Europe, Southeast Asia and Latin America. It sold 637,280 vehicles outside China in 2025.",
+ "financial_health": [
+  "2026-12: Sales in November fell 14.7% from a year earlier to 242,315 vehicles, including 93,299 outside China.",
+  "2026-10: Net profit for the first nine months fell 98% to 59.28 million yuan, and without one-off items Changan lost 701 million yuan.",
+  "2026-04: Revenue in 2025 rose 2.7% to 164 billion yuan, but net profit fell 44% to 4.075 billion yuan.",
+  "2026-01: Changan sold 2,913,042 vehicles in 2025, including 637,280 outside China.",
+  "2025-07: Its parent company, China Changan Automobile Group, began work as a company run directly by the central government."
+ ],
+ "exit_risk": 2,
+ "exit_risk_why": [
+  "The Chinese state backs it, and it sold more than two million vehicles in eleven months.",
+  "Union Motors has represented Changan here since 2014.",
+  "There are workshops in three emirates.",
+  "Sales are falling and profit dropped sharply in 2026."
+ ],
+ "uae": {
+  "distributor": "Union Motors LLC, the exclusive distributor. Changan also names Approved Automotive LLC as an authorised dealer",
+  "since": "2014",
+  "showrooms": 3,
+  "service_centres": 3,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Ras Al Khaimah"
+  ],
+  "warranty_vehicle": {
+   "years": 6,
+   "km": 250000,
+   "text": "Six years or 250,000 km for the CS models, the Alsvin and the Eado Plus, with shorter limits for some parts. The UNI-K and UNI-T have other limits, and we could not confirm the terms for the UNI-V.",
+   "extra": [
+    {
+     "label": "Screens and sound",
+     "years": 3,
+     "km": 100000
+    },
+    {
+     "label": "Some other parts",
+     "years": 5,
+     "km": 150000
+    }
+   ]
+  },
+  "warranty_battery": {
+   "years": null,
+   "km": null,
+   "text": "The Changan cars sold here are petrol, so they have no large battery."
+  },
+  "service_plan": "The car needs a service at the authorised dealer every 6 months or 10,000 km, whichever comes first, and we could not confirm a free plan for the whole range.",
+  "roadside": null,
+  "home_charger": null,
+  "offers": null,
+  "ota_updates": "unknown",
+  "ota_note": "The dealer mentions software support only for cars sold through official channels, and we found no schedule of updates over the air for the UAE.",
+  "carplay": "some",
+  "android_auto": "some",
+  "arabic_ui": "unknown",
+  "app": null,
+  "website": null
+ },
+ "resale_evidence": [
+  "2026-12: Two 2024 UNI-K Limited cars made for the Gulf were advertised on DubiCars, at AED 65,000 with 44,000 km and AED 69,750 with 66,735 km.",
+  "2026-12: DriveArabia gives a starting price of AED 129,000 for a new 2026 UNI-K.",
+  "A 2024 CS35 Plus Limited made for the Gulf, with 25,000 km, was advertised at AED 43,500, against AED 73,500 for a new 2026 Limited.",
+  "These comparisons use today's asking prices, not what the first owners paid or what the cars were finally sold for.",
+  "DriveArabia gives the CS35 Plus 3 out of 5 for resale value, and the UNI-K 3.5 out of 5."
+ ],
+ "reliability_evidence": [
+  "2025: A J.D. Power survey of owners in China ranked the CS35 Plus joint third among compact SUVs, but experience in the UAE may differ.",
+  "Union Motors recalled UNI-T cars built from 12 January 2022 to 9 January 2024 to fix the control of the cooling system for free.",
+  "Before you buy a used UNI-T, have the dealer check by chassis number that this recall was done.",
+  "DriveArabia gives both the 2026 UNI-K and the CS35 Plus 4 out of 5 for reliability.",
+  "We found no figures on how often Changan cars break down in the UAE."
+ ],
+ "pros": [
+  "Same UAE dealer since 2014",
+  "Six-year warranty on the car",
+  "Workshops in three emirates",
+  "Affordable small sedans",
+  "No km limit on UNI-K and UNI-T warranties"
+ ],
+ "cons": [
+  "Used UNI-K prices are low",
+  "No electric or hybrid Changan confirmed here",
+  "Shorter warranty on screens and some parts",
+  "CarPlay and Android Auto only on some cars",
+  "Profit fell sharply in 2026"
+ ],
+ "sources": [
+  "https://unionmotors.com/about-us/",
+  "https://www.globalchangan.com/newsroom/china-changan-automobile-group-officially-established-poised-to-lead-global-automotive-innovation.html",
+  "https://www.globalchangan.com/newsroom/changan-sda-pilot-keeps-Evolving-with-Safety-at-Its-Core.html",
+  "https://static.cninfo.com.cn/finalpage/2026-12-03/1225703841.PDF",
+  "https://www.ichongqing.info/2026/12/04/november-sales-changans-non-nev-decline-and-seres-high-base-weigh-on-growth/",
+  "https://static.cninfo.com.cn/finalpage/2026-04-11/1225093378.PDF",
+  "https://static.cninfo.com.cn/finalpage/2026-01-05/1224917260.pdf",
+  "https://www.drivearabia.com/carprices/uae/changan/changan-uni-k/2026/",
+  "https://www.drivearabia.com/carprices/uae/changan/changan-cs35-plus/2026/",
+  "https://www.dubicars.com/dubai/used/changan/uni-k",
+  "https://www.dubicars.com/2024-changan-uni-k-aed-1110-monthly-0-down-payment-warranty-1063232.html",
+  "https://www.dubicars.com/2024-changan-cs35-plus-excellent-deal-for-our-changan-cs35-plus-2024-model-in-grey-color-gcc-specs-1040826.html",
+  "https://china.jdpower.com/sites/china/files/file/2025-10/2025%20China%20VDS_EN.pdf",
+  "https://uae.icartea.com/en/newcars/changan/changan-uni-k/uni-k-limited-2026?source=1"
+ ],
+ "calib": {
+  "flagship": "changan-cs95",
+  "group_short": "Changan, owned by the Chinese state",
+  "dealer_short": "Union Motors",
+  "resale": 3.8,
+  "resale_why": "Two-year-old UNI-K cars are advertised at about half the new price, and a CS35 Plus at about 59% of its new price.",
+  "reliability": 5.5,
+  "reliability_why": "One guide gives two models 4 out of 5 and the CS35 Plus did well in a Chinese survey, but the UNI-T was recalled.",
+  "bottom_line": "Good for buyers who plan to keep a petrol car for years, with a six-year warranty and a dealer here since 2014. The main worry is how much you could lose if you sell early, as used UNI-K prices suggest."
+ }
+}

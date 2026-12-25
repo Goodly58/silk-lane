@@ -1,0 +1,115 @@
+{
+ "id": "dfsk",
+ "name": "DFSK",
+ "group": "Seres Group, a private carmaker listed in Hong Kong and Shanghai. DFSK began as a joint venture of Dongfeng and Sokon, and Sokon, now called Seres, has owned all of it since 2020",
+ "ownership": "private",
+ "founded": 2003,
+ "global_sales_2025": null,
+ "sales_2026_ytd": "China's passenger car association counted 4,268 Fengon cars supplied to dealers from January to October 2026. We found no worldwide total for DFSK.",
+ "countries": 70,
+ "markets_note": "DFSK says it sells in more than 70 countries and regions, with South America, Southeast Asia and the Middle East among the most important. It also says it has exported more than 500,000 vehicles in total, including commercial ones.",
+ "financial_health": [
+  "2026-12: Early figures show Seres sold 337,215 vehicles across all its brands from January to November, 25.6% fewer than a year earlier.",
+  "2026-10: Seres lost 297 million yuan in the first nine months of the year, although it made a profit in the third quarter.",
+  "2026-03: Seres made a net profit of 5.96 billion yuan in 2025 on revenue of 165.05 billion yuan.",
+  "2026-01: China's passenger car association counted 10,278 Fengon cars supplied to dealers in 2025, and we could not confirm a worldwide total."
+ ],
+ "exit_risk": 3,
+ "exit_risk_why": [
+  "Seres owns the brand and has an established business abroad.",
+  "Green Motors also sells the Seres brand and runs its own workshops here.",
+  "Seres sales are falling, and two of the first DFSK SUVs sold in the UAE are no longer advertised."
+ ],
+ "uae": {
+  "distributor": "Green Motors, part of AAK Investment Group",
+  "since": "2023",
+  "showrooms": 4,
+  "service_centres": 2,
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Ras Al Khaimah"
+  ],
+  "warranty_vehicle": {
+   "years": 5,
+   "km": 100000,
+   "text": "5 years or 100,000 km on the Fengon 500. The Fengon 600 and ix7 have longer cover."
+  },
+  "warranty_battery": {
+   "years": null,
+   "km": null,
+   "text": "The cars sold here run on petrol only, so there is no large battery to cover."
+  },
+  "service_plan": "The listed offers include free servicing up to 10,000 km or six months, whichever comes first.",
+  "roadside": "3 years of roadside help on the Fengon ix7. We found no figure for the 500 or 600.",
+  "home_charger": null,
+  "offers": "The advertised prices include VAT and registration, and the Fengon 600 also comes with comprehensive insurance. We found no end date, so ask the dealer.",
+  "ota_updates": "unknown",
+  "ota_note": null,
+  "carplay": "some",
+  "android_auto": "some",
+  "arabic_ui": "unknown",
+  "app": null,
+  "website": "https://dfskuae.ae/"
+ },
+ "resale_evidence": [
+  "The car site DubiCars once listed a 2024 Fengon 600 with 19,000 km at AED 54,999, about 75% of today's offer price of AED 73,000.",
+  "That car was built for the Gulf, and we do not know what it finally sold for.",
+  "The car guide DriveArabia rates resale value at 3 out of 5 for the Fengon 500 and 600, and 3.5 for the ix7."
+ ],
+ "reliability_evidence": [
+  "2022-10: China recalled 2,926 Fengon ix7 cars built in 2019 and 2020, because they did not warn the driver about an open bonnet.",
+  "We could not confirm whether that recall affects any cars in the UAE.",
+  "The car guide DriveArabia rates reliability at 3 out of 5 for the Fengon 500 and 600, and 4 for the ix7.",
+  "There are no published figures on how often these cars break down in the UAE."
+ ],
+ "pros": [
+  "Advertised prices include VAT",
+  "Six or seven seats",
+  "Up to seven years of warranty",
+  "Showrooms in three emirates"
+ ],
+ "cons": [
+  "Few used cars to judge resale value",
+  "Not clear which trim the price covers",
+  "No current crash test result we could confirm",
+  "Fewer models on sale than before"
+ ],
+ "sources": [
+  "https://dfskuae.ae/",
+  "https://dfskuae.ae/contact-us/",
+  "https://dfskuae.ae/fleet/",
+  "https://www.greenmotors.ae/about/green-motors",
+  "https://www.greenmotors.ae/contact",
+  "https://www.greenmotors.ae/book-now",
+  "https://www.greenmotors.ae/book-now-abu-dhabi",
+  "https://www.drivearabia.com/news/2024/01/23/fengon-suv-range-launched-by-dfsk-green-motors/",
+  "https://gulftime.ae/dfsk-launches-the-fengon-suv-range-for-the-first-time-in-the-uae-powered-by-green-motors/",
+  "https://www.youtube.com/watch?v=qjw62Y5nGm0",
+  "https://www.drivearabia.com/carprices/uae/dfsk/dfsk-fengon-500/2026/",
+  "https://www.drivearabia.com/carprices/uae/dfsk/dfsk-fengon-600/2026/",
+  "https://www.drivearabia.com/carprices/uae/dfsk/dfsk-fengon-ix7/2026/",
+  "https://www.arabwheels.ae/new-cars/dfsk/fengon-600/1-5t-gdi-m1/",
+  "https://www.dubicars.com/2024-dfsk-fengon-glory-600-fengon-600-1175-pm-0-downpayment-fengon-warranty-981429.html",
+  "https://www.samr.gov.cn/zw/zh/art/2023/art_b6005a92212c469ea3a75cc324447005.html",
+  "https://www.dfsk.com/news/1",
+  "https://www.dfsk.com/news/2112367146512257025",
+  "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1027/2025102700059.pdf",
+  "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1201/2026120102790.pdf",
+  "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103001839_c.pdf",
+  "https://financialfilings.com/filings/seres-group-co-ltd/interim-quarterly-report/2026/75086229/",
+  "https://www.globenewswire.com/news-release/2026/03/31/3265374/0/en/luxury-new-energy-vehicle-enterprise-seres-announces-2025-annual-results-revenue-hits-a-record-high-of-rmb165-05-billion-net-profit-reaches-rmb5-96-billion.html",
+  "https://auto.gasgoo.com/qcxl/article/79030.html",
+  "https://auto.gasgoo.com/qcxl/article/82186.html"
+ ],
+ "calib": {
+  "flagship": "dfsk-fengon-ix7",
+  "group_short": "Seres Group, a private Chinese carmaker",
+  "dealer_short": "Green Motors",
+  "resale": 3.5,
+  "resale_why": "There are few used cars, discounts on new ones hold prices down, and the only Fengon 600 we found had low mileage.",
+  "reliability": 5.0,
+  "reliability_why": "DriveArabia gives mixed ratings, there were two service locations at launch, and China's recall covers only early ix7 cars.",
+  "bottom_line": "Good for families who want six seats for little money: the Fengon 600 costs AED 73,000 with VAT. The main worry is what that price includes, so check the airbags and cameras on the exact car."
+ }
+}

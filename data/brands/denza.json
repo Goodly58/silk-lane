@@ -1,0 +1,115 @@
+{
+ "id": "denza",
+ "name": "Denza",
+ "group": "BYD, which started Denza together with Mercedes-Benz and now owns it as its premium brand",
+ "ownership": "private",
+ "founded": 2010,
+ "global_sales_2025": 157134,
+ "sales_2026_ytd": null,
+ "countries": null,
+ "markets_note": "Sold in China, Australia, New Zealand, Jordan and the Gulf, where it came to the UAE in 2025 and to Saudi Arabia in 2026. More countries are following.",
+ "financial_health": [
+  "2026-08: Its parent company BYD made about 12.3 billion yuan in net profit in the first half of 2026, after about 32.6 billion in all of 2025.",
+  "2026-07: Al-Futtaim also started selling Denza in Saudi Arabia, with the B5 and B8 first and the Z and Z9 GT planned for later in 2026.",
+  "2025: Adding up its models, Denza sold about 157,000 cars in China, up from about 126,000 in 2024.",
+  "2025-11: Al-Futtaim brought Denza to the UAE with the B5 and the B8."
+ ],
+ "exit_risk": 2,
+ "exit_risk_why": [
+  "BYD, which is large and profitable, stands fully behind it.",
+  "It is growing in the Gulf, most recently in Saudi Arabia.",
+  "It has only been in the UAE since November 2025.",
+  "It sells just two models here, in two emirates."
+ ],
+ "uae": {
+  "distributor": "Al-Futtaim Electric Mobility, which also sells BYD here",
+  "since": "2025-11",
+  "showrooms": 6,
+  "service_centres": 1,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "warranty_vehicle": {
+   "years": 6,
+   "km": 150000,
+   "text": "The car is covered for 6 years or 150,000 km. Some parts are covered for only 3 or 4 years."
+  },
+  "warranty_battery": {
+   "years": 8,
+   "km": null,
+   "text": "The battery, the motor and its controllers are covered for 8 years with no km limit. A battery that drops below 70% of its capacity in that time is covered too.",
+   "unlimited": true
+  },
+  "service_plan": "A service contract costs extra and passes to the next owner. The B5 needs a service every 15,000 km or every year, and the B8 after 3,500 km or six months, then every 10,000 km or every year.",
+  "roadside": null,
+  "home_charger": "Al-Futtaim sells a home charger with fitting, called Charge2MOOV. The B5 comes with an adapter for charging from a normal three-pin socket and one for running appliances from the car.",
+  "offers": null,
+  "ota_updates": "yes",
+  "ota_note": "The UAE specification sheets of the B5 and B8 list these updates.",
+  "carplay": "yes",
+  "android_auto": "yes",
+  "arabic_ui": "unknown",
+  "app": "Your phone can work as the car key. What else the app does is not published.",
+  "website": "https://www.denza-uae.ae/en/"
+ },
+ "resale_evidence": [
+  "2026-12: Fewer than three used Denzas built for the Gulf were on sale, and a 2026 B8 with 11,400 km was advertised at AED 235,000, 13% below new.",
+  "2026-12: Resellers offer unused Gulf cars for less than the dealer, with the B5 at AED 188,000 and the B8 at AED 246,000 to 248,000.",
+  "2026-12: The Leopard 8, which is the B8 built for China, is advertised at AED 196,000 to 220,000 as a used car from 2024 or 2025.",
+  "2026-12: A new Leopard 5, which is the B5 built for China, starts at AED 146,000 from importers, against AED 194,900 for the official B5.",
+  "2026-10: Dubizzle had adverts for 78 imported Leopard 5 and 41 imported Leopard 8 cars.",
+  "The official price of the B5 rose from AED 174,900 at its launch in November 2025 to AED 194,900."
+ ],
+ "reliability_evidence": [
+  "2026-12: UAE owners praise the air conditioning, even at 45 degrees outside, and say wireless CarPlay and Android Auto work smoothly.",
+  "2026-12: Owners report a service every 7,500 km, which is more often than Denza publishes, insurance of AED 7,000 to more than 9,500, and late deliveries.",
+  "2026-02: The B8 got five stars in the Australian crash test.",
+  "2025-12: The B5 got five stars in the Australian crash test, with 86% for protecting adults and 95% for children.",
+  "2025-12: The same test took the maximum of 8 points off the B5, because its front is a risk to other cars in a crash.",
+  "We found no UAE recall, and the cars are too new to show how they age."
+ ],
+ "pros": [
+  "Locking differentials and off-road driving modes",
+  "Devialet sound system and a fridge",
+  "8-year battery cover without a km limit",
+  "Five crash-test stars for both models"
+ ],
+ "cons": [
+  "Sold only in Dubai and Abu Dhabi",
+  "Only one service centre",
+  "Prices rose after the launch",
+  "Importers sell the Chinese versions for less",
+  "Almost no used prices to go by"
+ ],
+ "sources": [
+  "https://www.denza-uae.ae/en/",
+  "https://www.denza-uae.ae/en/new-cars/b5/",
+  "https://www.denza-uae.ae/en/new-cars/b8/",
+  "https://www.denza-uae.ae/en/aftersales/",
+  "https://www.denza-uae.ae/en/locations/",
+  "https://www.denza-uae.ae/en/offers/",
+  "https://www.icartea.com/en/news/denza-officially-launches-b5-and-b8-luxury-suvs-in-the-uae-a-new-era-for-premium-chinese-brands",
+  "https://saudiauto.com.sa/en/al-futtaim-launches-denza-cars/",
+  "https://cnevpost.com/2026/01/03/byd-dec-2025-sales-breakdown/",
+  "https://carnewschina.com/2025/12/18/byds-denza-b5-body-on-frame-suv-scored-five-stars-in-ancap-crash-test/",
+  "https://carnewschina.com/2026/02/23/byds-denza-b8-suv-scored-five-stars-in-ancap-crash-test/",
+  "https://uae.dubizzle.com/motors/used-cars/byd/",
+  "https://www.dubicars.com/2026-denza-b8-1057462.html",
+  "https://www.dubicars.com/2024-byd-leopard-8-1040397.html",
+  "https://www.dubicars.com/2025-byd-leopard-5-othertianshen-intelligent-driving-ultra-edition-893899.html",
+  "https://www.reddit.com/r/chinesecarsuae/comments/1ufzg7t/denza_b8_ac_performance_in_scorching_summer_days/",
+  "https://www.reddit.com/r/DubaiPetrolHeads/comments/1sdcnim/got_the_new_byd_denza_b8_flagship_trim/",
+  "https://dam.alfuttaim.com/wps/wcm/connect/06ea53cb-5cde-4c2e-8175-05e253fd48ed/Denza+B8+Specs.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-06ea53cb-5cde-4c2e-8175-05e253fd48ed-pQEOZ1G&mformat=true"
+ ],
+ "calib": {
+  "flagship": "denza-b5",
+  "group_short": "BYD's premium brand",
+  "dealer_short": "Al-Futtaim Electric Mobility",
+  "resale": 3.5,
+  "resale_why": "There are almost no used Denzas to compare yet, and BYD's price cuts and cheaper imports from China pull values down.",
+  "reliability": 5.5,
+  "reliability_why": "Both models have five crash-test stars and use BYD technology, but they are too new to show how they age.",
+  "bottom_line": "Good for buyers who want a well-equipped SUV that can really go off-road. The main worry is service, because Denza is only in Dubai and Abu Dhabi, with one service centre."
+ }
+}

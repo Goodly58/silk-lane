@@ -1,0 +1,138 @@
+{
+ "id": "jac-t8",
+ "brand": "jac",
+ "name": "JAC T8",
+ "url": "https://jacuae.com/T8.html",
+ "body": "Pickup",
+ "size": "Large",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024",
+ "price_aed": {
+  "from": 61900,
+  "to": 79180,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://carswitch.com/uae/new-cars/jac/t8",
+  "note": "Prices come from a listing site, as we found no cash price from the dealer."
+ },
+ "trims": [
+  "2.0T petrol 4x2 6MT",
+  "2.0 CTI diesel 4x4 6MT"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 76,
+ "fuel_l100": null,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 190,
+ "torque_nm": 290,
+ "accel_0_100": null,
+ "drive": "RWD",
+ "dims": {
+  "l": 5325,
+  "w": 1880,
+  "h": 1830,
+  "wb": 3090
+ },
+ "boot_l": null,
+ "frunk_l": 0,
+ "ground_mm": 220,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": false,
+  "aa": false,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "4 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "JAC's list of models with unlimited km cover does not name the T8, so get the warranty terms in writing.",
+ "sources": [
+  "https://jacuae.com/T8.html",
+  "https://jacuae.com/en/wp-content/uploads/2025/04/t8-petrol-manual-1-scaled.jpg",
+  "https://jacuae.com/en/wp-content/uploads/2025/11/t8dieselmt-specs.jpg",
+  "https://jacuae.com/t8-petrol-manual.html",
+  "https://carswitch.com/uae/new-cars/jac/t8",
+  "https://www.yallamotor.com/news/jac-t8-pro-js6-pro-rf8-launch-uae-54881",
+  "https://www.dubicars.com/news/jac-t8-pro-js6-pro-rf8-launched-in-uae.html",
+  "https://www.zigwheels.ae/new-cars/jac/t8/2-0l-diesel-mt",
+  "https://web.archive.org/web/20241108170032/https://jacuae.com/"
+ ],
+ "variants": [
+  {
+   "name": "2.0T petrol 4x2 6MT",
+   "price": 61900,
+   "vat_incl": null,
+   "price_source": "https://carswitch.com/uae/new-cars/jac/t8",
+   "f": {},
+   "adds": [],
+   "note": "The same site also shows a petrol manual at AED 69,722 without saying what is different, so ask which one you are getting."
+  },
+  {
+   "name": "2.0 CTI diesel 4x4 6MT",
+   "price": 79180,
+   "vat_incl": null,
+   "price_source": "https://carswitch.com/uae/new-cars/jac/t8",
+   "power_hp": 140,
+   "torque_nm": 320,
+   "drive": "AWD",
+   "f": {
+    "awd": true,
+    "diff_lock": null
+   },
+   "adds": [
+    "Four-wheel drive",
+    "Turbo diesel engine"
+   ],
+   "note": "It also has a six-speed manual gearbox."
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://web.archive.org/web/20241108170032/https://jacuae.com/"
+  }
+ },
+ "warranty": {
+  "years": 5,
+  "km": null,
+  "text": "5 years. The dealer's list of cars without a km limit does not name the T8, so ask what the limit is"
+ },
+ "summary": "A basic five-seat work pickup with a manual gearbox, for small businesses watching every dirham. It starts at AED 61,900, carries 900 kg and has a diesel four-wheel-drive option. It lacks side airbags and Apple CarPlay, and the Great Wall Wingle 7 costs about the same.",
+ "good": [
+  "Costs well below the average pickup",
+  "Carries up to 900 kg",
+  "Diesel trim has four-wheel drive",
+  "Seven service centres across the UAE"
+ ],
+ "bad": [
+  "No side airbags",
+  "No crash test found",
+  "No Apple CarPlay or Android Auto",
+  "Manual gearbox only",
+  "Fuel use is not published"
+ ]
+}

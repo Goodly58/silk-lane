@@ -1,0 +1,150 @@
+{
+ "id": "gac-empow-r",
+ "brand": "gac",
+ "name": "GAC Empow R",
+ "url": "https://www.gargashgacmotor.com/new-vehicles/empowr/",
+ "body": "Sedan",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-02",
+ "price_aed": {
+  "from": 119900,
+  "to": 129900,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.gargashgacmotor.com/new-vehicles/empowr/",
+  "note": "The GL price is a car site's estimate, and neither price says whether VAT is included."
+ },
+ "trims": [
+  "2.0T GE",
+  "2.0T GL"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 47,
+ "fuel_l100": 9.0,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 261,
+ "torque_nm": 400,
+ "accel_0_100": 5.7,
+ "drive": "FWD",
+ "dims": {
+  "l": 4753,
+  "w": 1850,
+  "h": 1432,
+  "wb": 2736
+ },
+ "boot_l": null,
+ "frunk_l": 0,
+ "ground_mm": 125,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": null,
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The advertising says 265 hp, while the technical sheet works out at 261 hp. We use the lower figure.",
+ "sources": [
+  "https://www.gargashgacmotor.com/new-vehicles/empowr/",
+  "https://www.gargashgacmotor.com/static/pdf/empowspecification1.pdf",
+  "https://www.gargashgacmotor.com/news/empowr-launch/",
+  "https://www.gacgroup.com/en-ae/sedan/gac-empow-r",
+  "https://www.zigwheels.ae/new-cars/gac/empow-r",
+  "https://www.zigwheels.ae/new-cars/gac/empow-r/gl",
+  "https://www.gacgroup.com/en-ae/configuration/gac-empow/2024",
+  "https://www.drivearabia.com/carprices/uae/gac/gac-empow/2027/",
+  "https://www.arabwheels.ae/new-cars/gac/empow/specifications/"
+ ],
+ "variants": [
+  {
+   "name": "2.0T GE",
+   "price": 119900,
+   "vat_incl": null,
+   "price_source": "https://www.gargashgacmotor.com/new-vehicles/empowr/",
+   "f": {},
+   "adds": [],
+   "note": "It has the same engine and eight-speed automatic as the GL. Try your phone in the car before you buy."
+  },
+  {
+   "name": "2.0T GL",
+   "price": 129900,
+   "vat_incl": null,
+   "price_source": "https://www.zigwheels.ae/new-cars/gac/empow-r",
+   "f": {
+    "cam360": true,
+    "aa": "wireless",
+    "carplay": "wireless",
+    "audio": "Yamaha, 8 speakers"
+   },
+   "adds": [
+    "360 degree camera",
+    "Adaptive cruise control",
+    "Sunroof",
+    "Wireless Apple CarPlay and Android Auto"
+   ],
+   "note": "This equipment list comes from a car site, so confirm it with the dealer."
+  }
+ ],
+ "refs": {
+  "f.vent_seats": {
+   "url": "https://www.gacgroup.com/en-ae/configuration/gac-empow/2024",
+   "note": "GAC's UAE site lists this car together with the ordinary Empow."
+  },
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/gac/gac-empow/2027/",
+   "note": "The source does not name the test, and a second car site also says 9."
+  },
+  "ground_mm": {
+   "url": "https://www.arabwheels.ae/new-cars/gac/empow/specifications/",
+   "note": "A Russian site lists 121 mm for the Chinese car, and neither source says how it was measured."
+  },
+  "price.from": {
+   "url": "https://www.gargashgacmotor.com/new-vehicles/empowr/"
+  },
+  "trims.2.0T GE": {
+   "url": "https://www.gargashgacmotor.com/new-vehicles/empowr/",
+   "note": "This is the entry trim, at the starting price on the dealer's page."
+  }
+ },
+ "summary": "A quick petrol sedan at a sensible price for keen drivers. It has 261 hp and reaches 100 km/h in 5.7 seconds. It also uses about 9 litres per 100 km, and the MG 7 costs less with a better crash-test record and warranty.",
+ "good": [
+  "0 to 100 km/h in 5.7 seconds",
+  "261 hp, above average for a sedan",
+  "Cooled seats on both trims",
+  "Four GAC service centres in the UAE"
+ ],
+ "bad": [
+  "About 444 km on a tank, less than rivals",
+  "No crash test found",
+  "Boot size is not published",
+  "GAC cars lose over half their price in three years",
+  "No confirmed Apple CarPlay on the cheaper trim"
+ ]
+}

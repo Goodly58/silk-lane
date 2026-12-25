@@ -1,0 +1,169 @@
+{
+ "id": "baic-bj40-pro",
+ "brand": "baic",
+ "name": "BAIC BJ40 Pro",
+ "url": "https://baicuae.com/model/BJ40%20PRO",
+ "body": "Off-roader",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-06",
+ "price_aed": {
+  "from": 125000,
+  "to": 136000,
+  "as_of": "2026-12",
+  "vat_incl": false,
+  "source": "https://carprices.ae/brands/baic/2026/bj40-pro/variants",
+  "note": "The listed prices exclude VAT, so we added 5%."
+ },
+ "trims": [
+  "Premium 2.0T petrol",
+  "Premium 2.0D diesel"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 85,
+ "fuel_l100": 10,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 241,
+ "torque_nm": 386,
+ "accel_0_100": 10,
+ "drive": "AWD",
+ "dims": {
+  "l": 4790,
+  "w": 1940,
+  "h": 1895,
+  "wb": 2760
+ },
+ "boot_l": 490,
+ "frunk_l": 0,
+ "ground_mm": 220,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2023,
+  "note": "BAIC Motor reports five stars for the all-new Chinese BJ40 in its 2023 annual report, p. 99. No independent score sheet or UAE applicability confirmed.",
+  "tested": "The stars come from BAIC's own annual report, and we found no test report to confirm them.",
+  "other": true
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "11 speakers",
+  "awd": true,
+  "diff_lock": true,
+  "offroad_modes": true
+ },
+ "note": "Only BAIC itself reports the five stars, and for the car sold in China. The time to 100 km/h comes from a UAE car site, which gives the same figure for both engines. BAIC UAE itself only lists its own phone link.",
+ "sources": [
+  "https://baicuae.com/model/BJ40%20PRO",
+  "https://baicserver.baicuae.com/model",
+  "https://baicuae.com/_nuxt/BB2OTR2A.js",
+  "https://carprices.ae/brands/baic/2026/bj40-pro/variants",
+  "https://www.zigwheels.ae/new-cars/baic/bj40-pro",
+  "https://uae.yallamotor.com/new-cars/baic/prices",
+  "https://www.dubicars.com/new-cars/baic/bj40-pro/premium-20t",
+  "https://www.dubicars.com/new-cars/baic/bj40-pro/premium-20d",
+  "https://motorclash.com/cars/baic-bj40-pro/",
+  "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0426/2024042600944.pdf#page=101",
+  "https://www.linkedin.com/posts/gareth-burnett-jones_bj40pro-baic-alshaalimoto-activity-7344342060969201664-2R0O",
+  "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/baic/bj40/1generation/345093/",
+  "https://uae.yallamotor.com/new-cars/baic/bj40-pro/2026/2-0t-premium-petrol-",
+  "https://www.petromin-baic.com/en/models/bj40-pro/specs",
+  "https://www.dubicars.com/2027-baic-bj40-pro-2027-20t-4x4-gcc-0km-with-10-years-warranty-3-years-service-1042788.html"
+ ],
+ "variants": [
+  {
+   "name": "Premium 2.0T petrol",
+   "price": 125000,
+   "vat_incl": false,
+   "price_source": "https://carprices.ae/brands/baic/2026/bj40-pro/variants",
+   "adds": [],
+   "note": "Massage seats, better leather and an Infinity sound system are extras on this trim."
+  },
+  {
+   "name": "Premium 2.0D diesel",
+   "price": 136000,
+   "vat_incl": false,
+   "price_source": "https://carprices.ae/brands/baic/2026/bj40-pro/variants",
+   "power_hp": 161,
+   "torque_nm": 390,
+   "dims": {
+    "l": 4790,
+    "w": 1940,
+    "h": 1915,
+    "wb": 2760
+   },
+   "adds": [
+    "Diesel engine with 390 Nm",
+    "Wades through 800 mm of water",
+    "Metal plates under the body",
+    "All-terrain tyres"
+   ],
+   "note": "It is less powerful but uses slightly less fuel, about 9.5 litres per 100 km. Massage seats are not offered.",
+   "diesel": true,
+   "fuel_l100": 9.5
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://www.linkedin.com/posts/gareth-burnett-jones_bj40pro-baic-alshaalimoto-activity-7344342060969201664-2R0O",
+   "note": "From a dealer post dated about 27 June 2025."
+  },
+  "boot_l": {
+   "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/baic/bj40/1generation/345093/",
+   "note": "Figure for the German car with the same body. A UAE car site shows 532 litres, which belongs to the older BJ40."
+  },
+  "fuel_l100": {
+   "url": "https://uae.yallamotor.com/new-cars/baic/bj40-pro/2026/2-0t-premium-petrol-",
+   "note": "The test is not named. The European test gives 12.6 litres for the petrol car, so expect more than we show."
+  },
+  "f.carplay": {
+   "url": "https://www.petromin-baic.com/en/models/bj40-pro/specs"
+  },
+  "f.aa": {
+   "url": "https://www.dubicars.com/2027-baic-bj40-pro-2027-20t-4x4-gcc-0km-with-10-years-warranty-3-years-service-1042788.html",
+   "note": "From a dealer listing."
+  },
+  "f.hud": {
+   "url": "https://baicuae.com/model/BJ40%20PRO"
+  }
+ },
+ "summary": "A capable off-roader for people who also drive it every day, with locking differentials at both ends. BAIC says it scored five stars in China, and it has cooled seats and a surround camera. It is slow and heavy on fuel, and a Tank 300 costs about the same and should hold its value better.",
+ "good": [
+  "Locking differentials front and rear",
+  "Five stars in China in 2023, according to BAIC",
+  "220 mm off the ground, wades through 750 mm of water",
+  "Cooled front seats and panoramic roof",
+  "Four service centres in the UAE"
+ ],
+ "bad": [
+  "Slow, about 10 seconds to 100 km/h",
+  "Uses about 10 litres per 100 km",
+  "Apple CarPlay not confirmed by BAIC UAE",
+  "No third row of seats"
+ ]
+}

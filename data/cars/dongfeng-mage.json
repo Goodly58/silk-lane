@@ -1,0 +1,139 @@
+{
+ "id": "dongfeng-mage",
+ "brand": "dongfeng",
+ "name": "Dongfeng Mage (petrol)",
+ "url": "https://dongfeng-uae.com/mage/",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-10",
+ "price_aed": {
+  "from": 77900,
+  "to": 89900,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://carswitch.com/uae/new-cars/dongfeng/mage",
+  "note": "Both prices come from a listing site, and another one starts at AED 78,900."
+ },
+ "trims": [
+  "E1",
+  "E2"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 51,
+ "fuel_l100": 6.8,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 202,
+ "torque_nm": 305,
+ "accel_0_100": 8,
+ "drive": "FWD",
+ "dims": {
+  "l": 4650,
+  "w": 1905,
+  "h": 1630,
+  "wb": 2775
+ },
+ "boot_l": 480,
+ "frunk_l": null,
+ "ground_mm": 197,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "Arkamys, 6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The acceleration, boot size and height off the ground come from a listing site, not from the dealer.",
+ "sources": [
+  "https://dongfeng-uae.com/mage/",
+  "https://dongfeng-uae.com/wp-content/uploads/2026/08/MAGE-E1-E2.pdf",
+  "https://dongfeng-uae.com/models/",
+  "https://www.drivearabia.com/news/2024/10/31/dongfeng-motor-debuts-in-uae-with-first-dubai-showroom/",
+  "https://www.drivearabia.com/carprices/uae/dongfeng/dongfeng-mage/2026/",
+  "https://carswitch.com/uae/new-cars/dongfeng/mage"
+ ],
+ "variants": [
+  {
+   "name": "E1",
+   "price": 77900,
+   "vat_incl": null,
+   "price_source": "https://carswitch.com/uae/new-cars/dongfeng/mage",
+   "f": {},
+   "adds": [],
+   "note": "It has 19-inch wheels, normal cruise control and an electric driver's seat."
+  },
+  {
+   "name": "E2",
+   "price": 89900,
+   "vat_incl": null,
+   "price_source": "https://carswitch.com/uae/new-cars/dongfeng/mage",
+   "f": {},
+   "adds": [
+    "Automatic emergency braking",
+    "Curtain airbags",
+    "Adaptive cruise control and lane assistance",
+    "Wireless phone charging",
+    "Electric passenger seat",
+    "20-inch wheels"
+   ],
+   "note": "This is the one to choose if you can stretch to it, because it adds the main safety features."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://dongfeng-uae.com/wp-content/uploads/2026/08/MAGE-E1-E2.pdf",
+   "note": "The UAE brochure gives this figure, while one listing site shows a lower 5.7 litres."
+  },
+  "f.carplay": {
+   "url": "https://carswitch.com/uae/new-cars/dongfeng/mage",
+   "note": "The brochure mentions only phone screen mirroring, so try it with your phone."
+  },
+  "f.aa": {
+   "url": "https://carswitch.com/uae/new-cars/dongfeng/mage",
+   "note": "The brochure mentions only phone screen mirroring, so try it with your phone."
+  }
+ },
+ "summary": "A well-equipped petrol SUV for small families who want a lot of kit for little money. Even the E1 at AED 77,900 has a panoramic roof, a 360 degree camera and an electric tailgate. Safety is the catch, as automatic emergency braking and curtain airbags come only on the E2.",
+ "good": [
+  "Much cheaper than the average SUV",
+  "Panoramic roof and 360 degree camera as standard",
+  "Electric tailgate",
+  "Stronger performance than the Haval Jolion Max",
+  "197 mm off the ground, above average"
+ ],
+ "bad": [
+  "No crash test found",
+  "E1 has four airbags and no automatic emergency braking",
+  "Apple CarPlay and Android Auto not confirmed",
+  "Likely to lose value fast",
+  "Boot of 480 litres, below the SUV average"
+ ]
+}

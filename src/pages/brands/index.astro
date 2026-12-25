@@ -1,0 +1,46 @@
+---
+import Page from '@/layouts/Page.astro';
+import BrandList from '@/features/brands/BrandList';
+import { familyList } from '@/features/brands/families';
+import { brandRows, EMIRATES } from '@/features/brands/rows';
+import { settings } from '@/lib/data';
+import { date, plural } from '@/lib/format';
+import { PAINT } from '@/lib/paint';
+import { url } from '@/lib/pictures';
+
+const rows = brandRows();
+const places = EMIRATES.filter((e) => rows.some((b) => b.emirates.includes(e)));
+const size = (id: string) => (id === 'own' ? 0 : rows.filter((b) => b.family === id).length);
+const families = [...familyList].sort((a, b) => size(b.id) - size(a.id));
+const official = rows.filter((b) => b.official).length;
+const failed = ['HiPhi', 'WM Motor', 'Neta', 'Jiyue']; // told in full in src/content/guide/brand-risk.md
+---
+<Page title="Chinese car brands in the UAE" page="brands" paint={PAINT.sand} description={`All ${rows.length} Chinese car brands in the UAE: who owns them, who sells and services them here, warranty, prices and how likely each one is to stay.`}>
+  <div slot="hero" class="hero-text">
+    <h1>{rows.length} brands. Will yours still be here in five years?</h1>
+    <p class="lead">If a brand leaves, parts, software updates and resale value go with it. That is why brand strength counts for more than anything else in our scores.</p>
+  </div>
+  <div class="wrap">
+    <BrandList client:load rows={rows} families={families} emirates={places} />
+    <section class="section after">
+      <div>
+        <h2>How we judge a brand</h2>
+        <p>Brand strength runs from 0 to 10. Most of it (72%) is our estimate of the risk that the brand leaves: profit or loss, sales, who owns it and who sells it here. The rest (28%) is the number of service centres in the UAE.</p>
+        <p>Every brand page lists the reasons and the sources, so you can disagree with us. <a href={url('/scores/')}>How scores work</a> explains the other eleven parts.</p>
+      </div>
+      <div>
+        <h2>Some have already failed</h2>
+        <p>{failed.slice(0, -1).join(', ')} and {failed.at(-1)} all stopped or collapsed in China since 2023. Their cars still drive, but parts, apps and insurance became harder to get.</p>
+        <p><a href={url('/guide/brand-risk/')}>What happens if a brand leaves</a>, and how to protect yourself.</p>
+      </div>
+    </section>
+    <p class="small quiet foot">{plural(official, 'brand')} of the {rows.length} {official === 1 ? 'has' : 'have'} an official dealer here. Prices are the lowest and highest list prices we found, in thousands of dirhams. Some dealers do not say if VAT is included: each car's page tells you. Last checked {date(settings.checked, { day: 'numeric', month: 'long', year: 'numeric' })}.</p>
+  </div>
+</Page>
+<style>
+  .after { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 72px; }
+  .after > div { display: grid; gap: 14px; align-content: start; max-width: 36rem; }
+  .after h2 { font-size: var(--t-2xl); }
+  .foot { margin-top: var(--s-7); max-width: 46rem; }
+  @media (max-width: 900px) { .after { grid-template-columns: minmax(0, 1fr); } }
+</style>

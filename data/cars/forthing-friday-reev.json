@@ -1,0 +1,137 @@
+{
+ "id": "forthing-friday-reev",
+ "brand": "forthing",
+ "name": "Forthing Friday REEV",
+ "url": "https://www.forthing-uae.com/en/forthing_friday-reev.html",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "EREV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-07",
+ "price_aed": {
+  "from": 119900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.forthing-uae.com/",
+  "note": "The dealer's advert says this price includes VAT."
+ },
+ "trims": [
+  "Exclusive"
+ ],
+ "battery_kwh": [
+  31.94
+ ],
+ "range_km": {
+  "value": 180,
+  "cycle": "WLTC"
+ },
+ "ev_range_km": 180,
+ "ev_cycle": "WLTC",
+ "total_range_km": 1000,
+ "fuel_tank_l": 43,
+ "fuel_l100": null,
+ "dc_kw": 40,
+ "v800": null,
+ "ac_kw": 6.6,
+ "power_hp": 161,
+ "torque_nm": 240,
+ "accel_0_100": 10.9,
+ "drive": "FWD",
+ "dims": {
+  "l": 4600,
+  "w": 1860,
+  "h": 1680,
+  "wb": 2715
+ },
+ "boot_l": 480,
+ "frunk_l": null,
+ "ground_mm": 180,
+ "tow_kg": null,
+ "ncap": {
+  "body": "ASEAN NCAP",
+  "stars": 5,
+  "year": 2025,
+  "note": "87.18 points. The ASEAN assessment covers both BEV and REEV versions, with market-specific equipment."
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": null,
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "Many figures come from cars sold in other countries. Sources disagree on which wheels are driven, so ask the dealer. The Southeast Asian crash test is easier than the European one.",
+ "sources": [
+  "https://www.forthing-uae.com/en/forthing_friday-reev.html",
+  "https://www.forthing-uae.com/",
+  "https://motorclash.com/offer/rev-pre-sale-starting-from-aed-119900-vat-included/",
+  "https://drive-ev.ae/cars/forthing-friday-reev/",
+  "https://motorclash.com/cars/forthing-friday-reev/",
+  "https://www.forthing-ksa.com/fridayReev",
+  "https://cache4.pakwheels.com/system/brochures/1476/original/Forthing_Friday_REEV-Brochure_compressed.pdf",
+  "https://aseancap.org/x/result.php?slug=forthing-friday-bev-reev",
+  "https://www.youtube.com/watch?v=tchfkN5lJhY",
+  "https://autocatalogarchive.com/wp-content/uploads/2026/05/Dongfeng-Forthing-Friday-REEV-2026-HK.pdf",
+  "https://www.pakwheels.com/new-cars/forthing/friday/specifications/"
+ ],
+ "variants": [
+  {
+   "name": "Exclusive",
+   "price": 119900,
+   "vat_incl": true,
+   "price_source": "https://www.forthing-uae.com/",
+   "f": {},
+   "adds": [],
+   "note": "This is the only trim listed. The 1.5-litre petrol engine works as a generator for the electric motor."
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://www.youtube.com/watch?v=tchfkN5lJhY",
+   "note": "It was on the dealer's site by 15 September 2025 and was shown in Dubai at the end of that month."
+  },
+  "boot_l": {
+   "url": "https://autocatalogarchive.com/wp-content/uploads/2026/05/Dongfeng-Forthing-Friday-REEV-2026-HK.pdf",
+   "note": "This comes from the official Hong Kong brochure for a car with the same size and battery."
+  },
+  "ground_mm": {
+   "url": "https://www.pakwheels.com/new-cars/forthing/friday/specifications/",
+   "note": "This is for the car sold in Pakistan, which has the same size and battery."
+  },
+  "dc_kw": {
+   "url": "https://autocatalogarchive.com/wp-content/uploads/2026/05/Dongfeng-Forthing-Friday-REEV-2026-HK.pdf",
+   "note": "This comes from the Hong Kong brochure for the same battery, while the Chinese car is listed at 45 kW."
+  }
+ },
+ "summary": "An electric family SUV with a petrol engine as backup, for people who can charge at home every day. It covers about 144 km on electricity in summer, about twice as far as the Jaecoo J7 plug-in. It is slow, and the Jaecoo has a better crash-test record and costs less.",
+ "good": [
+  "About 144 km on electricity in summer",
+  "About 900 km in all with a full tank",
+  "Massage and cooled seats included",
+  "Can power small appliances from its battery",
+  "Five stars in the 2025 Southeast Asian crash test"
+ ],
+ "bad": [
+  "161 hp, nearly 11 seconds to 100 km/h",
+  "Fast charging only up to about 40 kW",
+  "In the UAE only since 2023, little resale history",
+  "Warranty terms for this car not confirmed"
+ ]
+}

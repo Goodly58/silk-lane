@@ -1,0 +1,118 @@
+{
+ "id": "hyptec-ht",
+ "brand": "gac",
+ "name": "Hyptec HT",
+ "url": "https://www.gargashgacmotor.com/new-vehicles/hyptecht/",
+ "body": "SUV",
+ "size": "Large",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "discontinued",
+ "uae_launch": "2025-05",
+ "price_aed": {
+  "from": 124900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.gargashgacmotor.com/new-stock/",
+  "note": "This was the price of the last two cars in December 2026, and both were reserved."
+ },
+ "trims": [
+  "Elite",
+  "Ultra Gullwing Door"
+ ],
+ "battery_kwh": [
+  72.7
+ ],
+ "range_km": {
+  "value": 445,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": 6.6,
+ "power_hp": 241,
+ "torque_nm": 309,
+ "accel_0_100": 6.8,
+ "drive": "RWD",
+ "dims": {
+  "l": 4935,
+  "w": 1920,
+  "h": 1700,
+  "wb": 2935
+ },
+ "boot_l": 670,
+ "frunk_l": 55,
+ "ground_mm": 168,
+ "tow_kg": null,
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "No NCAP rating found"
+ },
+ "f": {
+  "carplay": true,
+  "aa": null,
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "Dolby Atmos, 22 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The dealer announced an eight-year warranty for this car in May 2025 without saying what it covers. Get the cover in writing before buying one.",
+ "sources": [
+  "https://www.gargashgacmotor.com/new-vehicles/hyptecht/",
+  "https://www.gargashgacmotor.com/static/pdf/hyptec-ht-spec.pdf",
+  "https://www.gargashgacmotor.com/new-stock/",
+  "https://esgmena.com/gargash-motors-launches-aion-and-hyptec-in-the-uae-as-it-reimagines-tomorrows-electric-mobility/",
+  "https://en.wikipedia.org/wiki/Hyptec_HT",
+  "https://www.gargashgacmotor.com/new-stock/20426531-gac-hyptec-ht-g/",
+  "https://www.gacgroup.com/en-ae/configuration/hyptec-ht/2024"
+ ],
+ "refs": {
+  "f.carplay": {
+   "url": "https://www.gargashgacmotor.com/static/pdf/hyptec-ht-spec.pdf"
+  },
+  "price_vat": {
+   "url": "https://www.gargashgacmotor.com/new-stock/20426531-gac-hyptec-ht-g/",
+   "note": "The dealer pays the VAT under its current offer, so the listed price is what you pay while that runs."
+  },
+  "accel_0_100": {
+   "url": "https://www.gacgroup.com/en-ae/configuration/hyptec-ht/2024",
+   "note": "This is GAC's official UAE figure, while the dealer's launch release says 5.8 seconds."
+  }
+ },
+ "summary": "A roomy electric SUV the dealer no longer sells, for anyone who finds one of the last cars. The final two cost AED 124,900 and were already reserved in December 2026. It has a 670 litre boot and massage front seats, but the Geely EX5 is the safer choice, with five crash test stars.",
+ "good": [
+  "Boot of 670 litres, large for its size",
+  "Massage and cooled seats",
+  "Sound system with 22 speakers",
+  "Can power appliances from its battery, 3.3 kW",
+  "Gullwing rear doors on the Ultra trim"
+ ],
+ "bad": [
+  "No longer sold new by the dealer",
+  "No crash test found",
+  "Its price was cut steeply, which hurts resale",
+  "Fast charging speed not published",
+  "Android Auto is not listed"
+ ]
+}

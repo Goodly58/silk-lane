@@ -1,0 +1,4 @@
+/* Brand strength: a pot of paint with one decimal. */
+.b-mark { display: inline-flex; align-items: center; gap: 12px; }
+.b-mark .word { font: 600 1.0625rem / 1.1 var(--font-display); }
+.b-mark .pot { font-size: 1.3125rem; }

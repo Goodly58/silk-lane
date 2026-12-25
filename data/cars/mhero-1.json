@@ -1,0 +1,112 @@
+{
+ "id": "mhero-1",
+ "brand": "mhero",
+ "name": "MHERO I",
+ "url": "https://www.mhero.ae/en/mhero-1",
+ "body": "Off-roader",
+ "size": "Large",
+ "powertrain": "EREV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-11",
+ "price_aed": {
+  "from": 399000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/mhero/mhero-1/2026/",
+  "note": "This is DriveArabia's starting price, and the dealer gives a price only when you ask."
+ },
+ "trims": [
+  "65.8 kWh AWD"
+ ],
+ "battery_kwh": [
+  65.8
+ ],
+ "range_km": {
+  "value": 175,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": 175,
+ "ev_cycle": "WLTP",
+ "total_range_km": 825,
+ "fuel_tank_l": 84,
+ "fuel_l100": null,
+ "dc_kw": null,
+ "v800": null,
+ "ac_kw": null,
+ "power_hp": 805,
+ "torque_nm": 1050,
+ "accel_0_100": 6,
+ "drive": "AWD",
+ "dims": {
+  "l": 4987,
+  "w": 2080,
+  "h": 1935,
+  "wb": 3005
+ },
+ "boot_l": 452,
+ "frunk_l": null,
+ "ground_mm": 221,
+ "tow_kg": 2500,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": null,
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": true,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": null,
+  "pano_roof": false,
+  "cam360": true,
+  "rear_screen": true,
+  "heat_pump": true,
+  "audio": "Dynaudio, 16 speakers",
+  "awd": true,
+  "diff_lock": true,
+  "offroad_modes": true
+ },
+ "note": "The advertised warranty is 10 years with no km limit, but conditions apply and we could not confirm the cover for the main battery. The storage box on the back makes it 5.10 m long. The present dealer only started in June 2026.",
+ "sources": [
+  "https://www.mhero.ae/en/mhero-1",
+  "https://www.mhero.ae/en/mhero-1/specifications",
+  "https://www.mhero.ae/en/mhero-1/price",
+  "https://drive-ev.ae/cars/m-hero-mhero-i/",
+  "https://www.drivearabia.com/carprices/uae/mhero/mhero-1/2026/",
+  "https://www.mhero-auto.com/news/53",
+  "https://www.zigwheels.ae/car-news/mhao-group-introduces-mhero-i-hybrid-suv-in-the-uae",
+  "https://al-ghurair.com/en/newsroom-hub/newsdetail/Al%2BGhurair%2BLaunches%2BMHERO%2Bin%2Bthe%2BUAE%2C%2BIntroducing%2Ba%2BNew%2BStandard%2Bfor%2BPremium%2BSUVs%2Bwith%2BOff-Road%2BCapability"
+ ],
+ "variants": [
+  {
+   "name": "65.8 kWh AWD",
+   "price": 399000,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/mhero/mhero-1/2026/",
+   "f": {},
+   "adds": [],
+   "note": "It has two separate sunroofs, a passenger display and a screen in the rear armrest. Fast charging from 30 to 80 percent takes 37 minutes."
+  }
+ ],
+ "summary": "An electric off-roader with a petrol generator, for wealthy desert drivers who want something almost nobody else has. For AED 399,000 you get 805 hp, air suspension and about 140 electric km in a UAE summer. There is only one service centre, we found no crash test, and it loses value fast.",
+ "good": [
+  "Very powerful, with three motors and 805 hp",
+  "Air suspension lifts it to 326 mm",
+  "Locking differentials and rear-wheel steering",
+  "About 140 electric km in a UAE summer",
+  "Front and rear massage seats"
+ ],
+ "bad": [
+  "Only one service centre in the UAE",
+  "No crash test found",
+  "Loses value fast",
+  "Very wide at 2.08 m, awkward to park",
+  "Boot of 452 litres, small for its size"
+ ]
+}

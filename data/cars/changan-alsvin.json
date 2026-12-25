@@ -1,0 +1,109 @@
+{
+ "id": "changan-alsvin",
+ "brand": "changan",
+ "name": "Changan Alsvin",
+ "url": null,
+ "body": "Sedan",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": null,
+ "price_aed": {
+  "from": 42900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/changan/changan-alsvin/2026/",
+  "note": "A listing site gives AED 42,900 to 43,900 and does not say whether VAT is included."
+ },
+ "trims": [
+  "Advance"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 45,
+ "fuel_l100": 5.9,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 105,
+ "torque_nm": 146,
+ "accel_0_100": 10.5,
+ "drive": "FWD",
+ "dims": {
+  "l": 4390,
+  "w": 1725,
+  "h": 1490,
+  "wb": 2535
+ },
+ "boot_l": 390,
+ "frunk_l": 0,
+ "ground_mm": 150,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": false,
+  "aa": false,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "2 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The boot size and ground clearance come from the South African car with the same dimensions. The warranty is shorter for some parts, so ask for the list.",
+ "sources": [
+  "https://www.drivearabia.com/carprices/uae/changan/changan-alsvin/2026/",
+  "https://www.zigwheels.ae/new-cars/changan/alsvin",
+  "https://www.bitauto.com/en-ae/changan/alsvin/config/",
+  "https://www.changanmotors.co.za/wp-content/uploads/2026/11/44787_Changan_Alsvin-Brochure_Digital.pdf"
+ ],
+ "variants": [
+  {
+   "name": "Advance",
+   "price": 42900,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/changan/changan-alsvin/2026/",
+   "adds": [],
+   "note": "The only trim. It has fabric seats, 14-inch steel wheels, manual air conditioning, Bluetooth and MirrorLink, an older way to show a phone on the screen."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/changan/changan-alsvin/2026/",
+   "note": "Changan in Russia and South Africa gives 6.9 litres per 100 km, so expect to use more than the 5.9 listed here."
+  }
+ },
+ "summary": "One of the cheapest new sedans here, for short trips in town on a tight budget. It costs AED 42,900 and has a long warranty. It has only two airbags and no crash test we could find, while the Dongfeng Shine costs AED 7,000 more, is roomier and earned five stars in China.",
+ "good": [
+  "New car for AED 42,900",
+  "Warranty of six years or 250,000 km",
+  "Low fuel use, about 5.9 litres per 100 km",
+  "Three service centres in the UAE"
+ ],
+ "bad": [
+  "Only two airbags",
+  "No crash test found",
+  "No Apple CarPlay or Android Auto",
+  "Boot of 390 litres, smaller than its rivals",
+  "Slow, 10.5 seconds to 100 km/h"
+ ]
+}

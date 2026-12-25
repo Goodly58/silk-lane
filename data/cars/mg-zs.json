@@ -1,0 +1,202 @@
+{
+ "id": "mg-zs",
+ "brand": "mg",
+ "name": "MG ZS",
+ "url": "https://www.mg-uae.com/models/mg-zs/",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-05",
+ "price_aed": {
+  "from": 59453,
+  "to": 82900,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.mg-uae.com/models/mg-zs/",
+  "note": "The starting price is from the dealer, the turbo prices are from ZigWheels, and it is not stated whether VAT is included."
+ },
+ "trims": [
+  "1.5 Standard",
+  "1.5 Comfort",
+  "1.5 Luxury",
+  "1.5T Comfort",
+  "1.5T Luxury"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 55,
+ "fuel_l100": 6.1,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 109,
+ "torque_nm": 142,
+ "accel_0_100": 12.8,
+ "drive": "FWD",
+ "dims": {
+  "l": 4430,
+  "w": 1818,
+  "h": 1635,
+  "wb": 2610
+ },
+ "boot_l": 443,
+ "frunk_l": 0,
+ "ground_mm": 161,
+ "tow_kg": null,
+ "ncap": {
+  "body": "ANCAP",
+  "stars": 5,
+  "year": 2025,
+  "note": "Updated Australian and NZ specification from 4 December 2025. Driver assistance and airbags differ on Gulf cars.",
+  "tested": "Tested in Australia, and Gulf cars have other airbags and driver aids."
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "4 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The dealer's website and the brochure list different engines for the Comfort and the Luxury. Cars built before the 2027 model have a simpler rear camera and need a cable for the phone.",
+ "sources": [
+  "https://www.mg-uae.com/models/mg-zs/",
+  "https://media-hub-prod.mgmotor.me/brochures/en/mg_zs_brochure_eng_v1.6.pdf",
+  "https://www.mg-uae.com/compare/",
+  "https://www.mg-uae.com/lp/own-your-role",
+  "https://www.mg-uae.com/news/mg-motor-unveils-the-next-generation-mg-zs-elevating-the-compact-suv-experience",
+  "https://www.zawya.com/en/press-release/companies-news/mg-motor-introduces-its-upgraded-2027-suv-family-to-the-middle-east-2339038",
+  "https://www.drivearabia.com/carprices/uae/mg/mg-zs/2026/",
+  "https://www.zigwheels.ae/new-cars/mg/zs",
+  "https://www.motorshow.me/news-details/18488/mg-motor-unveils-the-next-generation-mg-zs-elevati/en",
+  "https://mgmotor.com.au/brochures/MG_ZS_2027_v1.pdf",
+  "https://www.ancap.com.au/safety-ratings/mg/zs/2acd6f"
+ ],
+ "variants": [
+  {
+   "name": "1.5 Standard",
+   "price": 59453,
+   "vat_incl": null,
+   "price_source": "https://www.mg-uae.com/models/mg-zs/",
+   "adds": [],
+   "note": "It has the basic 109 hp engine, which needs 12.8 seconds to reach 100 km/h."
+  },
+  {
+   "name": "1.5 Comfort",
+   "price": null,
+   "vat_incl": null,
+   "price_source": null,
+   "f": {
+    "audio": "6 speakers"
+   },
+   "adds": [
+    "Side airbags",
+    "LED headlights",
+    "Split folding rear seat",
+    "Two more speakers"
+   ],
+   "note": "The dealer's website now shows only the turbo Comfort, so ask whether any of these are left."
+  },
+  {
+   "name": "1.5 Luxury",
+   "price": null,
+   "vat_incl": null,
+   "price_source": null,
+   "f": {
+    "pano_roof": true,
+    "audio": "6 speakers"
+   },
+   "adds": [
+    "Panoramic roof"
+   ],
+   "note": "The dealer's website lists it but the brochure does not. Ask which airbags it has."
+  },
+  {
+   "name": "1.5T Comfort",
+   "price": 71400,
+   "vat_incl": null,
+   "price_source": "https://www.zigwheels.ae/new-cars/mg/zs",
+   "power_hp": 168,
+   "torque_nm": 275,
+   "f": {
+    "audio": "6 speakers"
+   },
+   "adds": [
+    "Turbo engine with 168 hp",
+    "Automatic air conditioning"
+   ],
+   "note": "It does not have the panoramic roof of the 1.5 Luxury.",
+   "unknown": [
+    "accel_0_100"
+   ],
+   "fuel_l100": 6.3
+  },
+  {
+   "name": "1.5T Luxury",
+   "price": 82900,
+   "vat_incl": null,
+   "price_source": "https://www.zigwheels.ae/new-cars/mg/zs",
+   "power_hp": 168,
+   "torque_nm": 275,
+   "f": {
+    "audio": "6 speakers",
+    "pano_roof": true,
+    "vent_seats": null
+   },
+   "adds": [
+    "Curtain airbags",
+    "Adaptive cruise control",
+    "Panoramic roof",
+    "Powered driver's seat",
+    "18-inch alloy wheels"
+   ],
+   "note": "This is the safest trim on paper. Check the engine on the actual car, because the dealer's website shows a Luxury without the turbo.",
+   "unknown": [
+    "accel_0_100"
+   ],
+   "fuel_l100": 6.3
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://media-hub-prod.mgmotor.me/brochures/en/mg_zs_brochure_eng_v1.6.pdf",
+   "note": "This is MG's figure for the engine without a turbo and is probably optimistic. Australia gives 6.7 litres for the same engine and DriveArabia says 7.1."
+  }
+ },
+ "summary": "A small, affordable petrol SUV for new drivers and small families who are in no hurry. It starts at AED 59,453 and comes with a 360 degree camera. The Australian car has five crash test stars, but UAE cars have different airbags, and the brochure lists curtain airbags only on the dearest trim.",
+ "good": [
+  "Five stars in the 2025 Australian crash test",
+  "Starts at AED 59,453",
+  "360 degree camera on every 2027 car",
+  "Warranty of 6 years or 200,000 km",
+  "Wireless Apple CarPlay and Android Auto"
+ ],
+ "bad": [
+  "Curtain airbags only on the 1.5T Luxury",
+  "Side airbags not listed on the Standard",
+  "Slow with the basic engine, 12.8 seconds",
+  "Two of the five trims have no price",
+  "Two-wheel drive only"
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "id": "gac-gs8-hybrid",
+ "brand": "gac",
+ "name": "GAC GS8 Hybrid",
+ "url": "https://www.gargashgacmotor.com/new-vehicles/gs8/",
+ "body": "SUV",
+ "size": "Large",
+ "powertrain": "HEV",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-05",
+ "price_aed": {
+  "from": 139900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.gargashgacmotor.com/new-stock/19886767-gac-gs8-2.0-gx-hybrid-4-wd/",
+  "note": null
+ },
+ "trims": [
+  "2.0TM GX AWD Hybrid"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 58,
+ "fuel_l100": 6.33,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 233,
+ "torque_nm": 390,
+ "accel_0_100": 9.8,
+ "drive": "AWD",
+ "dims": {
+  "l": 5015,
+  "w": 1950,
+  "h": 1780,
+  "wb": 2920
+ },
+ "boot_l": 450,
+ "frunk_l": 0,
+ "ground_mm": 190,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "Alpine",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "The fuel figure comes from China, and the car exported to Russia is listed at 7.8 litres per 100 km. Expect to use more than the page suggests.",
+ "sources": [
+  "https://www.gargashgacmotor.com/new-vehicles/gs8/",
+  "https://www.gargashgacmotor.com/static/images/gs8-specs.jpg",
+  "https://www.gargashgacmotor.com/news/2026-gs8-traveller-hybrid-experience-autodrome/",
+  "https://www.gacgroup.com/en-ae/suv/gac-gs8",
+  "https://www.zigwheels.ae/new-cars/gac/gs8",
+  "https://www.dubicars.com/news/new-2026-gac-gs8-hybrid-petrol-launched-in-uae.html",
+  "https://www.gargashgacmotor.com/new-stock/19886767-gac-gs8-2.0-gx-hybrid-4-wd/",
+  "https://auto.sina.cn/2026-12-21/detail-inkevtnz7765384.d.html?vt=4",
+  "https://www.drom.ru/catalog/gac/gs8/specs/trunk/"
+ ],
+ "variants": [
+  {
+   "name": "2.0TM GX AWD Hybrid",
+   "price": 139900,
+   "vat_incl": null,
+   "price_source": "https://www.gargashgacmotor.com/new-stock/19886767-gac-gs8-2.0-gx-hybrid-4-wd/",
+   "f": {},
+   "adds": [],
+   "note": "This is the only trim. One electric motor drives the front wheels and a second one the rear."
+  }
+ ],
+ "refs": {
+  "price_vat": {
+   "url": "https://www.gargashgacmotor.com/new-stock/19886767-gac-gs8-2.0-gx-hybrid-4-wd/",
+   "note": "The dealer pays the VAT as part of an offer, so the listed price only holds while that offer runs."
+  },
+  "boot_l": {
+   "url": "https://www.dubicars.com/news/new-2026-gac-gs8-hybrid-petrol-launched-in-uae.html",
+   "note": "One figure is given for petrol and hybrid, and we take it as the space behind the second row."
+  },
+  "ground_mm": {
+   "url": "https://www.dubicars.com/news/new-2026-gac-gs8-hybrid-petrol-launched-in-uae.html",
+   "note": "This is without a load, and it drops to 150 mm fully loaded."
+  },
+  "fuel_l100": {
+   "url": "https://auto.sina.cn/2026-12-21/detail-inkevtnz7765384.d.html?vt=4",
+   "note": "This is a Chinese figure for the same car, and the one exported to Russia is listed at 7.8."
+  },
+  "price.from": {
+   "url": "https://www.gargashgacmotor.com/new-stock/19886767-gac-gs8-2.0-gx-hybrid-4-wd/"
+  },
+  "trims.2.0TM GX AWD Hybrid": {
+   "url": "https://www.gargashgacmotor.com/new-stock/19886767-gac-gs8-2.0-gx-hybrid-4-wd/"
+  },
+  "boot_l_third": {
+   "url": "https://www.drom.ru/catalog/gac/gs8/specs/trunk/",
+   "note": "This comes from a Russian list for the same hybrid."
+  }
+ },
+ "boot_l_third": 181,
+ "summary": "A seven-seat family SUV with four-wheel drive that saves fuel without a plug. It goes about 779 km on a tank and includes massage and cooled seats for AED 139,900. No crash test was found, and the Chery Tiggo 9 has far more boot space for similar money.",
+ "good": [
+  "Seven seats with four-wheel drive included",
+  "About 779 km on a tank",
+  "Massage seats, cooled seats and head-up display",
+  "Uses Toyota's hybrid system",
+  "About 6.3 litres per 100 km, low for its size"
+ ],
+ "bad": [
+  "No crash test of this generation found",
+  "9.8 seconds to 100 km/h",
+  "Only 181 litres of boot behind row three",
+  "GAC cars lose over half their price in three years",
+  "UAE fuel use is not published"
+ ]
+}

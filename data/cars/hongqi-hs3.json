@@ -1,0 +1,194 @@
+{
+ "id": "hongqi-hs3",
+ "brand": "hongqi",
+ "name": "Hongqi HS3",
+ "url": "https://www.hongqi-ae.com/en/car/hs3",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-02",
+ "price_aed": {
+  "from": 89900,
+  "to": 109900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.hongqi-ae.com/en/car/hs3",
+  "note": "These are Hongqi's UAE prices for the 2025 model, with VAT."
+ },
+ "trims": [
+  "1.5T Luxury",
+  "1.5T Luxury Two Tone",
+  "2.0T 4WD Flagship",
+  "2.0T 4WD Flagship Two Tone"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 64,
+ "fuel_l100": 6.8,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 166,
+ "torque_nm": 258,
+ "accel_0_100": 9.9,
+ "drive": "FWD",
+ "dims": {
+  "l": 4655,
+  "w": 1900,
+  "h": 1668,
+  "wb": 2770
+ },
+ "boot_l": 436,
+ "frunk_l": 0,
+ "ground_mm": 165,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "8 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The four-wheel-drive Flagship costs AED 20,000 more and is three seconds quicker to 100 km/h. Boot and tank sizes come from cars sold abroad and may differ here.",
+ "sources": [
+  "https://www.hongqi-ae.com/en/car/hs3",
+  "https://www.hongqi-ae.com/assets/hs3/hs3.pdf?var=1",
+  "https://gulfnews.com/business/hongqi-altawkilat-unveils-the-exquisite-hongqi-hs3-a-new-era-in-luxury-suvs-arrives-in-the-uae-1.1709279617338",
+  "https://www.zigwheels.ae/new-cars/hongqi/hs3",
+  "https://www.bitauto.com/global/hongqi/hs3/config/",
+  "https://hongqi.ru/models/novyi-hs3",
+  "https://www.zigwheels.ae/new-cars/hongqi/hs3/specifications",
+  "https://www.hongqi-ae.com/en/warranty"
+ ],
+ "variants": [
+  {
+   "name": "1.5T Luxury",
+   "price": 89900,
+   "vat_incl": true,
+   "price_source": "https://www.hongqi-ae.com/en/car/hs3",
+   "f": {},
+   "adds": [],
+   "note": "It has 166 hp, a seven-speed automatic and 18-inch wheels. There are no parking sensors at the front."
+  },
+  {
+   "name": "1.5T Luxury Two Tone",
+   "price": 89900,
+   "vat_incl": true,
+   "price_source": "https://www.hongqi-ae.com/en/car/hs3",
+   "f": {},
+   "adds": [
+    "Two-tone paint"
+   ],
+   "note": "The price is the same as the single-colour car."
+  },
+  {
+   "name": "2.0T 4WD Flagship",
+   "price": 109900,
+   "vat_incl": true,
+   "price_source": "https://www.hongqi-ae.com/en/car/hs3",
+   "power_hp": 248,
+   "torque_nm": 380,
+   "drive": "AWD",
+   "accel_0_100": 6.9,
+   "fuel_l100": 7.5,
+   "f": {
+    "awd": true,
+    "audio": "10 speakers"
+   },
+   "adds": [
+    "Four-wheel drive",
+    "248 hp instead of 166 hp",
+    "Eight-speed automatic",
+    "Automatic parking",
+    "10 speakers",
+    "Faster 40-watt phone charging"
+   ],
+   "note": "It also has 19-inch wheels and a driver's seat that remembers its position."
+  },
+  {
+   "name": "2.0T 4WD Flagship Two Tone",
+   "price": 109900,
+   "vat_incl": true,
+   "price_source": "https://www.hongqi-ae.com/en/car/hs3",
+   "power_hp": 248,
+   "torque_nm": 380,
+   "drive": "AWD",
+   "accel_0_100": 6.9,
+   "fuel_l100": 7.5,
+   "f": {
+    "awd": true,
+    "audio": "10 speakers"
+   },
+   "adds": [
+    "Two-tone paint"
+   ],
+   "note": "The price is the same as the single-colour car."
+  }
+ ],
+ "refs": {
+  "ground_mm": {
+   "url": "https://hongqi.ru/models/novyi-hs3",
+   "note": "This comes from Hongqi's Russian site, while a UAE listing site says 180 mm."
+  },
+  "f.carplay": {
+   "url": "https://www.zigwheels.ae/new-cars/hongqi/hs3/specifications",
+   "note": "Hongqi's Italian site lists it too."
+  },
+  "f.aa": {
+   "url": "https://www.zigwheels.ae/new-cars/hongqi/hs3/specifications",
+   "note": "Hongqi's Italian site lists it too."
+  },
+  "warranty": {
+   "url": "https://www.hongqi-ae.com/en/warranty"
+  }
+ },
+ "warranty": {
+  "years": 7,
+  "km": null,
+  "text": "7 years with unlimited km",
+  "unlimited": true
+ },
+ "warranty_battery": {
+  "years": null,
+  "km": null,
+  "text": ""
+ },
+ "summary": "A small, well-equipped petrol SUV for calm city driving on a tight budget. Even the AED 89,900 trim has cooled front seats, a panoramic roof and a 360 degree camera. The MG HS Hybrid+ costs about the same and beats it on crash safety, reliability and pace.",
+ "good": [
+  "Cooled front seats on every trim",
+  "Panoramic roof and 360 degree camera included",
+  "Low price for an SUV",
+  "Two-tone paint costs nothing extra",
+  "Warranty of 7 years with no km limit"
+ ],
+ "bad": [
+  "Slow with the smaller engine, 9.9 seconds to 100 km/h",
+  "Only one service centre, in Abu Dhabi",
+  "No crash test found",
+  "Hongqi cars lose value fast",
+  "Boot of 436 litres, smaller than average"
+ ]
+}

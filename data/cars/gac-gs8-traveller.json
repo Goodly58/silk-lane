@@ -1,0 +1,168 @@
+{
+ "id": "gac-gs8-traveller",
+ "brand": "gac",
+ "name": "GAC GS8 Traveller",
+ "url": "https://www.gargashgacmotor.com/new-vehicles/gs8desertraider/",
+ "body": "SUV",
+ "size": "Large",
+ "powertrain": "ICE",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-05",
+ "price_aed": {
+  "from": 115900,
+  "to": 129900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.gargashgacmotor.com/new-stock/21430242-gac-gs8-2.0-gx-traveller-4-wd/",
+  "note": "Both prices are for cars the dealer has online, and both include VAT."
+ },
+ "trims": [
+  "Desert Raider 4WD",
+  "GX Traveller 4WD"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 65,
+ "fuel_l100": 9.0,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 248,
+ "torque_nm": 400,
+ "accel_0_100": 10,
+ "drive": "AWD",
+ "dims": {
+  "l": 5110,
+  "w": 1950,
+  "h": 1780,
+  "wb": 2920
+ },
+ "boot_l": 450,
+ "frunk_l": 0,
+ "ground_mm": 200,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": true,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "Alpine",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "The dealer and GAC's own UAE site give different power figures for this car, so ask to see the specification sheet. The boot figure is probably with the third row folded.",
+ "sources": [
+  "https://www.gargashgacmotor.com/new-vehicles/gs8desertraider/",
+  "https://www.gargashgacmotor.com/static/images/gs8-traveller.jpg",
+  "https://www.gargashgacmotor.com/news/2026-gs8-traveller-hybrid-experience-autodrome/",
+  "https://www.gacgroup.com/en-ae/suv/gac-gs8-traveller",
+  "https://www.gargashgacmotor.com/new-stock/",
+  "https://www.gargashgacmotor.com/fleet/",
+  "https://www.zigwheels.ae/new-cars/gac/gs8-traveller",
+  "https://www.drivearabia.com/carprices/uae/gac/gac-gs8-traveller/2026/",
+  "https://www.gargashgacmotor.com/new-stock/21430242-gac-gs8-2.0-gx-traveller-4-wd/",
+  "https://www.dubicars.com/news/new-2026-gac-gs8-traveller-launched-in-uae.html",
+  "https://gac.ru/models/gs8-ii"
+ ],
+ "variants": [
+  {
+   "name": "Desert Raider 4WD",
+   "price": 129900,
+   "vat_incl": null,
+   "price_source": "https://www.gargashgacmotor.com/new-vehicles/gs8desertraider/",
+   "f": {},
+   "adds": [
+    "Black grille",
+    "Roof rack",
+    "Side ladder",
+    "Body graphics"
+   ],
+   "note": "This is the GX Traveller with a tougher look. Its page does not mention the panoramic roof or head-up display, so check both on the car."
+  },
+  {
+   "name": "GX Traveller 4WD",
+   "price": 115900,
+   "vat_incl": true,
+   "price_source": "https://www.gargashgacmotor.com/new-stock/21430242-gac-gs8-2.0-gx-traveller-4-wd/",
+   "f": {},
+   "adds": [],
+   "note": "The standard car, with a chrome grille and the tailgate storage box. Its price comes from the launch announcement and a car listing site."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/gac/gac-gs8-traveller/2026/",
+   "note": "The site that gives this figure does not name the test, and another UAE site says 8.3 litres."
+  },
+  "price_vat": {
+   "url": "https://www.gargashgacmotor.com/new-stock/21430242-gac-gs8-2.0-gx-traveller-4-wd/",
+   "note": "The dealer pays the VAT under its current offer, so the listed price is what you pay while that runs."
+  },
+  "boot_l": {
+   "url": "https://www.dubicars.com/news/new-2026-gac-gs8-traveller-launched-in-uae.html",
+   "note": "The source does not say which seats were folded, so we take it as the space behind the second row."
+  },
+  "ground_mm": {
+   "url": "https://www.dubicars.com/news/new-2026-gac-gs8-traveller-launched-in-uae.html",
+   "note": "A Russian car site also lists 200 mm for the GX Traveller."
+  },
+  "f.pano_roof": {
+   "url": "https://www.dubicars.com/news/new-2026-gac-gs8-traveller-launched-in-uae.html",
+   "note": "Listed for the GX Traveller, while the Desert Raider page does not mention the roof."
+  },
+  "f.hud": {
+   "url": "https://www.dubicars.com/news/new-2026-gac-gs8-traveller-launched-in-uae.html",
+   "note": "Listed for the GX Traveller, while the Desert Raider page does not mention one."
+  },
+  "price.from": {
+   "url": "https://www.gargashgacmotor.com/new-stock/21430242-gac-gs8-2.0-gx-traveller-4-wd/"
+  },
+  "trims.GX Traveller 4WD": {
+   "url": "https://www.gargashgacmotor.com/new-stock/21430242-gac-gs8-2.0-gx-traveller-4-wd/"
+  },
+  "price.to": {
+   "url": "https://www.gargashgacmotor.com/new-vehicles/gs8desertraider/",
+   "note": "The Desert Raider is now the dearer of the two trims."
+  },
+  "boot_l_third": {
+   "url": "https://gac.ru/models/gs8-ii",
+   "note": "This figure comes from GAC Russia, for the same car with the same engine."
+  }
+ },
+ "boot_l_third": 181,
+ "summary": "A long seven-seat petrol SUV for families who sometimes leave the tarmac. It has four-wheel drive, sand and mud modes and a storage box on the tailgate. No crash test was found. The Jaecoo J8 has more power and a much bigger boot, but costs AED 134,900 with four-wheel drive.",
+ "good": [
+  "Seven seats with four-wheel drive",
+  "Modes for sand, mud and snow",
+  "200 mm off the ground, above average",
+  "Cooled seats and a 360 degree camera",
+  "Storage box on the tailgate"
+ ],
+ "bad": [
+  "No crash test found",
+  "Boot of 450 litres, small for its length",
+  "Only 181 litres with all seats up",
+  "Slow, 0 to 100 km/h in 10 seconds",
+  "No low-range gears for hard off-road driving"
+ ]
+}

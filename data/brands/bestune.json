@@ -1,0 +1,115 @@
+{
+ "id": "bestune",
+ "name": "Bestune",
+ "group": "China FAW Group, a carmaker owned by China's central government. The brand began in 2006 under the name Besturn",
+ "ownership": "state",
+ "founded": 2006,
+ "global_sales_2025": 200017,
+ "sales_2026_ytd": "Bestune sold about 70,200 cars in China from January to September 2026, 41.6% fewer than a year earlier, according to a news report. We found no comparable worldwide figure.",
+ "countries": null,
+ "markets_note": "It sells in China, Russia, North Africa, Vietnam and the Gulf. We could not confirm the number of countries.",
+ "financial_health": [
+  "2026-12: A news report says Bestune supplied 6,520 electric and plug-in cars to dealers in November, 58.7% fewer than a year earlier.",
+  "2026-11: A news report says sales in China fell 41.6% in the first nine months, and the brand depends heavily on the small Pony city car.",
+  "2026-01: FAW reported a record 200,017 Bestune sales in 2025, while the whole group sold 3.302 million vehicles, up 3.2%.",
+  "2025-09: A news report says Bestune received 8.55 billion yuan in new capital for electric cars, production and sales."
+ ],
+ "exit_risk": 3,
+ "exit_risk_why": [
+  "FAW is large enough to support the brand through a bad period.",
+  "Al Khalid has sold Bestune in the UAE since 2021.",
+  "Sales in China have fallen, and servicing in the UAE is centred on Dubai."
+ ],
+ "uae": {
+  "distributor": "Al Khalid Auto, part of Al Khalid Group",
+  "since": "2021",
+  "showrooms": 2,
+  "service_centres": 1,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "warranty_vehicle": {
+   "years": 6,
+   "km": 200000,
+   "text": "6 years or 200,000 km as standard, according to Al Khalid Auto."
+  },
+  "warranty_battery": {
+   "years": null,
+   "km": null,
+   "text": "The cars sold here run on petrol only, so there is no large battery to cover."
+  },
+  "service_plan": "Selected offers on the B70, T77 and T90 include 3 years or 60,000 km of servicing.",
+  "roadside": "6 years of roadside help in the advertised B70, T77 and T90 packages.",
+  "home_charger": null,
+  "offers": "Al Khalid advertises the B70 Comfort and T77 Deluxe from AED 1,099 a month and the T90 Flago from AED 1,450 a month. We found no end date, so check it and the finance terms with the dealer.",
+  "ota_updates": "unknown",
+  "ota_note": "The UAE brochures mention connected features, but we found no record of software updates sent to cars here.",
+  "carplay": "some",
+  "android_auto": "some",
+  "arabic_ui": "unknown",
+  "app": "Not confirmed for the UAE. The B70 and T77 brochures describe remote functions, so ask the dealer whether the app works here.",
+  "website": "https://bestuneae.com/"
+ },
+ "resale_evidence": [
+  "2026-12: A 2024 T77 Deluxe with 72,515 km was advertised at AED 49,900, and a 2023 one with 49,350 km at AED 52,900.",
+  "A 2023 T99 Limo with 58,000 km was advertised for AED 53,000, while the dealer's price calculator shows AED 95,000 for a new one.",
+  "All of these cars were built for the Gulf, and the figures are asking prices, so the final sale may have been lower."
+ ],
+ "reliability_evidence": [
+  "2018: China recalled 10,906 B70 cars built in 2011 to replace the fuel pump, but the UAE now sells a later generation.",
+  "The car guide DriveArabia gives no reliability score for the 2026 T77 Pro or T99.",
+  "There is little long-term evidence from the UAE."
+ ],
+ "pros": [
+  "Backed by the state-owned FAW group",
+  "Six years of warranty in the adverts",
+  "Two showrooms in the UAE",
+  "Five petrol models to choose from"
+ ],
+ "cons": [
+  "Only one service centre listed",
+  "Low used prices for the T99",
+  "Prices of trims differ between sources",
+  "Falling sales in China"
+ ],
+ "sources": [
+  "https://bestuneae.com/",
+  "https://bestuneae.com/blog/chinese-car-prices-in-uae/",
+  "https://bestuneae.com/t77-financial-calculator/",
+  "https://bestuneae.com/t99-financial-calculator/",
+  "https://bestuneae.com/blog/why-the-bestune-t99-is-a-true-value-for-money-suv/",
+  "https://bestuneae.com/about-us/",
+  "https://bestuneae.com/bestune-service-center-uae/",
+  "https://bestuneae.com/offers/",
+  "https://bestuneae.com/wp-content/uploads/2026/04/Copy-of-B70-1080-x-1080-ENG-1024x1024.png",
+  "https://bestuneae.com/wp-content/uploads/2026/04/Copy-of-T77-1080-x-1080-ENG-1024x1024.png",
+  "https://bestuneae.com/wp-content/uploads/2026/04/Copy-of-T90-1080-x-1080-ENG-1024x1024.png",
+  "https://bestuneae.com/wp-content/uploads/2024/12/Bestune-T90-2.0-Limousine_Specs-1.pdf",
+  "https://bestuneae.com/wp-content/uploads/2025/02/T77-Flyer-AKA.pdf",
+  "https://bestuneae.com/wp-content/uploads/2024/12/B70-Brochure-Eng_Arabic-UAE.pdf",
+  "https://bestuneae.com/blo/why-besttune-t77-is-a-practical-car-in-uae/",
+  "https://www.drivearabia.com/carprices/uae/bestune/bestune-t77-pro/2026/",
+  "https://www.drivearabia.com/carprices/uae/bestune/bestune-t99/2026/",
+  "https://www.dubicars.com/uae/used/faw-besturn",
+  "https://www.dubicars.com/2024-bestune-t77-approx-emi-736-deluxe-gcc-full-service-history-1054290.html",
+  "https://www.dubicars.com/2023-bestune-t99-gcc-specs-1058103.html",
+  "https://fawtunisie.com/en/about",
+  "https://en.wikipedia.org/wiki/Bestune",
+  "https://bestune.vn/en/about-us/",
+  "https://ebs.publicnow.com/view/EE0A4E652D7D6D013C0257AAAE0C85BBC26BF1CE",
+  "https://www.bitauto.com/article/1003115476361/",
+  "https://www.bitauto.com/article/1003114278930/",
+  "https://www.samr.gov.cn/zw/zh/art/2023/art_4d9731a94bfa44d491f51fe403b31a72.html"
+ ],
+ "calib": {
+  "flagship": "bestune-t99",
+  "group_short": "FAW, owned by the Chinese state",
+  "dealer_short": "Al Khalid Auto",
+  "resale": 3.5,
+  "resale_why": "Two used T77 Deluxe cars cost about 63% to 67% of the dealer's current price, and a 2023 T99 Limo about 56%.",
+  "reliability": 5.0,
+  "reliability_why": "The advertised warranty is long, but there is little UAE data on faults and only one service centre is listed.",
+  "bottom_line": "Good for buyers who want a petrol car with a large state-owned company behind it. The main worry is resale, above all for the T99, so ask about its trade-in value, cash price and service location first."
+ }
+}

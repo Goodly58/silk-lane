@@ -1,0 +1,114 @@
+{
+ "id": "xpeng",
+ "name": "Xpeng",
+ "group": "A Chinese carmaker led by its founder, He Xiaopeng, and listed in New York and Hong Kong. Volkswagen owns about 5% and is a technology partner",
+ "ownership": "private",
+ "founded": 2014,
+ "global_sales_2025": 429445,
+ "sales_2026_ytd": "It delivered 394,645 cars from January to November 2026. November was a record with 60,041 cars, 63% more than a year earlier.",
+ "countries": 46,
+ "markets_note": "By October 2025 it sold in 46 countries outside China, in Europe, Southeast Asia, Australia and the Middle East. In this region these include the UAE, Qatar, Egypt, Jordan, Lebanon, Israel and Morocco.",
+ "financial_health": [
+  "2026-11: It lost 870 million yuan in the third quarter, while revenue rose 19% to 24.3 billion yuan and cash stood at 45.4 billion.",
+  "2026-11: It announced warranty cover across the Gulf, a parts centre in Dubai and six more models for the Middle East within a year.",
+  "2026-10: Deliveries reached a record 118,390 cars in the third quarter, after a first quarter that was 33% down on a year earlier.",
+  "2026-03: Its net loss for 2025 shrank to 1.14 billion yuan, from 5.79 billion in 2024, while revenue rose 88%.",
+  "2025: It made its first quarterly profit ever, 380 million yuan, in the last three months of the year."
+ ],
+ "exit_risk": 3,
+ "exit_risk_why": [
+  "Its first quarterly profit came only at the end of 2025.",
+  "It is of medium size, with about 429,000 cars sold in 2025.",
+  "It has a big partner in the UAE, Ali & Sons.",
+  "It has had a regional parts centre in Dubai since October 2025.",
+  "Its deliveries fell 33% in the first quarter of 2026."
+ ],
+ "uae": {
+  "distributor": "Ali & Sons, through its company Gulf Star Motors",
+  "since": "2024-10",
+  "showrooms": 2,
+  "service_centres": null,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "warranty_vehicle": {
+   "years": 5,
+   "km": 120000,
+   "text": "Dealer adverts give 5 years or 120,000 km, although one advert says 7 years or 160,000 km. Xpeng's UAE website does not publish the terms, so ask for them in writing."
+  },
+  "warranty_battery": {
+   "years": 8,
+   "km": 160000,
+   "text": "Dealer adverts give 8 years or 160,000 km on the battery and the electric drive system. We could not confirm this with Xpeng in the UAE."
+  },
+  "service_plan": null,
+  "roadside": null,
+  "home_charger": null,
+  "offers": null,
+  "ota_updates": "yes",
+  "ota_note": "Updates arrive over Wi-Fi or the mobile network with no data charge, according to Xpeng's UAE website.",
+  "carplay": "unknown",
+  "android_auto": "unknown",
+  "arabic_ui": "unknown",
+  "app": "Xpeng has a phone app for iPhone and Android.",
+  "website": "https://www.xpeng.com/ae"
+ },
+ "resale_evidence": [
+  "2026-12: A 2026 G6 Standard Range made for the Gulf, with 13,500 km, was advertised at AED 99,000, 39% below the new price in under a year.",
+  "2026-12: The all-wheel-drive G6 Performance was advertised at AED 160,000 to AED 169,000 with less than 4,300 km.",
+  "2026-12: The G9 Performance from 2025 and 2026 was advertised at AED 174,000 to AED 180,000, 22% to 25% below the new price.",
+  "2026-10: A 2025 Gulf-version G9 Standard with 33,296 km was advertised at AED 130,900, while a new one was listed at AED 216,900 and now costs AED 192,500.",
+  "2026-10: A 2026 X9 with 21,000 km, described as a Gulf version, was advertised at AED 230,000.",
+  "Of 17 Xpeng adverts on Dubizzle, 13 were for unused GX cars made for China, at AED 218,000 to AED 298,000."
+ ],
+ "reliability_evidence": [
+  "2026-08: About 265,000 G6, P7+ and X9 cars were recalled in China for door-release warning labels, and we do not know if UAE cars are affected.",
+  "2025-10: A spare parts warehouse opened in Dubai, run with the delivery company JD Logistics.",
+  "2024: The G6 scored five stars in the European crash test Euro NCAP, as the G9 did in 2023.",
+  "We found no reports of faults that are specific to the UAE."
+ ],
+ "pros": [
+  "Very fast charging, up to 525 kW",
+  "Backed by the Ali & Sons group",
+  "Five Euro NCAP stars for G6 and G9",
+  "Massage seats as standard"
+ ],
+ "cons": [
+  "Few places for service in the UAE",
+  "CarPlay is not confirmed",
+  "Used prices fall quickly",
+  "Imported GX cars undercut the official ones"
+ ],
+ "sources": [
+  "https://www.xpeng.com/ae",
+  "https://www.xpeng.com/ae/find-us.html",
+  "https://www.xpeng.com/ae/faq.html",
+  "https://www.drivearabia.com/carprices/uae/xpeng/",
+  "https://www.drivearabia.com/news/2025/12/18/xpeng-opens-flagship-showroom-in-abu-dhabi-to-mark-first-year-in-the-uae/",
+  "https://www.drivearabia.com/news/2025/10/22/xpeng-expands-in-the-middle-east-with-state-of-the-art-dubai-spare-parts-warehouse/",
+  "https://www.drivearabia.com/news/2026/10/08/xpeng-gx-grand-xplore-gcc-range-extender/",
+  "https://evlife.world/mena/xpeng-launches-g6-and-g9-as-part-of-middle-east-expansion/",
+  "https://autonews.gasgoo.com/china_news/70034939.html",
+  "https://ir.xiaopeng.com/news-releases/news-release-details/xpeng-reports-fourth-quarter-and-fiscal-year-2025-unaudited/",
+  "https://cnevpost.com/2026/10/01/roundup-sept-2026-deliveries-china-automakers/",
+  "https://news.futunn.com/en/post/78107620/xpeng-recalls-certain-xpeng-g6-p7-and-x9-vehicles-affecting",
+  "https://ksa.yallamotor.com/used-cars/xpeng/g6/2026/used-xpeng-g6-2026-dubai-2147139",
+  "https://www.dubicars.com/new-cars/xpeng/g6/rwd-standard-range",
+  "https://uae.dubizzle.com/motors/used-cars/xpeng/",
+  "https://www.dubicars.com/2026-xpeng-g6-guaranteed-warranty-0-down-payment-1038985.html",
+  "https://carswitch.com/dubai/used-car/xpeng/g9/2026/906444",
+  "https://uae.yallamotor.com/used-cars/xpeng/g9"
+ ],
+ "calib": {
+  "name": "Xpeng",
+  "flagship": "xpeng-g6",
+  "group_short": "Listed company, Volkswagen owns about 5%",
+  "dealer_short": "Ali & Sons",
+  "resale": 3.5,
+  "resale_why": "The G9 lost about 40% in one to one and a half years, and many GX imports are for sale.",
+  "reliability": 5.5,
+  "reliability_why": "The G6 and G9 have five Euro NCAP stars and Dubai has a parts centre, but 2026 brought a label recall in China.",
+  "bottom_line": "Good for drivers who want the fastest charging here, up to 451 kW in the G6 and 525 kW in the G9. There are only two showrooms, and used prices fall quickly."
+ }
+}

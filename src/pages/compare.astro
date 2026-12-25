@@ -1,0 +1,29 @@
+---
+import Page from '@/layouts/Page.astro';
+import Compare from '@/features/compare/Compare';
+import LineUp from '@/features/compare/LineUp';
+import { MATCH_UPS } from '@/features/compare/popular';
+import type { MatchUp } from '@/features/compare/MatchUps';
+import { shapeOf } from '@/components/Pictures';
+import { carById, defaultEvaluation, photos, settings } from '@/lib/data';
+import { carId } from '@/lib/engine';
+import { carPics, url } from '@/lib/pictures';
+
+const matchUps: MatchUp[] = MATCH_UPS.map((m) => ({
+  title: m.title,
+  cars: m.ids.map((id) => carById[id]).filter((c) => c && c.status === 'sale').map((c) => ({ id: c.id, name: c.name, price: c.priceFrom, shape: shapeOf(c), pics: carPics(photos[c.id]) })),
+})).filter((m) => m.cars.length > 1);
+const best = defaultEvaluation.fits.slice(0, 3).map((r) => carById[carId(r.car)]).map((c) => ({ id: c.id, name: c.name }));
+// Says how many cars to expect before anything is drawn, so a visitor with cars picked never sees the empty page first.
+const early = `(()=>{let n=0;try{const q=new URLSearchParams(location.search).get('cars');n=q?q.split(',').length:JSON.parse(localStorage.getItem('silk:compare')||'[]').length}catch{}document.documentElement.dataset.cmp=Math.min(n,4)})()`;
+---
+<Page title="Compare cars" page="compare" tray={false} description="Put up to four Chinese cars side by side: UAE prices, running costs, size, range, safety, warranty and the brand behind each one, with the best figure marked in every row.">
+  <Fragment slot="head">
+    <link rel="preload" as="fetch" crossorigin="anonymous" href={url('/data/index.json')} />
+    <script is:inline set:html={early} />
+    <noscript><style is:inline>.cmp-find, .cmp-match, .ghosts i { display: none !important; }</style></noscript>
+  </Fragment>
+  <Fragment slot="no-js">Comparing needs JavaScript, which is off. You can still <a href={url('/cars/')}>open the page of every car</a>, with its price, size and score.</Fragment>
+  <LineUp slot="hero" client:load best={best} />
+  <Compare client:load matchUps={matchUps} costs={settings.costs} />
+</Page>

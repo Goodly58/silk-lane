@@ -1,0 +1,26 @@
+---
+/** Our verdict: one clear sentence, the score with its place, and what is good and not so good. */
+import { Check, Minus } from 'lucide-react';
+import { defaultWeights } from '@/lib/data';
+import type { Car } from '@/lib/types';
+import { advice, badList, goodList, strongWeak } from '@/lib/words';
+import RankScore from './RankScore';
+import { startScore } from './page-data';
+import type { ScoreBoard } from './score';
+import type { CarData } from './state';
+interface Props { car: Car; data: CarData; board: ScoreBoard }
+const { car, data, board } = Astro.props;
+const [first, ...rest] = (car.raw.summary || '').split(/(?<=[.!?])\s+(?=[A-Z])/).filter(Boolean);
+const say = first || strongWeak(startScore(car).parts, defaultWeights), side = rest.join(' ') || advice(car);
+const good = car.raw.good?.length ? car.raw.good : goodList(car), bad = car.raw.bad?.length ? car.raw.bad : badList(car);
+---
+<section class="section wrap" id="verdict" aria-labelledby="verdict-h">
+  <div class="verdict-row">
+    <div><h2 id="verdict-h" class="kicker">Our verdict</h2><p class={`say${say.length > 105 ? ' long' : ''}`}>{say}</p></div>
+    <div class="side"><RankScore client:idle data={data} board={board} /><p>{side}</p></div>
+  </div>
+  <div class="pros">
+    {good.length > 0 && <div><h3>Good</h3><ul class="yes">{good.map((x) => <li><Check className="icon" aria-hidden /><span>{x}</span></li>)}</ul></div>}
+    {bad.length > 0 && <div><h3>Not so good</h3><ul class="no">{bad.map((x) => <li><Minus className="icon" aria-hidden /><span>{x}</span></li>)}</ul></div>}
+  </div>
+</section>

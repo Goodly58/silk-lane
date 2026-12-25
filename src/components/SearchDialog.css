@@ -1,0 +1,18 @@
+.search { position: fixed; left: 50%; top: 10vh; width: min(640px, calc(100vw - 24px)); margin-left: calc(min(640px, 100vw - 24px) / -2); padding: 16px; }
+.search-box { position: relative; }
+.search-box .icon { position: absolute; left: 18px; top: 17px; }
+.search-box input { width: 100%; min-height: 56px; padding: 0 18px 0 52px; border: 0; border-radius: var(--r-m); background: var(--soft); font-size: var(--t-m); outline: 0; }
+.search-box input:focus-visible { outline: 3px solid var(--accent); outline-offset: 0; }
+.search-box input::placeholder { color: var(--ink-2); opacity: 1; }
+.search [cmdk-list] { max-height: min(60vh, 560px); overflow: auto; overscroll-behavior: contain; margin-top: 8px; }
+.search [cmdk-group-heading] { padding: 14px 12px 6px; font-weight: 600; font-size: var(--t-s); color: var(--ink-2); }
+.search [cmdk-item] { display: flex; align-items: center; gap: 14px; min-height: 60px; padding: 6px 12px; border-radius: var(--r-s); cursor: pointer; }
+.search [cmdk-item][data-selected='true'] { background: var(--soft); }
+.search [cmdk-empty] { padding: 28px 12px; }
+.search .what { flex: 1; min-width: 0; }
+.search .what strong { display: block; font: 600 1.125rem / 1.25 var(--font-display); }
+.search .what small { font-size: var(--t-s); color: var(--ink-2); }
+.search .mini { position: relative; isolation: isolate; width: 84px; height: 48px; flex: none; border-radius: 14px; }
+.search .mini .ground { border-radius: inherit; --floor-h: 0%; z-index: -1; }
+.search .mini .framed { z-index: -1; }
+.search .mini .car { bottom: 6px; --fit: 88%; }

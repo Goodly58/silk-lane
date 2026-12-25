@@ -1,0 +1,147 @@
+{
+ "id": "haval-jolion-pro",
+ "brand": "gwm",
+ "name": "Haval Jolion Pro",
+ "url": "https://gwmuae.com/Haval/JolionPro",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": null,
+ "price_aed": {
+  "from": 54900,
+  "to": 79900,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://gwmuae.com/static/images/offers/JolionPro.jpg?a=1",
+  "note": "The Medium price is a year-end starting price and the Supreme price is a listing site's guide, and neither is clear on VAT."
+ },
+ "trims": [
+  "Medium",
+  "Supreme"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 55,
+ "fuel_l100": null,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 147,
+ "torque_nm": 220,
+ "accel_0_100": null,
+ "drive": "FWD",
+ "dims": {
+  "l": 4450,
+  "w": 1841,
+  "h": 1625,
+  "wb": 2700
+ },
+ "boot_l": 337,
+ "frunk_l": 0,
+ "ground_mm": 163,
+ "tow_kg": null,
+ "ncap": {
+  "body": null,
+  "stars": null,
+  "year": null,
+  "note": "Not counted: ANCAP 5★ 2022 exists, but the UAE car has only two airbags and lacks the tested safety package."
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "4 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The five stars Australia gave the Jolion in 2022 do not count here, because the UAE car lacks the safety equipment that was tested. The tank and boot figures come from a listing site, and we found no published fuel use.",
+ "sources": [
+  "https://gwmuae.com/Haval/JolionPro",
+  "https://gwmuae.com/Static/pdf/JolionPro.pdf",
+  "https://gwmuae.com/Offers/Haval-Offer",
+  "https://gwmuae.com/static/images/offers/JolionPro.jpg?a=1",
+  "https://alnaboodah.com/en/Media/gwm-accelerates-uae-growth-with-expanding-suv-and-off-road-line-up-with-al-naboodah-group",
+  "https://www.arabwheels.ae/new-cars/haval/jolion-pro/",
+  "https://www.bitauto.com/en-ae/haval/jolion/config-1037/",
+  "https://www.ancap.com.au/safety-ratings/great-wall-motors/haval-jolion/016ae7",
+  "https://www.gwm.cl/media/11fhadzf/jolion-pro-v08-2025.pdf"
+ ],
+ "variants": [
+  {
+   "name": "Medium",
+   "price": 54900,
+   "vat_incl": null,
+   "price_source": "https://gwmuae.com/static/images/offers/JolionPro.jpg?a=1",
+   "adds": [],
+   "note": "It has halogen headlights, manual air conditioning and a 10.25-inch screen."
+  },
+  {
+   "name": "Supreme",
+   "price": 79900,
+   "vat_incl": null,
+   "price_source": "https://www.arabwheels.ae/new-cars/haval/jolion-pro/",
+   "f": {
+    "pano_roof": true,
+    "cam360": true,
+    "audio": "6 speakers"
+   },
+   "adds": [
+    "Six airbags",
+    "Automatic emergency braking",
+    "Adaptive cruise control",
+    "Panoramic roof",
+    "360 degree camera",
+    "LED headlights"
+   ],
+   "note": "The safer one to buy. It also has lane keeping and a larger 12.3-inch screen."
+  }
+ ],
+ "refs": {
+  "ground_mm": {
+   "url": "https://www.gwm.cl/media/11fhadzf/jolion-pro-v08-2025.pdf",
+   "note": "This comes from Chile for a nearly identical car, while a UAE listing site gives 170 to 185 mm."
+  }
+ },
+ "summary": "A small petrol SUV for tight budgets and city driving, from AED 54,900. That price buys the Medium, which has only two airbags and no automatic emergency braking. The Supreme fixes both for AED 79,900, but the MG ZS costs little more, has a bigger boot and does better on crash safety.",
+ "good": [
+  "Very low starting price of AED 54,900",
+  "Apple CarPlay and Android Auto on both trims",
+  "Six airbags on the Supreme",
+  "Six service centres in the UAE",
+  "Warranty of 6 years or 200,000 km"
+ ],
+ "bad": [
+  "Two airbags on the Medium",
+  "No automatic emergency braking on the Medium",
+  "No crash test found for the UAE car",
+  "Boot of 337 litres, small for its class",
+  "Weak engine with 147 hp"
+ ],
+ "calib": {
+  "reliability": 5.0,
+  "reliability_why": "We found little about how Haval cars last here. The good reports are about Tank, which has the same maker.",
+  "resale": 4.5,
+  "resale_why": "We found few used prices for Haval cars. YallaMotor says Chinese brands keep about 50% to 55% of their value after three years."
+ }
+}

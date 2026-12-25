@@ -1,0 +1,144 @@
+.film.t-cars { background: var(--soft); }
+/* The picture is always 100 by 56 units, or 49 by 61 on a phone. On a short phone it is centred and the sides stay empty. */
+[data-shape='tall'] .t-cars.film { --u: min(2.05cqw, 1.64cqh); }
+.t-cars .k-cam { position: absolute; top: 0; left: 0; width: calc(var(--u) * 100); height: 100%; }
+[data-shape='tall'] .t-cars .k-cam { left: calc(50% - var(--u) * 24.39); width: calc(var(--u) * 48.78); }
+.t-cars .k-set { position: absolute; inset: 0; z-index: 1; isolation: isolate; }
+.t-cars small { font-size: inherit; }
+
+/* a card: a ground with a car on it, 40 units wide and then scaled */
+.t-cars .k-tile { position: absolute; left: 0; top: 0; z-index: 1; width: calc(var(--u) * 40); height: calc(var(--u) * 18.68); }
+.t-cars .k-tilt { position: absolute; inset: 0; transform-origin: 50% 90%; }
+.t-cars .k-fit { position: absolute; inset: 0; }
+.t-cars :is(.k-tile, .k-fly) .ground { border-radius: calc(var(--u) * 4); --floor-h: 50%; }
+.t-cars :is(.k-tile, .k-fly) .car { left: 0; right: 0; margin: auto; translate: none; bottom: 11%; width: calc(var(--len) * var(--fit)); }
+.t-cars .car img { transform-origin: 50% 94%; }
+
+/* score pots, in any size */
+.t-cars .pot { width: calc(var(--u) * var(--s)); height: calc(var(--u) * var(--s)); border-radius: calc(var(--u) * var(--s) * 0.33); font-size: calc(var(--u) * var(--s) * 0.44); padding-bottom: calc(var(--u) * var(--s) * 0.14); --pot: color-mix(in oklab, var(--ink) 13%, var(--surface)); font-variant-numeric: tabular-nums; }
+.t-cars .k-wp { position: absolute; right: calc(var(--u) * 0.8); bottom: calc(var(--u) * -3); }
+
+/* the bar above the list */
+.t-cars .k-count { position: absolute; z-index: 6; left: calc(var(--u) * 4); top: 0; display: flex; align-items: center; gap: 0.24em; height: calc(var(--u) * 5.6); font-size: calc(var(--u) * 4); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.t-cars .f-slot { position: relative; height: calc(var(--u) * 5.6); min-height: 0; gap: calc(var(--u) * 0.9); padding: 0 calc(var(--u) * 1.5) 0 calc(var(--u) * 1.8); font-size: calc(var(--u) * 2.3); }
+.t-cars .f-slot .k-on { position: absolute; inset: 0; border-radius: inherit; background: var(--accent); clip-path: circle(0%); }
+.t-cars .f-slot > :not(.k-on) { position: relative; }
+.t-cars .f-slot .i { width: 1em; height: 1em; stroke-width: 2.4; }
+.t-cars .k-sort { position: absolute; z-index: 6; top: 0; right: calc(var(--u) * 31.6); }
+.t-cars .k-view { position: absolute; z-index: 6; top: 0; right: calc(var(--u) * 4); display: flex; height: calc(var(--u) * 5.6); padding: calc(var(--u) * 0.5); border-radius: calc(var(--u) * 1.8); background: var(--surface); font: 600 calc(var(--u) * 2) / 1 var(--font-body); }
+.t-cars .k-view span { position: relative; display: flex; align-items: center; gap: calc(var(--u) * 0.8); padding: 0 calc(var(--u) * 1.4); }
+.t-cars .k-thumb { position: absolute; left: 0; top: calc(var(--u) * 0.5); bottom: calc(var(--u) * 0.5); border-radius: calc(var(--u) * 1.4); background: var(--accent); }
+.t-cars .k-roll { position: relative; display: inline-block; height: 1.36em; line-height: 1.36; overflow: hidden; overflow: clip; overflow-clip-margin: 0.02em; }
+.t-cars .k-roll i { position: absolute; left: 0; top: 0; font-style: normal; white-space: nowrap; }
+[data-shape='tall'] .t-cars .k-count { left: calc(var(--u) * 2); font-size: calc(var(--u) * 3.8); height: calc(var(--u) * 5.2); }
+[data-shape='tall'] .t-cars .k-sort { right: auto; left: calc(var(--u) * 2); font-size: calc(var(--u) * 2.6); height: calc(var(--u) * 5.8); }
+[data-shape='tall'] .t-cars .k-view { right: calc(var(--u) * 2); font-size: calc(var(--u) * 2.2); height: calc(var(--u) * 5.2); }
+
+/* the ground behind the bar: its lower edge is what moves */
+.t-cars .k-strip { position: absolute; z-index: 5; left: calc(var(--u) * -10); right: calc(var(--u) * -10); top: calc(var(--u) * -50); height: calc(var(--u) * 50); background: var(--soft); }
+[data-shape='tall'] .t-cars .k-strip { left: calc(var(--u) * -60); right: calc(var(--u) * -60); }
+
+/* the sentence, in the colour of the first car like the top of the page */
+.t-cars .k-panel { position: absolute; z-index: 5; left: calc(var(--u) * -10); right: calc(var(--u) * -10); top: calc(var(--u) * -12); display: grid; gap: calc(var(--u) * 1); padding: calc(var(--u) * 14.8) calc(var(--u) * 14) calc(var(--u) * 2.6); border-radius: 0 0 calc(var(--u) * 13) calc(var(--u) * 13); background: var(--ground); font: 500 calc(var(--u) * 3.4) / 1 var(--font-display); letter-spacing: -0.01em; }
+.t-cars .k-panel .k-line { display: flex; align-items: center; gap: calc(var(--u) * 1); white-space: nowrap; }
+.t-cars .k-panel .f-slot { height: calc(var(--u) * 5.8); font-size: inherit; padding: 0 calc(var(--u) * 1.6) 0 calc(var(--u) * 1.7); }
+.t-cars .k-panel .f-slot .i { width: 0.75em; height: 0.75em; }
+[data-shape='tall'] .t-cars .k-panel { left: calc(var(--u) * -60); right: calc(var(--u) * -60); padding: calc(var(--u) * 14.2) calc(var(--u) * 62) calc(var(--u) * 2.2); border-radius: 0; gap: calc(var(--u) * 0.8); font-size: calc(var(--u) * 3); }
+[data-shape='tall'] .t-cars .k-panel .f-slot { height: calc(var(--u) * 5.3); }
+
+/* what is written with a car */
+.t-cars .k-chip { position: absolute; z-index: 7; left: 0; top: 0; display: flex; align-items: center; gap: calc(var(--u) * 1.4); padding: calc(var(--u) * 1.1) calc(var(--u) * 2.4) calc(var(--u) * 1.1) calc(var(--u) * 1.1); white-space: nowrap; }
+.t-cars .k-chip strong { display: block; font: 650 calc(var(--u) * 2.9) / 1.15 var(--font-display); }
+.t-cars .k-chip small { display: block; font-size: calc(var(--u) * 2); line-height: 1.25; color: var(--ink-2); }
+.t-cars .k-info { position: absolute; z-index: 2; display: grid; justify-items: start; gap: calc(var(--u) * 0.5); white-space: nowrap; }
+.t-cars .k-info strong { font: 650 calc(var(--u) * 3.7) / 1.15 var(--font-display); letter-spacing: -0.015em; }
+.t-cars .k-top { display: flex; align-items: center; justify-self: stretch; gap: calc(var(--u) * 1.4); }
+.t-cars .k-top strong { margin-right: auto; }
+.t-cars .k-word { font: 600 calc(var(--u) * 2.1) / 1.1 var(--font-display); }
+.t-cars .k-big .k-top { margin-bottom: calc(var(--u) * -1.2); }
+.t-cars .k-price { font: 600 calc(var(--u) * 2.4) / 1.3 var(--font-display); }
+.t-cars .k-price small { font: 400 calc(var(--u) * 2.2) / 1.3 var(--font-body); color: var(--ink-2); }
+.t-cars .k-quiet { font-size: calc(var(--u) * 2); line-height: 1.35; color: var(--ink-2); }
+.t-cars .k-key { margin-left: calc(var(--u) * -0.7); padding: calc(var(--u) * 0.15) calc(var(--u) * 0.7); border-radius: calc(var(--u) * 0.9); background: var(--accent); color: var(--on-accent); font-weight: 600; font-size: calc(var(--u) * 2.1); line-height: 1.4; }
+.t-cars .k-price.k-key { font-size: calc(var(--u) * 2.4); }
+.t-cars .k-small { grid-template-columns: 1fr auto; gap: calc(var(--u) * 0.5) calc(var(--u) * 1); }
+.t-cars .k-small strong, .t-cars .k-pal strong { font-size: calc(var(--u) * 2.3); letter-spacing: -0.01em; }
+.t-cars .k-small > span:nth-child(2) { grid-row: 2; font-size: calc(var(--u) * 1.95); }
+.t-cars .k-small .pot { grid-area: 1 / 2 / 3 / 3; align-self: center; }
+[data-shape='tall'] .t-cars .k-info strong { font-size: calc(var(--u) * 3.3); }
+[data-shape='tall'] .t-cars .k-small strong { font-size: calc(var(--u) * 2.25); }
+[data-shape='tall'] .t-cars .k-small > span:nth-child(2), [data-shape='tall'] .t-cars .k-key, [data-shape='tall'] .t-cars :is(.k-quiet, .k-word) { font-size: calc(var(--u) * 2.2); }
+[data-shape='tall'] .t-cars .k-big { gap: calc(var(--u) * 0.2); }
+[data-shape='tall'] .t-cars .k-small { gap: 0; }
+/* on a phone the score lies on the corner of the picture */
+[data-shape='tall'] .t-cars .k-small .pot { position: absolute; right: calc(var(--u) * 0.9); bottom: calc(100% + var(--u) * 0.35); font-size: calc(var(--u) * 2.25); box-shadow: 0 0 0 calc(var(--u) * 0.35) var(--soft); }
+[data-shape='tall'] .t-cars .k-small .k-key { padding-inline: calc(var(--u) * 0.5); margin-left: calc(var(--u) * -0.5); }
+
+/* the score, large, with a scale like the one on a measuring jug */
+.t-cars .k-world { position: absolute; overflow: hidden; }
+.t-cars .k-world .ground { --floor-h: 50%; }
+.t-cars .k-meter { position: absolute; z-index: 6; }
+.t-cars .k-meter .pot { --pot: var(--surface); transform-origin: 50% 60%; background: linear-gradient(calc(var(--tip, 0deg) * -1), var(--fill) calc(var(--v) * 1%), var(--pot) 0); }
+.t-cars .k-who { position: absolute; z-index: 6; left: calc(var(--u) * 4); top: calc(var(--u) * 5.2); font-size: calc(var(--u) * 4.8); }
+.t-cars .k-verdict { position: absolute; z-index: 6; left: calc(var(--u) * 60.4); width: calc(var(--u) * 24); top: calc(var(--u) * 38.4); text-align: center; font: 650 calc(var(--u) * 4) / 1.1 var(--font-display); }
+.t-cars .k-scale { position: absolute; z-index: 6; width: calc(var(--u) * 9); }
+.t-cars .k-scale i { position: absolute; left: 0; width: calc(var(--u) * 1.6); height: calc(var(--u) * 0.4); margin-bottom: calc(var(--u) * -0.2); border-radius: 9px; background: var(--ink); opacity: 0.55; }
+.t-cars .k-scale i:is([data-n='100'], [data-n='0']) { width: calc(var(--u) * 2.6); opacity: 1; }
+.t-cars .k-scale b { position: absolute; left: calc(var(--u) * 3.4); font: 700 calc(var(--u) * 4) / 1 var(--font-display); }
+.t-cars .k-scale .k-hundred { top: calc(var(--u) * -2); }
+.t-cars .k-scale .k-none { bottom: calc(var(--u) * -1.9); }
+.t-cars .k-scale .k-level { position: absolute; left: calc(var(--u) * -0.2); width: 0; height: 0; margin-bottom: calc(var(--u) * -1.1); border: calc(var(--u) * 1.1) solid transparent; border-left-width: 0; border-right: calc(var(--u) * 1.7) solid var(--accent); }
+[data-shape='tall'] .t-cars .k-who { top: calc(var(--u) * 53.2); font-size: calc(var(--u) * 3.4); }
+[data-shape='tall'] .t-cars .k-verdict { left: auto; right: calc(var(--u) * 5); width: auto; top: calc(var(--u) * 53.2); font-size: calc(var(--u) * 3.4); }
+
+/* save and compare */
+.t-cars .k-acts { display: flex; gap: calc(var(--u) * 2.4); }
+.t-cars .k-act { display: flex; align-items: center; gap: calc(var(--u) * 0.8); font: 600 calc(var(--u) * 2.2) / 1 var(--font-body); }
+.t-cars .k-ic { position: relative; display: block; width: calc(var(--u) * 3); height: calc(var(--u) * 3); }
+.t-cars .k-ic svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.t-cars .k-pal .k-acts { gap: calc(var(--u) * 1.4); }
+.t-cars .k-pal .k-price { font-size: calc(var(--u) * 1.95); }
+.t-cars .k-mine .k-top { margin-bottom: calc(var(--u) * -0.8); }
+[data-shape='tall'] .t-cars .k-act { font-size: calc(var(--u) * 2.5); }
+[data-shape='tall'] .t-cars .k-pal .k-act { font-size: calc(var(--u) * 2.25); gap: calc(var(--u) * 0.4); }
+[data-shape='tall'] .t-cars .k-pal .k-ic { width: calc(var(--u) * 2.5); height: calc(var(--u) * 2.5); }
+.t-cars .k-tray { position: absolute; z-index: 7; border-radius: calc(var(--u) * 2.8); background: var(--accent); color: var(--on-accent); box-shadow: 0 calc(var(--u) * 1.6) calc(var(--u) * 4) oklab(0.15 0 0 / 0.3); }
+.t-cars .k-tray p { position: absolute; left: 0; top: 0; bottom: 0; display: flex; align-items: center; font: 600 calc(var(--u) * 2) / 1 var(--font-body); }
+.t-cars .k-go { position: absolute; right: calc(var(--u) * 1.4); top: 0; bottom: 0; margin: auto; display: flex; align-items: center; height: calc(var(--u) * 5.6); padding: 0 calc(var(--u) * 1.8); border-radius: calc(var(--u) * 1.8); background: var(--surface); color: var(--ink); font: 600 calc(var(--u) * 2.1) / 1 var(--font-display); }
+.t-cars .k-cargo { position: absolute; z-index: 8; left: 0; top: 0; width: 0; height: 0; }
+.t-cars .k-x { position: absolute; z-index: 2; right: calc(var(--u) * -0.7); top: calc(var(--u) * -0.7); display: grid; place-items: center; width: calc(var(--u) * 2.3); height: calc(var(--u) * 2.3); border-radius: 50%; background: var(--surface); color: var(--ink); }
+.t-cars .k-x .i { width: 62%; height: 62%; stroke-width: 2.6; }
+.t-cars .k-fly { position: absolute; height: calc(var(--u) * 6.2); }
+.t-cars .k-fly .ground { border-radius: calc(var(--u) * 1.7); --floor-h: 0%; }
+.t-cars .k-fly .car { bottom: 12%; width: 84%; }
+[data-shape='tall'] .t-cars .k-tray { border-radius: calc(var(--u) * 2.4); }
+[data-shape='tall'] .t-cars .k-fly { height: calc(var(--u) * 5.5); }
+[data-shape='tall'] .t-cars .k-x { width: calc(var(--u) * 2.7); height: calc(var(--u) * 2.7); }
+[data-shape='tall'] .t-cars .k-go { right: calc(var(--u) * 1.2); padding: 0 calc(var(--u) * 1); font-size: calc(var(--u) * 2.2); }
+
+/* the table */
+.t-cars .k-sheet { position: absolute; z-index: 0; border-radius: calc(var(--u) * 3); background: var(--surface); }
+.t-cars .k-t-row { position: absolute; z-index: 2; display: grid; grid-template-columns: 34% 13% 12.5% 12% 17% 11.5%; align-items: center; padding: 0 calc(var(--u) * 2.4) 0 calc(var(--u) * 2); }
+.t-cars .k-t-row > span { justify-self: end; display: flex; align-items: center; gap: calc(var(--u) * 0.9); text-align: right; font: 550 calc(var(--u) * 2.3) / 1.15 var(--font-display); white-space: nowrap; }
+.t-cars .k-t-row .k-name { justify-self: start; display: block; text-align: left; padding-left: calc(var(--u) * 11.2); }
+.t-cars .k-t-row .k-c-fuel { justify-self: start; padding-left: calc(var(--u) * 3.4); font-family: var(--font-body); font-weight: 400; font-size: calc(var(--u) * 2); }
+.t-cars .k-t-row small { font: 400 calc(var(--u) * 1.8) / 1.2 var(--font-body); color: var(--ink-2); }
+.t-cars .k-name small { display: block; max-width: calc(var(--u) * 20.6); font-size: calc(var(--u) * 1.7); overflow: hidden; text-overflow: ellipsis; }
+.t-cars .k-t-car::before { content: ''; position: absolute; left: calc(var(--u) * 1.4); right: calc(var(--u) * 1.4); top: 0; border-top: calc(var(--u) * 0.14) solid var(--line); }
+.t-cars .k-t-top > span { font: 600 calc(var(--u) * 1.8) / 1.15 var(--font-body); color: var(--ink-2); }
+.t-cars .k-t-top em { font-style: normal; }
+.t-cars .k-t-top small { display: block; font-size: calc(var(--u) * 1.6); }
+.t-cars .k-t-top .k-name { padding-left: 0; }
+.t-cars .k-t-top .k-c-range { color: var(--ink); font-weight: 700; }
+.t-cars mark { margin-right: calc(var(--u) * -0.8); padding: calc(var(--u) * 0.5) calc(var(--u) * 0.8); border-radius: calc(var(--u) * 1); background: linear-gradient(var(--ground), var(--ground)) no-repeat 0 0 / 100% 100%; color: inherit; font-weight: 700; }
+[data-shape='tall'] .t-cars .k-t-row { grid-template-columns: 46.2% 12.3% 21% 20.5%; padding: 0 calc(var(--u) * 1.4) 0 calc(var(--u) * 0.9); }
+[data-shape='tall'] .t-cars .k-t-row > span { font-size: calc(var(--u) * 2.4); }
+[data-shape='tall'] .t-cars .k-t-car .k-name { padding-left: calc(var(--u) * 7.2); }
+[data-shape='tall'] .t-cars .k-t-top .k-name { padding-left: calc(var(--u) * 0.8); }
+[data-shape='tall'] .t-cars .k-t-car .k-name { white-space: normal; }
+[data-shape='tall'] .t-cars .k-t-top > span { font-size: calc(var(--u) * 2.2); gap: 0; }
+[data-shape='tall'] .t-cars .k-t-top small { font-size: calc(var(--u) * 2.2); }
+[data-shape='tall'] .t-cars .k-t-top :is(.k-c-range, .k-c-price) { white-space: normal; }
+[data-shape='tall'] .t-cars .k-t-top em { width: min-content; }
+[data-shape='tall'] .t-cars .k-t-top .k-c-range { position: relative; text-align: left; }
+[data-shape='tall'] .t-cars .k-t-top .i { position: absolute; top: calc(var(--u) * 0.2); right: calc(var(--u) * 1.6); width: calc(var(--u) * 2.2); height: calc(var(--u) * 2.2); }

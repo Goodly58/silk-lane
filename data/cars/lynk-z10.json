@@ -1,0 +1,163 @@
+{
+ "id": "lynk-z10",
+ "brand": "lynk",
+ "name": "Lynk & Co Z10",
+ "url": null,
+ "body": "Sedan",
+ "size": "Large",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "grey only",
+ "uae_launch": null,
+ "price_aed": {
+  "from": 125000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.dubicars.com/2024-lynk-co-z10-702-red-black-inside-brown-export-only-1032153.html",
+  "note": "This is one advert for an unused 2024 car on DubiCars, seen in December 2026, and not an official price."
+ },
+ "trims": [
+  "Max 2025 (grey) AED 108,000",
+  "Ultra 702 2024 (grey) AED 125,000"
+ ],
+ "battery_kwh": [
+  71,
+  77.17,
+  95
+ ],
+ "range_km": {
+  "value": 806,
+  "cycle": "CLTC"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": null,
+ "v800": true,
+ "ac_kw": null,
+ "power_hp": 778,
+ "torque_nm": 810,
+ "accel_0_100": 3.5,
+ "drive": "RWD/AWD",
+ "dims": {
+  "l": 5028,
+  "w": 1966,
+  "h": 1468,
+  "wb": 3005
+ },
+ "boot_l": 616,
+ "frunk_l": null,
+ "ground_mm": 129,
+ "tow_kg": null,
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "No Euro/C-NCAP/ANCAP result found 2026-10"
+ },
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": true,
+  "lidar": true,
+  "noa": false,
+  "v2l": null,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": null,
+  "audio": null,
+  "awd": true,
+  "diff_lock": null,
+  "offroad_modes": null
+ },
+ "note": "It was renamed the Lynk & Co 10 in 2026 and sells poorly in China, about 5,000 a year. Ask who will repair it here before you pay.",
+ "sources": [
+  "https://www.dubicars.com/uae/new/lynk-co",
+  "https://en.wikipedia.org/wiki/Lynk_%26_Co_Z10",
+  "https://www.bitauto.hk/en/cars/lynkco/z10/config/",
+  "https://www.dubicars.com/2024-lynk-co-z10-702-red-black-inside-brown-export-only-1032153.html",
+  "https://www.dubicars.com/new-cars/lynk-co/z10"
+ ],
+ "variants": [
+  {
+   "name": "Ultra 702 AWD 2024",
+   "price": 125000,
+   "price_source": "https://www.dubicars.com/2024-lynk-co-z10-702-red-black-inside-brown-export-only-1032153.html",
+   "battery_kwh": 95,
+   "range_km": {
+    "value": 702,
+    "cycle": "CLTC"
+   },
+   "power_hp": 778,
+   "torque_nm": 810,
+   "accel_0_100": 3.5,
+   "drive": "AWD",
+   "f": {
+    "air_susp": true,
+    "lidar": true,
+    "awd": true
+   },
+   "note": "The 702 in the name is the range in km in the Chinese test, which is generous. Expect far less in a UAE summer.",
+   "adds": []
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://www.bitauto.hk/en/cars/lynkco/z10/config/",
+   "note": "This is the figure for the same trim in China."
+  },
+  "ground_mm": {
+   "url": "https://www.bitauto.hk/en/cars/lynkco/z10/config/",
+   "note": "This is for a fully loaded car, so it looks lower than rivals measured empty. The air suspension can raise it."
+  },
+  "f.cam360": {
+   "url": "https://www.dubicars.com/2024-lynk-co-z10-702-red-black-inside-brown-export-only-1032153.html",
+   "note": "This is based on the Chinese car."
+  },
+  "f.hud": {
+   "url": "https://www.dubicars.com/2024-lynk-co-z10-702-red-black-inside-brown-export-only-1032153.html",
+   "note": "This is based on the Chinese car."
+  },
+  "f.vent_seats": {
+   "url": "https://www.dubicars.com/new-cars/lynk-co/z10",
+   "note": "In China this trim has cooled seats in the front and the rear."
+  },
+  "f.pano_roof": {
+   "url": "https://www.dubicars.com/new-cars/lynk-co/z10",
+   "note": "This is a fixed glass roof on the Chinese car, so it does not open."
+  }
+ },
+ "warranty": {
+  "years": 0,
+  "km": null,
+  "text": "None from the maker for an imported car. Any cover comes from the seller"
+ },
+ "warranty_battery": {
+  "years": 0,
+  "km": null,
+  "text": "None from the maker for an imported car. Any cover comes from the seller"
+ },
+ "summary": "A large, extremely fast electric sedan that reaches the UAE only as a private import from China. The only one we found is a 2024 car at AED 125,000, with 778 hp and air suspension. It has no UAE warranty and was listed for export, so most people are better off with the BYD Seal.",
+ "good": [
+  "Extremely quick, 3.5 seconds to 100 km/h",
+  "Boot of 616 litres, large for a sedan",
+  "Air suspension, cooled seats and head-up display",
+  "About 438 km in a UAE summer"
+ ],
+ "bad": [
+  "No UAE warranty",
+  "Not sold by the official dealer",
+  "Only one found, and listed for export",
+  "No crash test found",
+  "Apple CarPlay and Android Auto not confirmed"
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "id": "changan-uni-k",
+ "brand": "changan",
+ "name": "Changan UNI-K",
+ "url": null,
+ "body": "SUV",
+ "size": "Large",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": null,
+ "price_aed": {
+  "from": 129000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://uae.icartea.com/en/newcars/changan/changan-uni-k/uni-k-limited-2026?source=1",
+  "note": "The price comes from listing sites, and it is unclear whether VAT is included."
+ },
+ "trims": [
+  "Limited"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 70,
+ "fuel_l100": 7.9,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 229,
+ "torque_nm": 390,
+ "accel_0_100": 8.8,
+ "drive": "AWD",
+ "dims": {
+  "l": 4865,
+  "w": 1948,
+  "h": 1690,
+  "wb": 2890
+ },
+ "boot_l": 518,
+ "frunk_l": 0,
+ "ground_mm": 182,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "Sony, 12 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The warranty page was written for 2023 cars, so ask for the terms of a new one in writing. Some parts, such as the shock absorbers and the screen system, are covered for only three years.",
+ "sources": [
+  "https://www.drivearabia.com/carprices/uae/changan/changan-uni-k/2026/",
+  "https://www.zigwheels.ae/new-cars/changan/uni-k",
+  "https://www.bitauto.com/en-ae/changan/uni-k/config/",
+  "https://uae.icartea.com/en/newcars/changan/changan-uni-k/uni-k-limited-2026?source=1",
+  "https://uni-motors.ru/storage/model/booklet/uni/2025/%D0%9B%D0%B8%D1%81%D1%82%D0%BE%D0%B2%D0%BA%D0%B0%20UNI-%D0%9A%202025.pdf",
+  "https://www.dubicars.com/news/changan-uni-k-review-design-specs-features-other-details.html",
+  "https://web.archive.org/web/20260717081713/https://www.changan.ae/warranty"
+ ],
+ "variants": [
+  {
+   "name": "Limited",
+   "price": 129000,
+   "vat_incl": null,
+   "price_source": "https://uae.icartea.com/en/newcars/changan/changan-uni-k/uni-k-limited-2026?source=1",
+   "adds": [],
+   "note": "The only trim the dealer lists. It has 21-inch wheels, a panoramic roof, a 360 degree camera that records, and a driver's seat that remembers its position."
+  }
+ ],
+ "refs": {
+  "ground_mm": {
+   "url": "https://uni-motors.ru/storage/model/booklet/uni/2025/%D0%9B%D0%B8%D1%81%D1%82%D0%BE%D0%B2%D0%BA%D0%B0%20UNI-%D0%9A%202025.pdf"
+  },
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/changan/changan-uni-k/2026/",
+   "note": "The fuel figure comes from a listing site that does not name the test behind it."
+  },
+  "f.carplay": {
+   "url": "https://www.dubicars.com/news/changan-uni-k-review-design-specs-features-other-details.html",
+   "note": "Changan Kuwait lists Apple CarPlay, but the UAE brochure only mentions MirrorLink, so try your phone in the showroom."
+  },
+  "warranty": {
+   "url": "https://web.archive.org/web/20260717081713/https://www.changan.ae/warranty",
+   "note": "The steering and air conditioning compressor are covered for 5 years or 150,000 km, and the paint, shock absorbers and screen system for 3 years or 100,000 km."
+  }
+ },
+ "warranty": {
+  "years": 6,
+  "km": null,
+  "text": "6 years with unlimited km",
+  "unlimited": true
+ },
+ "summary": "A five-seat petrol SUV for buyers who want four-wheel drive, comfort and a long warranty. The cover runs six years with no distance limit. Two-year-old ones are advertised at about half the new price, and for AED 9,400 more the Geely Monjaro is quicker and has a five-star Chinese crash test.",
+ "good": [
+  "Six-year warranty with no distance limit",
+  "Four-wheel drive",
+  "Cooled front seats and Sony sound",
+  "About 750 km on a tank",
+  "Three service centres in the UAE"
+ ],
+ "bad": [
+  "Loses about half its value in two years",
+  "No crash test found",
+  "Apple CarPlay needs checking in the showroom",
+  "No head-up display",
+  "Third row not offered"
+ ]
+}

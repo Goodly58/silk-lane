@@ -1,0 +1,151 @@
+{
+ "id": "mg-one",
+ "brand": "mg",
+ "name": "MG ONE",
+ "url": "https://www.mg-uae.com/models/mg-one/",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2023-03",
+ "price_aed": {
+  "from": 70309,
+  "to": 89587,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.mg-uae.com/models/mg-one/",
+  "note": "The starting price is from the dealer, the dearer trims are from ZigWheels, and it is not stated whether VAT is included."
+ },
+ "trims": [
+  "Standard",
+  "Comfort",
+  "Luxury"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 55,
+ "fuel_l100": 7.1,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 168,
+ "torque_nm": 275,
+ "accel_0_100": 8.8,
+ "drive": "FWD",
+ "dims": {
+  "l": 4581,
+  "w": 1871,
+  "h": 1617,
+  "wb": 2670
+ },
+ "boot_l": 336,
+ "frunk_l": 0,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "4 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "An older regional brochure promises more power than the dealer's website. We use the website's lower 168 hp.",
+ "sources": [
+  "https://www.mg-uae.com/models/mg-one/",
+  "https://media-hub-prod.mgmotor.me/brochures/en/mg_one_brochure_english.pdf",
+  "https://www.mg-uae.com/compare/",
+  "https://www.zigwheels.ae/new-cars/mg/one",
+  "https://www.drivearabia.com/carprices/uae/mg/mg-one/2026/",
+  "https://autoscommunity.com/2023/03/24/mg-motor-and-inter-emirates-motors-introduce-the-mg-one/"
+ ],
+ "variants": [
+  {
+   "name": "Standard",
+   "price": 70309,
+   "vat_incl": null,
+   "price_source": "https://www.mg-uae.com/models/mg-one/",
+   "adds": [],
+   "note": "It has fabric seats, a reversing camera, cruise control and 18-inch alloy wheels, but no side airbags."
+  },
+  {
+   "name": "Comfort",
+   "price": 85547,
+   "vat_incl": null,
+   "price_source": "https://www.zigwheels.ae/new-cars/mg/one",
+   "f": {
+    "cam360": true,
+    "audio": "6 speakers"
+   },
+   "adds": [
+    "Front side airbags",
+    "360 degree camera",
+    "Two-zone air conditioning",
+    "Powered driver's seat",
+    "Two more speakers"
+   ],
+   "note": "It costs over AED 15,000 more than the Standard but still has no curtain airbags."
+  },
+  {
+   "name": "Luxury",
+   "price": 89587,
+   "vat_incl": null,
+   "price_source": "https://www.zigwheels.ae/new-cars/mg/one",
+   "f": {
+    "cam360": true,
+    "audio": "Arkamys, 6 speakers",
+    "pano_roof": true
+   },
+   "adds": [
+    "Curtain airbags",
+    "Adaptive cruise control",
+    "Blind-spot warning",
+    "Panoramic roof",
+    "Wireless phone charger",
+    "19-inch alloy wheels"
+   ],
+   "note": "For about AED 4,000 more than the Comfort, this is the one to buy."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/mg/mg-one/2026/",
+   "note": "MG in Chile gives a slightly higher 7.4 litres. MG's UAE site claims less but does not name the test."
+  }
+ },
+ "summary": "A compact petrol SUV for people who trust the MG name and mostly carry two or three passengers. It starts at AED 70,309, but the boot is small at 336 litres and we found no crash test. The JAC JS6 costs about the same, holds 490 litres and does better on crash safety, so look there first.",
+ "good": [
+  "Warranty of 6 years or 200,000 km",
+  "Rear air vents and remote start",
+  "Large 12.3-inch display",
+  "Five service centres in the UAE"
+ ],
+ "bad": [
+  "No crash test found",
+  "Boot of 336 litres, small for an SUV",
+  "No side airbags on the Standard",
+  "Curtain airbags only on the Luxury",
+  "Two-wheel drive only"
+ ]
+}

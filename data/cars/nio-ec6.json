@@ -1,0 +1,128 @@
+{
+ "id": "nio-ec6",
+ "brand": "nio",
+ "name": "NIO EC6",
+ "url": "https://www.nio.ae/en/models/ec6",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "discontinued",
+ "uae_launch": "2025-02",
+ "price_aed": {
+  "from": 239900,
+  "to": null,
+  "as_of": "2026-10",
+  "vat_incl": true,
+  "source": "https://www.nio.ae/en/models/ec6",
+  "note": "The starting price includes VAT and the battery, but NIO did not publish a price for the 100 kWh battery."
+ },
+ "trims": [
+  "75 kWh",
+  "100 kWh Long Range"
+ ],
+ "battery_kwh": [
+  75,
+  100
+ ],
+ "range_km": {
+  "value": 550,
+  "cycle": "NEDC"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 180,
+ "v800": false,
+ "ac_kw": 11,
+ "power_hp": 483,
+ "torque_nm": 700,
+ "accel_0_100": 4.4,
+ "drive": "AWD",
+ "dims": {
+  "l": 4849,
+  "w": 1995,
+  "h": 1697,
+  "wb": 2915
+ },
+ "boot_l": 594,
+ "frunk_l": null,
+ "ground_mm": 181,
+ "tow_kg": 1260,
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "No Euro NCAP/ANCAP test of EC6 found"
+ },
+ "f": {
+  "carplay": false,
+  "aa": false,
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": true,
+  "noa": false,
+  "v2l": null,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": true,
+  "heat_pump": null,
+  "audio": null,
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "It had gone from NIO's UAE website by December 2026 without an announcement, so any new one is leftover stock. The official range comes from an older, generous test and is for the 100 kWh battery.",
+ "sources": [
+  "https://www.nio.ae/en/models/ec6",
+  "https://www.nio.ae/en/news/launch-of-et5-ec6",
+  "https://en.wikipedia.org/wiki/Nio_EC6",
+  "https://cdn.sanity.io/files/lt8mlrnh/production/d4e2b0e2eac395b049f751b8fac03d56e4f73484.pdf",
+  "https://cdn.sanity.io/files/lt8mlrnh/production/c28d6c97343a0dbd2b750fb4f8a8b87dc34c1374.pdf"
+ ],
+ "refs": {
+  "ground_mm": {
+   "url": "https://cdn.sanity.io/files/lt8mlrnh/production/d4e2b0e2eac395b049f751b8fac03d56e4f73484.pdf",
+   "note": "The figure comes from NIO's 2025 UAE brochure."
+  },
+  "dc_kw": {
+   "url": "https://cdn.sanity.io/files/lt8mlrnh/production/d4e2b0e2eac395b049f751b8fac03d56e4f73484.pdf",
+   "note": "This is for the 100 kWh battery, while the 75 kWh one peaks at 170 kW."
+  },
+  "ac_kw": {
+   "url": "https://cdn.sanity.io/files/lt8mlrnh/production/d4e2b0e2eac395b049f751b8fac03d56e4f73484.pdf"
+  },
+  "f.carplay": {
+   "url": "https://cdn.sanity.io/files/lt8mlrnh/production/c28d6c97343a0dbd2b750fb4f8a8b87dc34c1374.pdf",
+   "note": "Neither the UAE manual nor the UAE brochure mentions phone mirroring, so we take it as missing."
+  },
+  "f.aa": {
+   "url": "https://cdn.sanity.io/files/lt8mlrnh/production/c28d6c97343a0dbd2b750fb4f8a8b87dc34c1374.pdf",
+   "note": "Neither the UAE manual nor the UAE brochure mentions phone mirroring, so we take it as missing."
+  },
+  "f.cam360": {
+   "url": "https://cdn.sanity.io/files/lt8mlrnh/production/d4e2b0e2eac395b049f751b8fac03d56e4f73484.pdf"
+  }
+ },
+ "summary": "A quick electric SUV with a sloping roof, for comfort lovers who can find one of the last cars. Massage seats, a head-up display and 483 hp are its main attractions. NIO has removed it from its UAE site, and the Zeekr 7X goes further in summer for less money.",
+ "good": [
+  "Reaches 100 km/h in 4.4 seconds",
+  "Cooled seats and massage seats",
+  "Boot of 594 litres, larger than average",
+  "Head-up display and camera view all round",
+  "Battery covered for 8 years or 160,000 km"
+ ],
+ "bad": [
+  "No longer on NIO's UAE website",
+  "CarPlay and Android Auto not mentioned in NIO's UAE papers",
+  "About 380 km in summer, less than its electric rivals",
+  "No crash test found",
+  "Likely to lose value quickly"
+ ]
+}

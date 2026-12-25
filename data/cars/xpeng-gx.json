@@ -1,0 +1,172 @@
+{
+ "id": "xpeng-gx",
+ "brand": "xpeng",
+ "name": "Xpeng GX",
+ "url": "https://www.xpeng.com/ae/gx.html",
+ "body": "SUV",
+ "size": "Full",
+ "powertrain": "EREV",
+ "seats": [
+  6
+ ],
+ "uae_status": "pre-order",
+ "uae_launch": "2026-11",
+ "price_aed": {
+  "from": 245000,
+  "to": 299000,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.xpeng.com/news/01a1e94d2fb8a1e838d68a02a21100a5",
+  "note": "Sources disagree on whether the Flagship's AED 299,000 includes VAT, so get the total in writing."
+ },
+ "trims": [
+  "Ultra (Chinese spec) AED 245,000",
+  "Flagship Edition (GCC spec) AED 299,000"
+ ],
+ "battery_kwh": [
+  63.3
+ ],
+ "range_km": {
+  "value": 310,
+  "cycle": "NEDC"
+ },
+ "ev_range_km": 310,
+ "ev_cycle": "NEDC",
+ "total_range_km": 1210,
+ "fuel_tank_l": 60,
+ "fuel_l100": 6.19,
+ "dc_kw": 350,
+ "v800": true,
+ "ac_kw": 7,
+ "power_hp": 496,
+ "torque_nm": 695,
+ "accel_0_100": 4.98,
+ "drive": "AWD",
+ "dims": {
+  "l": 5265,
+  "w": 1999,
+  "h": 1800,
+  "wb": 3115
+ },
+ "boot_l": 1748,
+ "frunk_l": null,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "No Euro NCAP/ANCAP/C-NCAP rating found (2026-12)"
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": true,
+  "lidar": false,
+  "noa": null,
+  "v2l": null,
+  "fridge": true,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": true,
+  "heat_pump": false,
+  "audio": "33 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": null
+ },
+ "note": "Expect higher petrol use than the 6.19 litres quoted at the launch. The UAE manual of the smaller G9L, which has the same engine and motors, says 7.8 litres.",
+ "sources": [
+  "https://www.xpeng.com/ae/gx.html",
+  "https://www.xpeng.com/news/01a1e94d2fb8a1e838d68a02a21100a5",
+  "https://www.dubicars.com/news/xpeng-gx-g9l-uae-launch-price-specs.html",
+  "https://www.dubicars.com/news/xpeng-gx-uae-preview-september-launch.html",
+  "https://www.dubicars.com/dubai/new/xpeng/gx",
+  "https://tbreak.com/xpeng-gx-g9l-uae-price/",
+  "https://www.drivearabia.com/carprices/uae/xpeng/xpeng-gx/2027/",
+  "https://data.carnewschina.com/database/xpeng/xpeng-gx/2026/params",
+  "https://ievchina.com/ai-mobility/xpeng-xngp-vs-tesla-fsd-v14-beijing-2026-test-results-comparison/",
+  "https://www.oto-drive.com/launches/xpeng-gx-global-preview",
+  "https://www.xpeng.com/model/GX",
+  "https://uae.yallamotor.com/new-cars/xpeng/gx"
+ ],
+ "added": "2026-12",
+ "variants": [
+  {
+   "name": "Ultra for China",
+   "price": 245000,
+   "price_source": "https://www.drivearabia.com/carprices/uae/xpeng/xpeng-gx/2027/",
+   "note": "The official dealer sells this car made for China, and it is not on Xpeng's UAE site. A dealer advert gives a warranty of 5 years or 120,000 km, and stock may be limited.",
+   "adds": []
+  },
+  {
+   "name": "Flagship for the Gulf",
+   "price": 299000,
+   "price_source": "https://www.xpeng.com/news/01a1e94d2fb8a1e838d68a02a21100a5",
+   "adds": [
+    "Built to Gulf specification",
+    "All driver assistance offered in the UAE",
+    "Full UAE warranty"
+   ],
+   "note": "A car site expects the first deliveries in January 2027.",
+   "vat_incl": "unclear"
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.dubicars.com/news/xpeng-gx-g9l-uae-launch-price-specs.html",
+   "note": "This was quoted at the UAE launch, but other sources give 6.79 to 7.8 litres, so expect more."
+  },
+  "ac_kw": {
+   "url": "https://www.oto-drive.com/launches/xpeng-gx-global-preview",
+   "note": "A car site reported 7 kW from the UAE preview."
+  },
+  "f.carplay": {
+   "url": "https://www.xpeng.com/model/GX",
+   "note": "Xpeng's global page lists it."
+  },
+  "f.aa": {
+   "url": "https://www.xpeng.com/model/GX",
+   "note": "Xpeng's global page lists it."
+  },
+  "f.cam360": {
+   "url": "https://uae.yallamotor.com/new-cars/xpeng/gx",
+   "note": "A UAE car site lists it too."
+  },
+  "price_vat": {
+   "url": "https://www.dubicars.com/news/xpeng-gx-uae-preview-september-launch.html",
+   "note": "One UAE car site wrote that VAT comes on top, while three others say it is included."
+  },
+  "boot_l_third": {
+   "url": "https://www.xpeng.com/model/GX",
+   "note": "This is the space behind the third row."
+  },
+  "dc_kw": {
+   "url": "https://www.oto-drive.com/launches/xpeng-gx-global-preview",
+   "note": "A UAE car site also gives 350 kW."
+  },
+  "boot_l": {
+   "url": "https://www.xpeng.com/model/GX",
+   "note": "This is the space behind the second row."
+  }
+ },
+ "boot_l_third": 673,
+ "summary": "A very large six-seat SUV for families who want electric driving every day and a petrol engine for long trips. It offers about 210 km on electricity in summer and a huge boot. The cheaper Ultra is made for China and has some driver assistance switched off, so choose carefully.",
+ "good": [
+  "About 210 km on electricity in summer",
+  "Boot of 673 litres with all seats in use",
+  "Rear wheels steer for tight turns",
+  "Air suspension, fridge and large rear screen",
+  "Reaches 100 km/h in 4.98 seconds"
+ ],
+ "bad": [
+  "No crash test found",
+  "Some driver assistance disabled on the Ultra",
+  "Flagship on pre-order, deliveries expected in January 2027",
+  "Likely to lose value quickly",
+  "Unclear whether prices include VAT"
+ ]
+}

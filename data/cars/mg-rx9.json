@@ -1,0 +1,160 @@
+{
+ "id": "mg-rx9",
+ "brand": "mg",
+ "name": "MG RX9",
+ "url": "https://www.mg-uae.com/models/mg-rx9/",
+ "body": "SUV",
+ "size": "Large",
+ "powertrain": "ICE",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-12",
+ "price_aed": {
+  "from": 115530,
+  "to": 120189,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.mg-uae.com/models/mg-rx9/",
+  "note": "The Comfort price is from the dealer, the Luxury price is from ZigWheels, and it is not stated whether VAT is included."
+ },
+ "trims": [
+  "2.0T Comfort 4WD",
+  "2.0T Luxury 4WD"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 70,
+ "fuel_l100": 9.0,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 204,
+ "torque_nm": 350,
+ "accel_0_100": 9,
+ "drive": "AWD",
+ "dims": {
+  "l": 4983,
+  "w": 1967,
+  "h": 1786,
+  "wb": 2915
+ },
+ "boot_l": 517,
+ "frunk_l": 0,
+ "ground_mm": 180,
+ "tow_kg": null,
+ "ncap": {
+  "body": "ANCAP",
+  "stars": 5,
+  "year": 2025,
+  "note": "Tested as the MG QS (Australian name of the RX9), all petrol variants. AEB, lane support and a centre airbag are standard there; in the UAE curtain airbags are on Comfort and Luxury, AEB only on Luxury.",
+  "tested": "Tested in Australia, where the car is called QS. Here only the Luxury has automatic emergency braking."
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "8 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "This car is sold in Australia as the MG QS, and that is the name on the crash test. UAE cars can have different safety equipment. An older sheet also lists a two-wheel-drive trim, so check the model year.",
+ "sources": [
+  "https://www.mg-uae.com/models/mg-rx9/",
+  "https://media-hub-prod.mgmotor.me/brochures/en/mg_rx9_brochure_en_v6.pdf",
+  "https://www.mg-uae.com/compare/",
+  "https://www.mg-uae.com/lp/own-your-role",
+  "https://www.zawya.com/en/press-release/companies-news/mg-motor-introduces-its-upgraded-2027-suv-family-to-the-middle-east-2339038",
+  "https://www.zigwheels.ae/car-feature-stories/2025-mg-rx9-features-explained",
+  "https://www.drivearabia.com/carprices/uae/mg/mg-rx9/2026/",
+  "https://www.zigwheels.ae/new-cars/mg/rx9",
+  "https://en.wikipedia.org/wiki/MG_RX9",
+  "https://www.euroncap.com/assessments/1203/",
+  "https://mgmotor.com.au/brochures/MG_QS_2026.pdf",
+  "https://www.ancap.com.au/safety-ratings/mg/qs/a7dcc6"
+ ],
+ "variants": [
+  {
+   "name": "2.0T Comfort 4WD",
+   "price": 115530,
+   "vat_incl": null,
+   "price_source": "https://www.mg-uae.com/models/mg-rx9/",
+   "adds": [],
+   "note": "It already has a panoramic roof, a 360 degree camera, a powered tailgate and 21-inch wheels."
+  },
+  {
+   "name": "2.0T Luxury 4WD",
+   "price": 120189,
+   "vat_incl": null,
+   "price_source": "https://www.zigwheels.ae/new-cars/mg/rx9",
+   "f": {
+    "vent_seats": true,
+    "massage": true,
+    "audio": "Bose, 12 speakers"
+   },
+   "adds": [
+    "Automatic emergency braking",
+    "Adaptive cruise control",
+    "Blind-spot warning",
+    "Cooled seats with massage",
+    "Leather seats",
+    "Bose sound system"
+   ],
+   "note": "The massage seats belong to the 2027 car, so check that an earlier one in stock has them."
+  }
+ ],
+ "refs": {
+  "ground_mm": {
+   "url": "https://mgmotor.com.au/brochures/MG_QS_2026.pdf",
+   "note": "This is from the Australian figures, where the same car is called the MG QS."
+  },
+  "ncap": {
+   "url": "https://www.ancap.com.au/safety-ratings/mg/qs/a7dcc6",
+   "note": "The rating is for the Australian car, and UAE equipment differs by trim."
+  },
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/mg/mg-rx9/2026/",
+   "note": "Australia gives a similar 8.8 litres. MG's UAE site claims much less but does not name the test."
+  },
+  "boot_l": {
+   "url": "https://mgmotor.com.au/brochures/MG_QS_2026.pdf"
+  },
+  "boot_l_third": {
+   "url": "https://mgmotor.com.au/brochures/MG_QS_2026.pdf"
+  }
+ },
+ "boot_l_third": 203,
+ "summary": "A seven-seat petrol SUV with four-wheel drive, for families who want space and a safe car around AED 120,000. It has five stars in the Australian crash test and a warranty of 6 years or 200,000 km. Buy the Luxury, because the cheaper Comfort leaves out automatic emergency braking and costs only AED 4,659 less.",
+ "good": [
+  "Five stars in the 2025 Australian crash test",
+  "Seven seats and four-wheel drive on both trims",
+  "Warranty of 6 years or 200,000 km",
+  "Three-zone air conditioning",
+  "Cooled and massage seats on the Luxury"
+ ],
+ "bad": [
+  "Automatic emergency braking only on the Luxury",
+  "Thirsty, about 9 litres per 100 km",
+  "Only 203 litres of boot with seven aboard",
+  "Slow, 9 seconds to 100 km/h",
+  "No low-range gears listed for serious off-roading"
+ ]
+}

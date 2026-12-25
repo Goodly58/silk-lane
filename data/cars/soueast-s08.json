@@ -1,0 +1,122 @@
+{
+ "id": "soueast-s08",
+ "brand": "soueast",
+ "name": "Soueast S08 (petrol)",
+ "url": "https://soueastuae.com/s08",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-08",
+ "price_aed": {
+  "from": 99900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": false,
+  "source": "https://www.drivearabia.com/carprices/uae/soueast/soueast-s08/2027/",
+  "note": "This is a starting price from a UAE car site for the 2027 model year. At the launch in August 2026 VAT came on top, so we added it."
+ },
+ "trims": [
+  "Luxury"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 70,
+ "fuel_l100": 7.8,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 251,
+ "torque_nm": 390,
+ "accel_0_100": 8,
+ "drive": "FWD",
+ "dims": {
+  "l": 4810,
+  "w": 1930,
+  "h": 1705,
+  "wb": 2820
+ },
+ "boot_l": null,
+ "frunk_l": null,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "12 speakers, including a subwoofer",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The brochure gives an eight-speed automatic gearbox, but a UAE car site that quotes 8 seconds to 100 km/h lists a different one. Boot size with the third row folded is unclear, so look at it yourself.",
+ "sources": [
+  "https://soueastuae.com/s08",
+  "https://soueastuae.com/front-asset/brochure/S08-Luxury.pdf",
+  "https://www.khaleejtimes.com/kt-network/soueast-uae-launches-s08-luxury-following-the-success-of-the-flagship-s08dm",
+  "https://www.drivearabia.com/carprices/uae/soueast/soueast-s08/2027/",
+  "https://www.soueast-motor.com/s08/",
+  "https://www.cars24.ae/news/en/car-news/soueast-s08-luxury-seven-seater-suv-launched-in-the-uae-price-specs/",
+  "https://carsizecomparison.com/en/soueast-s08-2026-suv/side"
+ ],
+ "variants": [
+  {
+   "name": "Luxury",
+   "price": 99900,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/soueast/soueast-s08/2027/",
+   "f": {},
+   "adds": [],
+   "note": "This is the only trim. It has a 2.0-litre turbo engine and a third row that adjusts electrically."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.soueast-motor.com/s08/",
+   "note": "This comes from Soueast's global site for the same engine and gearbox, while a UAE car site says 8.1 litres."
+  },
+  "price_vat": {
+   "url": "https://www.cars24.ae/news/en/car-news/soueast-s08-luxury-seven-seater-suv-launched-in-the-uae-price-specs/"
+  },
+  "boot_l_third": {
+   "url": "https://carsizecomparison.com/en/soueast-s08-2026-suv/side",
+   "note": "This figure is quoted for the plug-in S08 DM, which has the same body."
+  }
+ },
+ "boot_l_third": 94,
+ "summary": "A comfortable seven-seat petrol SUV for families who care more about cabin luxuries than luggage space. Massage seats and adjustable suspension are rare treats at about AED 105,000. The boot shrinks to 94 litres with everyone aboard, and the Chery Tiggo 8 has five crash test stars for AED 113,900.",
+ "good": [
+  "Massage and cooled front seats",
+  "Suspension that adapts to the road",
+  "Sound system with 12 speakers",
+  "About 760 km on a tank",
+  "Costs less than its closest seven-seat rivals"
+ ],
+ "bad": [
+  "Only 94 litres of boot with seven aboard",
+  "No crash test found",
+  "Two-wheel drive only",
+  "Only two service centres confirmed in the UAE"
+ ]
+}

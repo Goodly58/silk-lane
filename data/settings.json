@@ -1,0 +1,15 @@
+{
+  "checked": "2026-12-23",
+  "costs": {
+    "homeTariff": 0.38,
+    "homeTariffNote": "Dubai homes pay about AED 0.30 to 0.46 a unit, with VAT and the fuel surcharge (DEWA). A home charging meter in Abu Dhabi costs AED 0.30 a unit.",
+    "publicTariff": 1.26,
+    "publicTariffNote": "The lowest price UAE law allows for fast charging: AED 1.20 a unit plus VAT. Slow public chargers start at about AED 0.74 with VAT. Some networks ask more.",
+    "petrol": 3.16,
+    "petrolNote": "Special 95 in December 2026. Super 98 is AED 3.28. The price changes every month: in October it was AED 4.28.",
+    "diesel": 4.24,
+    "dieselNote": "Diesel in December 2026. The price changes every month: in November it was AED 4.75.",
+    "insPct": 4.25,
+    "insNote": "Shory, a UAE insurance site, says to budget 4% to 4.5% for a Chinese car. It also says real prices run from 1.25%, so many people pay less. Put in your own quote."
+  }
+}

@@ -1,0 +1,141 @@
+{
+ "id": "hongqi-h6",
+ "brand": "hongqi",
+ "name": "Hongqi H6",
+ "url": "https://www.hongqi-ae.com/en/car/h6",
+ "body": "Sedan",
+ "size": "Large",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-03",
+ "price_aed": {
+  "from": 115900,
+  "to": 129900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.hongqi-ae.com/en/car/h6",
+  "note": "These are Hongqi's UAE prices for the 2026 model, with VAT."
+ },
+ "trims": [
+  "2.0T Luxury",
+  "2.0T Flagship"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 58,
+ "fuel_l100": 6.6,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 248,
+ "torque_nm": 380,
+ "accel_0_100": 7,
+ "drive": "FWD",
+ "dims": {
+  "l": 4991,
+  "w": 1880,
+  "h": 1452,
+  "wb": 2920
+ },
+ "boot_l": 500,
+ "frunk_l": 0,
+ "ground_mm": 140,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": null,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "Dynaudio, 8 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The boot, fuel tank and ground clearance figures come from cars sold abroad. Hongqi's price cards promise 5.58 litres per 100 km, but its full UAE table says 6.6.",
+ "sources": [
+  "https://www.hongqi-ae.com/en/car/h6",
+  "https://www.hongqi-ae.com/assets/h6/H6-catalogue-UAE-EN-v3.pdf",
+  "https://www.aetoswire.com/en/news/hongqi20032025",
+  "https://www.bitauto.com/global/hongqi/h6-1180/config/",
+  "https://www.hongqi-ae.com/en/warranty"
+ ],
+ "variants": [
+  {
+   "name": "2.0T Luxury",
+   "price": 115900,
+   "vat_incl": true,
+   "price_source": "https://www.hongqi-ae.com/en/car/h6",
+   "f": {},
+   "adds": [],
+   "note": "It has an eight-speed automatic and a plain reversing camera. Apple CarPlay and Android Auto need a cable."
+  },
+  {
+   "name": "2.0T Flagship",
+   "price": 129900,
+   "vat_incl": true,
+   "price_source": "https://www.hongqi-ae.com/en/car/h6",
+   "f": {
+    "hud": true,
+    "massage": true,
+    "cam360": true,
+    "audio": "Dynaudio, 12 speakers"
+   },
+   "adds": [
+    "Head-up display",
+    "360 degree camera",
+    "Massage for the driver",
+    "12 speakers instead of 8"
+   ]
+  }
+ ],
+ "warranty": {
+  "years": 7,
+  "km": null,
+  "text": "7 years with unlimited km",
+  "unlimited": true
+ },
+ "warranty_battery": {
+  "years": null,
+  "km": null,
+  "text": ""
+ },
+ "refs": {
+  "warranty": {
+   "url": "https://www.hongqi-ae.com/en/warranty"
+  }
+ },
+ "summary": "A long petrol sedan with a sloping tailgate, for someone who wants comfort more than a safe resale price. Cooled front seats come on both trims and the boot holds 500 litres. The MG 7 costs less than the Flagship and has five stars in the Australian crash test, while we found no test of the H6.",
+ "good": [
+  "Boot of 500 litres that opens like a hatchback",
+  "About 750 km on a tank",
+  "Cooled front seats on both trims",
+  "Dynaudio sound on both trims",
+  "Warranty of 7 years with no km limit"
+ ],
+ "bad": [
+  "Only one service centre, in Abu Dhabi",
+  "No crash test found",
+  "Hongqi cars lose value fast",
+  "No 360 degree camera on the Luxury",
+  "No Arabic menus or updates over the air"
+ ]
+}

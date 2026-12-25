@@ -1,0 +1,121 @@
+{
+ "id": "icaur",
+ "name": "iCAUR",
+ "group": "Chery, a carmaker listed in Hong Kong and backed by state investors from the city of Wuhu and Anhui province",
+ "ownership": "mixed",
+ "founded": 2023,
+ "global_sales_2025": 96989,
+ "sales_2026_ytd": "It sold 99,800 cars from January to November 2026, 10.3% more than a year earlier. This includes China, where the brand is called iCAR.",
+ "countries": 40,
+ "markets_note": "Chery started the brand in China in 2023 as iCAR, and brought in the name iCAUR for other countries in 2025. The brand says it sells in more than 40 markets.",
+ "financial_health": [
+  "2026-12: The brand sold 12,536 cars in November, 9.7% more than a year earlier.",
+  "2026-10: Its owner, Chery, made a profit of 14.60 billion yuan in the first nine months, on revenue of 241.23 billion yuan.",
+  "2026-10: The part of Chery's nine-month profit that belongs to its shareholders fell from 14.37 billion to 13.96 billion yuan.",
+  "2026-01: Chery Holding, the whole group, sold 2,806,393 vehicles in 2025, 7.8% more than in 2024."
+ ],
+ "exit_risk": 2,
+ "exit_risk_why": [
+  "Its owner, Chery, makes a profit.",
+  "Three dealers sell it here, each in its own part of the UAE.",
+  "It had six showrooms by late 2026.",
+  "This is its first year in the UAE, and it sells only a few models."
+ ],
+ "uae": {
+  "distributor": "Omeir Bin Youssef Group in Abu Dhabi and Al Ain, Autorun in Dubai, and Galadari in Sharjah and the northern emirates.",
+  "since": "2026-02",
+  "showrooms": 6,
+  "service_centres": 5,
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ras Al Khaimah"
+  ],
+  "warranty_vehicle": {
+   "years": 6,
+   "km": 200000,
+   "text": "6 years or 200,000 km, whichever comes first. The longer cover of 10 years or 1 million km is for the range-extender engine only.",
+   "headline": {
+    "years": 10,
+    "km": 1000000,
+    "covers": "the range-extender engine"
+   }
+  },
+  "warranty_battery": {
+   "years": 8,
+   "km": 200000,
+   "text": "8 years or 200,000 km on the battery, the electric motor and its electronics."
+  },
+  "service_plan": "Some offers include servicing for up to 5 years or 100,000 km. The cars can be serviced in five cities, including Al Ain.",
+  "roadside": "The year-end offer of December 2026 includes 5 years of roadside help.",
+  "home_charger": null,
+  "offers": "The December 2026 offer includes registration and window tinting, plus a choice of insurance with servicing, 0% finance for five years, or shorter finance with servicing. Terms differ by model, and the page gives no end date.",
+  "ota_updates": "unknown",
+  "ota_note": "The UAE site sends owners to a service centre for software updates. We could not confirm whether any updates arrive over the air.",
+  "carplay": "yes",
+  "android_auto": "yes",
+  "arabic_ui": "yes",
+  "app": "The UAE spec sheets list remote control from a phone app on some models.",
+  "website": "https://www.icauruae.com/"
+ },
+ "resale_evidence": [
+  "2026-12: A 2026 V27 Flagship with 10,500 km was advertised on Dubizzle at AED 134,900, about 21% below the new price of AED 169,999.",
+  "One asking price says little about how much these cars usually lose.",
+  "The V25 only went on sale in November 2026, so there are hardly any used ones to compare yet."
+ ],
+ "reliability_evidence": [
+  "UAE sales started in February 2026, so nobody has years of experience with these cars in the Gulf.",
+  "The electric drive is covered for 8 years or 200,000 km, but a warranty does not show how often a car breaks down."
+ ],
+ "pros": [
+  "Battery and motor covered for eight years",
+  "Dealers in several parts of the UAE",
+  "Wireless CarPlay and Android Auto",
+  "Every model has a petrol generator for long trips"
+ ],
+ "cons": [
+  "Too few used cars to judge resale",
+  "No long track record in the Gulf",
+  "Electric range figures differ between sources",
+  "The petrol generator still needs servicing"
+ ],
+ "sources": [
+  "https://www.icauruae.com/",
+  "https://www.icauruae.com/faqs/",
+  "https://www.icauruae.com/warranty/",
+  "https://www.icauruae.com/blogs/icaur-service-and-after-sales/",
+  "https://www.icauruae.com/find-a-dealer/",
+  "https://www.icauruae.com/offers/end-of-year-offer/",
+  "https://www.icauruae.com/offers/icaur-v25-offer/",
+  "https://www.icauruae.com/blogs/DXB-PR/",
+  "https://www.icauruae.com/blogs/icaur-marinamall-new-showroom-opening-abudhabi/",
+  "https://icaurgaladari.com/blogs/sharjah-showroom-opening",
+  "https://www.icaurgaladari.com/locations/",
+  "https://icaurdubai.ae/en/showrooms/",
+  "https://icaurdubai.ae/en/financing-calculator/",
+  "https://ae.linkedin.com/in/adnan-dalvi-ba434360",
+  "https://www.icaurglobal.com/global/newsDetail/159/",
+  "https://www.icaur.com.my/news-and-events/born-global-i-caur-celebrates-debut-at-shanghai-autoshow-2025",
+  "https://cnevpost.com/2024/02/29/chery-new-icar-launches-1st-model-03/",
+  "https://www.globenewswire.com/news-release/2026/10/21/3385089/0/en/from-future-classic-design-to-a-global-customization-community-icaur-global-brand-launch-interprets-classic-never-fades.html",
+  "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1201/2026120103691.pdf",
+  "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103000538.pdf",
+  "https://autonews.gasgoo.com/articles/market-industry/2008487816202076160",
+  "https://www.cheryholding.com/article/1085.html",
+  "https://cnevpost.com/2025/09/25/chery-goes-public-hong-kong/",
+  "https://dubai.dubizzle.com/motors/used-cars/icaur/v27/s/year/2026/",
+  "https://icaurdubai.ae/wp-content/uploads/2026/11/03T-Brochure.pdf",
+  "https://icaurdubai.ae/wp-content/uploads/2026/11/V27-Brochure.pdf"
+ ],
+ "calib": {
+  "flagship": "icaur-v27",
+  "group_short": "Chery, state-backed and listed in Hong Kong",
+  "dealer_short": "Omeir Bin Youssef, Autorun and Galadari",
+  "resale": 3.5,
+  "resale_why": "One V27 Flagship was advertised about 21% below new, and the brand has sold cars here for less than a year.",
+  "reliability": 5.0,
+  "reliability_why": "The battery and electric drive have long cover, but too few km have been driven here to score it above similar brands.",
+  "bottom_line": "The iCAUR range suits drivers who want an electric drive with a petrol generator for long trips. Check the battery size and warranty of your exact trim, especially on the V25."
+ }
+}

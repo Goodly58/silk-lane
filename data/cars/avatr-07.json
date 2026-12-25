@@ -1,0 +1,181 @@
+{
+ "id": "avatr-07",
+ "brand": "avatr",
+ "name": "Avatr 07",
+ "url": "https://avatruae.com/models/avatr-07/",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "EREV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-02",
+ "price_aed": {
+  "from": 180000,
+  "to": 205000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://avatruae.com/avatr-07-price-dubai-features-specs-ownership-guide/",
+  "note": "These are the dealer's prices, but the dealer does not say if VAT is included."
+ },
+ "trims": [
+  "Premium RWD - AED 180k",
+  "Performance AWD - AED 205k"
+ ],
+ "battery_kwh": [
+  39.05
+ ],
+ "range_km": {
+  "value": 932,
+  "cycle": "NEDC"
+ },
+ "ev_range_km": 230,
+ "total_range_km": 932,
+ "fuel_tank_l": 45,
+ "fuel_l100": 6.08,
+ "dc_kw": null,
+ "v800": null,
+ "ac_kw": 7,
+ "power_hp": 500,
+ "torque_nm": 595,
+ "accel_0_100": 5.5,
+ "drive": "RWD/AWD",
+ "dims": {
+  "l": 4825,
+  "w": 1980,
+  "h": 1610,
+  "wb": 2940
+ },
+ "boot_l": 500,
+ "frunk_l": null,
+ "ground_mm": 160,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2025,
+  "note": "90.2%; tested 07 BEV Max RWD, not the EREV",
+  "tested": "China tested the electric Avatr 07, not the one with a petrol generator sold here.",
+  "other": true
+ },
+ "f": {
+  "carplay": "dealer-listed",
+  "aa": "dealer-listed",
+  "hud": false,
+  "massage": null,
+  "vent_seats": true,
+  "air_susp": null,
+  "lidar": false,
+  "noa": false,
+  "v2l": null,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": true,
+  "heat_pump": false,
+  "audio": "Pioneer or Meridian, depending on the trim",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": null
+ },
+ "note": "Only the range extender is sold here. China also has a larger battery and an electric one, and the crash test was done on the electric one. Check that a review is about this car.",
+ "sources": [
+  "https://avatruae.com/models/avatr-07/",
+  "https://avatruae.com/avatr-07-specs-battery-range-performance-dimensions/",
+  "https://avatruae.com/avatr-07-price-dubai-features-specs-ownership-guide/",
+  "https://avatruae.com/avatr-07-ownership/",
+  "https://data.carnewschina.com/database/avatr/avita-07/2024/params",
+  "https://en.wikipedia.org/wiki/Avatr_07",
+  "https://www.autohome.com.cn/config/spec/68292.html",
+  "https://www.drom.ru/catalog/avatr/07/520110/"
+ ],
+ "variants": [
+  {
+   "name": "Luxury",
+   "price": 180000,
+   "price_source": "https://avatruae.com/wp-content/uploads/2026/11/07.pdf",
+   "battery_kwh": 39.05,
+   "range_km": {
+    "value": 932,
+    "cycle": "NEDC"
+   },
+   "ev_range_km": 230,
+   "ev_cycle": "CLTC",
+   "total_range_km": 932,
+   "power_hp": 310,
+   "torque_nm": 333,
+   "accel_0_100": 7.1,
+   "drive": "RWD",
+   "f": {
+    "carplay": true,
+    "aa": true,
+    "massage": false,
+    "air_susp": false,
+    "audio": "Pioneer, 16 speakers",
+    "awd": false
+   },
+   "note": "The brochure gives only the total range. The electric range is the Chinese figure.",
+   "adds": []
+  },
+  {
+   "name": "Performance",
+   "price": 205000,
+   "price_source": "https://avatruae.com/wp-content/uploads/2026/11/07.pdf",
+   "battery_kwh": 39.05,
+   "range_km": {
+    "value": 900,
+    "cycle": "NEDC"
+   },
+   "ev_range_km": 220,
+   "ev_cycle": "CLTC",
+   "total_range_km": 900,
+   "power_hp": 500,
+   "torque_nm": 595,
+   "accel_0_100": 5.5,
+   "drive": "AWD",
+   "f": {
+    "carplay": true,
+    "aa": true,
+    "massage": true,
+    "air_susp": true,
+    "audio": "Meridian, 25 speakers",
+    "awd": true
+   },
+   "adds": [
+    "Four-wheel drive and 500 hp",
+    "Air suspension",
+    "Reclining massage seats",
+    "Better sound system",
+    "Fragrance dispenser"
+   ],
+   "note": "Digital side mirrors cost AED 4,500 extra.",
+   "fuel_l100": 6.37
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.autohome.com.cn/config/spec/68292.html",
+   "note": "Chinese test with an empty battery, for the Luxury. The Performance is rated at 6.4 litres."
+  },
+  "ground_mm": {
+   "url": "https://www.drom.ru/catalog/avatr/07/520110/",
+   "note": "From a Russian catalogue for the four-wheel-drive car, as no official figure exists for the car sold here."
+  }
+ },
+ "summary": "A stylish five-seat SUV for people who drive a lot, running on electricity with a petrol generator as backup. The car is covered for five years with no distance limit, and it scored five stars in China. Worry about the brand first, because it has one service centre and may not stay in the UAE.",
+ "good": [
+  "About 140 km on electricity in summer",
+  "Five years of cover with no distance limit",
+  "Five stars in the Chinese crash test, 2025",
+  "Apple CarPlay and Android Auto",
+  "Cooled seats and a rear screen on both trims"
+ ],
+ "bad": [
+  "The brand may not last here",
+  "Only one service centre in the UAE",
+  "Slower than most similar SUVs in Luxury trim",
+  "Fast charging speed not known",
+  "Likely to lose value quickly"
+ ]
+}

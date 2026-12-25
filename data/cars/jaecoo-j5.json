@@ -1,0 +1,170 @@
+{
+ "id": "jaecoo-j5",
+ "brand": "omoda-jaecoo",
+ "name": "Jaecoo J5",
+ "url": "https://omodajaecoo-dubai.ae/en/product/jaecoo/j5/",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-08",
+ "price_aed": {
+  "from": 64900,
+  "to": 84900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://omodajaecoo-dubai.ae/en/product/jaecoo/j5/",
+  "note": "These are the Dubai dealer's prices and do not include the extra charge for special paint."
+ },
+ "trims": [
+  "Urban",
+  "Luxury",
+  "Elite"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 51,
+ "fuel_l100": 7,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 156,
+ "torque_nm": 230,
+ "accel_0_100": 9.5,
+ "drive": "FWD",
+ "dims": {
+  "l": 4380,
+  "w": 1860,
+  "h": 1650,
+  "wb": 2620
+ },
+ "boot_l": 480,
+ "frunk_l": 0,
+ "ground_mm": 161,
+ "tow_kg": null,
+ "ncap": {
+  "body": null,
+  "stars": null,
+  "year": null,
+  "note": "Not counted: Euro NCAP 5★ 2026 exists, but it was for the European EV; the UAE petrol car has four airbags and different equipment."
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "4 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "All three trims share the same 1.5-litre turbo engine and automatic gearbox. The acceleration time is an estimate from the car site DriveArabia. The five stars from Euro NCAP are for the electric J5 sold in Europe, which has different equipment.",
+ "sources": [
+  "https://omodajaecoo-dubai.ae/en/product/jaecoo/j5/",
+  "https://omodajaecoo-dubai.ae/en/catalogs/jaecoo/j5/",
+  "https://omodajaecoo-dubai.ae/wp-content/themes/hello-elementor-child/assets/js/product-calculator.js",
+  "https://omodajaecoo-auh.com/jaecoo-j5/",
+  "https://www.drivearabia.com/carprices/uae/jaecoo/jaecoo-j5/2027/",
+  "https://gulfnews.com/business/corporate-news/jaecoo-j5-makes-stylish-uae-debut-at-dubai-launch-event-1.500234563",
+  "https://www.euroncap.com/assessments/1279/",
+  "https://omodajaecoo-dubai.ae/en/terms-and-conditions/",
+  "https://www.omodajaecoo.cl/wp-content/uploads/2025/07/FICHA-TECNICA-J5_26.07.pdf"
+ ],
+ "variants": [
+  {
+   "name": "Urban",
+   "price": 64900,
+   "vat_incl": null,
+   "price_source": "https://omodajaecoo-dubai.ae/en/product/jaecoo/j5/",
+   "f": {},
+   "adds": [],
+   "note": "It has cloth seats, four airbags, 17-inch wheels and a reversing camera."
+  },
+  {
+   "name": "Luxury",
+   "price": 73900,
+   "vat_incl": null,
+   "price_source": "https://omodajaecoo-dubai.ae/en/product/jaecoo/j5/",
+   "f": {
+    "vent_seats": true,
+    "audio": "6 speakers"
+   },
+   "adds": [
+    "Cooled leather seats",
+    "Six airbags instead of four",
+    "Two-zone climate control",
+    "13.2-inch screen",
+    "50 W wireless phone charger",
+    "18-inch wheels"
+   ],
+   "note": "It is in the dealer's catalogue but missing from its price calculator, so ask if it is in stock.",
+   "ground_mm": 175
+  },
+  {
+   "name": "Elite",
+   "price": 84900,
+   "vat_incl": null,
+   "price_source": "https://omodajaecoo-dubai.ae/en/product/jaecoo/j5/",
+   "f": {
+    "vent_seats": true,
+    "pano_roof": true,
+    "cam360": true,
+    "audio": "Sony, 8 speakers"
+   },
+   "adds": [
+    "Surround camera",
+    "Fixed panoramic glass roof",
+    "Adaptive cruise control",
+    "Electric tailgate",
+    "Electric front seats",
+    "Front parking sensors"
+   ],
+   "note": "Two-tone paint costs AED 2,000 more.",
+   "ground_mm": 175
+  }
+ ],
+ "refs": {
+  "price_vat": {
+   "url": "https://omodajaecoo-dubai.ae/en/terms-and-conditions/",
+   "note": "The price comes from the website of AutoRun, the Dubai dealer."
+  },
+  "ground_mm": {
+   "url": "https://www.omodajaecoo.cl/wp-content/uploads/2025/07/FICHA-TECNICA-J5_26.07.pdf",
+   "note": "This comes from the official sheet for Chile and fits the Urban on 17-inch wheels, as no UAE figure is published."
+  }
+ },
+ "summary": "A small petrol SUV for city drivers who want a low price and can live with modest power. The Luxury brings leather and cooled seats for AED 73,900. No crash test of the petrol car was found, and the MG ZS is the safer pick at about the price of the Elite.",
+ "good": [
+  "Starts at AED 64,900",
+  "Boot of 480 litres, more than most close rivals",
+  "Cooled leather seats from the Luxury trim",
+  "Elite adds a panoramic roof and surround camera",
+  "Voice control works in Arabic"
+ ],
+ "bad": [
+  "No crash test found",
+  "Urban has four airbags and no automatic emergency braking",
+  "Only 156 hp, about 9.5 seconds to 100 km/h",
+  "No four-wheel drive on any trim",
+  "No used prices yet to judge resale"
+ ]
+}

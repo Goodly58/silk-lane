@@ -1,0 +1,165 @@
+{
+ "id": "im-ls9",
+ "brand": "im",
+ "name": "IM LS9",
+ "url": "https://www.immotorsuae.com/im-ls9/",
+ "body": "SUV",
+ "size": "Full",
+ "powertrain": "EREV",
+ "seats": [
+  6
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-02",
+ "price_aed": {
+  "from": 260000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.immotorsuae.com/im-ls9-specs-battery-performance-dimensions-range/",
+  "note": "The dealer now gives the price only on request. This figure comes from an October 2026 post, and VAT is not mentioned."
+ },
+ "trims": [
+  "66 kWh AWD (UAE brochure)"
+ ],
+ "battery_kwh": [
+  66
+ ],
+ "range_km": {
+  "value": 402,
+  "cycle": "CLTC"
+ },
+ "ev_range_km": 402,
+ "ev_cycle": "CLTC",
+ "total_range_km": 1500,
+ "fuel_tank_l": 60,
+ "fuel_l100": 6.5,
+ "dc_kw": "~170",
+ "v800": true,
+ "ac_kw": null,
+ "power_hp": 523,
+ "torque_nm": 670,
+ "accel_0_100": 4.9,
+ "drive": "AWD",
+ "dims": {
+  "l": 5279,
+  "w": 2000,
+  "h": 1806,
+  "wb": 3160
+ },
+ "boot_l": 1030,
+ "frunk_l": null,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2026,
+  "note": "92.2%, 2024 protocol; tested as the 52 Ultra (China car)",
+  "tested": "China tested its own car with a smaller battery."
+ },
+ "f": {
+  "carplay": true,
+  "aa": null,
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": true,
+  "lidar": true,
+  "noa": null,
+  "v2l": true,
+  "fridge": true,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": true,
+  "heat_pump": null,
+  "audio": "Bang & Olufsen, 25 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": null
+ },
+ "note": "The crash test was done on the Chinese car with a smaller battery. The car is covered for 5 years or 200,000 km and the battery for 7 years, so ask whether the battery cover has a km limit.",
+ "sources": [
+  "https://www.immotorsuae.com/im-ls9/",
+  "https://www.immotorsuae.com/im-ls9-price-in-uae-models-features-specifications/",
+  "https://www.immotorsuae.com/im-ls9-for-sale-in-uae-pricing-features-buying-guide/",
+  "https://gulfnews.com/business/corporate-news/im-ls9-redefines-luxury-suvs-in-uae-with-unmatched-technology-and-comfort-1.500696226",
+  "https://www.drivearabia.com/carprices/uae/im-motors/im-motors-ls9/2026/",
+  "https://data.carnewschina.com/database/im-motor/jiji-ls9/2026/params",
+  "https://carnewschina.com/2025/11/12/im-motors-launched-its-flagship-ls9-erev-suv-with-66-kwh-battery-and-1500-km-range/",
+  "https://www.coolcarsinchina.com/2026/08/12/im-ls9-massive-high-tech-suv/",
+  "https://www.immotorsuae.com/im-ls9-specs-battery-performance-dimensions-range/",
+  "https://www.autohome.com.cn/config/spec/73849.html",
+  "https://www.immotorsuae.com/im-ls9-review-the-future-electric-suv-in-uae/",
+  "https://www.c-ncap.org.cn/evaluation/ce573aadffb31703b593869b000bcad4"
+ ],
+ "added": "2026-12",
+ "total_cycle": "NEDC",
+ "variants": [
+  {
+   "name": "66 kWh AWD",
+   "price_source": "https://www.immotorsuae.com/im-ls9-specs-battery-performance-dimensions-range/",
+   "note": "It is the only one in the UAE brochure and includes a home charger. Larger 22-inch wheels cost AED 9,500 extra.",
+   "price": 260000,
+   "adds": []
+  }
+ ],
+ "warranty": {
+  "years": 5,
+  "km": 200000,
+  "text": "5 years or 200,000 km, whichever comes first"
+ },
+ "warranty_battery": {
+  "years": 7,
+  "km": null,
+  "text": "7 years. Ask about the km limit"
+ },
+ "refs": {
+  "boot_l": {
+   "url": "https://www.coolcarsinchina.com/2026/08/12/im-ls9-massive-high-tech-suv/",
+   "note": "Chinese figure, probably measured to the roof with the third row folded."
+  },
+  "boot_l_third": {
+   "url": "https://www.coolcarsinchina.com/2026/08/12/im-ls9-massive-high-tech-suv/",
+   "note": "Chinese figure with all six seats in use."
+  },
+  "price": {
+   "url": "https://www.immotorsuae.com/im-ls9-specs-battery-performance-dimensions-range/",
+   "note": "From an October 2026 post. Later posts say to ask for the price."
+  },
+  "trims.66 kWh AWD": {
+   "url": "https://www.immotorsuae.com/im-ls9-specs-battery-performance-dimensions-range/",
+   "note": "From an October 2026 post. Later posts say to ask for the price."
+  },
+  "fuel_l100": {
+   "url": "https://www.autohome.com.cn/config/spec/73849.html",
+   "note": "Chinese test with an empty battery."
+  },
+  "f.carplay": {
+   "url": "https://www.immotorsuae.com/im-ls9-review-the-future-electric-suv-in-uae/",
+   "note": "Android Auto is not mentioned."
+  },
+  "f.vent_seats": {
+   "url": "https://www.immotorsuae.com/im-ls9-review-the-future-electric-suv-in-uae/"
+  },
+  "ncap": {
+   "url": "https://www.c-ncap.org.cn/evaluation/ce573aadffb31703b593869b000bcad4",
+   "note": "Tested in China with a 52 kWh battery, while the UAE car has 66 kWh."
+  }
+ },
+ "boot_l_third": 372,
+ "summary": "A very large six-seat SUV for families who want electric driving without charging stops on long trips. It covers about 250 km on electricity in summer before a petrol generator takes over, and has air suspension, massage seats and a fridge. The dealer publishes no price and the brand may not last here, so compare the Lynk & Co 900.",
+ "good": [
+  "About 250 km on electricity in summer",
+  "Air suspension and rear-wheel steering",
+  "Cooled and massage seats, fridge and rear screen",
+  "Five stars in the Chinese crash test, 2026",
+  "372 litres of boot with all six seats in use"
+ ],
+ "bad": [
+  "Price only on request",
+  "The brand may not last here",
+  "Only two showrooms, and service centres not published",
+  "Android Auto not mentioned"
+ ]
+}

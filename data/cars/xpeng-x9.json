@@ -1,0 +1,168 @@
+{
+ "id": "xpeng-x9",
+ "brand": "xpeng",
+ "name": "Xpeng X9",
+ "url": "https://www.xpeng.com/ae/x9.html",
+ "body": "MPV",
+ "size": "Full",
+ "powertrain": "BEV",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-08",
+ "price_aed": {
+  "from": 297000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": false,
+  "source": "https://www.oto-drive.com/launches/xpeng-x9-launches-in-uae-from-aed-297-000",
+  "note": "It was launched at AED 297,000, and we added 5% VAT because one seller says that price is without it."
+ },
+ "trims": [
+  "Long Range (per UAE site)"
+ ],
+ "battery_kwh": [
+  110
+ ],
+ "range_km": {
+  "value": 615,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 542,
+ "v800": true,
+ "ac_kw": 11,
+ "power_hp": 315,
+ "torque_nm": 450,
+ "accel_0_100": 7.8,
+ "drive": "FWD",
+ "dims": {
+  "l": 5293,
+  "w": 1988,
+  "h": 1785,
+  "wb": 3160
+ },
+ "boot_l": 2386,
+ "frunk_l": null,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": {
+  "body": "Euro NCAP",
+  "stars": 5,
+  "year": 2026,
+  "note": "X9 2WD Long Range Pro (Oct 2026): Safe Driving 57%, Crash Avoidance 82%, Crash Protection 91%, Post-Crash 91%"
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": true,
+  "lidar": null,
+  "noa": false,
+  "v2l": null,
+  "fridge": true,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": true,
+  "heat_pump": null,
+  "audio": "27 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "Xpeng's UAE page mixes in figures from other cars. It prints a boot size that belongs to the G6 and an acceleration time that seems to belong to a trim with two motors.",
+ "sources": [
+  "https://www.euroncap.com/assessments/xpeng/x9/1231/",
+  "https://ev-database.org/car/3613/XPENG-X9-AWD-Performance",
+  "https://www.xpeng.com/ae/x9.html",
+  "https://tbreak.com/xpeng-x9-uae-price/",
+  "https://www.cars24.ae/news/en/electric-vehicles/xpeng-x9-electric-luxury-van-launched-in-uae-price-specs-features/",
+  "https://www.xpeng.com/ae",
+  "https://evlife.world/mena/xpeng-launches-g6-and-g9-as-part-of-middle-east-expansion/",
+  "https://uae.dubizzle.com/motors/used-cars/xpeng/",
+  "https://s-cdn.xpeng.com/commoncms/prod/2026-11-06/862978fe309a4f8992a54160720278b9.pdf?name=Germany_X9_TechSpecs_112026",
+  "https://www.xpeng.com/user-manual/UM2603005_en/DOC26031800439_en?country=AE&model=H93aEV",
+  "https://www.xpeng.com/user-manual/UM2603005_en/DOC26031800435_en?country=AE&model=H93aEV"
+ ],
+ "added": "2026-12",
+ "variants": [
+  {
+   "name": "FWD Long Range",
+   "price": 297000,
+   "price_source": "https://www.oto-drive.com/launches/xpeng-x9-launches-in-uae-from-aed-297-000",
+   "note": "This front-wheel-drive car is the only trim described for the UAE. Its rear wheels steer too, which helps in tight car parks.",
+   "adds": []
+  }
+ ],
+ "refs": {
+  "power_hp": {
+   "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-06/862978fe309a4f8992a54160720278b9.pdf?name=Germany_X9_TechSpecs_112026",
+   "note": "The official German sheet gives this, and its size, weight and battery match the UAE manual."
+  },
+  "torque_nm": {
+   "url": "https://www.xpeng.com/user-manual/UM2603005_en/DOC26031800439_en?country=AE&model=H93aEV",
+   "note": "The UAE manual and the official German sheet agree."
+  },
+  "battery_kwh": {
+   "url": "https://www.xpeng.com/user-manual/UM2603005_en/DOC26031800435_en?country=AE&model=H93aEV",
+   "note": "The UAE manual and the official German sheet agree."
+  },
+  "f.carplay": {
+   "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-06/862978fe309a4f8992a54160720278b9.pdf?name=Germany_X9_TechSpecs_112026",
+   "note": "The official German sheet lists it, but the UAE manual says it depends on the car."
+  },
+  "f.aa": {
+   "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-06/862978fe309a4f8992a54160720278b9.pdf?name=Germany_X9_TechSpecs_112026",
+   "note": "The official German sheet lists it, but the UAE manual does not mention it, so check the actual car."
+  },
+  "f.hud": {
+   "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-06/862978fe309a4f8992a54160720278b9.pdf?name=Germany_X9_TechSpecs_112026",
+   "note": "The official German sheet and the UAE manual both cover it."
+  },
+  "f.cam360": {
+   "url": "https://www.cars24.ae/news/en/electric-vehicles/xpeng-x9-electric-luxury-van-launched-in-uae-price-specs-features/",
+   "note": "The official German sheet lists it too."
+  },
+  "f.pano_roof": {
+   "url": "https://www.cars24.ae/news/en/electric-vehicles/xpeng-x9-electric-luxury-van-launched-in-uae-price-specs-features/",
+   "note": "The official German sheet lists it too."
+  },
+  "price_vat": {
+   "url": "https://www.cars24.ae/news/en/electric-vehicles/xpeng-x9-electric-luxury-van-launched-in-uae-price-specs-features/",
+   "note": "Only one seller says the price is without VAT, and the other launch reports do not mention it."
+  },
+  "boot_l": {
+   "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-06/862978fe309a4f8992a54160720278b9.pdf?name=Germany_X9_TechSpecs_112026",
+   "note": "This is with the third row folded, while the UAE site quotes a larger 2,554 litres without saying how it was measured."
+  },
+  "boot_l_third": {
+   "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-06/862978fe309a4f8992a54160720278b9.pdf?name=Germany_X9_TechSpecs_112026"
+  },
+  "accel_0_100": {
+   "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-06/862978fe309a4f8992a54160720278b9.pdf?name=Germany_X9_TechSpecs_112026",
+   "note": "The UAE site prints 5.9 seconds, which looks like the figure for the car with two motors."
+  }
+ },
+ "boot_l_third": 625,
+ "summary": "An electric seven-seat van for large families or chauffeur work, with real luggage space behind the third row. It covers about 490 km in summer and has five Euro NCAP stars. Confirm the final price, because one seller says VAT comes on top of the advertised AED 297,000.",
+ "good": [
+  "Boot of 625 litres with all seats in use",
+  "About 490 km in summer",
+  "Five Euro NCAP stars in 2026",
+  "Charges from 10% to 80% in 12 minutes",
+  "Air suspension, fridge and large rear screen"
+ ],
+ "bad": [
+  "Costs far more than the average van here",
+  "VAT on the price is unclear",
+  "Warranty terms are not published by Xpeng UAE",
+  "Android Auto needs checking on the actual car",
+  "Likely to lose value quickly"
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "id": "changan-uni-v",
+ "brand": "changan",
+ "name": "Changan UNI-V 2.0",
+ "url": null,
+ "body": "Sedan",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-10",
+ "price_aed": {
+  "from": 120000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/changan/changan-uni-v/2026/",
+  "note": "A listing site gives AED 120,000 to 121,000 and does not say whether VAT is included."
+ },
+ "trims": [
+  "Sport"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 51,
+ "fuel_l100": 8.0,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 229,
+ "torque_nm": 390,
+ "accel_0_100": 6.5,
+ "drive": "FWD",
+ "dims": {
+  "l": 4705,
+  "w": 1838,
+  "h": 1430,
+  "wb": 2750
+ },
+ "boot_l": 440,
+ "frunk_l": 0,
+ "ground_mm": 152,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 4,
+  "year": 2022,
+  "note": "Chinese 1.5T scored 79.5% under the 2021 protocol. No separate result verified for the UAE 2.0T.",
+  "tested": "China tested a smaller engine. We found no test of the 2.0 litre car sold here.",
+  "other": true
+ },
+ "f": {
+  "carplay": true,
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "Sony, 10 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The four stars belong to a 1.5 litre car tested in China, and we found no rating for the 2.0 litre car sold here. The sprint of 6.5 seconds comes from a listing site that names a different gearbox, so treat it as a guide.",
+ "sources": [
+  "https://www.drivearabia.com/carprices/uae/changan/changan-uni-v/2026/",
+  "https://www.zigwheels.ae/new-cars/changan/uni-v",
+  "https://www.c-ncap.org.cn/article-detail/1592508358693330946?type=2",
+  "https://www.bitauto.com/en-ae/changan/uni-v/config/",
+  "https://uni-motors.ru/storage/model/booklet/MzrakIuyWFzk5zsiEMQgANLnpMma95DFUsr1FvC5.pdf",
+  "https://web.archive.org/web/20260717081713/https://www.changan.ae/warranty"
+ ],
+ "variants": [
+  {
+   "name": "Sport",
+   "price": 120000,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/changan/changan-uni-v/2026/",
+   "adds": [],
+   "note": "The only trim listed here. It has 18-inch wheels, a race mode, gear paddles, wireless phone charging, a cool box and adaptive cruise control."
+  }
+ ],
+ "refs": {
+  "ground_mm": {
+   "url": "https://uni-motors.ru/storage/model/booklet/MzrakIuyWFzk5zsiEMQgANLnpMma95DFUsr1FvC5.pdf"
+  },
+  "fuel_l100": {
+   "url": "https://uni-motors.ru/storage/model/booklet/MzrakIuyWFzk5zsiEMQgANLnpMma95DFUsr1FvC5.pdf",
+   "note": "The 8 litres per 100 km comes from a Russian booklet for the same engine and gearbox, tuned there to less power."
+  },
+  "warranty": {
+   "url": "https://web.archive.org/web/20260717081713/https://www.changan.ae/warranty",
+   "note": "The warranty page was written for 2023 cars, so confirm the terms, and note that paint, shock absorbers and the screen system get only 3 years or 100,000 km."
+  }
+ },
+ "warranty": {
+  "years": null,
+  "km": null,
+  "text": "Not confirmed for the UNI-V. Ask the dealer"
+ },
+ "summary": "A sporty petrol sedan for drivers who want pace and comfort on a mid-range budget. It has 229 hp, cooled front seats, Sony sound and an active rear spoiler. It goes only about 540 km on a tank, and the MG 7 costs AED 3,000 less with better crash safety.",
+ "good": [
+  "Cooled front seats and a panoramic roof",
+  "Sony sound with 10 speakers",
+  "Warranty page lists six years with no distance limit",
+  "Boot of 440 litres, larger than in the MG 7",
+  "Three service centres in the UAE"
+ ],
+ "bad": [
+  "Only about 540 km on a tank",
+  "Four stars in an easier Chinese crash test",
+  "Android Auto not confirmed",
+  "Other Changan models have lost value quickly",
+  "No head-up display"
+ ]
+}

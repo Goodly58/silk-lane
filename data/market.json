@@ -1,0 +1,1992 @@
+{
+  "read": "2026-12-23",
+  "models": {
+    "jetour-t2-idm": {
+      "n": 12,
+      "est": {
+        "Standard 4WD": {
+          "lo": [
+            141000,
+            6,
+            "x"
+          ]
+        },
+        "Flagship 4WD": {
+          "lo": [
+            141000,
+            6,
+            "x"
+          ]
+        }
+      },
+      "ads": [
+        {
+          "y": 2027,
+          "km": 209,
+          "p": 142000,
+          "u": "DOGqX8k",
+          "l": "PHEV",
+          "w": "dealer"
+        },
+        {
+          "y": 2027,
+          "km": 2451,
+          "p": 141000,
+          "u": "DOGqnrb",
+          "l": "PHEV",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 3056,
+          "p": 135000,
+          "u": "DOGqroM",
+          "l": "PHEV"
+        },
+        {
+          "y": 2026,
+          "km": 5224,
+          "p": 141000,
+          "u": "DOGrAHQ",
+          "l": "PHEV",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 9297,
+          "p": 139000,
+          "u": "DOGqnrn",
+          "l": "PHEV",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 11559,
+          "p": 154990,
+          "u": "DOGrWE9",
+          "l": "PHEV",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 20743,
+          "p": 141999,
+          "u": "DOGq8RW",
+          "l": "PHEV",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 20745,
+          "p": 141999,
+          "u": "DOGrCOW",
+          "l": "PHEV",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 30000,
+          "p": 138000,
+          "u": "DOGqr3V",
+          "l": "Trim not stated",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 30903,
+          "p": 131999,
+          "u": "DOGrMtP",
+          "l": "PHEV",
+          "w": "dealer"
+        },
+        {
+          "y": 2025,
+          "km": 43000,
+          "p": 136000,
+          "u": "DOGrFwl",
+          "l": "Trim not stated",
+          "w": "dealer"
+        },
+        {
+          "y": 2025,
+          "km": 43000,
+          "p": 136000,
+          "u": "DOGrFuV",
+          "l": "Traveler Plus",
+          "w": "dealer"
+        }
+      ],
+      "u": "jetour/t2"
+    },
+    "jetour-t1-idm": {
+      "n": 0,
+      "est": {
+        "Standard": {
+          "lo": [
+            119000,
+            65,
+            "b"
+          ]
+        }
+      },
+      "ads": [],
+      "u": "jetour"
+    },
+    "jetour-g700": {
+      "n": 34,
+      "est": {
+        "Comfort": {
+          "near": [
+            189000,
+            3
+          ],
+          "lo": [
+            189000,
+            3,
+            "t"
+          ]
+        },
+        "Luxury": {
+          "near": [
+            221500,
+            6
+          ],
+          "lo": [
+            221500,
+            6,
+            "t"
+          ]
+        },
+        "Flagship": {
+          "near": [
+            233000,
+            13
+          ],
+          "lo": [
+            233000,
+            13,
+            "t"
+          ]
+        }
+      },
+      "ads": [
+        {
+          "y": 2027,
+          "km": 1406,
+          "p": 255000,
+          "u": "DOGrPZW",
+          "t": "Flagship",
+          "w": "dealer"
+        },
+        {
+          "y": 2027,
+          "km": 7233,
+          "p": 224000,
+          "u": "DOGpoHS",
+          "t": "Flagship"
+        },
+        {
+          "y": 2026,
+          "km": 1575,
+          "p": 229000,
+          "u": "DOGqX61",
+          "t": "Flagship",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 7000,
+          "p": 235000,
+          "u": "DOGqFr1",
+          "t": "Flagship",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 8000,
+          "p": 188000,
+          "u": "DOGpiJZ",
+          "t": "Luxury",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 8000,
+          "p": 259990,
+          "u": "DOGoI6h",
+          "t": "Flagship",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 9169,
+          "p": 232999,
+          "u": "DOGqwC2",
+          "t": "Flagship",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 9300,
+          "p": 259990,
+          "u": "DOGqrfR",
+          "t": "Flagship",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 10271,
+          "p": 239990,
+          "u": "DOGndx2",
+          "t": "Luxury",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 11000,
+          "p": 223000,
+          "u": "DOGqNeJ",
+          "t": "Luxury",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 11627,
+          "p": 189000,
+          "u": "DOGpnue",
+          "t": "Comfort",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 12000,
+          "p": 239990,
+          "u": "DOGrXIk",
+          "t": "Flagship",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 14000,
+          "p": 182000,
+          "u": "DOGqOWE",
+          "t": "Comfort",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 14000,
+          "p": 199999,
+          "u": "DOGqiZC",
+          "t": "Comfort",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 15024,
+          "p": 219990,
+          "u": "DOGrBj5",
+          "t": "Luxury",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 15129,
+          "p": 199000,
+          "u": "DOGrVzQ",
+          "t": "Luxury",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 18500,
+          "p": 239990,
+          "u": "DOGqrdM",
+          "t": "Luxury",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 30000,
+          "p": 199000,
+          "u": "DOGpqNm",
+          "t": "Luxury",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 40000,
+          "p": 168000,
+          "u": "DOGqd4u",
+          "l": "Trim not stated",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 40712,
+          "p": 167000,
+          "u": "DOGrY8X",
+          "l": "Trim not stated",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 40836,
+          "p": 190000,
+          "u": "DOGo0CO",
+          "t": "Luxury"
+        }
+      ],
+      "u": "jetour/g700"
+    },
+    "jetour-g700-topfire": {
+      "n": 6,
+      "est": {
+        "Comfort": {
+          "lo": [
+            278500,
+            3,
+            "m"
+          ]
+        },
+        "Flagship": {
+          "new": [
+            315000,
+            3
+          ],
+          "lo": [
+            315000,
+            3,
+            "t"
+          ]
+        }
+      },
+      "ads": [
+        {
+          "y": 2027,
+          "km": 0,
+          "p": 309990,
+          "u": "DOGrIYS",
+          "t": "Flagship",
+          "w": "dealer"
+        },
+        {
+          "y": 2027,
+          "km": 0,
+          "p": 309990,
+          "u": "DOGrIXg",
+          "l": "TOPFIRE",
+          "w": "dealer"
+        },
+        {
+          "y": 2027,
+          "km": 0,
+          "p": 314990,
+          "u": "DOGrIW2",
+          "l": "TOPFIRE",
+          "w": "dealer"
+        },
+        {
+          "y": 2027,
+          "km": 0,
+          "p": 314990,
+          "u": "DOGrIWH",
+          "t": "Flagship",
+          "w": "dealer"
+        },
+        {
+          "y": 2027,
+          "km": 0,
+          "p": 314999,
+          "u": "DOGrIWi",
+          "t": "Flagship",
+          "w": "dealer"
+        },
+        {
+          "y": 2027,
+          "km": 0,
+          "p": 319990,
+          "u": "DOGrITi",
+          "l": "TOPFIRE",
+          "w": "dealer"
+        }
+      ],
+      "u": "jetour/g700"
+    },
+    "jetour-t2": {
+      "n": 148,
+      "est": {
+        "Luxury": {
+          "near": [
+            130000,
+            2
+          ],
+          "lo": [
+            121000,
+            20,
+            "m"
+          ]
+        },
+        "Luxury Plus": {
+          "new": [
+            145000,
+            1
+          ],
+          "near": [
+            135000,
+            17
+          ],
+          "lo": [
+            135000,
+            18,
+            "t"
+          ]
+        },
+        "Luxury Plus 7-Seater": {
+          "lo": [
+            140500,
+            20,
+            "m"
+          ]
+        }
+      },
+      "ads": [
+        {
+          "y": 2027,
+          "km": 0,
+          "p": 145000,
+          "u": "DOGozO6",
+          "t": "Luxury Plus",
+          "w": "dealer"
+        },
+        {
+          "y": 2027,
+          "km": 1273,
+          "p": 139000,
+          "u": "DOGrFXq",
+          "t": "Luxury Plus",
+          "w": "dealer"
+        },
+        {
+          "y": 2027,
+          "km": 3094,
+          "p": 145499,
+          "u": "DOGqpHB",
+          "t": "Luxury Plus",
+          "w": "dealer"
+        },
+        {
+          "y": 2027,
+          "km": 6502,
+          "p": 137999,
+          "u": "DOGqyvI",
+          "t": "Luxury Plus",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 40,
+          "p": 139999,
+          "u": "DOGqjw4",
+          "l": "Traveler Plus",
+          "w": "other"
+        },
+        {
+          "y": 2026,
+          "km": 500,
+          "p": 125000,
+          "u": "DOGrFMt",
+          "l": "Traveler Plus",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 1500,
+          "p": 134999,
+          "u": "DOGpfJM",
+          "t": "Luxury Plus",
+          "w": "other"
+        },
+        {
+          "y": 2026,
+          "km": 4000,
+          "p": 134999,
+          "u": "DOGpEJB",
+          "l": "Traveler Plus",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 4000,
+          "p": 149500,
+          "u": "DOGqifH",
+          "t": "Luxury Plus",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 5044,
+          "p": 139999,
+          "u": "DOGrC0t",
+          "t": "Luxury Plus",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 6000,
+          "p": 128500,
+          "u": "DOGpCGZ",
+          "l": "Traveler Plus",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 6709,
+          "p": 135000,
+          "u": "DOGrFYF",
+          "t": "Luxury Plus",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 10899,
+          "p": 129995,
+          "u": "DOGrNwc",
+          "l": "Traveler Plus",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 12000,
+          "p": 102000,
+          "u": "DOGpSDn",
+          "l": "Traveler Plus",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 14224,
+          "p": 129999,
+          "u": "DOGq8Qk",
+          "t": "Luxury",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 14390,
+          "p": 129999,
+          "u": "DOGrCP6",
+          "t": "Luxury",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 17000,
+          "p": 123000,
+          "u": "DOGpelx",
+          "l": "Traveler Plus",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 26000,
+          "p": 99000,
+          "u": "DOBJOHJ",
+          "l": "Traveler Plus",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 33000,
+          "p": 126000,
+          "u": "DOGrJIJ",
+          "l": "Traveler Plus",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 35000,
+          "p": 125000,
+          "u": "DOGrH4y",
+          "l": "Traveler Plus",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 35440,
+          "p": 139750,
+          "u": "DOGqzyo",
+          "l": "Traveler Plus",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 46000,
+          "p": 123000,
+          "u": "DOGrHjh",
+          "l": "Traveler Plus",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 51096,
+          "p": 114999,
+          "u": "DOGrBwi",
+          "t": "Luxury",
+          "w": "dealer"
+        },
+        {
+          "y": 2025,
+          "km": 400,
+          "p": 129999,
+          "u": "DOBIFk6",
+          "t": "Luxury",
+          "w": "other"
+        },
+        {
+          "y": 2025,
+          "km": 11000,
+          "p": 102000,
+          "u": "DOGqYyl",
+          "t": "Luxury"
+        },
+        {
+          "y": 2025,
+          "km": 11843,
+          "p": 115000,
+          "u": "DOGrHrc",
+          "t": "Luxury",
+          "w": "dealer"
+        },
+        {
+          "y": 2025,
+          "km": 13711,
+          "p": 117000,
+          "u": "DOGrSu2",
+          "t": "Luxury",
+          "w": "dealer"
+        },
+        {
+          "y": 2025,
+          "km": 16000,
+          "p": 119000,
+          "u": "DOGqIy8",
+          "t": "Luxury",
+          "w": "dealer"
+        }
+      ],
+      "u": "jetour/t2"
+    },
+    "jetour-t1": {
+      "n": 26,
+      "est": {
+        "Comfort 2WD": {
+          "near": [
+            92000,
+            2
+          ],
+          "lo": [
+            90000,
+            8,
+            "m"
+          ]
+        },
+        "Luxury 4WD": {
+          "near": [
+            113000,
+            6
+          ],
+          "lo": [
+            113000,
+            6,
+            "t"
+          ]
+        }
+      },
+      "ads": [
+        {
+          "y": 2027,
+          "km": 4129,
+          "p": 125000,
+          "u": "DOGrL0t",
+          "t": "Luxury 4WD"
+        },
+        {
+          "y": 2027,
+          "km": 5000,
+          "p": 109000,
+          "u": "DOGrB87",
+          "l": "Flagship",
+          "w": "dealer"
+        },
+        {
+          "y": 2027,
+          "km": 7000,
+          "p": 112000,
+          "u": "DOGqSIx",
+          "l": "Flagship",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 14000,
+          "p": 112999,
+          "u": "DOGpaZs",
+          "t": "Luxury 4WD",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 15000,
+          "p": 114000,
+          "u": "DOGrYbz",
+          "t": "Luxury 4WD",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 16429,
+          "p": 112000,
+          "u": "DOGqXav",
+          "t": "Luxury 4WD",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 17000,
+          "p": 89000,
+          "u": "DOGoRJy",
+          "t": "Comfort 2WD",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 17000,
+          "p": 95000,
+          "u": "DOGobnu",
+          "t": "Comfort 2WD",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 18500,
+          "p": 106000,
+          "u": "DOGqoZe",
+          "t": "Luxury 4WD",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 18714,
+          "p": 112750,
+          "u": "DOGrBwb",
+          "t": "Luxury 4WD",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 23000,
+          "p": 95000,
+          "u": "DOGqotd",
+          "t": "Luxury 4WD",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 24506,
+          "p": 109000,
+          "u": "DOGqnqQ",
+          "t": "Luxury 4WD",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 28000,
+          "p": 95000,
+          "u": "DOGoiot",
+          "t": "Comfort 2WD",
+          "w": "dealer"
+        },
+        {
+          "y": 2025,
+          "km": 21800,
+          "p": 88000,
+          "u": "DOGp6qc",
+          "t": "Comfort 2WD"
+        },
+        {
+          "y": 2025,
+          "km": 33000,
+          "p": 88000,
+          "u": "DOGp6qb",
+          "t": "Comfort 2WD"
+        }
+      ],
+      "u": "jetour/t1"
+    },
+    "byd-seal": {
+      "n": 4,
+      "est": {
+        "Design": {
+          "new": [
+            144500,
+            1
+          ],
+          "lo": [
+            129500,
+            2,
+            "s"
+          ]
+        },
+        "Premium": {
+          "lo": [
+            134000,
+            2,
+            "s"
+          ]
+        },
+        "Performance": {
+          "near": [
+            116500,
+            1
+          ],
+          "lo": [
+            146500,
+            2,
+            "s"
+          ]
+        }
+      },
+      "ads": [
+        {
+          "y": 2026,
+          "km": 165,
+          "p": 144500,
+          "u": "DOGqQS6",
+          "t": "Design",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 2400,
+          "p": 116500,
+          "u": "DOGpj6A",
+          "t": "Performance"
+        },
+        {
+          "y": 2025,
+          "km": 18500,
+          "p": 115000,
+          "u": "DOGrHWv",
+          "t": "Premium",
+          "w": "dealer"
+        },
+        {
+          "y": 2025,
+          "km": 28015,
+          "p": 120000,
+          "u": "DOGq1Jr",
+          "t": "Premium"
+        }
+      ],
+      "u": "byd/seal"
+    },
+    "byd-sealion7": {
+      "n": 4,
+      "est": {
+        "Premium": {
+          "lo": [
+            137000,
+            2,
+            "s"
+          ]
+        },
+        "Performance": {
+          "near": [
+            145000,
+            2
+          ],
+          "lo": [
+            154500,
+            2,
+            "s"
+          ]
+        }
+      },
+      "ads": [
+        {
+          "y": 2026,
+          "km": 2000,
+          "p": 130000,
+          "u": "DOGpZ4v",
+          "t": "Performance",
+          "w": "other"
+        },
+        {
+          "y": 2026,
+          "km": 12000,
+          "p": 159900,
+          "u": "DOGp36Y",
+          "t": "Performance",
+          "w": "dealer"
+        },
+        {
+          "y": 2025,
+          "km": 19741,
+          "p": 145000,
+          "u": "DOGrF0h",
+          "t": "Performance"
+        },
+        {
+          "y": 2025,
+          "km": 26715,
+          "p": 150900,
+          "u": "DOGp1Mt",
+          "t": "Performance"
+        }
+      ],
+      "u": "byd/sealion-7"
+    },
+    "byd-han": {
+      "n": 5,
+      "est": {},
+      "ads": [
+        {
+          "y": 2025,
+          "km": 4550,
+          "p": 125000,
+          "u": "DOGqzye",
+          "l": "Platinum",
+          "w": "dealer"
+        },
+        {
+          "y": 2025,
+          "km": 23500,
+          "p": 144500,
+          "u": "DOGpcyp",
+          "l": "Platinum",
+          "w": "dealer"
+        },
+        {
+          "y": 2024,
+          "km": 31288,
+          "p": 115000,
+          "u": "DOGrADg",
+          "l": "Platinum",
+          "w": "dealer"
+        },
+        {
+          "y": 2024,
+          "km": 34243,
+          "p": 116999,
+          "u": "DOGqJE1",
+          "l": "Premium",
+          "w": "dealer"
+        },
+        {
+          "y": 2023,
+          "km": 40000,
+          "p": 120000,
+          "u": "DOGqksG",
+          "l": "Premium",
+          "w": "dealer"
+        }
+      ],
+      "u": "byd/han",
+      "cn": {
+        "n": 2,
+        "p": 120000,
+        "from": 115000
+      }
+    },
+    "byd-sealu": {
+      "n": 17,
+      "est": {
+        "FWD Comfort": {
+          "lo": [
+            99500,
+            8,
+            "m"
+          ]
+        },
+        "Premium AWD": {
+          "new": [
+            117000,
+            1
+          ],
+          "near": [
+            119000,
+            7
+          ],
+          "lo": [
+            119000,
+            8,
+            "t"
+          ]
+        }
+      },
+      "ads": [
+        {
+          "y": 2027,
+          "km": 1200,
+          "p": 125000,
+          "u": "DOGqmDm",
+          "t": "Premium AWD",
+          "w": "other"
+        },
+        {
+          "y": 2026,
+          "km": 0,
+          "p": 117000,
+          "u": "DOGmzS9",
+          "t": "Premium AWD"
+        },
+        {
+          "y": 2026,
+          "km": 1700,
+          "p": 115000,
+          "u": "DOBIIH0",
+          "l": "Trim not stated",
+          "w": "other"
+        },
+        {
+          "y": 2026,
+          "km": 5000,
+          "p": 128900,
+          "u": "DOGqN9q",
+          "t": "Premium AWD",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 7700,
+          "p": 110000,
+          "u": "DOBIIH5",
+          "t": "Premium AWD",
+          "w": "other"
+        },
+        {
+          "y": 2026,
+          "km": 13000,
+          "p": 118000,
+          "u": "DOGrInJ",
+          "l": "Flagship Plus",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 13293,
+          "p": 129500,
+          "u": "DOGplCv",
+          "t": "Premium AWD",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 14000,
+          "p": 94000,
+          "u": "DOGmtel",
+          "t": "Premium AWD",
+          "w": "other"
+        },
+        {
+          "y": 2026,
+          "km": 14000,
+          "p": 119000,
+          "u": "DOGoOdm",
+          "t": "Premium AWD",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 15000,
+          "p": 119000,
+          "u": "DOGqJw9",
+          "t": "Premium AWD",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 29000,
+          "p": 109000,
+          "u": "DOGoOlo",
+          "t": "FWD Comfort",
+          "w": "dealer"
+        },
+        {
+          "y": 2025,
+          "km": 19720,
+          "p": 96000,
+          "u": "DOGp9nB",
+          "t": "FWD Comfort",
+          "w": "dealer"
+        },
+        {
+          "y": 2025,
+          "km": 48245,
+          "p": 89900,
+          "u": "DOGqL2R",
+          "t": "FWD Comfort"
+        },
+        {
+          "y": 2025,
+          "km": 53558,
+          "p": 90000,
+          "u": "DOGof3D",
+          "t": "FWD Comfort"
+        }
+      ],
+      "u": "byd/song-plus",
+      "cn": {
+        "n": 13,
+        "p": 103000,
+        "from": 92999,
+        "as": "Sealion 6"
+      }
+    },
+    "byd-seal7": {
+      "n": 7,
+      "est": {
+        "Design": {
+          "near": [
+            106000,
+            2
+          ],
+          "lo": [
+            104500,
+            4,
+            "m"
+          ]
+        },
+        "Premium": {
+          "new": [
+            118000,
+            1
+          ],
+          "near": [
+            125000,
+            1
+          ],
+          "lo": [
+            122500,
+            4,
+            "m"
+          ]
+        }
+      },
+      "ads": [
+        {
+          "y": 2026,
+          "km": 15,
+          "p": 118000,
+          "u": "DOGp9p8",
+          "t": "Premium",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 4774,
+          "p": 102000,
+          "u": "DOGpM9U",
+          "t": "Design"
+        },
+        {
+          "y": 2026,
+          "km": 7475,
+          "p": 125000,
+          "u": "DOGmv47",
+          "t": "Premium",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 15760,
+          "p": 110000,
+          "u": "DOGorF6",
+          "t": "Design",
+          "w": "dealer"
+        },
+        {
+          "y": 2027,
+          "km": 0,
+          "p": 118000,
+          "u": "DOGqr5k",
+          "t": "Premium",
+          "x": 1
+        },
+        {
+          "y": 2026,
+          "km": 53000,
+          "p": 97000,
+          "u": "DOGrQIt",
+          "t": "Premium",
+          "w": "dealer"
+        },
+        {
+          "y": 2025,
+          "km": 50000,
+          "p": 99000,
+          "u": "DOGrBnl",
+          "t": "Premium",
+          "w": "dealer"
+        }
+      ],
+      "u": "byd/seal-7"
+    },
+    "byd-seal6": {
+      "n": 2,
+      "est": {
+        "Design": {
+          "lo": [
+            82500,
+            2,
+            "s"
+          ]
+        },
+        "Premium": {
+          "new": [
+            91000,
+            2
+          ],
+          "lo": [
+            89500,
+            2,
+            "s"
+          ]
+        }
+      },
+      "ads": [
+        {
+          "y": 2027,
+          "km": 0,
+          "p": 89500,
+          "u": "DOGrFo8",
+          "t": "Premium"
+        },
+        {
+          "y": 2026,
+          "km": 0,
+          "p": 93000,
+          "u": "DOGnZMf",
+          "t": "Premium",
+          "w": "other"
+        }
+      ],
+      "u": "byd/seal-06",
+      "cn": {
+        "n": 13,
+        "p": 71000,
+        "from": 65000
+      }
+    },
+    "byd-sealion5": {
+      "n": 0,
+      "est": {
+        "Design": {
+          "lo": [
+            77500,
+            24,
+            "b"
+          ]
+        },
+        "Premium": {
+          "lo": [
+            86500,
+            24,
+            "b"
+          ]
+        }
+      },
+      "ads": [],
+      "u": "byd",
+      "cn": {
+        "n": 2,
+        "p": 75000,
+        "from": 74999
+      }
+    },
+    "byd-atto8": {
+      "n": 1,
+      "est": {
+        "Premium": {
+          "lo": [
+            148000,
+            1,
+            "s"
+          ]
+        },
+        "Performance": {
+          "near": [
+            175000,
+            1
+          ],
+          "lo": [
+            171000,
+            1,
+            "s"
+          ]
+        }
+      },
+      "ads": [
+        {
+          "y": 2027,
+          "km": 6000,
+          "p": 175000,
+          "u": "DOGqkqO",
+          "t": "Performance",
+          "w": "dealer"
+        }
+      ],
+      "u": "byd/atto-8"
+    },
+    "byd-shark6": {
+      "n": 11,
+      "est": {
+        "Premium": {
+          "new": [
+            134000,
+            1
+          ],
+          "near": [
+            152000,
+            5
+          ],
+          "lo": [
+            148500,
+            6,
+            "t"
+          ]
+        }
+      },
+      "ads": [
+        {
+          "y": 2027,
+          "km": 3000,
+          "p": 152000,
+          "u": "DOBJJ9R",
+          "t": "Premium",
+          "w": "dealer"
+        },
+        {
+          "y": 2027,
+          "km": 8000,
+          "p": 189500,
+          "u": "DOGougI",
+          "t": "RazorFin Edition",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 0,
+          "p": 134000,
+          "u": "DOGrIkR",
+          "t": "Premium",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 6000,
+          "p": 145000,
+          "u": "DOBJOFZ",
+          "t": "Premium"
+        },
+        {
+          "y": 2026,
+          "km": 9009,
+          "p": 145000,
+          "u": "DOGp2G0",
+          "t": "Premium",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 11000,
+          "p": 168000,
+          "u": "DOGqgfv",
+          "t": "Premium",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 14666,
+          "p": 163500,
+          "u": "DOGqIN0",
+          "t": "Premium",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 0,
+          "p": 145000,
+          "u": "DOGmnJL",
+          "t": "Premium",
+          "x": 1
+        },
+        {
+          "y": 2026,
+          "km": 0,
+          "p": 146000,
+          "u": "DOGqOE4",
+          "t": "Premium",
+          "x": 1
+        }
+      ],
+      "u": "byd/shark-6"
+    },
+    "byd-ti7": {
+      "n": 4,
+      "est": {
+        "5 Seats Design": {
+          "lo": [
+            152500,
+            3,
+            "m"
+          ]
+        },
+        "5 Seats Premium": {
+          "new": [
+            163000,
+            1
+          ],
+          "near": [
+            165000,
+            1
+          ],
+          "lo": [
+            165000,
+            3,
+            "m"
+          ]
+        },
+        "7 Seats Premium": {
+          "new": [
+            185000,
+            1
+          ],
+          "lo": [
+            173500,
+            3,
+            "m"
+          ]
+        }
+      },
+      "ads": [
+        {
+          "y": 2027,
+          "km": 0,
+          "p": 163000,
+          "u": "DOGqu1Z",
+          "t": "5 Seats Premium",
+          "w": "dealer"
+        },
+        {
+          "y": 2027,
+          "km": 0,
+          "p": 185000,
+          "u": "DOGqHPB",
+          "t": "7 Seats Premium",
+          "w": "dealer"
+        },
+        {
+          "y": 2027,
+          "km": 10900,
+          "p": 165000,
+          "u": "DOGqnY2",
+          "t": "5 Seats Premium",
+          "w": "dealer"
+        },
+        {
+          "y": 2027,
+          "km": 0,
+          "p": 178000,
+          "u": "DOGqf8o",
+          "t": "5 Seats Premium",
+          "x": 1
+        }
+      ],
+      "u": "byd/ti-7",
+      "cn": {
+        "n": 40,
+        "p": 155000,
+        "from": 138999,
+        "as": "Leopard Titanium 7"
+      }
+    },
+    "denza-b5": {
+      "n": 1,
+      "est": {
+        "Deluxe": {
+          "lo": [
+            168500,
+            24,
+            "b"
+          ]
+        },
+        "Flagship": {
+          "lo": [
+            188000,
+            24,
+            "b"
+          ]
+        }
+      },
+      "ads": [
+        {
+          "y": 2027,
+          "km": 0,
+          "p": 182000,
+          "u": "DOGqNEO",
+          "t": "Deluxe",
+          "x": 1
+        }
+      ],
+      "u": "byd/denza-b5",
+      "cn": {
+        "n": 56,
+        "p": 172000,
+        "from": 142000,
+        "as": "Leopard 5"
+      }
+    },
+    "denza-b8": {
+      "n": 4,
+      "est": {
+        "7-Seat Flagship": {
+          "new": [
+            252000,
+            2
+          ],
+          "near": [
+            235000,
+            2
+          ],
+          "lo": [
+            240000,
+            4,
+            "t"
+          ]
+        },
+        "6-Seat Executive": {
+          "lo": [
+            246500,
+            4,
+            "m"
+          ]
+        }
+      },
+      "ads": [
+        {
+          "y": 2027,
+          "km": 0,
+          "p": 245000,
+          "u": "DOGrNHh",
+          "t": "7-Seat Flagship",
+          "w": "dealer"
+        },
+        {
+          "y": 2027,
+          "km": 0,
+          "p": 259000,
+          "u": "DOGrJSA",
+          "t": "7-Seat Flagship",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 3370,
+          "p": 235000,
+          "u": "DOGpaGh",
+          "t": "7-Seat Flagship",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 11407,
+          "p": 235000,
+          "u": "DOGndS3",
+          "t": "7-Seat Flagship",
+          "w": "dealer"
+        }
+      ],
+      "u": "denza/b8",
+      "cn": {
+        "n": 20,
+        "p": 260000,
+        "from": 230000,
+        "as": "Leopard 8"
+      }
+    },
+    "yangwang-u8": {
+      "n": 3,
+      "est": {
+        "Arabian Edition": {
+          "near": [
+            535000,
+            2
+          ],
+          "lo": [
+            535000,
+            2,
+            "s"
+          ]
+        }
+      },
+      "ads": [
+        {
+          "y": 2026,
+          "km": 11700,
+          "p": 535000,
+          "u": "DOGnJ1Y",
+          "t": "Arabian Edition",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 14790,
+          "p": 535000,
+          "u": "DOGoekS",
+          "t": "Arabian Edition",
+          "w": "dealer"
+        },
+        {
+          "y": 2025,
+          "km": 3500,
+          "p": 550000,
+          "u": "DOGnmol",
+          "l": "Premium Edition",
+          "w": "dealer"
+        }
+      ],
+      "u": "yangwang/u8"
+    },
+    "jetour-f700": {
+      "n": 0,
+      "est": {
+        "Luxury": {
+          "lo": [
+            164000,
+            65,
+            "b"
+          ]
+        }
+      },
+      "ads": [],
+      "u": "jetour"
+    },
+    "jetour-dashing": {
+      "n": 62,
+      "est": {
+        "1.5T Standard": {
+          "new": [
+            100000,
+            1
+          ],
+          "near": [
+            74000,
+            3
+          ],
+          "lo": [
+            77500,
+            4,
+            "t"
+          ]
+        },
+        "1.6T Luxury": {
+          "near": [
+            99000,
+            6
+          ],
+          "lo": [
+            99000,
+            6,
+            "t"
+          ]
+        }
+      },
+      "ads": [
+        {
+          "y": 2027,
+          "km": 0,
+          "p": 99999,
+          "u": "DOGpDXh",
+          "t": "1.5T Standard",
+          "w": "dealer"
+        },
+        {
+          "y": 2027,
+          "km": 1178,
+          "p": 105000,
+          "u": "DOGqzxQ",
+          "t": "1.6T Luxury",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 1297,
+          "p": 98000,
+          "u": "DOGqzzH",
+          "t": "1.6T Luxury",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 1925,
+          "p": 80999,
+          "u": "DOGpDz5",
+          "t": "1.5T Standard",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 3660,
+          "p": 96000,
+          "u": "DOGrFXy",
+          "t": "1.6T Luxury",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 3939,
+          "p": 74000,
+          "u": "DOGnqMP",
+          "t": "1.5T Standard"
+        },
+        {
+          "y": 2026,
+          "km": 6238,
+          "p": 84000,
+          "u": "DOGndAL",
+          "t": "1.6T Luxury"
+        },
+        {
+          "y": 2026,
+          "km": 6842,
+          "p": 99990,
+          "u": "DOGnDlY",
+          "t": "1.6T Luxury",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 9907,
+          "p": 64500,
+          "u": "DOGn4f5",
+          "t": "1.5T Standard"
+        },
+        {
+          "y": 2026,
+          "km": 15000,
+          "p": 103999,
+          "u": "DOGpN5j",
+          "t": "1.6T Luxury",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 21000,
+          "p": 69999,
+          "u": "DOGqrwd",
+          "t": "1.6T Luxury",
+          "w": "other"
+        },
+        {
+          "y": 2026,
+          "km": 21000,
+          "p": 89000,
+          "u": "DOGqm6M",
+          "t": "1.6T Luxury",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 30534,
+          "p": 58500,
+          "u": "DOGqoEy",
+          "t": "1.5T Standard"
+        },
+        {
+          "y": 2025,
+          "km": 26000,
+          "p": 69000,
+          "u": "DOGrAFb",
+          "t": "1.5T Standard",
+          "w": "dealer"
+        },
+        {
+          "y": 2025,
+          "km": 31540,
+          "p": 77000,
+          "u": "DOGqIbH",
+          "t": "1.5T Standard",
+          "w": "dealer"
+        },
+        {
+          "y": 2025,
+          "km": 49313,
+          "p": 74990,
+          "u": "DOGoHwQ",
+          "t": "1.5T Standard",
+          "w": "dealer"
+        },
+        {
+          "y": 2023,
+          "km": 28560,
+          "p": 63000,
+          "u": "DOGpBwX",
+          "l": "Max",
+          "w": "dealer"
+        }
+      ],
+      "u": "jetour/dashing"
+    },
+    "jetour-x50": {
+      "n": 15,
+      "est": {
+        "Premium": {
+          "near": [
+            59000,
+            7
+          ],
+          "lo": [
+            59000,
+            7,
+            "t"
+          ]
+        }
+      },
+      "ads": [
+        {
+          "y": 2027,
+          "km": 1830,
+          "p": 61599,
+          "u": "DOGoqt4",
+          "t": "Premium",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 1209,
+          "p": 65000,
+          "u": "DOGrAEj",
+          "t": "Premium",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 1500,
+          "p": 59500,
+          "u": "DOGnAX6",
+          "l": "Luxury",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 5073,
+          "p": 67000,
+          "u": "DOGrWYB",
+          "t": "Premium"
+        },
+        {
+          "y": 2026,
+          "km": 13696,
+          "p": 58899,
+          "u": "DOGpiX6",
+          "t": "Premium",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 14351,
+          "p": 58599,
+          "u": "DOGp3Un",
+          "t": "Premium",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 15639,
+          "p": 54900,
+          "u": "DOGn7zW",
+          "t": "Premium"
+        },
+        {
+          "y": 2026,
+          "km": 16000,
+          "p": 52000,
+          "u": "DOGqnAV",
+          "t": "Premium"
+        },
+        {
+          "y": 2026,
+          "km": 29000,
+          "p": 44000,
+          "u": "DOGohmr",
+          "l": "Luxury",
+          "w": "dealer"
+        },
+        {
+          "y": 2026,
+          "km": 32000,
+          "p": 55000,
+          "u": "DOGrKvA",
+          "t": "Premium",
+          "w": "other"
+        }
+      ],
+      "u": "jetour/x50"
+    },
+    "jetour-x70": {
+      "n": 5,
+      "est": {
+        "Luxury": {
+          "lo": [
+            73000,
+            1,
+            "s"
+          ]
+        }
+      },
+      "ads": [
+        {
+          "y": 2026,
+          "km": 13833,
+          "p": 72999,
+          "u": "DOGpvhf",
+          "l": "Comfort",
+          "w": "dealer"
+        },
+        {
+          "y": 2025,
+          "km": 19000,
+          "p": 54000,
+          "u": "DOGp2OM",
+          "l": "Comfort"
+        },
+        {
+          "y": 2025,
+          "km": 20717,
+          "p": 44000,
+          "u": "DOGrEmF",
+          "l": "Comfort",
+          "w": "dealer"
+        },
+        {
+          "y": 2025,
+          "km": 39422,
+          "p": 58000,
+          "u": "DOGqF8v",
+          "l": "FL"
+        },
+        {
+          "y": 2024,
+          "km": 71851,
+          "p": 48999,
+          "u": "DOGqzMh",
+          "l": "Comfort",
+          "w": "dealer"
+        }
+      ],
+      "u": "jetour/x70-fl"
+    }
+  }
+}

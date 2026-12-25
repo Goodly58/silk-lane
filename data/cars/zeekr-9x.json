@@ -1,0 +1,203 @@
+{
+ "id": "zeekr-9x",
+ "brand": "zeekr",
+ "name": "Zeekr 9X",
+ "url": "https://www.zeekrlife.com/en-ae/models/9x",
+ "body": "SUV",
+ "size": "Full",
+ "powertrain": "PHEV",
+ "seats": [
+  6
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-11",
+ "price_aed": {
+  "from": 369900,
+  "to": 439900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://conf.zeekrlife.com/en-ae/?linkCode=1713",
+  "note": "These are the launch prices from November 2026 with VAT, and a home charger is included."
+ },
+ "trims": [
+  "Ultra (dual-motor, 885hp) - AED 369,900",
+  "Hyper (tri-motor, 1,380hp) - AED 409,900",
+  "Obsidian (Hyper + black pack, 22in forged) - AED 439,900"
+ ],
+ "battery_kwh": [
+  70
+ ],
+ "range_km": {
+  "value": 1250,
+  "cycle": "UAE-claimed"
+ },
+ "ev_range_km": 380,
+ "total_range_km": 1250,
+ "fuel_tank_l": 50,
+ "fuel_l100": 7.5,
+ "dc_kw": null,
+ "v800": true,
+ "ac_kw": 11,
+ "power_hp": 1380,
+ "torque_nm": 1410,
+ "accel_0_100": 3.1,
+ "drive": "AWD",
+ "dims": {
+  "l": 5239,
+  "w": 2029,
+  "h": 1819,
+  "wb": 3169
+ },
+ "boot_l": 677,
+ "frunk_l": null,
+ "ground_mm": 208,
+ "tow_kg": null,
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "Not yet rated by Euro NCAP or ANCAP"
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": true,
+  "lidar": true,
+  "noa": null,
+  "v2l": null,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": true,
+  "heat_pump": null,
+  "audio": "Naim, 32 speakers, not confirmed for every trim",
+  "awd": true,
+  "diff_lock": null,
+  "offroad_modes": true
+ },
+ "note": "The electric range is the Chinese figure, because the UAE site only gives a total of 1,250 km. A stricter Chinese test gives 302 km for the Ultra.",
+ "sources": [
+  "https://data.carnewschina.com/database/zeekr/zeekr-9x/2026/params",
+  "https://www.datocms-assets.com/128969/1789389299-zeekr-9x-a4-product-leaflet-v18.pdf",
+  "https://www.globenewswire.com/news-release/2026/11/25/3410203/0/en/zeekr-9x-officially-launches-in-the-uae-with-approximately-1-000-pre-bookings.html",
+  "https://www.zeekrlife.com/en-ae/models/9x",
+  "https://conf.zeekrlife.com/en-ae/?linkCode=1713",
+  "https://www.drivearabia.com/carprices/uae/zeekr/zeekr-9x/2027/",
+  "https://cnevpost.com/2026/09/22/zeekr-begins-volume-shipments-9x-uae/",
+  "https://www.zeekr.eu/en-nl/models/9x",
+  "https://www.zigwheels.ae/car-news/new-zeekr-9x-price-expectations-in-uae-where-it-fits-among-premium-evs",
+  "https://www.zigwheels.ae/new-cars/zeekr/9x/specifications"
+ ],
+ "ev_cycle": "CLTC",
+ "added": "2026-12",
+ "variants": [
+  {
+   "name": "Ultra",
+   "price": 369900,
+   "vat_incl": true,
+   "price_source": "https://conf.zeekrlife.com/en-ae/?linkCode=1713",
+   "range_km": {
+    "value": 1250,
+    "cycle": "UAE-claimed"
+   },
+   "ev_range_km": 380,
+   "ev_cycle": "CLTC",
+   "total_range_km": 1250,
+   "power_hp": 885,
+   "torque_nm": 935,
+   "accel_0_100": 4.2,
+   "note": "It has two motors and also goes furthest, on electricity and in total.",
+   "adds": []
+  },
+  {
+   "name": "Hyper",
+   "price": 409900,
+   "vat_incl": true,
+   "price_source": "https://conf.zeekrlife.com/en-ae/?linkCode=1713",
+   "range_km": {
+    "value": 1165,
+    "cycle": "CLTC"
+   },
+   "ev_range_km": 355,
+   "ev_cycle": "CLTC",
+   "total_range_km": 1165,
+   "power_hp": 1380,
+   "torque_nm": 1410,
+   "accel_0_100": 3.1,
+   "adds": [
+    "Three motors and 1,380 hp",
+    "3.1 seconds to 100 km/h",
+    "Active suspension against leaning",
+    "Rotating lounge seats in the second row"
+   ],
+   "note": "You pay AED 40,000 more and lose about 15 km of summer electric range."
+  },
+  {
+   "name": "Obsidian",
+   "price": 439900,
+   "vat_incl": true,
+   "price_source": "https://conf.zeekrlife.com/en-ae/?linkCode=1713",
+   "range_km": {
+    "value": 1165,
+    "cycle": "CLTC"
+   },
+   "ev_range_km": 355,
+   "ev_cycle": "CLTC",
+   "total_range_km": 1165,
+   "power_hp": 1380,
+   "torque_nm": 1410,
+   "accel_0_100": 3.1,
+   "adds": [
+    "Black paint and black cabin",
+    "Darkened front grille",
+    "Forged 22-inch wheels"
+   ],
+   "note": "It drives exactly like the Hyper. The extra money only buys the black look."
+  }
+ ],
+ "warranty": {
+  "years": 5,
+  "km": 150000,
+  "text": "5 years or 150,000 km, whichever comes first"
+ },
+ "refs": {
+  "boot_l": {
+   "url": "https://www.datocms-assets.com/128969/1789389299-zeekr-9x-a4-product-leaflet-v18.pdf",
+   "note": "From the European leaflet, which calls its figures preliminary. With both back rows folded it opens up to 2,148 litres."
+  },
+  "boot_l_third": {
+   "url": "https://www.zigwheels.ae/car-news/new-zeekr-9x-price-expectations-in-uae-where-it-fits-among-premium-evs",
+   "note": "Chinese figure, probably measured to the roof, so it uses another method than the 677 litres."
+  },
+  "f.carplay": {
+   "url": "https://www.zigwheels.ae/new-cars/zeekr/9x/specifications",
+   "note": "The European leaflet agrees."
+  },
+  "f.aa": {
+   "url": "https://www.zigwheels.ae/new-cars/zeekr/9x/specifications",
+   "note": "The European leaflet agrees."
+  },
+  "f.cam360": {
+   "url": "https://data.carnewschina.com/database/zeekr/zeekr-9x/2026/params",
+   "note": "Taken from the Chinese car, where every trim has it."
+  }
+ },
+ "boot_l_third": 470,
+ "summary": "A large six-seat plug-in hybrid SUV for families who would otherwise buy a big German or British one. The Ultra covers about 240 km on electricity in summer and has 885 hp, which is enough for almost everyone. We found no crash test, and new orders arrive from about February 2027.",
+ "good": [
+  "About 240 km on electricity in summer",
+  "Six separate seats and 470 litres behind them",
+  "Air suspension, cooled seats and massage seats",
+  "Longer cover than other Zeekrs, 150,000 km",
+  "Apple CarPlay and Android Auto"
+ ],
+ "bad": [
+  "No crash test found",
+  "New orders arrive from about February 2027",
+  "Charging speed not confirmed for the UAE",
+  "Used Zeekrs lose value quickly here"
+ ]
+}

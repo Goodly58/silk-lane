@@ -1,0 +1,198 @@
+{
+ "id": "zeekr-7x",
+ "brand": "zeekr",
+ "name": "Zeekr 7X",
+ "url": "https://www.zeekrlife.com/en-ae/models/zeekr-7x",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-09",
+ "price_aed": {
+  "from": 169900,
+  "to": 209900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://conf.zeekrlife.com/en-ae/?linkCode=1197",
+  "note": "These are Zeekr's own prices with VAT, and a home charger is included."
+ },
+ "trims": [
+  "RWD Standard 75kWh LFP - AED 169,900",
+  "RWD Long Range 100kWh - AED 189,900",
+  "AWD Performance 100kWh - AED 209,900"
+ ],
+ "battery_kwh": [
+  75,
+  100
+ ],
+ "range_km": {
+  "value": 615,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 450,
+ "v800": true,
+ "ac_kw": 22,
+ "power_hp": 646,
+ "torque_nm": 710,
+ "accel_0_100": 3.8,
+ "drive": "RWD/AWD",
+ "dims": {
+  "l": 4787,
+  "w": 1930,
+  "h": 1650,
+  "wb": 2900
+ },
+ "boot_l": 539,
+ "frunk_l": 62,
+ "ground_mm": 173,
+ "tow_kg": 2000,
+ "ncap": {
+  "body": "Euro NCAP",
+  "stars": 5,
+  "year": 2025,
+  "note": "AOP 91%, COP 90%, VRU 78%, SA 83% (Performance AWD)"
+ },
+ "f": {
+  "carplay": "standard",
+  "aa": "standard",
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": true,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "21 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": null
+ },
+ "note": "The UAE gets the export car, without the laser sensor that some Chinese reviews mention. The charging speeds come from the same car in Australia.",
+ "sources": [
+  "https://www.zeekrlife.com/en-ae/models/zeekr-7x",
+  "https://www.datocms-assets.com/144541/1765854846-7x-brochure.pdf",
+  "https://conf.zeekrlife.com/en-ae/?linkCode=1197",
+  "https://www.drivearabia.com/news/2025/09/29/2026-zeekr-7x-debuts-in-the-uae/",
+  "https://www.euroncap.com/assessments/zeekr/7x/1123/",
+  "https://www.zeekrlife.com/en-au/models/zeekr-7x",
+  "https://www.zeekr.eu/en-nl/models/7x"
+ ],
+ "variants": [
+  {
+   "name": "RWD Standard",
+   "price": 169900,
+   "vat_incl": true,
+   "price_source": "https://conf.zeekrlife.com/en-ae/?linkCode=1197",
+   "battery_kwh": 75,
+   "range_km": {
+    "value": 480,
+    "cycle": "WLTP"
+   },
+   "dc_kw": 450,
+   "power_hp": 421,
+   "torque_nm": 440,
+   "accel_0_100": 6.0,
+   "drive": "RWD",
+   "f": {
+    "hud": false,
+    "vent_seats": "optional",
+    "massage": false,
+    "air_susp": false,
+    "audio": "10 speakers",
+    "awd": false
+   },
+   "note": "The brochure lists the pack with cooled seats and 21 speakers as an extra, while the website showed it as included in December 2026. Get it in writing.",
+   "adds": []
+  },
+  {
+   "name": "RWD Long Range",
+   "price": 189900,
+   "vat_incl": true,
+   "price_source": "https://conf.zeekrlife.com/en-ae/?linkCode=1197",
+   "battery_kwh": 100,
+   "range_km": {
+    "value": 615,
+    "cycle": "WLTP"
+   },
+   "dc_kw": 420,
+   "power_hp": 421,
+   "torque_nm": 440,
+   "accel_0_100": 6.0,
+   "drive": "RWD",
+   "f": {
+    "hud": true,
+    "vent_seats": true,
+    "massage": true,
+    "air_susp": false,
+    "audio": "21 speakers",
+    "awd": false
+   },
+   "adds": [
+    "Larger 100 kWh battery",
+    "Head-up display",
+    "Cooled and massage front seats",
+    "21 speakers",
+    "Powered steering column"
+   ],
+   "note": "This is the best choice for most families. Softer leather and rear sunshades cost extra."
+  },
+  {
+   "name": "AWD Performance",
+   "price": 209900,
+   "vat_incl": true,
+   "price_source": "https://conf.zeekrlife.com/en-ae/?linkCode=1197",
+   "battery_kwh": 100,
+   "range_km": {
+    "value": 543,
+    "cycle": "WLTP"
+   },
+   "dc_kw": 420,
+   "power_hp": 646,
+   "torque_nm": 710,
+   "accel_0_100": 3.8,
+   "drive": "AWD",
+   "f": {
+    "hud": true,
+    "vent_seats": true,
+    "massage": true,
+    "air_susp": true,
+    "audio": "21 speakers",
+    "awd": true
+   },
+   "adds": [
+    "Four-wheel drive and 646 hp",
+    "3.8 seconds to 100 km/h",
+    "Air suspension",
+    "Softer leather seats",
+    "Powered rear sunshades"
+   ],
+   "note": "It goes about 60 km less in summer than the Long Range."
+  }
+ ],
+ "summary": "One of the best electric family SUVs you can buy here, quick to charge and with top crash safety. The Long Range covers about 490 km in summer, more than its closest rivals, for AED 189,900. Used Zeekrs lose value quickly in the UAE, so ask for a discount before you sign.",
+ "good": [
+  "Five stars from Euro NCAP, 2025",
+  "About 490 km in summer for the Long Range",
+  "Very fast charging on every trim",
+  "Apple CarPlay and Android Auto",
+  "Surround camera and panoramic roof as standard"
+ ],
+ "bad": [
+  "Used Zeekrs lose value quickly here",
+  "No third row of seats",
+  "Cooled seats on the cheapest trim need checking",
+  "Updates arrive months later than in Europe"
+ ]
+}

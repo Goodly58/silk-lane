@@ -1,0 +1,77 @@
+---
+import '@/features/guide/guide.css';
+import { ArrowLeft, ArrowRight, ListChecks, Printer } from 'lucide-react';
+import { getCollection } from 'astro:content';
+import { longDate } from '@/features/brands/facts';
+import { source } from '@/features/brands/facts';
+import { article, inOrder, wordsOf } from '@/features/guide/article';
+import Glossary from '@/features/guide/Glossary';
+import { FALLBACK, GROUP_PAINT, TOOLS } from '@/features/guide/tools';
+import Page from '@/layouts/Page.astro';
+import { nb, plural } from '@/lib/format';
+import { PAINT, paintCss } from '@/lib/paint';
+import { url } from '@/lib/pictures';
+import { SITE } from '@/site.config';
+
+export async function getStaticPaths() {
+  const all = inOrder(await getCollection('guide'));
+  return all.map((e, i) => ({ params: { slug: e.id }, props: { e, before: all[i - 1], after: all[i + 1] } }));
+}
+const { e, before, after } = Astro.props, a = article(e), d = e.data, isGlossary = e.id === 'glossary';
+const words = isGlossary ? wordsOf(e) : [], tools = isGlossary ? [] : TOOLS[e.id] ?? FALLBACK, updated = d.updated.toISOString().slice(0, 10);
+const intro = isGlossary ? a.html.split('<div class="table-wrap"')[0].replace(/<[^>]+>/g, '').trim() : '';
+const jsonLd = { '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.summary, dateModified: updated, author: { '@type': 'Organization', name: SITE.name }, citation: d.sources.map((s) => s.url) };
+---
+<Page title={d.title} description={d.summary} page="guide" image={`/og/guide-${e.id}.jpg`} paint={isGlossary ? PAINT.lilac : GROUP_PAINT[d.group]} jsonLd={jsonLd}>
+  <div slot="hero" class="g-hero">
+    <a class="link back" href={url('/guide/')}><ArrowLeft className="icon" aria-hidden />The guide</a>
+    <h1>{nb(d.title)}</h1>
+    <p class="lead">{isGlossary ? intro : d.summary}</p>
+    <p class="g-meta">{isGlossary ? `${plural(words.length, 'word')}.` : `${plural(a.minutes, 'minute')} to read.`} Last checked on <time datetime={updated}>{longDate(updated)}</time>.</p>
+  </div>
+  <div class:list={['wrap g-page', isGlossary && 'wide']}>
+    {!isGlossary && a.toc.length > 1 && (
+      <nav class="g-toc no-print" aria-label="On this page">
+        <details open><summary>On this page</summary><ol>{a.toc.map((h) => <li><a href={`#${h.id}`}>{h.text}</a></li>)}</ol></details>
+      </nav>
+    )}
+    <article id="article" data-slug={e.id}>
+      {isGlossary ? <Glossary client:load words={words} /> : <div class="prose" set:html={a.html} />}
+      <section class="g-sources">
+        <h2 id="sources">Sources</h2>
+        <details open={d.sources.length <= 9}><summary>The {plural(d.sources.length, 'page')} we read for this</summary>
+          <ol>{d.sources.map((s) => { const x = source(s.url); return <li>{x.url ? <a href={x.url} rel="noopener">{s.title}</a> : s.title}<small>{x.label}</small></li>; })}</ol>
+        </details>
+      </section>
+    </article>
+    {!isGlossary && (
+      <aside class="g-side no-print">
+        {a.tasks > 0 && <div class="g-progress"><ListChecks className="icon" aria-hidden /><p><strong>Checklist</strong><span data-ticked>{a.tasks} things to tick</span></p><div class="track"><i></i></div><button type="button" class="text-btn" data-print><Printer className="icon" aria-hidden />Print the lists</button></div>}
+        {tools.map((t) => <a class="g-tool" href={url(t.path)}><strong>{t.title}</strong><span>{t.text}</span><ArrowRight className="icon" aria-hidden /></a>)}
+      </aside>
+    )}
+  </div>
+  <nav class="wrap g-next no-print" aria-label="More articles">
+    {before ? <a class="paint" style={paintCss(before.id === 'glossary' ? PAINT.lilac : GROUP_PAINT[before.data.group])} href={url(`/guide/${before.id}/`)}><span><ArrowLeft className="icon" aria-hidden />Before this</span><strong>{nb(before.data.title)}</strong></a> : <span></span>}
+    {after && <a class="paint after" style={paintCss(after.id === 'glossary' ? PAINT.lilac : GROUP_PAINT[after.data.group])} href={url(`/guide/${after.id}/`)}><span>Read next<ArrowRight className="icon" aria-hidden /></span><strong>{nb(after.data.title)}</strong></a>}
+  </nav>
+</Page>
+<script>
+  import { startChecklists } from '@/features/guide/ticks';
+  const root = document.getElementById('article');
+  if (root?.querySelector('[data-check]')) startChecklists(root, root.dataset.slug!);
+
+  // The list of headings follows along, and is folded away on a small screen.
+  const toc = document.querySelector<HTMLDetailsElement>('.g-toc details');
+  if (toc) {
+    const small = matchMedia('(max-width: 1099px)'), fold = () => { toc.open = !small.matches; };
+    fold(); small.addEventListener('change', fold);
+    const links = new Map([...toc.querySelectorAll('a')].map((x) => [x.hash.slice(1), x]));
+    const heads = [...links.keys()].map((id) => document.getElementById(id)).filter((x) => !!x);
+    const mark = () => { const now = heads.filter((h) => h.getBoundingClientRect().top < 160).at(-1); for (const [id, x] of links) x.toggleAttribute('aria-current', id === now?.id); };
+    let wait = 0;
+    addEventListener('scroll', () => { wait ||= requestAnimationFrame(() => { wait = 0; mark(); }); }, { passive: true });
+    toc.addEventListener('click', (ev) => { if (small.matches && (ev.target as HTMLElement).closest('a')) toc.open = false; });
+    mark();
+  }
+</script>

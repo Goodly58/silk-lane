@@ -1,0 +1,100 @@
+{
+ "id": "rely",
+ "name": "Rely",
+ "group": "Chery Commercial Vehicles, the part of Chery Holding that makes work vehicles",
+ "ownership": "mixed",
+ "founded": 2009,
+ "global_sales_2025": null,
+ "sales_2026_ytd": "We could not find a separate worldwide sales figure for Rely in 2026.",
+ "countries": null,
+ "markets_note": "Chery first used the Rely name in 2009 and brought it back for pickups in 2025. It sells in China, the Gulf and South America, but we found no reliable count of countries.",
+ "financial_health": [
+  "2026-02: Chery Commercial Vehicles said its exports grew by 228.8% in 2025, counting all its brands.",
+  "2026-02: Rely exported nearly 7,000 pickups in 2025, after its international launch in September.",
+  "2026-01: Chery Holding, the whole group, sold 2,806,393 vehicles in 2025, 7.8% more than in 2024."
+ ],
+ "exit_risk": 3,
+ "exit_risk_why": [
+  "The Chery group stands behind it.",
+  "The dealer, Al Ghurair, already had a network of workshops here, called AG Cars.",
+  "It sells one model in the UAE, and only one showroom is listed just for this brand.",
+  "The new pickup business publishes little about its finances."
+ ],
+ "uae": {
+  "distributor": "Al Ghurair Mobility, the only official dealer for Chery Commercial Vehicles in the UAE.",
+  "since": "2026-02",
+  "showrooms": 1,
+  "service_centres": 6,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ras Al Khaimah"
+  ],
+  "warranty_vehicle": {
+   "years": 5,
+   "km": 200000,
+   "text": "5 years or 200,000 km, whichever comes first. Follow the service schedule of AG Cars, the authorised workshops."
+  },
+  "warranty_battery": {
+   "years": null,
+   "km": null,
+   "text": "The R8 sold here runs on petrol or diesel only, so it has no main battery."
+  },
+  "service_plan": "The first check at 5,000 km is free. After that, a service is due every 10,000 km or six months.",
+  "roadside": "Roadside help is advertised day and night. We could not confirm how many years it lasts.",
+  "home_charger": null,
+  "offers": null,
+  "ota_updates": "unknown",
+  "ota_note": "We found no programme of over-the-air updates for UAE cars.",
+  "carplay": "some",
+  "android_auto": "some",
+  "arabic_ui": "unknown",
+  "app": null,
+  "website": "https://cherycommercialuae.com/en"
+ },
+ "resale_evidence": [
+  "DubiCars lists R8 pickups that have never been driven, and too few truly used ones to estimate how well they hold their value.",
+  "DriveArabia scores the 2026 R8 at 3.5 out of 5 for resale, but that is only its own forecast."
+ ],
+ "reliability_evidence": [
+  "The R8 only went on sale here in February 2026, so its long-term strength in towing and daily company use is still unproven.",
+  "DriveArabia says the 2026 R8 is too new for a reliability score."
+ ],
+ "pros": [
+  "Six service centres listed in the UAE",
+  "Choice of petrol or diesel engine",
+  "Choice of manual or automatic gearbox",
+  "Five-year warranty on the whole vehicle"
+ ],
+ "cons": [
+  "Only one showroom just for this brand",
+  "Too few used ones to judge resale",
+  "No crash test rating that we could confirm",
+  "CarPlay and Android Auto only on some trims"
+ ],
+ "sources": [
+  "https://cherycommercialuae.com/en",
+  "https://cherycommercialuae.com/en/rely-r8",
+  "https://development.al-ghurair.com/dx/api/dam/v1/collections/924f655a-3bef-4644-b608-7d5f5283a9c8/items/cd4cb6f9-e433-4f2c-9a5c-2bf7fd8e8cb7/renditions/b20fe3bd-1b2a-49ed-ac71-c46e0d20ae28?binary=true",
+  "https://cherycommercialuae.com/en/contact-us",
+  "https://cherycommercialuae.com/en/why-us",
+  "https://truckandfleetme.com/news/chery-commercial-vehicles-debuts-its-rely-brand-in-gcc-with-r8-model-launch-in-dubai/",
+  "https://www.dubicars.com/news/rely-r8-uae-launch-price-specs-variants.html",
+  "https://www.drivearabia.com/carprices/uae/rely/rely-r8/2026/",
+  "https://www.dubicars.com/dubai/used/rely/pick-up-truck",
+  "https://www.cherycvglobal.com/news/index-260101",
+  "https://www.cheryholding.com/article/1085.html",
+  "https://carnewschina.com/2025/05/27/chery-revives-rely-brand-with-kaitian-r08-diesel-pickup-targets-domestic-market-reentry/"
+ ],
+ "calib": {
+  "flagship": "rely-r8",
+  "group_short": "Chery Commercial Vehicles",
+  "dealer_short": "Al Ghurair Mobility",
+  "resale": 4.0,
+  "resale_why": "Local workshops help, but there is little evidence from used pickups here, and the brand has only one model.",
+  "reliability": 5.0,
+  "reliability_why": "A five-year warranty and established workshops help, but nobody knows yet how it lasts in hard daily use here.",
+  "bottom_line": "The R8 pickup suits buyers who want a choice of engines and gearboxes. Check what equipment the cheapest work trims have, and plan for a service every six months."
+ }
+}

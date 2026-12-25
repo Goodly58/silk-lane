@@ -1,0 +1,128 @@
+{
+ "id": "baic-bj30-hev",
+ "brand": "baic",
+ "name": "BAIC BJ30 Hybrid",
+ "url": "https://baicuae.com/model/BJ30",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "HEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-12",
+ "price_aed": {
+  "from": 125900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.drivearabia.com/carprices/uae/baic/baic-bj30/2026/",
+  "note": "Two UAE car sites agree on this price."
+ },
+ "trims": [
+  "LV5 4WD"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 51,
+ "fuel_l100": 6.45,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 404,
+ "torque_nm": 680,
+ "accel_0_100": 6.6,
+ "drive": "AWD",
+ "dims": {
+  "l": 4730,
+  "w": 1910,
+  "h": 1790,
+  "wb": 2820
+ },
+ "boot_l": 450,
+ "frunk_l": 0,
+ "ground_mm": 215,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": null,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": false,
+  "audio": "8 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "The fuel use, tank size and ground clearance come from BAIC's international and regional sheets, because the UAE pages leave them out.",
+ "sources": [
+  "https://baicuae.com/model/BJ30",
+  "https://baicserver.baicuae.com/model",
+  "https://www.drivearabia.com/carprices/uae/baic/baic-bj30/2026/",
+  "https://uae.yallamotor.com/new-cars/baic/prices",
+  "https://www.dubicars.com/news/new-2025-baic-bj30-launched-in-uae.html",
+  "https://www.zigwheels.ae/new-cars/baic/bj30",
+  "https://www.dubicars.com/new-cars/baic/bj30",
+  "https://www.baicglobal.com/models/43",
+  "https://autocatalogarchive.com/wp-content/uploads/2025/02/Baic-BJ30-2025-LB.pdf",
+  "https://www.baicglobal.com/news/newsRelease/detail/202",
+  "https://baic.iq/models/bj30",
+  "https://www.baicglobal.com/news/newsRelease/detail/232",
+  "https://www.baicglobal.com/news/newsRelease/detail/225",
+  "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/baic/bj30/1generation/345092/",
+  "https://www.petromin-baic.com/en/models/bj30/specs"
+ ],
+ "variants": [
+  {
+   "name": "LV5 4WD",
+   "price": 125900,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/baic/baic-bj30/2026/",
+   "adds": [],
+   "note": "It has two electric motors and a two-speed hybrid gearbox."
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/baic/bj30/1generation/345092/",
+   "note": "Figure for the German car with the same body. Other car guides give 380, 430 and 562 litres."
+  },
+  "f.hud": {
+   "url": "https://www.petromin-baic.com/en/models/bj30/specs",
+   "note": "Taken from the official Saudi list, as no UAE equipment list is published."
+  },
+  "price_vat": {
+   "url": "https://uae.yallamotor.com/new-cars/baic/prices",
+   "note": "The 2024 launch price of AED 114,000 before VAT is AED 119,700 with it."
+  }
+ },
+ "summary": "A boxy hybrid SUV with four-wheel drive and plenty of power, for families who also like the desert. It makes 404 hp, never needs plugging in and has settings for sand and mud. Nobody has published a crash test, and the hybrid battery's cover is not confirmed, so ask for that in writing.",
+ "good": [
+  "404 hp, more than most similar SUVs",
+  "Four-wheel drive with sand and mud settings",
+  "215 mm off the ground",
+  "No plug needed",
+  "Cooled seats and panoramic roof"
+ ],
+ "bad": [
+  "No crash test found",
+  "Cover for the hybrid battery not confirmed",
+  "Boot of 450 litres, smaller than average",
+  "No low gears for hard off-road driving"
+ ]
+}

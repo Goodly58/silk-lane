@@ -1,0 +1,180 @@
+{
+ "id": "mg-gt",
+ "brand": "mg",
+ "name": "MG GT",
+ "url": "https://www.mg-uae.com/models/mg-gt/",
+ "body": "Sedan",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2021-10",
+ "price_aed": {
+  "from": 56650,
+  "to": 68448,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/mg/mg-gt/2026/",
+  "note": "The cheapest price is from DriveArabia, the Luxury price is from the dealer, and it is not clear whether VAT is included."
+ },
+ "trims": [
+  "1.5 Comfort",
+  "1.5T Comfort",
+  "1.5T Luxury"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 45,
+ "fuel_l100": 5.5,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 109,
+ "torque_nm": 140,
+ "accel_0_100": 11.5,
+ "drive": "FWD",
+ "dims": {
+  "l": 4715,
+  "w": 1842,
+  "h": 1473,
+  "wb": 2680
+ },
+ "boot_l": 398,
+ "frunk_l": 0,
+ "ground_mm": 116,
+ "tow_kg": null,
+ "ncap": {
+  "body": "ANCAP",
+  "stars": 3,
+  "year": 2025,
+  "note": "Updated Australian MG 5 fastback, built from November 2024. UAE GT equipment differs, especially on the two-airbag base trim.",
+  "tested": "Tested in Australia, where the car is called MG 5. The cheapest trim here has only two airbags."
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "4 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "In Australia this car is called the MG 5, and that is the name on the crash test report. The MG 5 sold in the UAE is a different sedan.",
+ "sources": [
+  "https://www.mg-uae.com/models/mg-gt/",
+  "https://media-hub-prod.mgmotor.me/brochures/en/mg_gt_brochure_english.pdf",
+  "https://www.mg-uae.com/compare/",
+  "https://www.mg-uae.com/news/inter-emirates-motors-launches-the-new-mg-gt-at-exclusive-suhoor-event",
+  "https://www.drivearabia.com/news/2026/04/27/mg-gt-uae-ksa-gcc/",
+  "https://www.drivearabia.com/carprices/uae/mg/mg-gt/2026/",
+  "https://www.zigwheels.ae/new-cars/mg/gt",
+  "https://www.ancap.com.au/safety-ratings/mg/5/7da43b",
+  "https://en.wikipedia.org/wiki/MG5_(automobile)",
+  "https://www.thenationalnews.com/lifestyle/motoring/2021/10/25/sporty-and-a-steal-mg-gt-storms-into-the-middle-east/",
+  "https://media-hub-prod.mgmotor.me/manuals/MG_GT_English.pdf"
+ ],
+ "variants": [
+  {
+   "name": "1.5 Comfort",
+   "price": 56650,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/mg/mg-gt/2026/",
+   "adds": [],
+   "note": "It has the weaker 109 hp engine without a turbo, a rear camera and fabric seats."
+  },
+  {
+   "name": "1.5T Comfort",
+   "price": null,
+   "vat_incl": null,
+   "price_source": null,
+   "power_hp": 168,
+   "torque_nm": 275,
+   "fuel_tank_l": 50,
+   "accel_0_100": 8.5,
+   "f": {
+    "cam360": true
+   },
+   "adds": [
+    "Six airbags",
+    "Turbo engine with 168 hp",
+    "360 degree camera",
+    "Sunroof",
+    "Dual-clutch automatic gearbox",
+    "17-inch alloy wheels"
+   ],
+   "note": "The dealer's current comparison leaves it out, so ask whether it is in stock and what it costs.",
+   "fuel_l100": 5.8
+  },
+  {
+   "name": "1.5T Luxury",
+   "price": 68448,
+   "vat_incl": null,
+   "price_source": "https://www.mg-uae.com/models/mg-gt/",
+   "power_hp": 168,
+   "torque_nm": 275,
+   "fuel_tank_l": 50,
+   "accel_0_100": 8.5,
+   "f": {
+    "cam360": true,
+    "audio": "6 speakers"
+   },
+   "adds": [
+    "Automatic emergency braking",
+    "Adaptive cruise control",
+    "Lane assist",
+    "Powered driver's seat",
+    "Automatic air conditioning",
+    "Two more speakers"
+   ],
+   "note": "This is the only trim we would consider, because of its safety equipment.",
+   "fuel_l100": 5.8
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://www.thenationalnews.com/lifestyle/motoring/2021/10/25/sporty-and-a-steal-mg-gt-storms-into-the-middle-east/",
+   "note": "The date is for this generation. An updated car was shown in the UAE in early 2026."
+  },
+  "ground_mm": {
+   "url": "https://media-hub-prod.mgmotor.me/manuals/MG_GT_English.pdf",
+   "note": "This is for a fully loaded car, from the Middle East owner's manual, so it looks lower than rivals measured empty."
+  },
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/mg/mg-gt/2026/",
+   "note": "This is for the engine without a turbo. MG claims 5.8 litres for the turbo, which is probably optimistic."
+  }
+ },
+ "summary": "A sporty-looking petrol sedan for drivers on a budget, but one with a poor safety result. It scored only three stars in the 2025 Australian crash test, and the cheapest trim has two airbags. If you still want it, the 1.5T Luxury at AED 68,448 is the only trim with automatic emergency braking.",
+ "good": [
+  "Warranty of 6 years or 200,000 km",
+  "Low petrol use, about 5.5 litres per 100 km",
+  "Turbo trims have 168 hp",
+  "Rear air vents",
+  "Five service centres in the UAE"
+ ],
+ "bad": [
+  "Only three stars in the Australian crash test",
+  "Two airbags on the cheapest trim",
+  "Automatic emergency braking only on the 1.5T Luxury",
+  "Boot of 398 litres, small for a sedan",
+  "Cheapest trim is slow, 11.5 seconds to 100 km/h"
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "id": "lynk-08",
+ "brand": "lynk",
+ "name": "Lynk & Co 08",
+ "url": null,
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "PHEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "pre-order",
+ "uae_launch": "2026-12",
+ "price_aed": {
+  "from": null,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://lynkco.ae/pre-booking-08",
+  "note": "The dealer takes reservations but has not published a price."
+ },
+ "trims": [
+  "08 Pro FWD (price TBA)",
+  "08 Halo AWD (price TBA)"
+ ],
+ "battery_kwh": 39.6,
+ "range_km": {
+  "value": 200,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": 200,
+ "total_range_km": 1100,
+ "fuel_tank_l": 60,
+ "fuel_l100": 6.0,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 417,
+ "torque_nm": 640,
+ "accel_0_100": null,
+ "drive": "FWD/AWD",
+ "dims": {
+  "l": 4820,
+  "w": 1915,
+  "h": 1685,
+  "wb": 2848
+ },
+ "boot_l": 545,
+ "frunk_l": null,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": {
+  "body": "Euro NCAP",
+  "stars": 5,
+  "year": 2025,
+  "note": "EU 08 EM-P; AOP 90%, COP 87%, VRU 78%, SA 81%"
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": null,
+  "massage": null,
+  "vent_seats": null,
+  "air_susp": null,
+  "lidar": null,
+  "noa": false,
+  "v2l": true,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": null,
+  "audio": null,
+  "awd": true,
+  "diff_lock": null,
+  "offroad_modes": null
+ },
+ "note": "The electric range and the crash test are for the European car. The dealer says fast charging from 30 to 80 percent takes 30 minutes, but gives no peak speed.",
+ "sources": [
+  "https://lynkco.ae/pre-booking-08",
+  "https://cnevpost.com/2025/02/26/lynk-co-presents-08-suv-europe/",
+  "https://press.lynkco.com/en-WW/247253-lynk-co-becomes-first-in-europe-to-launch-a-plug-in-hybrid-with-200km-range-and-dc-fast-charging-introducing-the-game-changing-lynk-co/",
+  "https://press.lynkco.com/en-WW/253867-lynk-co-08-achieves-5-star-euro-ncap-rating-reinforcing-safety-leadership/",
+  "https://en.wikipedia.org/wiki/Lynk_%26_Co_08",
+  "https://www.dubicars.com/new-cars/lynk-co/08",
+  "https://chinaevpro.com/models/lynk-co-08-em-p"
+ ],
+ "variants": [
+  {
+   "name": "08 Pro FWD",
+   "price": null,
+   "price_source": "https://lynkco.ae/pre-booking-08",
+   "power_hp": 208,
+   "torque_nm": 350,
+   "drive": "FWD",
+   "f": {
+    "awd": false,
+    "audio": "8 speakers"
+   },
+   "note": "It has one motor with 208 hp, front-wheel drive and 19-inch wheels. It will be slower than the Halo.",
+   "unknown": [
+    "accel_0_100"
+   ],
+   "fuel_l100": 5.5,
+   "adds": []
+  },
+  {
+   "name": "08 Halo AWD",
+   "price": null,
+   "price_source": "https://lynkco.ae/pre-booking-08",
+   "power_hp": 417,
+   "torque_nm": 640,
+   "drive": "AWD",
+   "f": {
+    "awd": true,
+    "massage": true,
+    "audio": "Harman Kardon, 23 speakers"
+   },
+   "adds": [
+    "Four-wheel drive with a second motor",
+    "Nappa leather",
+    "Front massage seats",
+    "Harman Kardon sound system",
+    "21-inch wheels",
+    "Smarter headlights that avoid dazzling others"
+   ]
+  }
+ ],
+ "refs": {
+  "accel_0_100": {
+   "url": "https://www.dubicars.com/new-cars/lynk-co/08",
+   "note": "This is for the Chinese four-wheel-drive car. The UAE dealer gives no time, and the front-wheel-drive Pro will be slower."
+  },
+  "fuel_l100": {
+   "url": "https://chinaevpro.com/models/lynk-co-08-em-p",
+   "note": "This is the Chinese figure for the four-wheel-drive car. The front-wheel-drive one uses 5.5 litres, and no UAE figure is published."
+  }
+ },
+ "summary": "A five-seat plug-in hybrid SUV for people who can charge at home and drive long distances at weekends. It should cover about 160 electric km in a UAE summer, and the European car earned five Euro NCAP stars. You can reserve one, but wait for the price and delivery date before you commit.",
+ "good": [
+  "Five stars from Euro NCAP in 2025",
+  "About 160 electric km in a UAE summer",
+  "Seven service centres in the UAE",
+  "Can power appliances from its battery",
+  "360 degree camera on both trims"
+ ],
+ "bad": [
+  "No UAE price yet",
+  "Delivery dates not confirmed",
+  "Recalled in China in 2026 over a laser sensor",
+  "Warranty length not confirmed by the official site",
+  "Four-wheel drive only on the Halo"
+ ]
+}

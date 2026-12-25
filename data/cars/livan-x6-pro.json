@@ -1,0 +1,134 @@
+{
+ "id": "livan-x6-pro",
+ "brand": "livan",
+ "name": "Livan X6 Pro",
+ "url": "https://livanuae.com/x6-pro/",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-02",
+ "price_aed": {
+  "from": 65500,
+  "to": 73500,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/livan/livan-x6-pro/2026/",
+  "note": "These are the lowest prices in a listing site's guide, which does not say whether VAT is included."
+ },
+ "trims": [
+  "Luxury",
+  "Royal"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 55,
+ "fuel_l100": 6.0,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 178,
+ "torque_nm": 290,
+ "accel_0_100": 9.2,
+ "drive": "FWD",
+ "dims": {
+  "l": 4518,
+  "w": 1834,
+  "h": 1715,
+  "wb": 2670
+ },
+ "boot_l": 359,
+ "frunk_l": 0,
+ "ground_mm": 190,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": null,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": null,
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The tank, boot, fuel use and height off the ground come from the car sold in Kazakhstan. The dealer does not confirm Apple CarPlay or Android Auto, so try your phone first.",
+ "sources": [
+  "https://livanuae.com/x6-pro/",
+  "https://ngmuae.com/2025/02/27/livan-auto-makes-uae-debut-under-al-khoory-groups-next-generation-mobility/",
+  "https://www.drivearabia.com/carprices/uae/livan/livan-x6-pro/2026/",
+  "https://www.suparide.ae/Livan/X6-Pro",
+  "https://www.suparide.ae/Livan/X6-Pro/Royal/HYP001982",
+  "https://livan.kz/wp-content/themes/understrap/images/x6-2025.pdf"
+ ],
+ "variants": [
+  {
+   "name": "Luxury",
+   "price": 65500,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/livan/livan-x6-pro/2026/",
+   "adds": [],
+   "note": "The dealer lists six airbags, rear sensors and a reversing camera for the car, so check that this trim has them."
+  },
+  {
+   "name": "Royal",
+   "price": 73500,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/livan/livan-x6-pro/2026/",
+   "adds": [],
+   "note": "We found no confirmed difference in equipment or engine for the extra AED 8,000."
+  }
+ ],
+ "refs": {
+  "f.cam360": {
+   "url": "https://livanuae.com/x6-pro/",
+   "note": "The official page describes only a rear camera."
+  },
+  "f.carplay": {
+   "url": "https://www.suparide.ae/Livan/X6-Pro/Royal/HYP001982",
+   "note": "A listing site says it has Apple CarPlay, but try it with your phone."
+  },
+  "f.aa": {
+   "url": "https://www.suparide.ae/Livan/X6-Pro/Royal/HYP001982"
+  },
+  "f.pano_roof": {
+   "url": "https://livanuae.com/x6-pro/",
+   "note": "It shows in the UAE photos and in an advert for a new Luxury, but the dealer's text does not mention it."
+  },
+  "fuel_l100": {
+   "url": "https://livanuae.com/x6-pro/"
+  }
+ },
+ "summary": "A small petrol SUV for buyers who want low fuel use and a low price. It uses about 6 litres per 100 km and starts at AED 65,500. Think hard about the brand, which has one service centre and may leave, because the JAC JS4 costs about the same and has a much bigger boot.",
+ "good": [
+  "Much cheaper than the average SUV",
+  "About 780 km on a tank",
+  "Warranty of six years or 200,000 km",
+  "190 mm off the ground, slightly above average"
+ ],
+ "bad": [
+  "High risk that the brand leaves",
+  "Only one service centre in the UAE",
+  "No crash test found",
+  "Boot of 359 litres, small for an SUV",
+  "Apple CarPlay and Android Auto not confirmed"
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "id": "byd-sealion7",
+ "brand": "byd",
+ "name": "BYD Sealion 7",
+ "url": "https://www.byduae.ae/en/new-cars/byd-sealion7/",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-03",
+ "price_aed": {
+  "from": 158900,
+  "to": 178900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.byduae.ae/en/new-cars/byd-sealion7/",
+  "note": "The Performance costs AED 20,000 more, mostly for four-wheel drive and much more power, so the Premium is enough for most families."
+ },
+ "trims": [
+  "Premium RWD 158,900",
+  "Performance AWD 178,900"
+ ],
+ "battery_kwh": [
+  82.5
+ ],
+ "range_km": {
+  "value": 482,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 150,
+ "v800": false,
+ "ac_kw": 11,
+ "power_hp": 523,
+ "torque_nm": 690,
+ "accel_0_100": 4.5,
+ "drive": "RWD/AWD",
+ "dims": {
+  "l": 4830,
+  "w": 1925,
+  "h": 1620,
+  "wb": 2930
+ },
+ "boot_l": 500,
+ "frunk_l": null,
+ "ground_mm": 140,
+ "tow_kg": null,
+ "ncap": {
+  "body": "Euro NCAP",
+  "stars": 5,
+  "year": 2025,
+  "note": "AOP 87%, COP 93%; ANCAP 5 stars 2025"
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": true,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "Dynaudio, 12 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "Both trims use the same battery, so the faster Performance goes a little less far, about 370 km in summer.",
+ "sources": [
+  "https://www.byduae.ae/en/new-cars/byd-sealion7/",
+  "https://dam.alfuttaim.com/wps/wcm/connect/d72b94a6-bfc0-4a46-804b-e2b246d09f39/2113211498+BYD+Leaflet+Enhancement+Brief+for+Web+%26+Showroom+Integration+SEALION7+21x29.7cm+E.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-d72b94a6-bfc0-4a46-804b-e2b246d09f39-pNi6Kre",
+  "https://www.byd.com/mea/news-list/byd-sealion-7-scores-maximum-five-star-euro-acap-safety-rating",
+  "https://evlife.world/mena/byd-sealion-7-arrives-in-uae/"
+ ],
+ "variants": [
+  {
+   "name": "Premium",
+   "price": 158900,
+   "vat_incl": true,
+   "price_source": "https://www.byduae.ae/en/configure/?material=BYSLN7A026&modelName=afubyev06-2026&step=model",
+   "range_km": {
+    "value": 482,
+    "cycle": "WLTP"
+   },
+   "power_hp": 308,
+   "torque_nm": 380,
+   "accel_0_100": 6.7,
+   "drive": "RWD",
+   "f": {
+    "hud": false,
+    "awd": false
+   },
+   "note": "Already well equipped, with cooled front seats, adaptive suspension and a panoramic roof with an electric shade.",
+   "adds": []
+  },
+  {
+   "name": "Performance",
+   "price": 178900,
+   "vat_incl": true,
+   "price_source": "https://www.byduae.ae/en/configure/?material=BYSLN7A026&modelName=afubyev06-2026&step=model",
+   "range_km": {
+    "value": 462,
+    "cycle": "WLTP"
+   },
+   "power_hp": 523,
+   "torque_nm": 690,
+   "accel_0_100": 4.5,
+   "drive": "AWD",
+   "f": {
+    "hud": true,
+    "awd": true
+   },
+   "adds": [
+    "Second motor, four-wheel drive and 523 hp",
+    "Head-up display",
+    "Nappa leather seats",
+    "20-inch Michelin tyres",
+    "Boot that opens with a foot movement"
+   ]
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://evlife.world/mena/byd-sealion-7-arrives-in-uae/",
+   "note": "Two UAE car sites reported the launch in early March 2025."
+  }
+ },
+ "summary": "An electric family SUV for buyers who put safety and dealer support ahead of the longest range. It earned five Euro NCAP stars and costs less than its closest rivals. Expect about 386 km on a charge in summer, while the Xpeng G6 manages 428 km for AED 3,600 more.",
+ "good": [
+  "Five stars from Euro NCAP in 2025",
+  "Costs less than its closest electric rivals",
+  "Cooled seats, panoramic roof and Dynaudio on both trims",
+  "Performance trim reaches 100 km/h in 4.5 seconds",
+  "BYD has four service centres in the UAE"
+ ],
+ "bad": [
+  "Shorter summer range than its closest rivals",
+  "Other BYD models have lost value quickly here",
+  "Sits low for an SUV, at 140 mm",
+  "Boot of 500 litres, smaller than electric rivals",
+  "Head-up display only on the Performance"
+ ]
+}

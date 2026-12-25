@@ -1,0 +1,141 @@
+{
+ "id": "xpeng-p7plus",
+ "brand": "xpeng",
+ "name": "Xpeng P7+",
+ "url": "https://www.xpeng.com/ae/P7plus.html",
+ "body": "Sedan",
+ "size": "Large",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-08",
+ "price_aed": {
+  "from": 169000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/news/2026/08/20/xpeng-p7-launches-in-uae-priced-from-aed-164000/",
+  "note": null
+ },
+ "trims": [
+  "Long Range - AED 169,000"
+ ],
+ "battery_kwh": [
+  74.9
+ ],
+ "range_km": {
+  "value": 530,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 446,
+ "v800": true,
+ "ac_kw": 11,
+ "power_hp": 313,
+ "torque_nm": 450,
+ "accel_0_100": 6.2,
+ "drive": "RWD",
+ "dims": {
+  "l": 5071,
+  "w": 1937,
+  "h": 1512,
+  "wb": 3000
+ },
+ "boot_l": 573,
+ "frunk_l": null,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2025,
+  "note": "Chinese P7+ Long Range Max BEV, 88.1% under the 2024 protocol. Not tested by Euro NCAP.",
+  "tested": "China tested its own car."
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": null,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": null,
+  "audio": null,
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The battery size and power come from a UAE car site, because Xpeng did not publish them here. The small screen in the back may be an option.",
+ "sources": [
+  "https://www.xpeng.com/ae/P7plus.html",
+  "https://www.drivearabia.com/news/2026/08/20/xpeng-p7-launches-in-uae-priced-from-aed-164000/",
+  "https://www.drivearabia.com/carprices/uae/xpeng/xpeng-p7-plus/2027/",
+  "https://www.c-ncap.org.cn/evaluation/6389acb8cdb4caeec7d4a5fd0ec15984",
+  "https://www.dubicars.com/news/xpeng-p7-plus-launched-uae-price-specs-range.html"
+ ],
+ "variants": [
+  {
+   "name": "RWD Long Range",
+   "price": 169000,
+   "price_source": "https://www.xpeng.com/ae/P7plus.html",
+   "note": "This is the only trim with a price in the UAE. Xpeng's site also describes a four-wheel-drive one but does not price it.",
+   "adds": []
+  }
+ ],
+ "refs": {
+  "ncap": {
+   "url": "https://www.c-ncap.org.cn/evaluation/6389acb8cdb4caeec7d4a5fd0ec15984",
+   "note": "The Chinese car was tested, which is 15 mm shorter than the one sold here."
+  },
+  "dc_kw": {
+   "url": "https://www.dubicars.com/news/xpeng-p7-plus-launched-uae-price-specs-range.html",
+   "note": "The official German sheet gives the same figure."
+  },
+  "ac_kw": {
+   "url": "https://www.dubicars.com/news/xpeng-p7-plus-launched-uae-price-specs-range.html",
+   "note": "The official German sheet gives the same figure."
+  },
+  "f.carplay": {
+   "url": "https://www.dubicars.com/news/xpeng-p7-plus-launched-uae-price-specs-range.html",
+   "note": "The official German sheet lists it too."
+  },
+  "f.aa": {
+   "url": "https://www.dubicars.com/news/xpeng-p7-plus-launched-uae-price-specs-range.html",
+   "note": "The official German sheet lists it too."
+  },
+  "f.cam360": {
+   "url": "https://www.dubicars.com/news/xpeng-p7-plus-launched-uae-price-specs-range.html",
+   "note": "The official German sheet lists it too."
+  },
+  "f.pano_roof": {
+   "url": "https://www.dubicars.com/news/xpeng-p7-plus-launched-uae-price-specs-range.html",
+   "note": "The official German sheet lists it too."
+  }
+ },
+ "summary": "A long electric sedan for families and commuters who want space and comfort without an SUV. It has a 573 litre boot, massage seats as standard and very fast charging. The BYD Seal costs less, goes a little further and has a stronger brand here.",
+ "good": [
+  "Boot of 573 litres, larger than average",
+  "Charges from 10% to 80% in about 12 minutes",
+  "Massage seats and cooled seats as standard",
+  "Head-up display and surround camera",
+  "Updates over the air at no data cost"
+ ],
+ "bad": [
+  "Warranty terms are not published by Xpeng UAE",
+  "Crash test was done on the Chinese car",
+  "No four-wheel-drive trim with a UAE price",
+  "Likely to lose value quickly"
+ ]
+}

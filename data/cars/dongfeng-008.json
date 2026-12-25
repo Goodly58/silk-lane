@@ -1,0 +1,149 @@
+{
+ "id": "dongfeng-008",
+ "brand": "dongfeng",
+ "name": "Dongfeng 008",
+ "url": "https://dongfeng-uae.com/008/",
+ "body": "SUV",
+ "size": "Large",
+ "powertrain": "EREV",
+ "seats": [
+  6
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-10",
+ "price_aed": {
+  "from": 139900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.dubicars.com/news/dongfeng-008-uae-launch-price-specs.html",
+  "note": "This is the launch price reported by two listing sites."
+ },
+ "trims": [
+  "1.5T REEV"
+ ],
+ "battery_kwh": [
+  34.32
+ ],
+ "range_km": {
+  "value": 200,
+  "cycle": "CLTC"
+ },
+ "ev_range_km": 200,
+ "ev_cycle": "CLTC",
+ "total_range_km": 1220,
+ "fuel_tank_l": 51,
+ "fuel_l100": 5.7,
+ "dc_kw": 91,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 268,
+ "torque_nm": 340,
+ "accel_0_100": null,
+ "drive": "RWD",
+ "dims": {
+  "l": 5002,
+  "w": 1972,
+  "h": 1732,
+  "wb": 3025
+ },
+ "boot_l": 783,
+ "frunk_l": null,
+ "ground_mm": 180,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": "wireless",
+  "aa": null,
+  "hud": false,
+  "massage": null,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": null,
+  "fridge": true,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": null,
+  "audio": "19 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "A petrol engine backs up the battery on long trips. The brochure names two different tests for its distance figures, so treat the 200 km electric claim as optimistic.",
+ "sources": [
+  "https://dongfeng-uae.com/008/",
+  "https://dongfeng-uae.com/wp-content/uploads/2026/10/Dongfeng-008-01.pdf",
+  "https://dongfeng-uae.com/models/",
+  "https://www.zigwheels.ae/car-news/dongfeng-008-launches-in-uae-at-aed-139900-with-1220-km-range",
+  "https://www.dubicars.com/news/dongfeng-008-uae-launch-price-specs.html",
+  "https://carprices.ae/new-launches/dongfeng-008-six-seat-reev-suv-uae-launch",
+  "https://www.yipai.com.cn/configDetails",
+  "https://c-ncap.org.cn/evaluation/8fc111f9322d0ee8454f518a8ba51db7",
+  "https://www.arabwheels.ae/new-cars/dongfeng/008/specifications/",
+  "https://www.autohome.com.cn/config/spec/73818.html",
+  "https://www.yipai.com.cn/configdetails"
+ ],
+ "variants": [
+  {
+   "name": "1.5T REEV",
+   "price": 139900,
+   "vat_incl": null,
+   "price_source": "https://www.dubicars.com/news/dongfeng-008-uae-launch-price-specs.html",
+   "f": {},
+   "adds": [],
+   "note": "It has 21-inch wheels. The UAE sheet says charging from 30 to 80% takes 15 minutes on a fast charger."
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://www.dubicars.com/news/dongfeng-008-uae-launch-price-specs.html",
+   "note": "The UAE brochure gives 292 litres, growing to 783 litres."
+  },
+  "boot_l_third": {
+   "url": "https://dongfeng-uae.com/wp-content/uploads/2026/10/Dongfeng-008-01.pdf",
+   "note": "This is the space with all six seats in use."
+  },
+  "fuel_l100": {
+   "url": "https://dongfeng-uae.com/wp-content/uploads/2026/10/Dongfeng-008-01.pdf",
+   "note": "This is the use with an empty battery."
+  },
+  "ground_mm": {
+   "url": "https://www.arabwheels.ae/new-cars/dongfeng/008/specifications/"
+  },
+  "dc_kw": {
+   "url": "https://www.autohome.com.cn/config/spec/73818.html",
+   "note": "This comes from the car sold in China, while the UAE brochure gives only the charging time."
+  },
+  "f.hud": {
+   "url": "https://www.arabwheels.ae/new-cars/dongfeng/008/specifications/",
+   "note": "The UAE brochure does not list a head-up display."
+  },
+  "range_km": {
+   "url": "https://www.yipai.com.cn/configdetails",
+   "note": "The UAE brochure also says this figure is based on the Chinese test, which is generous."
+  },
+  "ev_range_km": {
+   "url": "https://www.yipai.com.cn/configdetails",
+   "note": "We treat this as a figure from the Chinese test, which is generous."
+  }
+ },
+ "boot_l_third": 292,
+ "summary": "A five-metre plug-in SUV with six seats, for families who want space in every row and electric school runs. It covers about 125 km on electricity in summer before a petrol engine helps out, and still has 292 litres of boot with all seats in use. We found no crash test report behind the brochure's five-star claim.",
+ "good": [
+  "Six seats in three rows of two",
+  "292 litres of boot with all seats up",
+  "About 125 km electric in a UAE summer",
+  "Cooled seats in two rows",
+  "Fridge that can also warm"
+ ],
+ "bad": [
+  "No crash test report found",
+  "Likely to lose value fast",
+  "No four-wheel drive",
+  "Android Auto not confirmed",
+  "Battery warranty terms not confirmed"
+ ]
+}

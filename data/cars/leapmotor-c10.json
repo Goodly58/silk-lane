@@ -1,0 +1,221 @@
+{
+ "id": "leapmotor-c10",
+ "brand": "leapmotor",
+ "name": "Leapmotor C10",
+ "url": null,
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "EREV",
+ "seats": [
+  5
+ ],
+ "uae_status": "grey only",
+ "uae_launch": null,
+ "price_aed": {
+  "from": 95000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.dubicars.com/2026-leapmotors-c11-leapmotor-c10-erev-1047760.html",
+  "note": "This is one importer's asking price for an unused Chinese car."
+ },
+ "trims": [
+  "EREV (China spec, grey)"
+ ],
+ "battery_kwh": [
+  28.4
+ ],
+ "range_km": {
+  "value": 950,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": 145,
+ "total_range_km": 950,
+ "fuel_tank_l": 50,
+ "fuel_l100": 5.1,
+ "dc_kw": 65,
+ "v800": null,
+ "ac_kw": 6.6,
+ "power_hp": 228,
+ "torque_nm": 320,
+ "accel_0_100": 7.68,
+ "drive": "RWD",
+ "dims": {
+  "l": 4739,
+  "w": 1900,
+  "h": 1680,
+  "wb": 2825
+ },
+ "boot_l": 370,
+ "frunk_l": null,
+ "ground_mm": 180,
+ "tow_kg": null,
+ "ncap": {
+  "body": "Euro NCAP",
+  "stars": 5,
+  "year": 2024,
+  "note": "Euro-spec car; also ANCAP 5-star",
+  "tested": "Europe tested the European C10, while importers bring in the Chinese one.",
+  "other": true
+ },
+ "f": {
+  "carplay": false,
+  "aa": false,
+  "hud": false,
+  "massage": null,
+  "vent_seats": "some",
+  "air_susp": null,
+  "lidar": null,
+  "noa": null,
+  "v2l": null,
+  "fridge": null,
+  "pano_roof": "some",
+  "cam360": null,
+  "rear_screen": null,
+  "heat_pump": null,
+  "audio": null,
+  "awd": null,
+  "diff_lock": false,
+  "offroad_modes": null
+ },
+ "note": "Leapmotor does not sell cars in the UAE. A site here lists it as coming soon with higher estimated prices, but nothing is confirmed. Euro NCAP tested the European car, not the Chinese one that importers bring in.",
+ "sources": [
+  "https://uae.dubizzle.com/motors/used-cars/leapmotor/",
+  "https://www.drivearabia.com/carprices/uae/leapmotor/leapmotor-c10/2026/",
+  "https://vision-mobility.de/en/news/leapmotor-c10-chinese-electric-suv-receives-five-stars-in-euro-ncap-355347.html",
+  "https://www.media.stellantis.com/me-en/leapmotor/press",
+  "https://www.bitauto.com/global/leapmotor/c10/config/",
+  "https://www.auto-data.net/en/leapmotor-c10-1.5l-28.4-kwh-215hp-reev-55064",
+  "https://www.auto-data.net/en/leapmotor-c10-1.5l-28.4-kwh-231hp-erev-51827",
+  "https://data.carnewschina.com/database/leapmotor/leapmotor-c10/2026/params",
+  "https://data.carnewschina.com/database/leapmotor/leapmotor-c10/2024/params"
+ ],
+ "variants": [
+  {
+   "name": "EREV",
+   "price": 95000,
+   "price_source": "https://www.dubicars.com/2026-leapmotors-c11-leapmotor-c10-erev-1047760.html",
+   "battery_kwh": 28.4,
+   "ev_range_km": 145,
+   "ev_cycle": "WLTP",
+   "total_range_km": 950,
+   "range_km": {
+    "value": 950,
+    "cycle": "WLTP"
+   },
+   "power_hp": 228,
+   "torque_nm": 320,
+   "drive": "RWD",
+   "note": "This is the one importers bring in, with a 28.4 kWh battery and a petrol generator.",
+   "adds": []
+  },
+  {
+   "name": "BEV",
+   "powertrain": "BEV",
+   "battery_kwh": 69.9,
+   "range_km": {
+    "value": 420,
+    "cycle": "WLTP"
+   },
+   "power_hp": 215,
+   "torque_nm": 320,
+   "drive": "RWD",
+   "adds": [
+    "Electric only, 69.9 kWh battery"
+   ],
+   "note": "We found no new one for sale here, so the figures come from the international car."
+  }
+ ],
+ "warranty": {
+  "years": 0,
+  "km": null,
+  "text": "None from the maker for an imported car. Any cover comes from the seller"
+ },
+ "warranty_battery": {
+  "years": 0,
+  "km": null,
+  "text": "None from the maker for an imported car. Any cover comes from the seller"
+ },
+ "refs": {
+  "dims": {
+   "url": "https://www.bitauto.com/global/leapmotor/c10/config/",
+   "note": "Figure for the Chinese range extender, which is the car importers bring in."
+  },
+  "boot_l": {
+   "url": "https://www.bitauto.com/global/leapmotor/c10/config/",
+   "note": "Figure for the Chinese range extender, which is the car importers bring in. The European car is listed at 400 litres."
+  },
+  "ground_mm": {
+   "url": "https://www.auto-data.net/en/leapmotor-c10-1.5l-28.4-kwh-215hp-reev-55064",
+   "note": "Figure for the European car with the same drive."
+  },
+  "accel_0_100": {
+   "url": "https://www.bitauto.com/global/leapmotor/c10/config/",
+   "note": "Figure for the Chinese range extender, which is the car importers bring in."
+  },
+  "fuel_tank_l": {
+   "url": "https://www.bitauto.com/global/leapmotor/c10/config/",
+   "note": "Figure for the Chinese range extender, which is the car importers bring in."
+  },
+  "fuel_l100": {
+   "url": "https://www.auto-data.net/en/leapmotor-c10-1.5l-28.4-kwh-231hp-erev-51827",
+   "note": "Chinese test for driving with an empty battery. A stricter test gives 5.8 litres for the updated car."
+  },
+  "ev_range_km": {
+   "url": "https://www.bitauto.com/global/leapmotor/c10/config/",
+   "note": "The 145 electric km come from the European car with the same battery. The Chinese car is rated at 210 km in an easier test."
+  },
+  "range_km": {
+   "url": "https://www.bitauto.com/global/leapmotor/c10/config/",
+   "note": "The 145 electric km come from the European car with the same battery. The Chinese car is rated at 210 km in an easier test."
+  },
+  "dc_kw": {
+   "url": "https://www.bitauto.com/global/leapmotor/c10/config/",
+   "note": "Figure for the Chinese range extender, which is the car importers bring in. Cars from 2024 charge at 35 kW."
+  },
+  "ac_kw": {
+   "url": "https://www.bitauto.com/global/leapmotor/c10/config/",
+   "note": "Figure for the Chinese range extender, which is the car importers bring in."
+  },
+  "f.hud": {
+   "url": "https://data.carnewschina.com/database/leapmotor/leapmotor-c10/2026/params",
+   "note": "The Chinese range extender, which is the car importers bring in, has none."
+  },
+  "f.vent_seats": {
+   "url": "https://data.carnewschina.com/database/leapmotor/leapmotor-c10/2026/params",
+   "note": "Cooled seats are an optional extra on the Chinese range extender, which is the car importers bring in."
+  },
+  "f.carplay": {
+   "url": "https://data.carnewschina.com/database/leapmotor/leapmotor-c10/2026/params",
+   "note": "The Chinese car that importers bring in only offers a phone system called Carlink."
+  },
+  "f.aa": {
+   "url": "https://data.carnewschina.com/database/leapmotor/leapmotor-c10/2026/params",
+   "note": "The Chinese car that importers bring in only offers a phone system called Carlink."
+  },
+  "f.pano_roof": {
+   "url": "https://data.carnewschina.com/database/leapmotor/leapmotor-c10/2024/params",
+   "note": "On every Chinese trim except the cheapest, as fixed glass."
+  },
+  "power_hp": {
+   "url": "https://data.carnewschina.com/database/leapmotor/leapmotor-c10/2026/params",
+   "note": "Figure for the Chinese car that importers bring in. The European car has 215 hp."
+  }
+ },
+ "ev_cycle": "WLTP",
+ "summary": "An import-only family SUV that runs on electricity with a petrol generator, at a low price. It earned five stars from Euro NCAP and covers about 115 km on electricity in summer. With no dealer, no maker's warranty and software made for China, a BYD Sealion 5 with local cover is the wiser choice.",
+ "good": [
+  "Five stars from Euro NCAP, 2024",
+  "About 115 km on electricity in summer",
+  "Low price for an import",
+  "Fast charging, unusual at this price"
+ ],
+ "bad": [
+  "No dealer or service centre in the UAE",
+  "No warranty from the maker",
+  "No Apple CarPlay or Android Auto",
+  "Software made for China",
+  "Boot of 370 litres, small for its size"
+ ],
+ "total_cycle": "WLTP"
+}

@@ -1,0 +1,176 @@
+{
+ "id": "jaecoo-j7-petrol",
+ "brand": "omoda-jaecoo",
+ "name": "Jaecoo J7 (petrol)",
+ "url": "https://omodajaecoo-dubai.ae/en/product/jaecoo/j7/",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-02",
+ "price_aed": {
+  "from": 82900,
+  "to": 102900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://omodajaecoo-dubai.ae/en/product/jaecoo/j7/",
+  "note": "The dealer lists three prices, but only the Luxury can be picked in its price calculator, so ask what is in stock."
+ },
+ "trims": [
+  "Comfort",
+  "Luxury",
+  "Flagship"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 51,
+ "fuel_l100": 7,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 197,
+ "torque_nm": 290,
+ "accel_0_100": 8,
+ "drive": "FWD",
+ "dims": {
+  "l": 4500,
+  "w": 1865,
+  "h": 1680,
+  "wb": 2672
+ },
+ "boot_l": 584,
+ "frunk_l": 0,
+ "ground_mm": 200,
+ "tow_kg": null,
+ "ncap": {
+  "body": null,
+  "stars": null,
+  "year": null,
+  "note": "Not counted: ANCAP 5★ 2025 exists, but ANCAP covers the J7 plug-in only and excludes the petrol versions."
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The five-star European crash test was done on the plug-in hybrid J7, not on this one. The acceleration times come from the car site DriveArabia.",
+ "sources": [
+  "https://omodajaecoo-dubai.ae/en/product/jaecoo/j7/",
+  "https://omodajaecoo-dubai.ae/en/catalogs/jaecoo/j7/",
+  "https://omodajaecoo-dubai.ae/wp-content/themes/hello-elementor-child/assets/js/product-calculator.js",
+  "https://omodajaecoo-auh.com/jaecoo-j7/",
+  "https://www.drivearabia.com/carprices/uae/jaecoo/jaecoo-j7/2027/",
+  "https://www.zigwheels.ae/car-news/omoda-c5-jaecoo-j7-and-j8-launched-in-uae",
+  "https://www.ancap.com.au/safety-ratings/jaecoo/j7/bb352d",
+  "https://www.euroncap.com/assessments/1097/",
+  "https://omodajaecoo-dubai.ae/en/terms-and-conditions/",
+  "https://www.omodajaecoo.cl/wp-content/uploads/2025/10/J7_NUEVA_FICHA-TECNICA_V3.pdf"
+ ],
+ "variants": [
+  {
+   "name": "Comfort",
+   "price": 82900,
+   "vat_incl": null,
+   "price_source": "https://omodajaecoo-dubai.ae/en/product/jaecoo/j7/",
+   "f": {},
+   "adds": [],
+   "note": "It has six airbags, electric front seats and a reversing camera."
+  },
+  {
+   "name": "Luxury",
+   "price": 97900,
+   "vat_incl": null,
+   "price_source": "https://omodajaecoo-dubai.ae/wp-content/themes/hello-elementor-child/assets/js/product-calculator.js",
+   "f": {
+    "hud": true,
+    "vent_seats": true,
+    "pano_roof": true,
+    "cam360": true,
+    "audio": "Sony, 8 speakers"
+   },
+   "adds": [
+    "Cooled seats",
+    "Head-up display",
+    "Surround camera",
+    "Panoramic roof",
+    "Adaptive cruise control"
+   ],
+   "note": "You may still see an older price of AED 92,900 online. Two-tone paint adds AED 2,000."
+  },
+  {
+   "name": "Flagship",
+   "price": 102900,
+   "vat_incl": null,
+   "price_source": "https://omodajaecoo-dubai.ae/en/product/jaecoo/j7/",
+   "drive": "AWD",
+   "accel_0_100": 8.8,
+   "fuel_l100": 7.8,
+   "fuel_tank_l": 57,
+   "f": {
+    "hud": true,
+    "vent_seats": true,
+    "pano_roof": true,
+    "cam360": true,
+    "audio": "Sony, 8 speakers",
+    "awd": true,
+    "offroad_modes": true
+   },
+   "adds": [
+    "Four-wheel drive",
+    "Seven airbags instead of six",
+    "Modes for sand, mud and snow",
+    "57-litre fuel tank"
+   ],
+   "note": "It is slower to 100 km/h than the other two, at 8.8 seconds against 8, and uses a little more petrol."
+  }
+ ],
+ "refs": {
+  "price_vat": {
+   "url": "https://omodajaecoo-dubai.ae/en/terms-and-conditions/",
+   "note": "The price comes from the website of AutoRun, the Dubai dealer."
+  },
+  "ground_mm": {
+   "url": "https://www.omodajaecoo.cl/wp-content/uploads/2025/10/J7_NUEVA_FICHA-TECNICA_V3.pdf",
+   "note": "This comes from the official sheet for Chile, as no UAE figure is published, and Jaecoo in Russia gives 186 mm."
+  }
+ },
+ "summary": "A well-equipped petrol SUV for small families who cannot charge a car at home. The Luxury has cooled seats, a head-up display and a 584-litre boot for AED 97,900. No crash test of the petrol car was found. The Haval Jolion Max is cheaper and comes from a stronger brand, but has less equipment.",
+ "good": [
+  "Boot of 584 litres, larger than average",
+  "Luxury has cooled seats and head-up display",
+  "Four-wheel drive offered for AED 102,900",
+  "Maps for the Gulf work without internet",
+  "14.8-inch main screen"
+ ],
+ "bad": [
+  "No crash test found for the petrol car",
+  "The J7 was recalled twice in Australia in 2026",
+  "Comfort has no cooled seats or surround camera",
+  "Less powerful than the average SUV at this price",
+  "No used prices yet to judge resale"
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "id": "forthing-s7-ev",
+ "brand": "forthing",
+ "name": "Forthing S7 EV",
+ "url": "https://www.forthing-uae.com/en/forthing_s7-ev.html",
+ "body": "Sedan",
+ "size": "Large",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025",
+ "price_aed": {
+  "from": 119900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.forthing-uae.com/",
+  "note": "This is the dealer's starting price, and it does not say whether VAT is included."
+ },
+ "trims": [
+  "Exclusive"
+ ],
+ "battery_kwh": [
+  56.8
+ ],
+ "range_km": {
+  "value": 550,
+  "cycle": "UAE-claimed"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 120,
+ "v800": null,
+ "ac_kw": 6.6,
+ "power_hp": 207,
+ "torque_nm": 310,
+ "accel_0_100": 6.7,
+ "drive": "RWD",
+ "dims": {
+  "l": 4935,
+  "w": 1915,
+  "h": 1495,
+  "wb": 2915
+ },
+ "boot_l": 541,
+ "frunk_l": null,
+ "ground_mm": 151,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": null,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": null,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": true,
+  "audio": "8 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The UAE brochure does not mention a parking camera, although other sheets do. Check the camera and the phone connection on the actual car.",
+ "sources": [
+  "https://www.forthing-uae.com/en/forthing_s7-ev.html",
+  "https://www.forthing-uae.com/",
+  "https://imagecdn.zigwheels.ae/brochures/104/2133/forthing-s7-256982.pdf",
+  "https://www.zigwheels.ae/new-cars/forthing/s7",
+  "https://drive-ev.ae/cars/forthing-s7-ev/",
+  "http://web.archive.org/web/20250216060739/https://forthing-uae.com/",
+  "https://dongfeng.com.pa/wp-content/uploads/2024/09/ficha-tecnica-s7-versiones.pdf",
+  "https://uae.yallamotor.com/new-cars/forthing/s7-ev/2026/56-8-kwh-exclusive",
+  "https://data.carnewschina.com/database/dongfeng-forthing/star-ocean-s7/2026/params"
+ ],
+ "variants": [
+  {
+   "name": "Exclusive",
+   "price": 119900,
+   "vat_incl": null,
+   "price_source": "https://www.forthing-uae.com/",
+   "f": {},
+   "adds": [],
+   "note": "This is the only trim listed, with rear-wheel drive and a cooled driver's seat."
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "http://web.archive.org/web/20250216060739/https://forthing-uae.com/",
+   "note": "It was shown in Dubai in October 2024 and had a UAE price by February 2025."
+  },
+  "ground_mm": {
+   "url": "https://dongfeng.com.pa/wp-content/uploads/2024/09/ficha-tecnica-s7-versiones.pdf",
+   "note": "This is the official Panama figure for the same car, while a UAE listing site says 155 mm."
+  },
+  "f.cam360": {
+   "url": "https://uae.yallamotor.com/new-cars/forthing/s7-ev/2026/56-8-kwh-exclusive",
+   "note": "The Portuguese sheet lists this camera, but the UAE brochure mentions none, so check it on the car."
+  },
+  "f.hud": {
+   "url": "https://data.carnewschina.com/database/dongfeng-forthing/star-ocean-s7/2026/params",
+   "note": "The Chinese sheet and the UAE brochure list no head-up display, although one listing site does."
+  }
+ },
+ "summary": "A large electric sedan for people who want to spend less than a BYD Seal costs. It is priced at AED 119,900, covers about 374 km in summer and has a 541-litre boot, bigger than usual. No crash test was found, so safety is the main thing you take on trust.",
+ "good": [
+  "Boot of 541 litres, large for a sedan",
+  "About 374 km of range in summer",
+  "0 to 100 km/h in 6.7 seconds",
+  "Fast charging up to 120 kW",
+  "Arabic menus"
+ ],
+ "bad": [
+  "No crash test found",
+  "In the UAE only since 2023, little resale history",
+  "Car warranty for this model not confirmed",
+  "BYD Seal goes about 80 km further"
+ ]
+}

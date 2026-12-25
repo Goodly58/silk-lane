@@ -1,0 +1,165 @@
+{
+ "id": "rox-adamas",
+ "brand": "rox",
+ "name": "ROX Adamas",
+ "url": "https://rox-uae.com/rox-adamas/",
+ "body": "SUV",
+ "size": "Large",
+ "powertrain": "EREV",
+ "seats": [
+  6,
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-10",
+ "price_aed": {
+  "from": 285000,
+  "to": 350000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://rox-uae.com/rox-adamas/",
+  "note": "The dealer publishes no prices. These come from launch reports and UAE car sites, which differ by up to AED 20,000."
+ },
+ "trims": [
+  "Couch 7-seat (2-3-2) AED 280-300k",
+  "First-Class 6-seat (2-2-2) AED 290-310k",
+  "Royal Edition AED 330-350k"
+ ],
+ "battery_kwh": [
+  56
+ ],
+ "range_km": {
+  "value": 235,
+  "cycle": "WLTC"
+ },
+ "ev_range_km": 235,
+ "total_range_km": 1226,
+ "fuel_tank_l": 70,
+ "fuel_l100": null,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": 7,
+ "power_hp": 469,
+ "torque_nm": 740,
+ "accel_0_100": 5.5,
+ "drive": "AWD",
+ "dims": {
+  "l": 5298,
+  "w": 1985,
+  "h": 1856,
+  "wb": 3010
+ },
+ "boot_l": 1191,
+ "frunk_l": null,
+ "ground_mm": 272,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": null,
+  "note": "ROX spec sheet cites C-NCAP 5 stars; likely ROX 01's 2024 test (same body)",
+  "tested": "ROX quotes these stars, but they most likely belong to the ROX 01, which has the same body.",
+  "other": true
+ },
+ "f": {
+  "carplay": "standard",
+  "aa": "no",
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": true,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": true,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": true,
+  "heat_pump": null,
+  "audio": "14 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "The first 100 cars from the Abu Dhabi factory were handed over from October 2026. Cars for this region have a stronger air conditioner. The five stars in the Chinese crash test were probably earned by the ROX 01, which has the same body.",
+ "sources": [
+  "https://www.roxmotor.com/en/adamas/configuration",
+  "https://rox-uae.com/rox-adamas/",
+  "https://www.drivearabia.com/carprices/uae/rox/rox-adamas/2027/",
+  "https://www.arabwheels.ae/blog/the-rox-adamas-has-arrived-in-abu-dhabi-price-specs/",
+  "https://gulfbusiness.com/en/2025/brand-view/rox-motor-launches-flagship-rox-adamas-suv-in-abu-dhabi-deepening-china-uae-innovation-ties/",
+  "https://www.drivearabia.com/news/2026/09/06/rox-opens-abu-dhabi-factory-as-uae-production-of-adamas-begins/",
+  "https://cnevpost.com/2026/04/29/rox-motor-pivots-china-ev-market-overseas-expansion/"
+ ],
+ "variants": [
+  {
+   "name": "Couch 7 seats",
+   "price": 285000,
+   "price_source": "https://www.arabwheels.ae/blog/the-rox-adamas-has-arrived-in-abu-dhabi-price-specs/",
+   "seats": [
+    7
+   ],
+   "note": "It has heated and cooled seats in the first two rows and can fold into a full bed. The second row is moved by hand and has no massage.",
+   "adds": []
+  },
+  {
+   "name": "First Class 6 seats",
+   "price": 295000,
+   "price_source": "https://www.arabwheels.ae/blog/the-rox-adamas-has-arrived-in-abu-dhabi-price-specs/",
+   "seats": [
+    6
+   ],
+   "adds": [
+    "Reclining lounge seats in the second row",
+    "Massage in the second row",
+    "Heated leg rests",
+    "Easier way into the third row"
+   ],
+   "note": "You lose the seventh seat and the full bed layout."
+  },
+  {
+   "name": "Royal Edition",
+   "price": 350000,
+   "price_source": "https://www.drivearabia.com/carprices/uae/rox/rox-adamas/2027/",
+   "seats": [
+    6
+   ],
+   "adds": [
+    "Two-tone gold and white paint",
+    "Wood trim and embroidered leather",
+    "Special rear lounge"
+   ],
+   "note": "ROX UAE does not list it. UAE car sites quote AED 330,000 to AED 350,000, while Chinese reports name a far higher price."
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://www.roxmotor.com/en/adamas/configuration",
+   "note": "Behind the second row. The seven-seater opens up to 2,175 litres with both rows folded."
+  },
+  "boot_l_third": {
+   "url": "https://www.roxmotor.com/en/adamas/configuration",
+   "note": "Behind the third row, for both the six-seater and the seven-seater."
+  },
+  "range_km": {
+   "url": "https://www.roxmotor.com/en/adamas/configuration",
+   "note": "ROX uses a Chinese test here, which is less strict than the European one."
+  }
+ },
+ "boot_l_third": 346,
+ "summary": "A huge luxury SUV built in Abu Dhabi for families who want comfort at home and deep in the desert. It covers about 190 km on electricity in summer, rises to 272 mm off the ground and has cooled and massage seats. The brand is young and imported ROX cars undercut it, so expect heavy loss of value.",
+ "good": [
+  "About 190 km on electricity in summer",
+  "Up to 272 mm off the ground",
+  "Wades through 770 mm of water",
+  "Air suspension, fridge and rear screen",
+  "Arabic menus and updates over the air"
+ ],
+ "bad": [
+  "The brand may not last here",
+  "Cheaper imports pull resale values down",
+  "No Android Auto and no head-up display",
+  "Fast charging speed not published",
+  "No official price list"
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "chery-tiggo-8-csh",
+ "brand": "chery",
+ "name": "Chery Tiggo 8 Super Hybrid",
+ "url": "https://www.cheryuae.com/en/models/tiggo-8-hybrid",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "PHEV",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-03",
+ "price_aed": {
+  "from": 122500,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.cheryuae.com/en/models/tiggo-8-hybrid",
+  "note": "This is the dealer's list price, and it does not say whether VAT is included."
+ },
+ "trims": [
+  "1.5 TGDI Luxury"
+ ],
+ "battery_kwh": [
+  18.3
+ ],
+ "range_km": {
+  "value": 90,
+  "cycle": "UAE-claimed"
+ },
+ "ev_range_km": 90,
+ "ev_cycle": "UAE-claimed",
+ "total_range_km": 1200,
+ "fuel_tank_l": 60,
+ "fuel_l100": 5.2,
+ "dc_kw": 40,
+ "v800": null,
+ "ac_kw": 6.6,
+ "power_hp": 342,
+ "torque_nm": 525,
+ "accel_0_100": 8.5,
+ "drive": "FWD",
+ "dims": {
+  "l": 4725,
+  "w": 1860,
+  "h": 1705,
+  "wb": 2710
+ },
+ "boot_l": 494,
+ "frunk_l": null,
+ "ground_mm": 170,
+ "tow_kg": null,
+ "ncap": {
+  "body": "Euro NCAP",
+  "stars": 5,
+  "year": 2025,
+  "note": "October reassessment after curtain airbag fix. European specification, including data from the related Tiggo 7.",
+  "tested": "Tested in Europe, partly with results of the smaller Tiggo 7, and the safety equipment here can differ."
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": true,
+  "massage": null,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "Sony, 8 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The five stars belong to the European car. The dealer's own papers disagree on the number of airbags, so ask for it in writing. The fast charging speed, power outlet and tank size come from the car sold in Malaysia.",
+ "sources": [
+  "https://www.cheryuae.com/en/models/tiggo-8-hybrid",
+  "https://hotwheels-chery.awrdigital.io/content/TIGGO_8_CSH_BROCHURE_43c2ef3205/TIGGO_8_CSH_BROCHURE_43c2ef3205.pdf",
+  "https://www.cheryuae.com/en/fleet",
+  "https://www.cheryuae.com/en/compare-model",
+  "https://www.cheryuae.com/en/news/chery-uae-expands-super-hybrid-lineup-tiggo-8-csh",
+  "https://www.euroncap.com/assessments/chery/tiggo%208/1223ra/",
+  "https://www.chery.my/2025/10/04/chery-malaysia-launches-tiggo-7-phev-and-tiggo-8-phev-expanding-its-new-energy-vehicle-line-up-in-malaysia/",
+  "https://www.chery.my/wp-content/uploads/2025/10/Tiggo-8-Phev-Brochure.pdf",
+  "https://www.marklines.com/en/news/342638",
+  "https://privatemembersuae.com/2026/03/chery-uae-launches-tiggo-8-csh/",
+  "https://www.cherycar.co.uk/models/tiggo-8-csh",
+  "https://www.chery.com.co/wp-content/uploads/2026/11/FICHATECNICA_TIGGO8_CSH-v20261110.pdf",
+  "https://www.chery.co.za/brochures/Tiggo-8-CSH-Specsheet.pdf",
+  "https://chery.kz/userdata/rubrics/rubrics_210/file_kk.pdf",
+  "https://www.drivearabia.com/carprices/uae/chery/chery-tiggo-8/2026/"
+ ],
+ "variants": [
+  {
+   "name": "1.5 TGDI Luxury",
+   "price": 122500,
+   "vat_incl": null,
+   "price_source": "https://www.cheryuae.com/en/models/tiggo-8-hybrid",
+   "f": {},
+   "adds": [],
+   "note": "This is the only trim sold here."
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://www.cherycar.co.uk/models/tiggo-8-csh",
+   "note": "This is the space behind the second row up to the window line, while the 889 litres quoted elsewhere is measured to the roof."
+  },
+  "boot_l_third": {
+   "url": "https://www.chery.com.co/wp-content/uploads/2026/11/FICHATECNICA_TIGGO8_CSH-v20261110.pdf",
+   "note": "This is the space with all seven seats in use, although Chery's sheet for Kazakhstan says 193 litres."
+  },
+  "f.hud": {
+   "url": "https://www.cheryuae.com/en/models/tiggo-8-hybrid",
+   "note": "The UAE brochure does not mention a head-up display, so check in the showroom."
+  },
+  "ground_mm": {
+   "url": "https://www.chery.co.za/brochures/Tiggo-8-CSH-Specsheet.pdf",
+   "note": "This comes from Chery's sheet for South Africa, while the one for Peru says 145 mm. No UAE figure is published."
+  },
+  "fuel_l100": {
+   "url": "https://chery.kz/userdata/rubrics/rubrics_210/file_kk.pdf",
+   "note": "This is the use with a nearly empty battery, while the 1.9 litres in the UAE press release assumes regular charging."
+  },
+  "torque_nm": {
+   "url": "https://www.drivearabia.com/carprices/uae/chery/chery-tiggo-8/2026/",
+   "note": "This adds the engine and motor figures together, and Chery in Colombia and Malaysia gives a lower 365 Nm for the whole system."
+  }
+ },
+ "boot_l_third": 117,
+ "summary": "A seven-seat plug-in hybrid SUV for families who charge at home and make longer trips too. It costs AED 122,500, has five stars from Euro NCAP and goes about 60 km on electricity in summer. There is almost no luggage space with every seat in use, just 117 litres.",
+ "good": [
+  "Five stars from Euro NCAP in 2025",
+  "Seven seats for AED 122,500",
+  "About 920 km with a full tank and battery",
+  "Cooled front seats and adaptive cruise control",
+  "Dealer advertises 8 years on the battery"
+ ],
+ "bad": [
+  "Boot of 117 litres with all seats up",
+  "No four-wheel drive",
+  "Fast charging speed not confirmed for the UAE",
+  "Head-up display missing from the brochure"
+ ]
+}

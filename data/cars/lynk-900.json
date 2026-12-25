@@ -1,0 +1,132 @@
+{
+ "id": "lynk-900",
+ "brand": "lynk",
+ "name": "Lynk & Co 900",
+ "url": "https://lynkco.ae/model/co-900",
+ "body": "SUV",
+ "size": "Full",
+ "powertrain": "PHEV",
+ "seats": [
+  6
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-02",
+ "price_aed": {
+  "from": 255000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/lynk-and-co/lynk-and-co-900/2026/",
+  "note": "DriveArabia shows AED 255,000 to AED 275,000, and it is not stated whether VAT is included."
+ },
+ "trims": [
+  "2.0T Ultra AED 255,000"
+ ],
+ "battery_kwh": [
+  52.38
+ ],
+ "range_km": {
+  "value": 170,
+  "cycle": "NEDC"
+ },
+ "ev_range_km": 170,
+ "total_range_km": 900,
+ "fuel_tank_l": 60,
+ "fuel_l100": 7.29,
+ "dc_kw": null,
+ "v800": null,
+ "ac_kw": null,
+ "power_hp": 708,
+ "torque_nm": 1038,
+ "accel_0_100": 4.6,
+ "drive": "AWD",
+ "dims": {
+  "l": 5240,
+  "w": 1999,
+  "h": 1810,
+  "wb": 3160
+ },
+ "boot_l": 1070,
+ "frunk_l": null,
+ "ground_mm": 194,
+ "tow_kg": null,
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "No Euro/C-NCAP/ANCAP rating found 2026-10; passed CAERI 3rd-row crash demo 2025-03"
+ },
+ "f": {
+  "carplay": true,
+  "aa": null,
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": true,
+  "lidar": true,
+  "noa": false,
+  "v2l": true,
+  "fridge": true,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": true,
+  "heat_pump": null,
+  "audio": "Harman Kardon, 31 speakers",
+  "awd": true,
+  "diff_lock": null,
+  "offroad_modes": true
+ },
+ "note": "Lynk & Co says the 900 is set up for the Gulf and gets updates over the air. The recall covers cars built in China in 2025, so ask for the build date and proof of the fix.",
+ "sources": [
+  "https://lynkco.ae/model/co-900",
+  "https://www.zawya.com/en/press-release/companies-news/lynk-and-co-opens-flagship-showroom-on-sheikh-zayed-road-uj3u3pql",
+  "https://www.drivearabia.com/carprices/uae/lynk-and-co/lynk-and-co-900/2026/",
+  "https://blog.oneclickdrive.com/lynk-co-900-uae/",
+  "https://chinaevpro.com/models/lynk-co-900",
+  "https://en.wikipedia.org/wiki/Lynk_%26_Co_900",
+  "https://carnewschina.com/2025/04/28/geelys-lynk-co-900-flagship-suv-launched-in-china-with-872-hp-for-39780-usd/",
+  "https://www.autohome.com.cn/ask/25058590.html"
+ ],
+ "variants": [
+  {
+   "name": "2.0T Ultra",
+   "price": 255000,
+   "price_source": "https://www.drivearabia.com/carprices/uae/lynk-and-co/lynk-and-co-900/2026/",
+   "note": "This is the only official trim. It has two 30-inch screens, a 9-litre fridge and a very large head-up display. The website advertises 730 hp, but the car's 528 kW equals 708 hp.",
+   "adds": []
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://chinaevpro.com/models/lynk-co-900",
+   "note": "This is the Chinese figure for a nearly identical car, because no UAE figure is published."
+  },
+  "boot_l": {
+   "url": "https://www.autohome.com.cn/ask/25058590.html",
+   "note": "This is the Chinese figure for the six-seat car, probably measured to the roof. No UAE figure is published."
+  },
+  "boot_l_third": {
+   "url": "https://www.autohome.com.cn/ask/25058590.html",
+   "note": "This is the Chinese figure with the third row pushed fully forward. A Russian site lists less, 206 to 225 litres."
+  },
+  "f.carplay": {
+   "url": "https://lynkco.ae/model/co-900"
+  }
+ },
+ "boot_l_third": 300,
+ "summary": "A huge six-seat plug-in hybrid SUV for families who want luxury and can charge at home. For AED 255,000 you get 708 hp, air suspension and massage seats in all three rows. We found no crash test, and unused cars imported from China are advertised for AED 30,000 to AED 57,000 less, which hurts resale.",
+ "good": [
+  "Massage seats in all three rows",
+  "Air suspension and four-wheel drive",
+  "Very quick, 4.6 seconds to 100 km/h",
+  "About 117 electric km in a UAE summer",
+  "Second-row seats that turn around"
+ ],
+ "bad": [
+  "No crash test found",
+  "Likely to lose value fast",
+  "Recalled in China in 2026 over a laser sensor",
+  "Android Auto not listed",
+  "Fast charging speed not published"
+ ]
+}

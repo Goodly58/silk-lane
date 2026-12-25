@@ -1,0 +1,135 @@
+{
+ "id": "dongfeng-ax7",
+ "brand": "dongfeng",
+ "name": "Dongfeng AX7",
+ "url": "https://dongfeng-uae.com/ax7/",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-10",
+ "price_aed": {
+  "from": 74900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/dongfeng/dongfeng-ax7/2026/",
+  "note": "This is a starting price from a listing site. The dealer still shows the car but leaves it out of its offers, so check the price and the stock."
+ },
+ "trims": [
+  "E2"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 60,
+ "fuel_l100": 6.6,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 188,
+ "torque_nm": 300,
+ "accel_0_100": null,
+ "drive": "FWD",
+ "dims": {
+  "l": 4660,
+  "w": 1880,
+  "h": 1690,
+  "wb": 2715
+ },
+ "boot_l": 565,
+ "frunk_l": null,
+ "ground_mm": 190,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-IASI",
+  "year": 2019,
+  "stars": null,
+  "note": "China 2019 AX7 before the UAE facelift. Marginal occupant protection, poor small-overlap result. The five-star 2015 C-NCAP test covered the previous generation.",
+  "tested": "A Chinese insurance test from 2019, before the update, gave it a poor result in one kind of front crash."
+ },
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "In 2019 a crash test by Chinese insurers gave the car, before its facelift, a poor result when only the front corner hits. The height off the ground comes from a Saudi listing for the same size of car.",
+ "sources": [
+  "https://dongfeng-uae.com/ax7/",
+  "https://dongfeng-uae.com/wp-content/uploads/2026/04/AX7-E2.pdf",
+  "https://dongfeng-uae.com/models/",
+  "https://dongfeng-uae.com/offers/",
+  "https://www.drivearabia.com/news/2024/10/31/dongfeng-motor-debuts-in-uae-with-first-dubai-showroom/",
+  "https://imagecdnsa.zigwheels.ae/brochures/123/2054/dongfeng-ax7-841275.pdf",
+  "https://auto.sina.com.cn/news/2015-04-24/07001429382.shtml",
+  "https://www.drivearabia.com/carprices/uae/dongfeng/dongfeng-ax7/2026/",
+  "https://chejiahao.autohome.com.cn/info/4395315?isfrom=m",
+  "https://www.ciasi.org.cn/uploads/files/5ec38fed17d33.pdf?v=1.11",
+  "https://directcars.ae/cars/dongfeng/ax7/2026/1-5t-e2",
+  "https://ksa.icartea.com/en/newcars/dongfeng/ax-7/specifications-comparison",
+  "https://carswitch.com/uae/new-cars/dongfeng/ax7"
+ ],
+ "variants": [
+  {
+   "name": "E2",
+   "price": 74900,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/dongfeng/dongfeng-ax7/2026/",
+   "f": {},
+   "adds": [],
+   "note": "The current brochure lists only this trim, which has 19-inch wheels. An E1 appears in older papers."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://imagecdnsa.zigwheels.ae/brochures/123/2054/dongfeng-ax7-841275.pdf",
+   "note": "This comes from an older and easier test, so expect to use more in real driving."
+  },
+  "f.carplay": {
+   "url": "https://carswitch.com/uae/new-cars/dongfeng/ax7",
+   "note": "The brochure mentions only phone screen mirroring, so try it with your phone."
+  },
+  "f.aa": {
+   "url": "https://carswitch.com/uae/new-cars/dongfeng/ax7",
+   "note": "The brochure mentions only phone screen mirroring, so try it with your phone."
+  }
+ },
+ "summary": "A low-cost petrol SUV for buyers who want a big boot and a few comforts. For AED 74,900 you get 565 litres of luggage space, a panoramic roof and a 360 degree camera. It has no crash test stars, did poorly in part of a 2019 Chinese test, and is missing from the dealer's offers.",
+ "good": [
+  "Boot of 565 litres, above the SUV average",
+  "Much cheaper than the average SUV",
+  "Up to about 770 km on a tank",
+  "Panoramic roof and 360 degree camera",
+  "Six airbags"
+ ],
+ "bad": [
+  "No stars, and a poor Chinese result in 2019",
+  "Likely to lose value fast",
+  "Only two service centres in the UAE",
+  "188 hp, well below the SUV average",
+  "Apple CarPlay not named in the brochure"
+ ]
+}

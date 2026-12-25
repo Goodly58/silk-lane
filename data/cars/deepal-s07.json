@@ -1,0 +1,166 @@
+{
+ "id": "deepal-s07",
+ "brand": "deepal",
+ "name": "Deepal S07",
+ "url": "https://www.altayermotors.com/deepal/new-models/s07/",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "EREV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-03",
+ "price_aed": {
+  "from": 139900,
+  "to": 151000,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.altayermotors.com/stock/deepal-s07/",
+  "note": "The range extender's launch offer of AED 119,900 has ended, though some car sites still show it, and the electric car's price comes from listing sites."
+ },
+ "trims": [
+  "REEV 200 Max AED 119,900",
+  "BEV 620 Max AED 149,900 (MY25) / 151,000 (MY26)"
+ ],
+ "battery_kwh": [
+  31.74,
+  79.97
+ ],
+ "range_km": {
+  "value": 475,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": 160,
+ "total_range_km": 950,
+ "fuel_tank_l": 45,
+ "fuel_l100": 5.7,
+ "dc_kw": 92,
+ "v800": false,
+ "ac_kw": 11,
+ "power_hp": 215,
+ "torque_nm": 320,
+ "accel_0_100": 7.9,
+ "drive": "RWD",
+ "dims": {
+  "l": 4750,
+  "w": 1930,
+  "h": 1625,
+  "wb": 2900
+ },
+ "boot_l": 445,
+ "frunk_l": 125,
+ "ground_mm": 145,
+ "tow_kg": 1500,
+ "ncap": {
+  "body": "ANCAP",
+  "stars": 5,
+  "year": 2024,
+  "note": "S07 BEV, all AU variants; AOP 95%, COP 86%, VRU 74%, SA 70%",
+  "tested": "Australia tested the electric S07, not the one with a petrol generator.",
+  "other": true
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": true,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": true,
+  "audio": "14 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The crash test was done on the electric car, not on the range extender, and some figures for the electric car come from Australia. Pick the range extender for long distances, and the electric one if you can charge at home.",
+ "sources": [
+  "https://www.altayermotors.com/deepal/new-models/s07/",
+  "https://www.altayermotors.com/deepal/news-events/al-tayer-motors-unveils-deepal-electric-vehicles-in-the-uae/",
+  "https://uae.yallamotor.com/new-cars/deepal/s07/cn_new",
+  "https://user-s7bmrsx.cld.bz/Deepal-S07-Specifications-Catalogue-EN-final",
+  "https://www.deepal.com.au/vehicles/deepal/s07/",
+  "https://www.deepal.com.au/media/eukkp1uh/deepal_s07_spec_sheet_v2-2.pdf",
+  "https://www.ancap.com.au/safety-ratings/deepal/s07/850805",
+  "https://www.altayermotors.com/stock/deepal-s07/",
+  "https://deepal-motors.ru/files/%D0%9B%D0%B8%D1%81%D1%82%D0%BE%D0%B2%D0%BA%D0%B0_DEEPAL_S07.pdf"
+ ],
+ "variants": [
+  {
+   "name": "REEV 200 Max",
+   "price": 139900,
+   "vat_incl": true,
+   "price_source": "https://www.altayermotors.com/stock/22026918-deepal-s07-max/",
+   "powertrain": "EREV",
+   "battery_kwh": 31.74,
+   "range_km": {
+    "value": 950,
+    "cycle": "UAE-claimed"
+   },
+   "ev_range_km": 160,
+   "ev_cycle": "UAE-claimed",
+   "total_range_km": 950,
+   "power_hp": 235,
+   "torque_nm": 320,
+   "accel_0_100": 7.7,
+   "drive": "RWD",
+   "note": "It covers about 109 km on electricity and about 727 km in total in summer. This is the one the dealer had in stock in December 2026.",
+   "adds": []
+  },
+  {
+   "name": "BEV 620 Max",
+   "price": 151000,
+   "vat_incl": true,
+   "price_source": "https://uae.yallamotor.com/new-cars/deepal/s07",
+   "powertrain": "BEV",
+   "battery_kwh": 79.97,
+   "range_km": {
+    "value": 475,
+    "cycle": "WLTP"
+   },
+   "dc_kw": 92,
+   "ac_kw": 11,
+   "power_hp": 215,
+   "torque_nm": 320,
+   "accel_0_100": 7.9,
+   "drive": "RWD",
+   "adds": [
+    "Fully electric with a 79.97 kWh battery",
+    "About 380 km on a charge in summer",
+    "125 litre front boot"
+   ],
+   "note": "A fast charge from 30 to 80% takes 35 minutes. The dealer had none in its online stock in December 2026."
+  }
+ ],
+ "refs": {
+  "fuel_tank_l": {
+   "url": "https://deepal-motors.ru/files/%D0%9B%D0%B8%D1%81%D1%82%D0%BE%D0%B2%D0%BA%D0%B0_DEEPAL_S07.pdf"
+  },
+  "fuel_l100": {
+   "url": "https://deepal-motors.ru/files/%D0%9B%D0%B8%D1%81%D1%82%D0%BE%D0%B2%D0%BA%D0%B0_DEEPAL_S07.pdf",
+   "note": "The fuel figure is for the range extender and comes from an official Russian booklet for nearly the same car."
+  }
+ },
+ "summary": "A comfortable, well-equipped family SUV, sold as fully electric or with a petrol engine that charges the battery. It earned five stars in the Australian crash test. The boot is only 445 litres, while the Geely Monjaro EM-i has 633 litres and starts lower, at AED 133,200.",
+ "good": [
+  "Five stars in the 2024 Australian crash test",
+  "Head-up display and cooled front seats",
+  "Range extender does about 109 km on electricity",
+  "14 speakers and a panoramic roof",
+  "Can power appliances from its battery"
+ ],
+ "bad": [
+  "Only one service centre in the UAE",
+  "Boot of 445 litres, smaller than most rivals",
+  "Imported ones sell far below the dealer price",
+  "Sits low for an SUV, at 145 mm",
+  "No four-wheel drive"
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "trims": [],
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": null,
+ "ac_kw": null,
+ "torque_nm": null,
+ "boot_l": 532,
+ "frunk_l": null,
+ "ground_mm": null,
+ "tow_kg": null,
+ "uae_status": "announced",
+ "uae_launch": null,
+ "id": "yangwang-altior",
+ "brand": "yangwang",
+ "name": "Yangwang Altior",
+ "url": "https://carnewschina.com/2026/11/07/byd-yangwang-altior-debuts-with-rolls-royce-style-coach-doors-and-5-5-metre-body/",
+ "body": "Sedan",
+ "size": "Full",
+ "powertrain": "BEV",
+ "seats": [
+  4
+ ],
+ "price_aed": {
+  "from": null,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://carnewschina.com/2026/11/07/byd-yangwang-altior-debuts-with-rolls-royce-style-coach-doors-and-5-5-metre-body/",
+  "note": "The pre-order price in China is about AED 1.14 million, and no UAE price has been announced."
+ },
+ "battery_kwh": null,
+ "range_km": {
+  "value": 1000,
+  "cycle": "CLTC"
+ },
+ "v800": true,
+ "power_hp": 1282,
+ "accel_0_100": null,
+ "drive": "AWD",
+ "dims": {
+  "l": 5600,
+  "w": 2030,
+  "h": 1590,
+  "wb": 3500
+ },
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "No crash test yet"
+ },
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": null,
+  "massage": true,
+  "vent_seats": null,
+  "air_susp": null,
+  "lidar": true,
+  "noa": null,
+  "v2l": null,
+  "fridge": true,
+  "pano_roof": null,
+  "cam360": null,
+  "rear_screen": true,
+  "heat_pump": null,
+  "audio": "Dynaudio, 39 speakers",
+  "awd": true,
+  "diff_lock": null,
+  "offroad_modes": null
+ },
+ "note": "All figures describe the Chinese car offered for pre-order. The official range of 1,000 km comes from the generous Chinese test.",
+ "sources": [
+  "https://bydukmedia.com/en/news-articles/yangwang-altior-makes-its-global-debut-in-abu-dhabi-a-higher-expression-of-power.html",
+  "https://carnewschina.com/2026/11/07/byd-yangwang-altior-debuts-with-rolls-royce-style-coach-doors-and-5-5-metre-body/",
+  "https://cnevpost.com/2026/10/21/byd-yangwang-unveil-sedan-hu-uae/",
+  "https://www.dubicars.com/news/yangwang-altior-launch-global-debut-abu-dhabi.html"
+ ],
+ "added": "2026-12",
+ "refs": {
+  "boot_l": {
+   "url": "https://www.dubicars.com/news/yangwang-altior-launch-global-debut-abu-dhabi.html"
+  },
+  "power_hp": {
+   "url": "https://www.dubicars.com/news/yangwang-altior-launch-global-debut-abu-dhabi.html",
+   "note": "This comes from launch reports, as Yangwang has not published a UAE sheet."
+  },
+  "dims": {
+   "url": "https://bydukmedia.com/en/news-articles/yangwang-altior-makes-its-global-debut-in-abu-dhabi-a-higher-expression-of-power.html"
+  }
+ },
+ "summary": "A 5.6 metre electric limousine with four seats, for owners who are usually driven. It was unveiled in Abu Dhabi in November 2026 with four motors and rear doors that open backwards. There is no UAE price, date or specification yet, so treat every figure as provisional.",
+ "good": [
+  "Four seats with massage and a fridge",
+  "Very long, with 3.5 metres between the wheels",
+  "About 620 km in summer, by our estimate",
+  "Dynaudio sound system with 39 speakers"
+ ],
+ "bad": [
+  "No UAE price or delivery date",
+  "No crash test found",
+  "Only one Yangwang service centre in the UAE",
+  "Phone mirroring is not confirmed",
+  "Few buyers for used cars this expensive"
+ ]
+}

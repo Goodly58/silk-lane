@@ -1,0 +1,142 @@
+{
+ "id": "dongfeng-huge",
+ "brand": "dongfeng",
+ "name": "Dongfeng Huge",
+ "url": "https://dongfeng-uae.com/huge/",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025",
+ "price_aed": {
+  "from": 96000,
+  "to": 99900,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://carswitch.com/uae/new-cars/dongfeng/huge",
+  "note": "Both prices come from a listing site, not from the dealer."
+ },
+ "trims": [
+  "E1",
+  "E2"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 52,
+ "fuel_l100": 7.0,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 202,
+ "torque_nm": 305,
+ "accel_0_100": 8.2,
+ "drive": "FWD",
+ "dims": {
+  "l": 4720,
+  "w": 1910,
+  "h": 1702,
+  "wb": 2825
+ },
+ "boot_l": 550,
+ "frunk_l": null,
+ "ground_mm": 215,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "Some websites mix this car up with its hybrid sister, so check that any figure you are quoted is for the petrol car.",
+ "sources": [
+  "https://dongfeng-uae.com/huge/",
+  "https://dongfeng-uae.com/wp-content/uploads/2026/08/HUGE-2026.pdf",
+  "https://dongfeng-uae.com/models/",
+  "https://carswitch.com/uae/new-cars/dongfeng/huge",
+  "https://www.arabwheels.ae/new-cars/dongfeng/huge/specifications/",
+  "https://www.arabwheels.ae/new-cars/dongfeng/huge/e2/",
+  "https://web.archive.org/web/20251009083416/https://dongfeng-uae.com/huge/",
+  "https://auto.ae/catalog/dongfeng/huge/2022-2025/suv-5-dr/"
+ ],
+ "variants": [
+  {
+   "name": "E1",
+   "price": 96000,
+   "vat_incl": null,
+   "price_source": "https://carswitch.com/uae/new-cars/dongfeng/huge",
+   "f": {},
+   "adds": [],
+   "note": "It has 19-inch wheels, a 12.3-inch screen and phone mirroring through an app called EasyConnection."
+  },
+  {
+   "name": "E2",
+   "price": 99900,
+   "vat_incl": null,
+   "price_source": "https://carswitch.com/uae/new-cars/dongfeng/huge",
+   "f": {
+    "vent_seats": true
+   },
+   "adds": [
+    "Cooled driver's seat",
+    "Adaptive cruise control",
+    "Motorway driving assistance",
+    "Electric tailgate",
+    "Wireless phone charging",
+    "Leg rest for the front passenger"
+   ],
+   "note": "The driver's seat also gets lumbar support."
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://web.archive.org/web/20251009083416/https://dongfeng-uae.com/huge/"
+  },
+  "accel_0_100": {
+   "url": "https://auto.ae/catalog/dongfeng/huge/2022-2025/suv-5-dr/",
+   "note": "The UAE brochure does not give this figure, and the 7.5 seconds on one listing site is for the hybrid."
+  },
+  "fuel_l100": {
+   "url": "https://auto.ae/catalog/dongfeng/huge/2022-2025/suv-5-dr/",
+   "note": "Another UAE site lists the same figure, while the 5.8 litres seen elsewhere is for the hybrid."
+  }
+ },
+ "summary": "A mid-size petrol SUV with good ground clearance for families on a budget of about AED 100,000. The E2 is worth the extra AED 3,900 for its adaptive cruise control and cooled driver's seat. Still, the Haval H6 costs only a little more and is stronger on crash safety, resale and off-road ability.",
+ "good": [
+  "215 mm off the ground, high for an SUV",
+  "Panoramic roof on both trims",
+  "Cameras all round and under the car",
+  "E2 adds a lot for AED 3,900",
+  "Boot of 550 litres, above average"
+ ],
+ "bad": [
+  "No crash test found",
+  "Apple CarPlay and Android Auto not confirmed",
+  "No four-wheel drive",
+  "Likely to lose value fast",
+  "E1 has only two rear headrests"
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "id": "geely-ex5",
+ "brand": "geely",
+ "name": "Geely EX5",
+ "url": "https://www.geely.ae/en/car/geely-ex5",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-06",
+ "price_aed": {
+  "from": 114900,
+  "to": 132600,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://nev.geely.ae/en/finance-calculator",
+  "note": "These are the dealer's list prices from December 2026, which do not say if VAT is included. A report on the launch in 2025 said it came on top."
+ },
+ "trims": [
+  "Pro AED 99,900",
+  "Max+ AED 120,000"
+ ],
+ "battery_kwh": [
+  68.39
+ ],
+ "range_km": {
+  "value": 475,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 117,
+ "v800": false,
+ "ac_kw": 11,
+ "power_hp": 218,
+ "torque_nm": 320,
+ "accel_0_100": 7.4,
+ "drive": "FWD",
+ "dims": {
+  "l": 4615,
+  "w": 1901,
+  "h": 1670,
+  "wb": 2750
+ },
+ "boot_l": 461,
+ "frunk_l": null,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": {
+  "body": "ANCAP",
+  "stars": 5,
+  "year": 2025,
+  "note": "ANCAP 2025: AOP 86%, COP 87%, VRU 83%, SA 85%; Euro NCAP 2025 also 5 stars (SA 83%)"
+ },
+ "f": {
+  "carplay": "listed",
+  "aa": "listed",
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": null,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "6 speakers on the Pro, 16 on the Max+",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "It is sold as the Galaxy E5 in China. The 2025 cars had a smaller 60 kWh battery, so check the model year on the car you are offered.",
+ "sources": [
+  "https://www.geely.ae/en/car/geely-ex5",
+  "https://www.geely.ae/en/vehicles",
+  "https://www.geely.ae/en/offers/the-all-new-ex5",
+  "https://www.yallamotor.com/en/news/geely-ex5-uae-price-specs-and-new-ev-showroom-53741",
+  "https://www.cars24.ae/news/en/electric-vehicles/geely-ex5-ev-launched-in-the-uae-with-430km-range-details/",
+  "https://www.drivearabia.com/carprices/uae/geely/geely-ex5/2026/",
+  "https://www.ancap.com.au/safety-ratings/geely/ex5/ac1053",
+  "https://en.wikipedia.org/wiki/Geely_Galaxy_E5",
+  "https://nev.geely.ae/en/compare-models",
+  "https://nev.geely.ae/en/models/geely-ex5",
+  "https://www.geely.com.au/ex5",
+  "https://carprices.ae/brands/geely/2026/ex5"
+ ],
+ "variants": [
+  {
+   "name": "Pro",
+   "price": 114900,
+   "price_source": "https://nev.geely.ae/en/finance-calculator",
+   "battery_kwh": 68.39,
+   "range_km": {
+    "value": 475,
+    "cycle": "WLTP"
+   },
+   "dc_kw": 117,
+   "accel_0_100": 7.4,
+   "boot_l": 461,
+   "f": {
+    "carplay": "listed",
+    "aa": "listed",
+    "hud": false,
+    "massage": false,
+    "vent_seats": true,
+    "pano_roof": false,
+    "cam360": true,
+    "audio": "6 speakers"
+   },
+   "note": "It lacks adaptive cruise control, lane keeping, emergency braking and blind-spot detection.",
+   "adds": []
+  },
+  {
+   "name": "Max+",
+   "price": 132600,
+   "price_source": "https://nev.geely.ae/en/finance-calculator",
+   "battery_kwh": 68.39,
+   "range_km": {
+    "value": 470,
+    "cycle": "WLTP"
+   },
+   "dc_kw": 117,
+   "accel_0_100": 7.6,
+   "boot_l": 461,
+   "f": {
+    "carplay": "listed",
+    "aa": "listed",
+    "hud": true,
+    "massage": true,
+    "vent_seats": true,
+    "pano_roof": true,
+    "cam360": true,
+    "audio": "Flyme Sound, 16 speakers"
+   },
+   "adds": [
+    "Automatic emergency braking and lane keeping",
+    "Adaptive cruise control and blind-spot detection",
+    "Panoramic roof",
+    "Head-up display",
+    "Front seat massage and leg rest",
+    "Power tailgate"
+   ],
+   "note": "The dealer's website also calls this trim Max P."
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://nev.geely.ae/en/compare-models",
+   "note": "This seems to include the space under the floor, as Australia lists 410 litres without it."
+  },
+  "dc_kw": {
+   "url": "https://nev.geely.ae/en/models/geely-ex5"
+  },
+  "ac_kw": {
+   "url": "https://www.geely.com.au/ex5",
+   "note": "This comes from Geely in Australia, as the UAE site does not give the home charging speed."
+  },
+  "price_vat": {
+   "url": "https://carprices.ae/brands/geely/2026/ex5",
+   "note": "A report on the UAE launch quoted the prices before VAT, but the dealer does not mention it."
+  }
+ },
+ "summary": "An electric family SUV for people who can charge at home and mostly drive in town. It earned five stars in the 2025 Australian crash test and goes about 380 km in summer. Choose the Max+, because the Pro has no automatic emergency braking or blind-spot detection.",
+ "good": [
+  "Five stars in the Australian crash test, 2025",
+  "Fast charging from 30% to 80% in 20 minutes",
+  "Battery covered for 8 years or 200,000 km",
+  "Cooled seats and 360 degree camera on both",
+  "Massage seats and head-up display on Max+"
+ ],
+ "bad": [
+  "No automatic emergency braking on the Pro",
+  "Boot of 461 litres, smaller than average",
+  "Geely cars lose value fast",
+  "No four-wheel drive"
+ ]
+}

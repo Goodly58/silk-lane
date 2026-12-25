@@ -1,0 +1,116 @@
+{
+ "id": "gac-gs4-max",
+ "brand": "gac",
+ "name": "GAC GS4 Max",
+ "url": "https://www.gacgroup.com/en-ae/suv/gac-gs4-max",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": null,
+ "price_aed": {
+  "from": 99900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": false,
+  "source": "https://carprices.ae/brands/gac/2026/gs4-max",
+  "note": "The price comes from car sites that quote it without VAT, so we added the 5%."
+ },
+ "trims": [
+  "GL 2.0T AWD"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 55,
+ "fuel_l100": 9.0,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 248,
+ "torque_nm": 400,
+ "accel_0_100": null,
+ "drive": "AWD",
+ "dims": {
+  "l": 4685,
+  "w": 1901,
+  "h": 1690,
+  "wb": 2750
+ },
+ "boot_l": 638,
+ "frunk_l": 0,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "6 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": null
+ },
+ "note": "GAC's UAE site lists this car, but the dealer's sales menu leaves it out. Ask whether new ones are really available.",
+ "sources": [
+  "https://www.gacgroup.com/en-ae/suv/gac-gs4-max",
+  "https://www.gargashgacmotor.com/static/pdf/gs4-max-gl-dubai.pdf",
+  "https://www.gargashgacmotor.com/",
+  "https://motorclash.com/cars/gac-gs4-max/",
+  "https://carprices.ae/brands/gac/2026/gs4-max",
+  "https://www.gacgroup.com/en-ae/configuration/gac-gs4-max/2024"
+ ],
+ "variants": [
+  {
+   "name": "GL 2.0T AWD",
+   "price": 99900,
+   "vat_incl": false,
+   "price_source": "https://carprices.ae/brands/gac/2026/gs4-max",
+   "f": {},
+   "adds": [],
+   "note": "This is the only trim listed, with an eight-speed automatic, 19-inch wheels and a fast wireless phone charger."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.gacgroup.com/en-ae/configuration/gac-gs4-max/2024",
+   "note": "The dealer's own sheet gives the same figure."
+  },
+  "boot_l": {
+   "url": "https://motorclash.com/cars/gac-gs4-max/",
+   "note": "This is the figure for the Chinese car, as GAC does not publish one here."
+  }
+ },
+ "summary": "A five-seat petrol SUV for families who want four-wheel drive and a big boot without paying much. It costs about AED 105,000 and holds 638 litres of luggage. It uses about 9 litres per 100 km, and the four-wheel-drive Haval H6 costs less, was crash tested and has a better warranty.",
+ "good": [
+  "Four-wheel drive included",
+  "638-litre boot, larger than most rivals",
+  "Cooled front seats and 360 degree camera",
+  "Adaptive cruise control and eight airbags"
+ ],
+ "bad": [
+  "About 519 km on a tank, less than rivals",
+  "No crash test found",
+  "Missing from the dealer's own sales menu",
+  "GAC cars lose over half their price in three years",
+  "Front passenger seat adjusts by hand"
+ ]
+}

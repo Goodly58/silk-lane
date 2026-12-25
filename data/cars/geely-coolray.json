@@ -1,0 +1,162 @@
+{
+ "id": "geely-coolray",
+ "brand": "geely",
+ "name": "Geely Coolray",
+ "url": "https://www.geely.ae/en/car/coolray",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-11",
+ "price_aed": {
+  "from": 75900,
+  "to": 90800,
+  "as_of": "2026-12",
+  "vat_incl": false,
+  "source": "https://www.suparide.ae/Geely/Coolray",
+  "note": "The prices come from a UAE listing site, and a launch report says VAT is extra."
+ },
+ "trims": [
+  "GL",
+  "GF",
+  "GF+"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 45,
+ "fuel_l100": 6.5,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 172,
+ "torque_nm": 290,
+ "accel_0_100": 7.6,
+ "drive": "FWD",
+ "dims": {
+  "l": 4380,
+  "w": 1810,
+  "h": 1615,
+  "wb": 2600
+ },
+ "boot_l": 330,
+ "frunk_l": 0,
+ "ground_mm": 180,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The brochure mentions a phone link without saying which kind. Connect your own phone at the showroom before you decide.",
+ "sources": [
+  "https://www.geely.ae/en/car/coolray",
+  "https://cdn.sanity.io/files/8aq74th9/production/0cd0992b86fdfc8cc70c917d22ae184d073a8f43.pdf",
+  "https://www.geely.ae/en/brochure-download",
+  "https://www.agmc.com/en/news/the-new-geely-coolray-levels-up-with-new-technology-performance-and-design",
+  "https://www.dubicars.com/news/2026-geely-coolray-uae-launch.html",
+  "https://www.drivearabia.com/carprices/uae/geely/geely-coolray/2027/",
+  "https://www.dubicars.com/new-cars/geely/coolray/gk-15td",
+  "https://www.suparide.ae/Geely/Coolray",
+  "https://geely.kz/userdata/cars/cars_47/file_ru.pdf?1793621081",
+  "https://www.oto-drive.com/reviews/2026-geely-coolray-gf-review",
+  "https://www.geely.ae/en/offers/New-Coolray-Offer"
+ ],
+ "variants": [
+  {
+   "name": "GL",
+   "price": 75900,
+   "vat_incl": null,
+   "price_source": "https://www.suparide.ae/Geely/Coolray",
+   "adds": [],
+   "note": "It has an 8-inch screen, a reversing camera, ordinary cruise control and only two airbags."
+  },
+  {
+   "name": "GF",
+   "price": 89300,
+   "vat_incl": null,
+   "price_source": "https://www.suparide.ae/Geely/Coolray",
+   "f": {
+    "vent_seats": true,
+    "pano_roof": true,
+    "cam360": true
+   },
+   "adds": [
+    "Side and curtain airbags",
+    "Blind-spot detection and lane assistance",
+    "Cooled front seats",
+    "360 degree camera",
+    "Panoramic roof",
+    "14.6-inch screen"
+   ],
+   "note": "The one to buy, for the extra airbags alone."
+  },
+  {
+   "name": "GF+",
+   "price": 90800,
+   "vat_incl": null,
+   "price_source": "https://www.suparide.ae/Geely/Coolray",
+   "f": {
+    "vent_seats": true,
+    "pano_roof": true,
+    "cam360": true
+   },
+   "adds": [
+    "Gradient Grey paint"
+   ],
+   "note": "The equipment is the same as on the GF, so you pay only for the colour."
+  }
+ ],
+ "refs": {
+  "price_vat": {
+   "url": "https://www.oto-drive.com/reviews/2026-geely-coolray-gf-review",
+   "note": "A report on the UAE launch says these prices do not include VAT."
+  },
+  "warranty": {
+   "url": "https://www.geely.ae/en/offers/New-Coolray-Offer",
+   "note": "Geely's UAE warranty page gives the same cover for its petrol cars."
+  }
+ },
+ "warranty": {
+  "years": 7,
+  "km": 250000,
+  "text": "7 years or 250,000 km, whichever comes first"
+ },
+ "summary": "A small, lively petrol SUV for singles or couples who mostly drive in the city. It reaches 100 km/h in 7.6 seconds and has a warranty of 7 years or 250,000 km. The boot is only 330 litres, and Apple CarPlay and Android Auto are not confirmed.",
+ "good": [
+  "Warranty of 7 years or 250,000 km",
+  "0 to 100 km/h in 7.6 seconds",
+  "Cooled seats and 360 degree camera on the GF",
+  "Low starting price, under AED 80,000"
+ ],
+ "bad": [
+  "Only two airbags on the GL",
+  "No crash test found",
+  "Apple CarPlay and Android Auto not confirmed",
+  "Boot of 330 litres, small for its class",
+  "Geely cars lose value fast"
+ ]
+}

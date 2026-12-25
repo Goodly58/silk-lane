@@ -1,0 +1,19 @@
+name: Something on the site does not work
+description: A button, a page or a picture that misbehaves
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: "What did you do, and what happened?"
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: "Link to the page"
+  - type: input
+    id: device
+    attributes:
+      label: "Phone or computer, and browser"
+      placeholder: "iPhone 16, Safari"

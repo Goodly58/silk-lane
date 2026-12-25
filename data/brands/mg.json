@@ -1,0 +1,108 @@
+{
+ "id": "mg",
+ "name": "MG",
+ "group": "SAIC Motor, a carmaker owned by the government of Shanghai",
+ "ownership": "state",
+ "founded": 1924,
+ "global_sales_2025": null,
+ "sales_2026_ytd": "SAIC, which owns MG, sold 2.045 million vehicles in the first half of 2026. It sold 735,000 of them outside China, 48.7% more than a year earlier.",
+ "countries": null,
+ "markets_note": "MG sells in Britain, the rest of Europe, Australia, New Zealand, the Middle East, Southeast Asia and Latin America.",
+ "financial_health": [
+  "2026-07: MG sold 218,000 cars in Europe from January to July, 22.8% more than a year earlier.",
+  "2026-07: SAIC sold 876,000 vehicles outside China from January to July, 52% more than a year earlier.",
+  "2025: SAIC sold 4.507 million vehicles, 12.3% more than in 2024.",
+  "2025: SAIC sold 1.643 million electric cars and plug-in hybrids, 33% more than in 2024."
+ ],
+ "exit_risk": 1,
+ "exit_risk_why": [
+  "It belongs to SAIC, a very large state-owned group that sells 4.5 million vehicles a year.",
+  "Used MGs hold their value best among the Chinese brands in the UAE.",
+  "The dealer, Inter Emirates Motors, has been adding showrooms and workshops since 2021."
+ ],
+ "uae": {
+  "distributor": "Inter Emirates Motors, part of Ali & Sons Holding.",
+  "since": "2021-04",
+  "showrooms": 6,
+  "service_centres": 5,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ras Al Khaimah"
+  ],
+  "warranty_vehicle": {
+   "years": 6,
+   "km": 200000,
+   "text": "6 years or 200,000 km, whichever comes first, on every MG, whether petrol, hybrid or electric. The cover passes to the next owner."
+  },
+  "warranty_battery": {
+   "years": 8,
+   "km": 200000,
+   "text": "8 years or 200,000 km on the main battery and the electric drive. Some models have other limits."
+  },
+  "service_plan": null,
+  "roadside": null,
+  "home_charger": null,
+  "offers": null,
+  "ota_updates": "unknown",
+  "ota_note": "The dealer does not say whether UAE cars get updates.",
+  "carplay": "yes",
+  "android_auto": "yes",
+  "arabic_ui": "unknown",
+  "app": null,
+  "website": "https://www.mg-uae.com"
+ },
+ "resale_evidence": [
+  "2026-12: Dealer demonstration cars of the 2025 MG4, with 2,600 to 5,800 km, were advertised at AED 75,000 to AED 88,000, 36% to 42% below new.",
+  "2026-12: Used 2023 MG4 cars were advertised at AED 54,000 to AED 63,000, 43% to 51% below new.",
+  "2026-12: Electric ZS cars from 2023 and 2024, with under 3,100 km, were advertised at AED 65,000 to AED 70,000, 44% to 48% below new.",
+  "2026-08: ZigWheels said an MG keeps about 52% of its value after five years.",
+  "In 2026 YallaMotor called MG the best Chinese brand for resale, keeping 55% to 60% of its value after three years.",
+  "A used 2023 Cyberster was advertised on auto.ae at about AED 180,000, while a new one costs at least AED 235,500."
+ ],
+ "reliability_evidence": [
+  "2026: European surveys disagree about MG, with a good result from the German car club ADAC this year but a low one from What Car? in 2024.",
+  "2022: The MG4 earned five stars from Euro NCAP, the European crash test.",
+  "DriveArabia scores the MG4 at 5 out of 5 for reliability.",
+  "We found no recall of the MG4 or the Cyberster in 2025 or 2026."
+ ],
+ "pros": [
+  "Best resale of the Chinese brands here",
+  "Six-year warranty, up to 200,000 km",
+  "Electric cars at affordable prices",
+  "In the UAE for many years",
+  "Dealer advertises a 45-minute express service"
+ ],
+ "cons": [
+  "Few electric cars in the UAE range",
+  "The MG4 is a first-generation model",
+  "Electric models lose value faster than petrol ones",
+  "Software updates and Arabic menus not confirmed"
+ ],
+ "sources": [
+  "https://www.mg-uae.com/",
+  "https://www.mg-uae.com/owners/warranty/",
+  "https://www.yallamotor.com/news/mg-announces-inter-emirates-motors-as-official-dealer-in-the-uae-7426",
+  "https://www.ali-sons.com/en-news/driving-growth-iem-opens-new-mg-motor-flagship-showroom-in-sharjah",
+  "https://www.ali-sons.com/en-news/inter-emirates-motors-unveils-mgs-new-flagship-showroom-in-abu-dhabi",
+  "https://emobilityplus.com/2026/02/07/saic-motor-begins-2026-with-strong-sales-momentum-driven-by-nev-surge-and-overseas-growth/amp/",
+  "https://chinaevhome.com/2026/08/17/saic-overseas-sales-surge-72-5-in-july-as-mg-expands-in-europe/",
+  "https://auto.ae/sale/car/all/mg/cyberster/2023/2023-2025/",
+  "https://www.yallamotor.com/news/how-do-chinese-cars-perform-in-resale-value-55049",
+  "https://www.zigwheels.ae/car-news/chinese-car-resale-values-in-the-uae-are-falling-fast-should-you-still-buy-one",
+  "https://uae.dubizzle.com/motors/used-cars/mg/mg4/",
+  "https://www.dubicars.com/2023-mg-zs-ev-lux-903733.html",
+  "https://www.dubicars.com/2024-mg-zs-ev-lux-mg-zs-ev-962250.html"
+ ],
+ "calib": {
+  "flagship": "mg-4",
+  "group_short": "SAIC, owned by the government of Shanghai",
+  "dealer_short": "Inter Emirates Motors",
+  "resale": 4.5,
+  "resale_why": "Electric MGs lose value far faster than petrol ones: MG4 demonstration cars are advertised 36% to 42% below new after 18 months.",
+  "reliability": 5.5,
+  "reliability_why": "The MG4 did well in the Euro NCAP crash test, but European reliability surveys disagree about MG.",
+  "bottom_line": "MG suits buyers who want the most established Chinese brand here, with the best resale among them and a six-year warranty. The main worry is that its electric cars lose value much faster than its petrol ones."
+ }
+}

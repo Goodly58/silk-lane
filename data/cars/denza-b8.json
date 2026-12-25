@@ -1,0 +1,170 @@
+{
+ "id": "denza-b8",
+ "brand": "denza",
+ "name": "Denza B8",
+ "url": "https://www.denza-uae.ae/en/new-cars/b8/",
+ "body": "Off-roader",
+ "size": "Full",
+ "powertrain": "PHEV",
+ "seats": [
+  6,
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-11",
+ "price_aed": {
+  "from": 262900,
+  "to": 269900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.denza-uae.ae/en/new-cars/b8/",
+  "note": null
+ },
+ "trims": [
+  "7-seat Flagship 262,900",
+  "6-seat Executive 269,900"
+ ],
+ "battery_kwh": [
+  36.9
+ ],
+ "range_km": {
+  "value": 825,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": 85,
+ "total_range_km": 825,
+ "fuel_tank_l": 91.5,
+ "fuel_l100": 12.3,
+ "dc_kw": 115,
+ "v800": null,
+ "ac_kw": 11,
+ "power_hp": 603,
+ "torque_nm": 760,
+ "accel_0_100": 4.8,
+ "drive": "AWD",
+ "dims": {
+  "l": 5195,
+  "w": 1994,
+  "h": 1905,
+  "wb": 2920
+ },
+ "boot_l": 920,
+ "frunk_l": null,
+ "ground_mm": 190,
+ "tow_kg": null,
+ "ncap": {
+  "body": "ANCAP",
+  "stars": 5,
+  "year": 2026,
+  "note": "Feb-2026; largely based on B5 tests plus extra front tests",
+  "tested": "Partly based on tests of the smaller Denza B5."
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": true,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "Devialet, 16 speakers",
+  "awd": true,
+  "diff_lock": true,
+  "offroad_modes": true
+ },
+ "note": "It is sold in China as the Fang Cheng Bao Leopard 8. The Jetour G700 costs far less and comes with five or six seats, but we found no crash test for it.",
+ "sources": [
+  "https://www.denza-uae.ae/en/new-cars/b8/",
+  "https://dam.alfuttaim.com/wps/wcm/connect/3c68c584-6fa3-494b-8380-3467a83fa258/BYD+Denza+B8+Leaflet+Enhancement+Brief+for+Web+%26+Showroom+Integration+21x29.7cm+E+%281%29.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-3c68c584-6fa3-494b-8380-3467a83fa258-pNlxbFU",
+  "https://carnewschina.com/2026/02/23/byds-denza-b8-suv-scored-five-stars-in-ancap-crash-test/",
+  "https://dam.alfuttaim.com/wps/wcm/connect/06ea53cb-5cde-4c2e-8175-05e253fd48ed/Denza+B8+Specs.pdf?MOD=AJPERES",
+  "https://www.arabwheels.ae/new-cars/denza/b8/specifications/",
+  "https://www.carexpert.com.au/car-reviews/2026-denza-b8-review",
+  "https://www.denza.com/material/denza-site/au/spec-sheet/MY26_DENZAB8_SpecSheetAU_260306.pdf"
+ ],
+ "variants": [
+  {
+   "name": "7-Seat Flagship",
+   "price": 262900,
+   "vat_incl": true,
+   "price_source": "https://www.denza-uae.ae/en/new-cars/b8/",
+   "ev_range_km": 85,
+   "ev_cycle": "WLTP",
+   "total_range_km": 825,
+   "seats": [
+    7
+   ],
+   "f": {
+    "hud": false
+   },
+   "note": "It already has hydraulic suspension, both locking differentials, massage front seats and a fridge. The second row folds in two parts.",
+   "adds": []
+  },
+  {
+   "name": "6-Seat Executive",
+   "price": 269900,
+   "vat_incl": true,
+   "price_source": "https://www.denza-uae.ae/en/new-cars/b8/",
+   "ev_range_km": 85,
+   "ev_cycle": "WLTP",
+   "total_range_km": 825,
+   "seats": [
+    6
+   ],
+   "f": {
+    "hud": true
+   },
+   "adds": [
+    "Two separate second-row armchairs",
+    "Head-up display",
+    "Night vision",
+    "Softer Nappa leather",
+    "Second-row massage",
+    "Camera rear-view mirror"
+   ],
+   "note": "You give up one seat for a more comfortable second row. The left second-row seat also has an electric leg rest."
+  }
+ ],
+ "ev_cycle": "WLTP",
+ "refs": {
+  "ev_range_km": {
+   "url": "https://dam.alfuttaim.com/wps/wcm/connect/06ea53cb-5cde-4c2e-8175-05e253fd48ed/Denza+B8+Specs.pdf?MOD=AJPERES",
+   "note": "The 85 km comes from the dealer's own sheet for a car with the same total range as the UAE one."
+  },
+  "fuel_l100": {
+   "url": "https://dam.alfuttaim.com/wps/wcm/connect/06ea53cb-5cde-4c2e-8175-05e253fd48ed/Denza+B8+Specs.pdf?MOD=AJPERES",
+   "note": "This is the use with an empty battery, and it matches about 740 km on the 91.5-litre tank."
+  },
+  "boot_l_third": {
+   "url": "https://www.denza.com/material/denza-site/au/spec-sheet/MY26_DENZAB8_SpecSheetAU_260306.pdf",
+   "note": "This comes from the Australian sheet for the same plug-in hybrid."
+  },
+  "boot_l": {
+   "url": "https://www.carexpert.com.au/car-reviews/2026-denza-b8-review",
+   "note": "This is the Australian figure for the same plug-in hybrid, and the six-seat car has 902 litres."
+  }
+ },
+ "boot_l_third": 147,
+ "summary": "A plug-in hybrid off-roader with six or seven seats, for large families who drive in the desert. It has 603 hp, five crash-test stars and locking differentials at both ends. With every seat in use the boot shrinks to 147 litres, and it uses 12.3 litres per 100 km once the battery is empty.",
+ "good": [
+  "Five stars in the 2026 Australian crash test",
+  "Six or seven seats in a real off-roader",
+  "Locking front and rear differentials on both trims",
+  "920-litre boot with the third row folded",
+  "603 hp, 0 to 100 km/h in 4.8 seconds"
+ ],
+ "bad": [
+  "12.3 litres per 100 km with an empty battery",
+  "Only 147 litres of boot behind row three",
+  "About 68 km on electricity in summer",
+  "Only one Denza service centre in the UAE",
+  "190 mm off the ground, low for its class"
+ ]
+}

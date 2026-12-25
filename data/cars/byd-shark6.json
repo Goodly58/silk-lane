@@ -1,0 +1,134 @@
+{
+ "id": "byd-shark6",
+ "brand": "byd",
+ "name": "BYD Shark 6",
+ "url": "https://www.byduae.ae/en/new-cars/shark6/",
+ "body": "Pickup",
+ "size": "Large",
+ "powertrain": "PHEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-09",
+ "price_aed": {
+  "from": 167900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.byduae.ae/en/new-cars/shark6/",
+  "note": "Only the Premium has an official price, and the RazorFin Edition is open for registering interest."
+ },
+ "trims": [
+  "Premium AWD 167,900"
+ ],
+ "battery_kwh": [
+  29.58
+ ],
+ "range_km": {
+  "value": 520,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": 60,
+ "total_range_km": 520,
+ "fuel_tank_l": 59,
+ "fuel_l100": 12.8,
+ "dc_kw": 40,
+ "v800": false,
+ "ac_kw": 6.6,
+ "power_hp": 430,
+ "torque_nm": 650,
+ "accel_0_100": 5.7,
+ "drive": "AWD",
+ "dims": {
+  "l": 5457,
+  "w": 1971,
+  "h": 1925,
+  "wb": 3260
+ },
+ "boot_l": 1200,
+ "frunk_l": null,
+ "ground_mm": 230,
+ "tow_kg": 2500,
+ "ncap": {
+  "body": "ANCAP",
+  "stars": 5,
+  "year": 2025,
+  "note": "AOP 85%, SA 86%"
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": true,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "Dirac, 8 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "Australia recalled it in September 2026 over the cable that holds the spare wheel. We found no such recall in the UAE, so ask the dealer to check yours.",
+ "sources": [
+  "https://www.byduae.ae/en/new-cars/shark6/",
+  "https://dam.alfuttaim.com/wps/wcm/connect/f602064e-fd97-438d-9d0b-06b29f9e1bed/BYD+Leaflet+SHARK6.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-f602064e-fd97-438d-9d0b-06b29f9e1bed-pCF5z2L",
+  "https://www.4x4australia.com.au/news/2025-byd-shark-gets-five-star-ancap-safety-rating",
+  "https://www.thenewdaily.com.au/finance/consumer/2026/09/17/byd-shark-ute-recall",
+  "https://www.drivearabia.com/news/2025/09/29/byd-shark-6-plug-in-hybrid-pickup-launched-in-the-uae/"
+ ],
+ "variants": [
+  {
+   "name": "Premium",
+   "price": 167900,
+   "vat_incl": true,
+   "price_source": "https://www.byduae.ae/en/configure/?material=BYSHARKTA027&modelName=afubyev07-2027&step=model",
+   "note": "The only trim with a price so far. It has four-wheel drive, off-road modes and a full-size spare wheel.",
+   "adds": []
+  },
+  {
+   "name": "RazorFin Edition",
+   "price_source": "https://www.byduae.ae/en/offers/hp/razorfin/",
+   "adds": [
+    "Wide body kit",
+    "Bed cover and light bar",
+    "BFGoodrich all-terrain tyres",
+    "18-inch beadlock wheels",
+    "Off-road recovery and towing kit"
+   ],
+   "note": "Limited to 200 in the UAE, with the same engine and motors as the Premium. There is no official price, but listings mention about AED 199,000."
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://www.drivearabia.com/news/2025/09/29/byd-shark-6-plug-in-hybrid-pickup-launched-in-the-uae/",
+   "note": "Two UAE car sites reported the launch in late September 2025."
+  },
+  "boot_l": {
+   "url": "https://dam.alfuttaim.com/wps/wcm/connect/f602064e-fd97-438d-9d0b-06b29f9e1bed/BYD+Leaflet+SHARK6.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-f602064e-fd97-438d-9d0b-06b29f9e1bed-pCF5z2L",
+   "note": "The 1,200 litres is the open bed at the back, not a closed boot."
+  }
+ },
+ "summary": "A powerful plug-in hybrid pickup for people who want a truck that is safe and comfortable every day. It has 430 hp, five stars in the Australian crash test and cooled seats. It drinks about 12.8 litres per 100 km once the battery is low, and has no low-range gearbox.",
+ "good": [
+  "Five stars in the 2025 Australian crash test",
+  "Reaches 100 km/h in 5.7 seconds",
+  "Cooled seats, head-up display and 360 degree camera",
+  "Tows up to 2.5 tonnes",
+  "Can power tools and appliances from its battery"
+ ],
+ "bad": [
+  "Uses 12.8 litres per 100 km on low battery",
+  "No locking differentials or low-range gearbox",
+  "Only about 48 km on electricity in summer",
+  "Costs far more than most pickups here",
+  "Other BYD models have lost value quickly here"
+ ]
+}

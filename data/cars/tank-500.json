@@ -1,0 +1,158 @@
+{
+ "id": "tank-500",
+ "brand": "gwm",
+ "name": "Tank 500 Hybrid",
+ "url": "https://gwmuae.com/Tank/Tank500HEV",
+ "body": "Off-roader",
+ "size": "Large",
+ "powertrain": "HEV",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024",
+ "price_aed": {
+  "from": 195000,
+  "to": 200000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/tank/tank-500/2026/",
+  "note": "UAE car sites disagree a little on the Prestige, from AED 196,000 to AED 200,000."
+ },
+ "trims": [
+  "Signature",
+  "Prestige"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 80,
+ "fuel_l100": 8.5,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 342,
+ "torque_nm": 648,
+ "accel_0_100": 7.3,
+ "drive": "AWD",
+ "dims": {
+  "l": 5070,
+  "w": 1934,
+  "h": 1905,
+  "wb": 2850
+ },
+ "boot_l": 795,
+ "frunk_l": null,
+ "ground_mm": 224,
+ "tow_kg": null,
+ "ncap": {
+  "body": "ANCAP",
+  "stars": 5,
+  "year": 2024,
+  "note": "Covers hybrid variants (AU spec)",
+  "tested": "Tested in Australia, and the equipment here can differ."
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": null,
+  "audio": "8 speakers on the Signature, 12 on the Prestige",
+  "awd": true,
+  "diff_lock": null,
+  "offroad_modes": true
+ },
+ "note": "For serious sand driving, look at the petrol Tank 500, which has a locking rear differential. We found no crash test that covers that petrol car.",
+ "sources": [
+  "https://gwmuae.com/Tank/Tank500HEV",
+  "https://gwmuae.com/Static/pdf/tank500HEVHYBRID.pdf",
+  "https://www.drivearabia.com/carprices/uae/tank/tank-500/2026/",
+  "https://ancap.com.au/safety-ratings/great-wall-motors/tank-500/62fb09/images-and-video",
+  "https://www.dubicars.com/news/tank-500-top-things-to-know-details.html",
+  "https://www.carexpert.com.au/car-reviews/2024-gwm-tank-500-review"
+ ],
+ "variants": [
+  {
+   "name": "Signature",
+   "price": 195000,
+   "price_source": "https://www.dubicars.com/new-cars/tank/500",
+   "f": {
+    "hud": false,
+    "massage": false,
+    "vent_seats": false,
+    "pano_roof": false,
+    "audio": "8 speakers"
+   },
+   "note": "It has a normal sunroof, artificial leather seats, fixed side steps and a third row you fold by hand.",
+   "adds": []
+  },
+  {
+   "name": "Prestige",
+   "price": 200000,
+   "price_source": "https://uae.yallamotor.com/new-cars/tank/500",
+   "f": {
+    "hud": true,
+    "massage": true,
+    "vent_seats": true,
+    "pano_roof": true,
+    "audio": "Infinity, 12 speakers"
+   },
+   "adds": [
+    "Panoramic roof",
+    "Nappa leather seats with massage",
+    "Cooled seats",
+    "Head-up display",
+    "Third row that folds electrically",
+    "Electric side steps"
+   ],
+   "note": "It also adds blind-spot warning, automatic parking, wireless phone charging and driver's seat memory."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/tank/tank-500/2026/",
+   "note": "The source does not name the test."
+  },
+  "uae_launch": {
+   "url": "https://www.dubicars.com/news/tank-500-top-things-to-know-details.html",
+   "note": "The brand showed its hybrid Tanks in Abu Dhabi in February 2024, but we could not find the first month of sale."
+  },
+  "boot_l": {
+   "url": "https://gwmuae.com/Static/pdf/tank500HEVHYBRID.pdf",
+   "note": "This is with the third row folded, from the UAE sheet and the same car in Australia."
+  },
+  "boot_l_third": {
+   "url": "https://www.carexpert.com.au/car-reviews/2024-gwm-tank-500-review",
+   "note": "This comes from the same car sold in Australia."
+  }
+ },
+ "boot_l_third": 98,
+ "summary": "A large seven-seat hybrid off-roader for families who want comfort, space and good crash protection. It earned five stars in the 2024 Australian crash test and goes about 800 km on a tank. Pay the extra AED 5,000 for the Prestige, as the Signature lacks cooled seats.",
+ "good": [
+  "Five stars in the Australian crash test, 2024",
+  "Seven seats in a large body",
+  "About 800 km on a tank",
+  "Engine and gearbox covered for 10 years",
+  "Hybrid battery covered for 8 years"
+ ],
+ "bad": [
+  "Only 98 litres of boot with seven seats",
+  "Locking differentials are not listed",
+  "No cooled seats on the Signature",
+  "No plug and no electric-only range"
+ ]
+}

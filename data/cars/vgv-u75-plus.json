@@ -1,0 +1,134 @@
+{
+ "id": "vgv-u75-plus",
+ "brand": "vgv",
+ "name": "VGV U75 Plus",
+ "url": "https://www.vgvuae.com/U75PLUS.html",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5,
+  6,
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-10",
+ "price_aed": {
+  "from": 93000,
+  "to": 103000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/vgv/vgv-u75-plus/2026/",
+  "note": "The prices come from DriveArabia, which uses other trim names, so confirm with the dealer Huanyu which trim you are paying for."
+ },
+ "trims": [
+  "Luxury",
+  "Premium"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 58,
+ "fuel_l100": 9.5,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 221,
+ "torque_nm": 385,
+ "accel_0_100": 8,
+ "drive": "FWD",
+ "dims": {
+  "l": 4825,
+  "w": 1870,
+  "h": 1691,
+  "wb": 2800
+ },
+ "boot_l": null,
+ "frunk_l": null,
+ "ground_mm": 190,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "4 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The number of seats depends on the car, so confirm it before you order. The boot size is not published, and the acceleration time comes from the car site DriveArabia. Ask who does the servicing, because we could confirm only one showroom.",
+ "sources": [
+  "https://www.vgvuae.com/U75PLUS.html",
+  "https://www.vgvuae.com/static/pc/static/pdf/SUV-U75PLUS.png",
+  "https://www.drivearabia.com/carprices/uae/vgv/vgv-u75-plus/2026/",
+  "https://truckandfleetme.com/magazines/sinotruk-enters-uae-lcv-and-car-market-via-vgv/",
+  "https://www.yallamotor.com/news/vgv-u75-plus-price-and-specifications-9471"
+ ],
+ "variants": [
+  {
+   "name": "Luxury",
+   "price": 93000,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/vgv/vgv-u75-plus/2026/",
+   "f": {},
+   "adds": [],
+   "note": "This is the cheaper of the two, but DriveArabia uses the name Luxury for the dearer one."
+  },
+  {
+   "name": "Premium",
+   "price": 103000,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/vgv/vgv-u75-plus/2026/",
+   "f": {
+    "audio": "6 speakers"
+   },
+   "adds": [
+    "Goodyear tyres",
+    "Sporty trim parts",
+    "Six speakers instead of four"
+   ],
+   "note": "The known extras are few for AED 10,000 more, so ask the dealer for the full list."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/vgv/vgv-u75-plus/2026/",
+   "note": "The test behind this figure is not named."
+  }
+ },
+ "summary": "This petrol SUV with up to seven seats is for families who put price ahead of brand name. It has 221 hp, leather and a surround camera for AED 93,000. Only two airbags are listed and the brand may not stay, so the seven-seat GAC GS8 at AED 99,900 is the safer choice of brand.",
+ "good": [
+  "Up to seven seats for AED 93,000",
+  "Surround camera and panoramic roof on both trims",
+  "Leather seats and electric tailgate",
+  "Warranty offer of 6 years or 200,000 km",
+  "Eight-speed automatic gearbox"
+ ],
+ "bad": [
+  "Only two airbags listed",
+  "No crash test found",
+  "High risk of the brand leaving the UAE",
+  "Uses 9.5 litres of petrol per 100 km",
+  "Apple CarPlay and Android Auto not confirmed"
+ ],
+ "brand_uae": {
+  "ota_updates": "unknown"
+ }
+}

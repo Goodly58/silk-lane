@@ -1,0 +1,129 @@
+{
+ "id": "chery-tiggo-7-champion",
+ "brand": "chery",
+ "name": "Chery Tiggo 7 Champion",
+ "url": "https://www.cheryuae.com/en/models/tiggo-7-champion",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025",
+ "price_aed": {
+  "from": 74500,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.cheryuae.com/en/models/tiggo-7-champion",
+  "note": "This is the dealer's list price, and it does not say whether VAT is included."
+ },
+ "trims": [
+  "1.5T Comfort"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 51,
+ "fuel_l100": 7.4,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 154,
+ "torque_nm": 230,
+ "accel_0_100": 10.5,
+ "drive": "FWD",
+ "dims": {
+  "l": 4500,
+  "w": 1842,
+  "h": 1746,
+  "wb": 2670
+ },
+ "boot_l": 475,
+ "frunk_l": 0,
+ "ground_mm": 163,
+ "tow_kg": null,
+ "ncap": {
+  "body": null,
+  "stars": null,
+  "year": null,
+  "note": "Not counted: ANCAP 5★ 2023 exists, but the four-airbag UAE Champion falls outside it."
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "This is a different, shorter car than the Tiggo 7 that the dealer sells beside it. The tank size comes from the car sold in Egypt.",
+ "sources": [
+  "https://www.cheryuae.com/en/models/tiggo-7-champion",
+  "https://hotwheels-chery.awrdigital.io/content/Tiggo_7_Champion_Brochure_2026_1434e6397e/Tiggo_7_Champion_Brochure_2026_1434e6397e.pdf",
+  "https://www.cheryuae.com/en/compare-model",
+  "https://www.ancap.com.au/safety-ratings/chery/tiggo-7-pro/73e06f",
+  "https://motorclash.com/cars/chery-tiggo-7-champion/",
+  "https://cache4.pakwheels.com/system/brochures/1434/original/Chery-Tiggo-7-Pro-2025-EG.pdf",
+  "https://web.archive.org/web/20251110134257/https://cheryuae.com/",
+  "https://www.auto-data.net/en/chery-tiggo-7-ii-pro-1.5-tci-145hp-cvt-48734"
+ ],
+ "variants": [
+  {
+   "name": "1.5T Comfort",
+   "price": 74500,
+   "vat_incl": null,
+   "price_source": "https://www.cheryuae.com/en/models/tiggo-7-champion",
+   "f": {},
+   "adds": [],
+   "note": "The only trim has an automatic gearbox, 18-inch wheels, a rear camera and hill descent control."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://motorclash.com/cars/chery-tiggo-7-champion/",
+   "note": "The source does not say which test this figure comes from."
+  },
+  "uae_launch": {
+   "url": "https://web.archive.org/web/20251110134257/https://cheryuae.com/",
+   "note": "The date comes from old copies of the dealer's website, and the same body was sold here as the Tiggo 7 Pro Max from March 2024."
+  },
+  "ground_mm": {
+   "url": "https://www.auto-data.net/en/chery-tiggo-7-ii-pro-1.5-tci-145hp-cvt-48734",
+   "note": "Chery's sheet for Ecuador gives the same height, while one listing site says 194 mm, probably for an empty car."
+  }
+ },
+ "summary": "An older-shape family SUV at a low price, for buyers who care more about cost than the latest look. You pay AED 74,500 and get a 475-litre boot, bigger than in the similarly priced Jetour X50. We found no crash test that fits this car, which has only four airbags.",
+ "good": [
+  "AED 74,500, far below the average SUV",
+  "Bigger boot than the Jetour X50",
+  "Engine starts remotely",
+  "Wireless phone connection",
+  "Cooled storage box"
+ ],
+ "bad": [
+  "No crash test found",
+  "154 hp, well below the SUV average",
+  "Four airbags only",
+  "No 360 degree camera",
+  "Seats adjust by hand"
+ ]
+}

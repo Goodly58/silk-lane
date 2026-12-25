@@ -1,0 +1,83 @@
+---
+import { ArrowRight } from 'lucide-react';
+import { shapeOf } from '@/components/Pictures';
+import { longDate, source } from '@/features/brands/facts';
+import ScoreLab, { type Lead } from '@/features/scores/ScoreLab';
+import Page from '@/layouts/Page.astro';
+import { brands, cars, defaultEvaluation, defaultWeights, photos, settings } from '@/lib/data';
+import { CYCLE_FACTOR, SUMMER, feature } from '@/lib/engine';
+import { num, plural } from '@/lib/format';
+import { PAINT } from '@/lib/paint';
+import { carPics, url } from '@/lib/pictures';
+import { SITE } from '@/site.config';
+
+const seed: Lead[] = defaultEvaluation.fits.slice(0, 5).map((r) => {
+  const m = r.car.base ?? r.car, p = carPics(photos[m.id]);
+  return { id: m.id, name: m.name, price: r.car.priceFrom ?? m.priceFrom, total: r.total, parts: Object.fromEntries(Object.entries(r.parts).map(([k, v]) => [k, { s: v.s, why: v.why }])) as Lead['parts'], pics: { hero: p.hero, photo: p.hero ? undefined : p.photo }, shape: shapeOf(m) };
+});
+const now = cars.filter((c) => c.status === 'sale'), share = (label: string, test: (c: (typeof cars)[number]) => boolean) => ({ label, n: now.filter(test).length });
+const known = [
+  share('A price', (c) => c.priceFrom != null), share('Size', (c) => !!c.L && !!c.WB), share('Range or tank', (c) => (c.pt === 'BEV' ? !!c.real : c.plug ? !!c.real || !!c.totalReal : !!c.totalReal)),
+  share('Warranty', (c) => num(c.brand.uae.warranty_vehicle?.years) != null), share('CarPlay, yes or no', (c) => feature(c.f.carplay) !== 'unknown'), share('Boot size', (c) => c.boot != null), share('A crash test', (c) => !!num(c.ncap.stars)),
+].sort((a, b) => b.n - a.n);
+const sites = new Set([...brands.flatMap((b) => b.sources ?? []), ...cars.flatMap((c) => c.raw.sources ?? [])].map((s) => source(s).label)), pages = new Set([...brands.flatMap((b) => b.sources ?? []), ...cars.flatMap((c) => c.raw.sources ?? [])]);
+const vatOpen = now.filter((c) => c.priceFrom != null && c.vatUnknown).length;
+const cycles = [['WLTP (Europe)', 'WLTP'], ['CLTC (China)', 'CLTC'], ['NEDC (old European test)', 'NEDC'], ['EPA (United States)', 'EPA'], ['The seller does not say', 'unknown']].map(([label, k]) => ({ label, f: CYCLE_FACTOR[k], km: Math.round((500 * CYCLE_FACTOR[k] * SUMMER) / 10) * 10 }));
+---
+<Page title="How the scores work" page="scores" paint={PAINT.lilac} description="Every Chinese car in the UAE gets a score out of 100 from twelve parts. See how each part is measured, change how much it counts, and read what we do when something is not known.">
+  <link slot="head" rel="preload" as="fetch" crossorigin="anonymous" href={url('/data/index.json')} />
+  <Fragment slot="no-js">The sliders need JavaScript, which is off. You can still read every rule.</Fragment>
+  <div slot="hero" class="hero-text">
+    <h1>How the scores work</h1>
+    <p class="lead">Each car gets a mark out of 10 for twelve things. Some count more than others. Together they make a score out of 100. You can see every rule here, and change it.</p>
+  </div>
+  <div class="wrap">
+    <section style="margin-top: var(--s-7)">
+      <h2>Twelve things, and how much each one counts</h2>
+      <ScoreLab client:load seed={seed} weights={defaultWeights} total={defaultEvaluation.fits.length} />
+    </section>
+
+    <div class="section s-text">
+      <section>
+        <h2>What the score means</h2>
+        <p>75 or more is very good, 65 or more is good, 55 or more is fair, and anything lower is weak. A few points between two cars mean little. Read the reasons, then drive both.</p>
+        <p>If a car has several trims, we score each one. The car gets the score of the trim that suits you best.</p>
+        <p>Your answers on <a href={url('/find/')}>Find my car</a> change the weights. If you keep cars for a long time, reliability, warranty and brand count for more. If you drive on sand, off-road ability starts to count.</p>
+      </section>
+      <section>
+        <h2>When something is not known</h2>
+        <p>A gap gets a mark a little below the middle, so it never lifts a car to the top. We write “not published” or “not confirmed” next to it. We do not guess a number and show it as a fact. Estimates are called estimates.</p>
+        <p>This is how often we found an answer for the {now.length} cars on sale:</p>
+        <dl class="s-know">{known.map((k) => <div><dt>{k.label}</dt><dd class="track-cell" aria-hidden="true"><div class="track" style={`--v:${(k.n / now.length) * 100}`}><i></i></div></dd><dd>{k.n} of {now.length}</dd></div>)}</dl>
+      </section>
+      <section>
+        <h2>Range, and the test behind it</h2>
+        <p>Every country tests electric range in its own way, and some tests are much easier. We first turn each figure into the European one (WLTP), then take off {Math.round((1 - SUMMER) * 100)}% for a UAE summer.</p>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Table: what 500 km becomes"><table><thead><tr><th scope="col">Test</th><th scope="col" class="n">We multiply by</th><th scope="col" class="n">500 km becomes</th></tr></thead><tbody>{cycles.map((c) => <tr><th scope="row" style="font-weight:600;font-size:inherit;color:inherit">{c.label}</th><td class="n">{c.f}</td><td class="n">{c.km} km</td></tr>)}</tbody></table></div>
+        <a class="link" href={url('/guide/real-range/')}>Why the poster range is too high <ArrowRight className="icon" aria-hidden /></a>
+      </section>
+      <section>
+        <h2>Prices and VAT</h2>
+        <p>We use list prices from UAE dealers, and UAE car sites where a dealer publishes none. If the source says that VAT is left out, we add the 5% and show the full price.</p>
+        <p>For {plural(vatOpen, 'car')} the source does not say if VAT is included. We show the price as it was written, say that it is not clear, and give the higher figure next to it. Ask the dealer for one total in writing.</p>
+        <p>Offers come and go, so they do not change the score.</p>
+        <a class="link" href={url('/guide/on-the-road/')}>What you pay on top of the price <ArrowRight className="icon" aria-hidden /></a>
+      </section>
+      <section>
+        <h2>Where the facts come from</h2>
+        <p>From {plural(pages.size, 'page')} on {plural(sites.size, 'site')}: dealers, carmakers, crash test bodies, newspapers and used car sites. Each car and each brand lists its own. Prices were last checked on {longDate(settings.checked)}.</p>
+        <p>Resale, reliability and the risk of a brand leaving are our own judgement. They follow the evidence we show, but somebody else could read it differently. Used car figures are asking prices, so real sales can be lower.</p>
+        <a class="link" href={url('/credits/')}>Photos, sources and thanks <ArrowRight className="icon" aria-hidden /></a>
+      </section>
+      <section>
+        <h2>Nobody pays to be here</h2>
+        <p>No brand, dealer or bank pays for a place, a score or a link. There are no adverts, and we earn nothing when you buy a car.</p>
+        <p>We make mistakes, and prices change. If something is wrong, tell us and say where you saw the right figure. The data and the code are open, so you can also check the sums.</p>
+        <p class="s-links"><a class="btn compact" href={`${SITE.repo}/issues`}>Report a mistake</a><a class="link" href={SITE.repo}>See the code <ArrowRight className="icon" aria-hidden /></a></p>
+      </section>
+    </div>
+  </div>
+</Page>
+<style>
+  .s-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; }
+</style>

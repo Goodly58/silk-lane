@@ -1,0 +1,130 @@
+{
+ "id": "chery-tiggo-9",
+ "brand": "chery",
+ "name": "Chery Tiggo 9 (petrol)",
+ "url": "https://www.cheryuae.com/en/models/tiggo-9",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-12",
+ "price_aed": {
+  "from": 142900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.cheryuae.com/en/models/tiggo-9",
+  "note": "This is the dealer's list price, and it does not say whether VAT is included."
+ },
+ "trims": [
+  "2.0 TGDI Premium"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 65,
+ "fuel_l100": 7.7,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 254,
+ "torque_nm": 390,
+ "accel_0_100": 7.9,
+ "drive": "AWD",
+ "dims": {
+  "l": 4810,
+  "w": 1925,
+  "h": 1741,
+  "wb": 2800
+ },
+ "boot_l": 717,
+ "frunk_l": 0,
+ "ground_mm": 200,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "Sony, 14 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": null
+ },
+ "note": "The acceleration figure comes from a listing site. Take your luggage along to a viewing, because the boot figure of 717 litres is probably measured to the roof.",
+ "sources": [
+  "https://www.cheryuae.com/en/models/tiggo-9",
+  "https://hotwheels-chery.awrdigital.io/content/Tiggo_9_FL_Updated_No_Price_9fc44575e5/Tiggo_9_FL_Updated_No_Price_9fc44575e5.pdf",
+  "https://www.cheryuae.com/en/compare-model",
+  "https://www.yallamotor.com/news/chery-tiggo-9-uae-launch-features-specs-11501",
+  "https://carprices.ae/brands/chery/2026/tiggo-9/2-0t-premium-awd",
+  "https://motorclash.com/cars/chery-tiggo-9/",
+  "https://www.cheryabc.com/wp-content/uploads/2026/03/Chery-Tiggo-9-Spec-Sheet-ARU.pdf",
+  "https://www.drom.ru/catalog/chery/tiggo_9/g_2024_21628/",
+  "https://www.chery.ru/models/tiggo9/",
+  "https://www.drivearabia.com/carprices/uae/chery/chery-tiggo-9/2026/"
+ ],
+ "variants": [
+  {
+   "name": "2.0 TGDI Premium",
+   "price": 142900,
+   "vat_incl": null,
+   "price_source": "https://www.cheryuae.com/en/models/tiggo-9",
+   "f": {},
+   "adds": [],
+   "note": "The only trim has an eight-speed automatic gearbox, 20-inch alloy wheels and adaptive cruise control."
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://carprices.ae/brands/chery/2026/tiggo-9/2-0t-premium-awd",
+   "note": "This is the space behind the second row, probably measured to the roof, and a South African test gives only 448 litres."
+  },
+  "boot_l_third": {
+   "url": "https://www.drom.ru/catalog/chery/tiggo_9/g_2024_21628/",
+   "note": "This is the space with all seven seats in use, from a Russian listing for the same size of car."
+  },
+  "ground_mm": {
+   "url": "https://www.chery.ru/models/tiggo9/",
+   "note": "This comes from Chery's sheet for Russia, while the one for South Africa gives lower figures. No UAE figure is published."
+  },
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/chery/chery-tiggo-9/2026/",
+   "note": "The source does not name the test, and Chery South Africa rates its four-wheel drive car at 8.3 litres."
+  }
+ },
+ "boot_l_third": 200,
+ "summary": "Chery's large petrol seven-seater, for families who want comfort and four-wheel drive without plugging in. For AED 142,900 you get ten airbags, a massaging driver's seat and 14 Sony speakers. No crash test was found. The Jaecoo J8 SHS has five Euro NCAP stars, but it is a plug-in hybrid and costs AED 169,900 with four-wheel drive.",
+ "good": [
+  "Ten airbags",
+  "Four-wheel drive as standard",
+  "Driver's seat massages, front seats are cooled",
+  "About 720 km on a tank",
+  "200 mm off the ground, above the SUV average"
+ ],
+ "bad": [
+  "No crash test found",
+  "Costs more than the average SUV",
+  "Published boot figures vary widely",
+  "No low gears for hard off-road use"
+ ]
+}

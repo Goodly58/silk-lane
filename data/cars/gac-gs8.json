@@ -1,0 +1,170 @@
+{
+ "id": "gac-gs8",
+ "brand": "gac",
+ "name": "GAC GS8",
+ "url": "https://www.gargashgacmotor.com/new-vehicles/gs8/",
+ "body": "SUV",
+ "size": "Large",
+ "powertrain": "ICE",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2022-07",
+ "price_aed": {
+  "from": 89900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.gargashgacmotor.com/offers/gs8flagshipmodel/",
+  "note": "The dealer advertised AED 89,900 in December 2026 without naming the trim, while its page for the 2027 car says AED 99,900. We found no current price for four-wheel drive."
+ },
+ "trims": [
+  "2.0T GT 2WD",
+  "2.0T GT 4WD",
+  "2.0T GX 4WD"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 65,
+ "fuel_l100": 8.5,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 248,
+ "torque_nm": 400,
+ "accel_0_100": 9.5,
+ "drive": "FWD",
+ "dims": {
+  "l": 5015,
+  "w": 1950,
+  "h": 1780,
+  "wb": 2920
+ },
+ "boot_l": 450,
+ "frunk_l": 0,
+ "ground_mm": 200,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": "some",
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "Alpine",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The dealer's sheet gives different power and fuel figures in different places. Equipment per trim is only partly confirmed.",
+ "sources": [
+  "https://www.gargashgacmotor.com/offers/gs8flagshipmodel/",
+  "https://www.gargashgacmotor.com/new-vehicles/gs8/",
+  "https://www.gargashgacmotor.com/static/images/gs8-specs.jpg",
+  "https://www.gargashgacmotor.com/news/abu-dhabi-opening/",
+  "https://www.gargashgacmotor.com/news/2026-gs8-traveller-hybrid-experience-autodrome/",
+  "https://www.gacgroup.com/en-ae/suv/gac-gs8",
+  "https://www.zigwheels.ae/new-cars/gac/gs8",
+  "https://www.drivearabia.com/carprices/uae/gac/gac-gs8/2026/",
+  "https://www.dubicars.com/news/new-2026-gac-gs8-hybrid-petrol-launched-in-uae.html",
+  "https://www.gacgroup.com/en-ae/configuration/gac-gs8/2024",
+  "https://gac.ru/media-link/gs8-brochure"
+ ],
+ "variants": [
+  {
+   "name": "2.0T GT 2WD",
+   "price": 89900,
+   "vat_incl": null,
+   "price_source": "https://www.gargashgacmotor.com/offers/gs8flagshipmodel/",
+   "f": {},
+   "adds": [],
+   "note": "This is the front-wheel-drive car at the advertised starting price, and the best value of the three."
+  },
+  {
+   "name": "2.0T GT 4WD",
+   "price": null,
+   "vat_incl": null,
+   "price_source": null,
+   "drive": "AWD",
+   "accel_0_100": 10.5,
+   "f": {
+    "awd": true,
+    "offroad_modes": true
+   },
+   "adds": [
+    "Four-wheel drive",
+    "Sand, mud and snow modes"
+   ],
+   "note": "It is a second slower to 100 km/h than the front-wheel-drive car. Look first at the GS8 Traveller and the GS8 Hybrid, which both have four-wheel drive and a published price.",
+   "fuel_l100": 9.0
+  },
+  {
+   "name": "2.0T GX 4WD",
+   "price": null,
+   "vat_incl": null,
+   "price_source": null,
+   "drive": "AWD",
+   "accel_0_100": 10.5,
+   "f": {
+    "awd": true,
+    "offroad_modes": true
+   },
+   "adds": [
+    "Head-up display as standard"
+   ],
+   "note": "It has the same engine and drive modes as the four-wheel-drive GT. Confirm the extra comfort equipment before you pay more.",
+   "fuel_l100": 9.0
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.gacgroup.com/en-ae/configuration/gac-gs8/2024",
+   "note": "This is for the front-wheel-drive car, and the four-wheel-drive one uses 9.0."
+  },
+  "f.hud": {
+   "url": "https://www.gacgroup.com/en-ae/configuration/gac-gs8/2024",
+   "note": "It is standard on the GX and optional on the GT."
+  },
+  "boot_l_third": {
+   "url": "https://gac.ru/media-link/gs8-brochure",
+   "note": "This comes from GAC's Russian brochure, and the 863 litres often quoted belongs to a five-seat car not sold here."
+  },
+  "price.from": {
+   "url": "https://www.gargashgacmotor.com/offers/gs8flagshipmodel/"
+  },
+  "trims.2.0T GT 2WD": {
+   "url": "https://www.gargashgacmotor.com/new-vehicles/gs8/",
+   "note": "This is the entry trim, at the starting price on the dealer's page."
+  }
+ },
+ "boot_l_third": 181,
+ "summary": "A five-metre, seven-seat petrol SUV for big families, priced from AED 89,900. That price buys front-wheel drive, and the dealer publishes no price for four-wheel drive. The GS8 Traveller has it from AED 115,900, and the Geely Okavango costs AED 10,000 more but has a better warranty.",
+ "good": [
+  "Seven seats and five metres long from AED 89,900",
+  "Cooled seats, 360 degree camera and panoramic roof included",
+  "Wireless Apple CarPlay and Android Auto",
+  "200 mm off the ground, above average"
+ ],
+ "bad": [
+  "No crash test of this generation found",
+  "No published price for four-wheel drive",
+  "Only 181 litres of boot behind row three",
+  "9.5 to 10.5 seconds to 100 km/h",
+  "GAC cars lose over half their price in three years"
+ ]
+}

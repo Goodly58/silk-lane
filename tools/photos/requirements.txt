@@ -1,0 +1,6 @@
+numpy
+Pillow>=11
+pillow-avif-plugin
+onnxruntime
+opencv-python-headless
+huggingface-hub

@@ -1,0 +1,131 @@
+{
+ "id": "zeekr",
+ "name": "Zeekr",
+ "group": "Geely Auto, a carmaker listed in Hong Kong, has owned all of Zeekr since December 2025. Zeekr itself owns 51% of Lynk & Co",
+ "ownership": "private",
+ "founded": 2021,
+ "global_sales_2025": 224133,
+ "sales_2026_ytd": "It delivered 353,766 cars from January to November 2026, 82.5% more than a year earlier. In November growth slowed to 14%, the lowest this year.",
+ "countries": 50,
+ "markets_note": "It sells in China, at least 13 European countries, the Middle East, Southeast Asia, Australia, New Zealand, Latin America, Central Asia and South Korea. The 7X alone is sold in more than 50 countries.",
+ "financial_health": [
+  "2026-12: Zeekr passed 1,000,000 cars delivered in total, and sold over 110,000 cars outside China from January to November.",
+  "2026-10: Its owner, Geely Auto, made a profit of 5.21 billion yuan in the third quarter, leaving out one-off items, 32% more than a year earlier.",
+  "2025-12: Geely Auto became the only owner of Zeekr and took it off the New York stock exchange.",
+  "2025-11: Zeekr lost 307 million yuan in the third quarter of 2025, on revenue of 31.6 billion yuan.",
+  "2025-07: Reuters reported that Zeekr had insured unsold cars in late 2024 so that they counted as sales.",
+  "2025-03: Zeekr lost 5.79 billion yuan in 2024, after a loss of 8.26 billion yuan in 2023."
+ ],
+ "exit_risk": 2,
+ "exit_risk_why": [
+  "Geely Auto has owned all of it since December 2025.",
+  "It delivered 82.5% more cars from January to November 2026 than a year earlier.",
+  "It was still losing money in the third quarter of 2025.",
+  "Its UAE dealer, AWR, belongs to a large Dubai group.",
+  "The UAE range is growing with the 9X, 8X and 009."
+ ],
+ "uae": {
+  "distributor": "AWR Automotive, part of the AW Rostamani Group.",
+  "since": "2024-03",
+  "showrooms": 2,
+  "service_centres": 2,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "warranty_vehicle": {
+   "years": 5,
+   "km": 120000,
+   "text": "5 years or 120,000 km, whichever comes first. Some models have other limits."
+  },
+  "warranty_battery": {
+   "years": 8,
+   "km": 160000,
+   "text": "8 years or 160,000 km on the main battery."
+  },
+  "service_plan": null,
+  "roadside": null,
+  "home_charger": "A home charger is included with every 7X, 001, X and 9X on the UAE order page. The page gives no terms for the installation.",
+  "offers": "You can drive now and start paying next year. The offer covers 50 cars of the 7X from AED 169,900, 35 of the 001 from AED 179,900 and 10 of the X from AED 119,900, and the page gives no end date.",
+  "ota_updates": "yes",
+  "ota_note": "UAE cars get updates months later than cars in Europe and China.",
+  "carplay": "yes",
+  "android_auto": "yes",
+  "arabic_ui": "unknown",
+  "app": "The Zeekr app for iPhone and Android controls the car remotely. Owners say cooling the car from the app stops once the car's data limit, about 3 GB a month, is used up, and other SIM cards do not work.",
+  "website": "https://www.zeekrlife.com/en-ae"
+ },
+ "resale_evidence": [
+  "2026-12: A 2024 X Flagship with 53,000 km was advertised at AED 85,000, 54% below its list price and 29% below the offer price.",
+  "2026-12: A 2025 001 with 11,000 km was AED 189,900 at the official dealer, 30% below new.",
+  "2026-12: A 2026 7X Performance with 8,500 km was advertised at AED 190,000, 9.5% below new.",
+  "2026-10: Several 2024 X and 001 cars were advertised at about 35% to 50% below their list price.",
+  "2026-10: A 2025 001 Long Range with 5,900 km was advertised at AED 129,000, against a list price of AED 225,900.",
+  "Official offers, with the X from AED 119,900 and the 001 from AED 179,900, hold used prices down."
+ ],
+ "reliability_evidence": [
+  "2026-12: UAE owners say a routine service takes less than two hours, but workshops are only in Dubai and Abu Dhabi.",
+  "2026-12: UAE owners report occasional faults with wireless CarPlay, air vents and power doors.",
+  "2026-12: UAE owners report a real range of about 370 to 430 km for the 7X with four-wheel drive.",
+  "2026-02: China recalled 38,277 older 001 cars because their 86 kWh battery could catch fire, but UAE cars have a 100 kWh battery and are not listed.",
+  "2024-08: Owners protested in China when a new 001 came six months after the last one, with no offer to upgrade their cars.",
+  "We found no recall or pattern of complaints about Zeekr in the UAE, but our search was limited."
+ ],
+ "pros": [
+  "Fully owned by Geely",
+  "Strong Euro NCAP crash test results",
+  "Fast charging on the 7X",
+  "Low offer prices in the UAE",
+  "Home charger included",
+  "Eight-year battery warranty"
+ ],
+ "cons": [
+  "Showrooms and workshops only in Dubai and Abu Dhabi",
+  "UAE versions are behind those in China",
+  "Used cars lose value quickly",
+  "New versions replace old ones often",
+  "Software updates come months later than in Europe",
+  "No service plan published"
+ ],
+ "sources": [
+  "https://www.zeekrlife.com/en-ae",
+  "https://www.zeekrlife.com/en-ae/offers",
+  "https://www.zeekrlife.com/en-ae/service",
+  "https://conf.zeekrlife.com/en-ae/?linkCode=1197",
+  "https://www.zeekrlife.com/en-ae/posts/zeekr-enters-uae-market-aw-rostamani-group-unveils-premium-ev-lineup",
+  "https://www.einpresswire.com/article/945995914/zeekr-uae-and-awr-automotive-unveil-redesigned-flagship-showroom-on-sheikh-zayed-road-in-dubai",
+  "https://www.drivearabia.com/carprices/uae/zeekr/",
+  "https://cnevpost.com/2026/10/01/zeekr-sept-2026-deliveries/",
+  "https://cnevpost.com/2026/01/01/zeekr-brand-delivers-30267-cars-dec-2025/",
+  "https://cnevpost.com/2025/12/22/zeekr-completes-merger-with-geely-delists-from-nyse/",
+  "https://cnevpost.com/2026/08/24/zeekr-7x-orders-top-200000-globally/",
+  "https://cnevpost.com/2026/02/09/zeekr-recalls-38277-evs-thermal-runaway-risk-batteries/",
+  "https://cnevpost.com/2025/12/26/sunwoda-sued-by-geely-unit-over-battery-cell-issues/",
+  "https://cnevpost.com/2025/08/08/zeekr-to-update-4-models-this-year/",
+  "https://cnevpost.com/2025/07/20/zeekr-neta-inflated-sales-selling-0-mileage-used-cars/",
+  "https://www.sec.gov/Archives/edgar/data/1954042/000110465925112935/tm2531145d1_ex99-1.htm",
+  "https://www.sec.gov/Archives/edgar/data/0001954042/000110465925078174/tm2523501d1_ex99-1.htm",
+  "https://www.sec.gov/Archives/edgar/data/1954042/000110465925025802/tm259439d1_ex99-1.htm",
+  "https://en.wikipedia.org/wiki/Zeekr_001",
+  "https://uae.dubizzle.com/motors/used-cars/zeekr/",
+  "https://www.dubicars.com/uae/used/zeekr",
+  "https://www.dubicars.com/2025-zeekr-001-20-1043869.html",
+  "https://www.dubicars.com/2026-zeekr-x-1044573.html",
+  "https://dubizzle.com/s/DOGqi9Q",
+  "https://www.reddit.com/r/Zeekr/comments/1jmghcc/zeekr_001_gcc_new_os_available/",
+  "https://www.reddit.com/r/Zeekr/comments/1t7xmxf/zeekr_uae_software_update/",
+  "https://drive-ev.ae/cars/zeekr-001/",
+  "https://www.reddit.com/r/chinesecarsuae/comments/1wsfwz6/sharing_my_zeekr_experience_spoiler_its_not_good/",
+  "https://evhighvoltage.com/en/blog/zeekr-7x-pros-and-cons-uae"
+ ],
+ "calib": {
+  "flagship": "zeekr-7x",
+  "group_short": "Fully owned by Geely Auto",
+  "dealer_short": "AWR Automotive",
+  "resale": 3.8,
+  "resale_why": "Used 2024 X and 001 cars are advertised about 35% to 54% below their list price, and offers on new ones keep prices down.",
+  "reliability": 5.5,
+  "reliability_why": "China recalled older 001 cars over a battery that UAE cars do not use, and we found no pattern of complaints here.",
+  "bottom_line": "Zeekr suits buyers who want fast charging and strong crash test results from a brand fully owned by Geely. The main worry is resale, because used prices fall quickly."
+ }
+}

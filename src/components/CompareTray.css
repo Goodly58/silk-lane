@@ -1,0 +1,11 @@
+.tray { position: fixed; z-index: 20; left: 0; right: 0; margin-inline: auto; bottom: 16px; width: fit-content; max-width: calc(100vw - 24px); display: flex; align-items: center; gap: 16px; padding: 10px; border-radius: var(--r-l); background: var(--accent); color: var(--on-accent); box-shadow: 0 18px 44px oklab(0.15 0 0 / 0.3); }
+.tray ul { display: flex; gap: 8px; }
+.tray li { position: relative; isolation: isolate; width: 84px; height: 52px; border-radius: 16px; }
+.tray li .ground { border-radius: inherit; --floor-h: 0%; z-index: -1; }
+.tray li .framed { z-index: -1; }
+.tray li .car { bottom: 7px; --fit: 84%; }
+.tray li button { position: absolute; top: -7px; right: -7px; display: grid; place-items: center; width: 24px; height: 24px; padding: 0; border: 0; border-radius: 50%; background: var(--surface); color: var(--ink); box-shadow: 0 2px 6px oklab(0.15 0 0 / 0.3); }
+.tray li button::after { content: ''; position: absolute; inset: -10px; }
+.tray p { font-weight: 600; white-space: nowrap; }
+.tray .btn { background: var(--surface); color: var(--ink); }
+@media (max-width: 520px) { .tray { gap: 10px; } .tray li { width: 58px; height: 46px; } .tray p { display: none; } .tray[data-say] p { display: block; } .tray[data-say='full'] { flex-wrap: wrap; justify-content: center; } .tray[data-say='full'] p { order: 1; flex-basis: 100%; text-align: center; } }

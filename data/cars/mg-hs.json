@@ -1,0 +1,199 @@
+{
+ "id": "mg-hs",
+ "brand": "mg",
+ "name": "MG HS",
+ "url": "https://www.mg-uae.com/models/mg-hs/",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-01",
+ "price_aed": {
+  "from": 90900,
+  "to": 107000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.zigwheels.ae/new-cars/mg/hs",
+  "note": "The 1.5T Luxury price is from the dealer and the rest are from UAE car guides. None of them says clearly if VAT is included."
+ },
+ "trims": [
+  "1.5T Standard",
+  "1.5T Luxury (Deluxe + ADAS)",
+  "2.0T Deluxe 2WD",
+  "2.0T Luxury 2WD"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 55,
+ "fuel_l100": 7.7,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 170,
+ "torque_nm": 275,
+ "accel_0_100": 9.6,
+ "drive": "FWD",
+ "dims": {
+  "l": 4655,
+  "w": 1890,
+  "h": 1663,
+  "wb": 2765
+ },
+ "boot_l": 507,
+ "frunk_l": 0,
+ "ground_mm": 180,
+ "tow_kg": null,
+ "ncap": {
+  "body": "ANCAP",
+  "stars": 5,
+  "year": 2024,
+  "note": "Australian AS33. Additional tests covered the hybrid and PHEV. Standard Australian airbags and AEB vary by grade in the UAE.",
+  "tested": "Tested in Australia, and not every trim here has the same airbags and automatic braking."
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The dealer's website and its brochure use different trim names and list different equipment. Ask for the equipment list of the exact car in writing.",
+ "sources": [
+  "https://www.mg-uae.com/models/mg-hs/",
+  "https://media-hub-prod.mgmotor.me/brochures/en/mg_hs_brochure_en_r07_lowres.pdf",
+  "https://www.mg-uae.com/compare/",
+  "https://www.mg-uae.com/lp/own-your-role",
+  "https://www.zawya.com/en/press-release/companies-news/mg-motor-introduces-its-upgraded-2027-suv-family-to-the-middle-east-2339038",
+  "https://www.dubicars.com/news/new-mg-hs-launched-in-uae.html",
+  "https://www.zigwheels.ae/new-cars/mg/hs",
+  "https://www.drivearabia.com/carprices/uae/mg/mg-hs/2026/",
+  "https://www.ancap.com.au/safety-ratings/mg/hs/81e6eb",
+  "https://www.drivearabia.com/carprices/uae/mg/mg-hs/2025/",
+  "https://media-hub-prod.mgmotor.me/manuals/MG_HS_Hybrid_English.pdf"
+ ],
+ "variants": [
+  {
+   "name": "1.5T Standard",
+   "price": 90900,
+   "vat_incl": null,
+   "price_source": "https://www.zigwheels.ae/new-cars/mg/hs",
+   "adds": [],
+   "note": "It has a powered driver's seat. Check whether the car you are offered has a 360 degree camera or only a reversing camera."
+  },
+  {
+   "name": "1.5T Luxury",
+   "price": 91950,
+   "vat_incl": null,
+   "price_source": "https://www.mg-uae.com/models/mg-hs/",
+   "f": {
+    "pano_roof": true
+   },
+   "adds": [
+    "Automatic emergency braking",
+    "Adaptive cruise control",
+    "Panoramic roof",
+    "Powered tailgate",
+    "Two-zone air conditioning"
+   ],
+   "note": "It costs only AED 1,050 more than the Standard at the dealer's price, so skip the Standard. ZigWheels quotes AED 99,900."
+  },
+  {
+   "name": "2.0T Deluxe 2WD",
+   "price": null,
+   "vat_incl": null,
+   "price_source": null,
+   "power_hp": 228,
+   "torque_nm": 370,
+   "accel_0_100": 7.9,
+   "fuel_tank_l": 65,
+   "f": {
+    "pano_roof": true
+   },
+   "adds": [
+    "Stronger 2.0 engine with 228 hp",
+    "Nine-speed automatic gearbox"
+   ],
+   "note": "Car sites quote AED 107,500, which is more than the better-equipped Luxury, so we do not trust that price. The brochure lists no adaptive cruise control here, although the cheaper 1.5T Luxury has it.",
+   "unknown": [
+    "fuel_l100"
+   ]
+  },
+  {
+   "name": "2.0T Luxury 2WD",
+   "price": 107000,
+   "vat_incl": null,
+   "price_source": "https://www.zigwheels.ae/new-cars/mg/hs",
+   "power_hp": 228,
+   "torque_nm": 370,
+   "accel_0_100": 7.9,
+   "fuel_tank_l": 65,
+   "f": {
+    "pano_roof": true,
+    "audio": "8 speakers"
+   },
+   "adds": [
+    "Adaptive cruise control",
+    "Blind-spot warning",
+    "Heated front seats",
+    "Driver's seat memory",
+    "Two more speakers"
+   ],
+   "note": "ZigWheels lists it for less, at AED 107,000.",
+   "unknown": [
+    "fuel_l100"
+   ]
+  }
+ ],
+ "refs": {
+  "ground_mm": {
+   "url": "https://www.dubicars.com/news/new-mg-hs-launched-in-uae.html",
+   "note": "This matches the Australian figure, and MG in Europe says 182 mm."
+  },
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/mg/mg-hs/2025/",
+   "note": "This is for the 1.5 engine and is close to the European test figure. MG's UAE site claims less but does not name the test."
+  },
+  "dims.l": {
+   "url": "https://media-hub-prod.mgmotor.me/manuals/MG_HS_Hybrid_English.pdf"
+  },
+  "dims.wb": {
+   "url": "https://media-hub-prod.mgmotor.me/manuals/MG_HS_Hybrid_English.pdf"
+  }
+ },
+ "summary": "A sensible five-seat petrol SUV for families who want a safe car with a long warranty at a fair price. It has five stars in the Australian crash test, and the 1.5T Luxury costs AED 91,950. Consider the MG HS Hybrid+ too, which costs about the same and uses about a third less petrol.",
+ "good": [
+  "Five stars in the 2024 Australian crash test",
+  "Warranty of 6 years or 200,000 km",
+  "Wireless Apple CarPlay and Android Auto",
+  "Panoramic roof on all but the cheapest",
+  "Two 12.3-inch screens"
+ ],
+ "bad": [
+  "Cheapest trim lacks automatic emergency braking",
+  "No adaptive cruise control on the 2.0T Deluxe",
+  "Slow with the 1.5 engine, 9.6 seconds",
+  "Two-wheel drive only",
+  "No cooled seats on any trim"
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "id": "avatr-11",
+ "brand": "avatr",
+ "name": "Avatr 11",
+ "url": "https://avatruae.com/models/avatr-11/",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-11",
+ "price_aed": {
+  "from": 275000,
+  "to": 290000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://avatruae.com/wp-content/uploads/2026/12/11.pdf",
+  "note": "These prices come from the dealer's December 2026 brochure, which does not mention VAT. The dealer's website also shows AED 245,000 without naming a trim, so ask about both."
+ },
+ "trims": [
+  "Performance AWD 116 kWh",
+  "Premium AWD 116 kWh"
+ ],
+ "battery_kwh": [
+  116
+ ],
+ "range_km": {
+  "value": 625,
+  "cycle": "NEDC"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 240,
+ "v800": true,
+ "ac_kw": 11,
+ "power_hp": 570,
+ "torque_nm": 650,
+ "accel_0_100": 4.5,
+ "drive": "AWD",
+ "dims": {
+  "l": 4880,
+  "w": 1970,
+  "h": 1601,
+  "wb": 2975
+ },
+ "boot_l": 489,
+ "frunk_l": 95,
+ "ground_mm": 155,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2024,
+  "note": "90.2%, 2021 protocol, 90 kWh AWD (China car)",
+  "tested": "China tested its own car with a smaller battery."
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": true,
+  "noa": null,
+  "v2l": true,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": true,
+  "audio": "Meridian, 25 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": null
+ },
+ "note": "The design dates from 2022, and China now sells very few of them. The UAE car has no laser sensor for driver assistance, although Chinese reviews mention one.",
+ "sources": [
+  "https://avatruae.com/wp-content/uploads/2026/12/11.pdf",
+  "https://avatruae.com/wp-content/uploads/2026/10/11.pdf",
+  "https://www.c-ncap.org.cn/evaluation/2",
+  "https://avatruae.com/models/avatr-11/",
+  "https://avatruae.com/avatr-electric-cars-in-uae-models-range-features/",
+  "https://avatruae.com/chinese-electric-cars-in-dubai-models-features-market-guide/",
+  "https://data.carnewschina.com/database/avatr/avatr-11/2024/params",
+  "https://en.wikipedia.org/wiki/Avatr_11",
+  "https://www.drivearabia.com/carprices/uae/avatr/avatr-11/2026/",
+  "https://avatr.com.pk/downloads/avatr-11re-spec-sheet.pdf",
+  "https://avatruae.com/avatr-11-electric-suv-features-range-performance/"
+ ],
+ "variants": [
+  {
+   "name": "Performance",
+   "price": 275000,
+   "price_source": "https://avatruae.com/wp-content/uploads/2026/12/11.pdf",
+   "f": {
+    "massage": true,
+    "air_susp": false,
+    "lidar": false,
+    "audio": "Meridian, 25 speakers"
+   },
+   "note": "The front seats cool, heat and massage. The back seats only cool.",
+   "adds": []
+  },
+  {
+   "name": "Premium",
+   "price": 290000,
+   "price_source": "https://avatruae.com/wp-content/uploads/2026/12/11.pdf",
+   "f": {
+    "massage": true,
+    "air_susp": false,
+    "lidar": false,
+    "audio": "Meridian, 25 speakers"
+   },
+   "adds": [
+    "Heated and massage seats in the back"
+   ],
+   "note": "Some UAE car sites describe it as a four-seater while the dealer's website lists five seats, so check the back row."
+  }
+ ],
+ "refs": {
+  "ground_mm": {
+   "url": "https://avatr.com.pk/downloads/avatr-11re-spec-sheet.pdf",
+   "note": "Figure from Avatr Pakistan for the same battery, fully loaded. A UAE car site lists 160 mm."
+  },
+  "f.carplay": {
+   "url": "https://avatruae.com/avatr-11-electric-suv-features-range-performance/",
+   "note": "Two UAE car sites list it, but the UAE brochure does not mention it."
+  },
+  "f.aa": {
+   "url": "https://avatruae.com/avatr-11-electric-suv-features-range-performance/",
+   "note": "Two UAE car sites list it, but the UAE brochure does not mention it."
+  }
+ },
+ "summary": "A comfortable electric SUV with a very large battery, for drivers who want strong acceleration and four-wheel drive. It covers about 430 km in summer, charges at up to 240 kW and scored five stars in China. It is an older design from a brand with one service centre, and the Zeekr 7X costs AED 85,000 less.",
+ "good": [
+  "About 430 km in summer",
+  "Fast charging up to 240 kW",
+  "570 hp and four-wheel drive on both trims",
+  "Five stars in the Chinese crash test, 2024",
+  "Cooled and massage seats in front"
+ ],
+ "bad": [
+  "Costs far more than strong rivals",
+  "The brand may not last here",
+  "Only one service centre in the UAE",
+  "Poor view through the rear window",
+  "Used ones sell well below new prices"
+ ]
+}

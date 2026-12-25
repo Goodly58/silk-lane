@@ -1,0 +1,147 @@
+{
+ "id": "gac-smilodon-pro",
+ "brand": "gac",
+ "name": "GAC Smilodon Pro",
+ "url": "https://www.gargashgacmotor.com/new-stock/21809438-gac-smilodon-b-pro/",
+ "body": "Pickup",
+ "size": "Full-size",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": null,
+ "price_aed": {
+  "from": 93900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.gargashgacmotor.com/new-stock/21809438-gac-smilodon-b-pro/",
+  "note": "This is the dealer's offer price with VAT, and no regular list price is published."
+ },
+ "trims": [
+  "B Pro 2.0T 4x4"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 80,
+ "fuel_l100": 8.9,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 194,
+ "torque_nm": 365,
+ "accel_0_100": null,
+ "drive": "AWD",
+ "dims": {
+  "l": 5388,
+  "w": 1920,
+  "h": 1900,
+  "wb": 3230
+ },
+ "boot_l": 1276,
+ "frunk_l": 0,
+ "ground_mm": 200,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": null,
+  "awd": true,
+  "diff_lock": null,
+  "offroad_modes": null
+ },
+ "note": "The measurements come from the Qatar brochure for the matching truck. Ask the dealer to confirm the tank size and what the UAE truck includes.",
+ "sources": [
+  "https://www.gargashgacmotor.com/new-stock/21809438-gac-smilodon-b-pro/",
+  "https://www.gargashgacmotor.com/new-stock/",
+  "https://motorclash.com/offer/aed-89900-with-free-matte-paint-upgrade-tinting-and-3-year-service/",
+  "https://www.dubicars.com/2027-gac-smilodon-luxury-20t-4x4-gcc-2027-with-5-years-warranty-official-dealer-1060561.html",
+  "https://gaccommercial.qa/wp-content/uploads/2026/02/SMILODON.pdf",
+  "https://gaccommercial.qa/wp-content/uploads/2026/02/SMILODON-PRO.pdf",
+  "https://www.gacmotor.co.ao/smilodon-pro",
+  "https://www.gso.org.sa/cc/v/587510?lang=en"
+ ],
+ "variants": [
+  {
+   "name": "B Pro 2.0T 4x4",
+   "price": 93900,
+   "vat_incl": true,
+   "price_source": "https://www.gargashgacmotor.com/new-stock/21809438-gac-smilodon-b-pro/",
+   "f": {},
+   "adds": [],
+   "note": "The dealer calls the same truck B Pro in its stock list and Pro in its adverts."
+  }
+ ],
+ "refs": {
+  "fuel_tank_l": {
+   "url": "https://gaccommercial.qa/wp-content/uploads/2026/02/SMILODON-PRO.pdf",
+   "note": "This comes from the Qatar brochure for the same engine and gearbox, while a UAE listing site says 76 litres."
+  },
+  "ground_mm": {
+   "url": "https://gaccommercial.qa/wp-content/uploads/2026/02/SMILODON-PRO.pdf",
+   "note": "This comes from the Qatar brochure for the matching truck, while a UAE listing site says 220 mm."
+  },
+  "boot_l": {
+   "url": "https://www.gacmotor.co.ao/smilodon-pro",
+   "note": "This is the volume of the open bed, not a closed boot, and comes from GAC Angola."
+  },
+  "fuel_l100": {
+   "url": "https://www.gso.org.sa/cc/v/587510?lang=en",
+   "note": "This is the official Gulf fuel label, which is usually lower than what you will use in real driving."
+  },
+  "f.cam360": {
+   "url": "https://gaccommercial.qa/wp-content/uploads/2026/02/SMILODON-PRO.pdf",
+   "note": "The Dubai dealer's own listing also names only a reversing camera."
+  },
+  "f.vent_seats": {
+   "url": "https://gaccommercial.qa/wp-content/uploads/2026/02/SMILODON-PRO.pdf",
+   "note": "We take them as missing because neither the Qatar brochure nor the dealer's listing mentions them."
+  },
+  "f.pano_roof": {
+   "url": "https://gaccommercial.qa/wp-content/uploads/2026/02/SMILODON-PRO.pdf",
+   "note": "We take it as missing, based on the table and photos in the Qatar brochure."
+  },
+  "dims": {
+   "url": "https://gaccommercial.qa/wp-content/uploads/2026/02/SMILODON-PRO.pdf"
+  },
+  "price.from": {
+   "url": "https://www.gargashgacmotor.com/new-stock/21809438-gac-smilodon-b-pro/"
+  },
+  "trims.B Pro 2.0T 4x4": {
+   "url": "https://www.gargashgacmotor.com/new-stock/21809438-gac-smilodon-b-pro/"
+  }
+ },
+ "summary": "A double-cab petrol pickup with four-wheel drive, for buyers who want a simple work truck. Its bed holds 1,276 litres and it has an eight-speed automatic. Payload and towing limits are not confirmed. The diesel Great Wall Poer costs less and sits 27 mm higher off the ground.",
+ "good": [
+  "Four-wheel drive with an eight-speed automatic",
+  "Bed volume of 1,276 litres",
+  "About 760 km on a tank",
+  "Apple CarPlay and Android Auto"
+ ],
+ "bad": [
+  "No crash test found",
+  "Payload and towing limits not confirmed",
+  "194 hp, below the pickup average",
+  "200 mm off the ground, low for a pickup",
+  "Only a reversing camera, no surround view"
+ ]
+}

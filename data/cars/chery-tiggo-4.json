@@ -1,0 +1,132 @@
+{
+ "id": "chery-tiggo-4",
+ "brand": "chery",
+ "name": "Chery Tiggo 4",
+ "url": "https://www.cheryuae.com/en/models/tiggo-4",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024",
+ "price_aed": {
+  "from": 69900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.cheryuae.com/en/models/tiggo-4",
+  "note": "This is the dealer's list price, and it does not say whether VAT is included."
+ },
+ "trims": [
+  "1.5 Comfort"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 51,
+ "fuel_l100": 6.9,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 117,
+ "torque_nm": 143,
+ "accel_0_100": 12.0,
+ "drive": "FWD",
+ "dims": {
+  "l": 4318,
+  "w": 1831,
+  "h": 1662,
+  "wb": 2610
+ },
+ "boot_l": 340,
+ "frunk_l": 0,
+ "ground_mm": 160,
+ "tow_kg": null,
+ "ncap": {
+  "body": null,
+  "stars": null,
+  "year": null,
+  "note": "Not counted: Euro NCAP 4★ 2025 exists, but the European car has different restraints and driver assists."
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The 12 seconds to 100 km/h was quoted for the same engine size with a different power figure. The tank size comes from the car sold in Argentina.",
+ "sources": [
+  "https://www.cheryuae.com/en/models/tiggo-4",
+  "https://hotwheels-chery.awrdigital.io/content/Tiggo_4_FL_no_price_b62a5a8f08/Tiggo_4_FL_no_price_b62a5a8f08.pdf",
+  "https://www.euroncap.com/assessments/1224/",
+  "https://www.drivearabia.com/carprices/uae/chery/chery-tiggo-4/2026/",
+  "https://cheryargentina.com.ar/wp-content/uploads/Ficha-tecnica-TIGGO-4-PRO-1.pdf",
+  "https://dhteemohy7ejo.cloudfront.net/web/modelos/new-tiggo-4/productos/fichaTecnica/25294-ft_16062025_newtiggo4_v2.pdf",
+  "https://web.archive.org/web/20240713162104/https://cheryuae.com/"
+ ],
+ "variants": [
+  {
+   "name": "1.5 Comfort",
+   "price": 69900,
+   "vat_incl": null,
+   "price_source": "https://www.cheryuae.com/en/models/tiggo-4",
+   "f": {},
+   "adds": [],
+   "note": "The only trim has an automatic gearbox, 17-inch wheels, a 10.25-inch screen, a reversing camera and rear parking sensors."
+  }
+ ],
+ "refs": {
+  "ground_mm": {
+   "url": "https://dhteemohy7ejo.cloudfront.net/web/modelos/new-tiggo-4/productos/fichaTecnica/25294-ft_16062025_newtiggo4_v2.pdf",
+   "note": "This comes from Chery's sheet for Peru, because no UAE figure is published."
+  },
+  "boot_l": {
+   "url": "https://dhteemohy7ejo.cloudfront.net/web/modelos/new-tiggo-4/productos/fichaTecnica/25294-ft_16062025_newtiggo4_v2.pdf",
+   "note": "This comes from Chery's sheet for Peru, and Chery Australia gives the same 340 litres, or 460 when loaded to the roof."
+  },
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/chery/chery-tiggo-4/2026/",
+   "note": "The source does not name the test, and another UAE site lists 7.3 litres."
+  },
+  "uae_launch": {
+   "url": "https://web.archive.org/web/20240713162104/https://cheryuae.com/",
+   "note": "The restyled car sold today was launched around March 2025."
+  }
+ },
+ "summary": "A small petrol SUV for city drivers who want an easy, cheap first car. It costs AED 69,900 and lets you start the air conditioning remotely. It is slow, has two airbags and no crash test was found, while the Omoda C5 starts at the same price with four airbags and five stars in a regional test.",
+ "good": [
+  "Much cheaper than the average SUV",
+  "Air conditioning starts remotely",
+  "Wireless Apple CarPlay and Android Auto",
+  "Dealer has three service centres",
+  "LED headlights"
+ ],
+ "bad": [
+  "Only two airbags",
+  "No crash test found",
+  "Boot of 340 litres, small for an SUV",
+  "Slow, about 12 seconds to 100 km/h",
+  "Seats adjust by hand"
+ ]
+}

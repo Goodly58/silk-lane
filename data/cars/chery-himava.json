@@ -1,0 +1,150 @@
+{
+ "id": "chery-himava",
+ "brand": "chery",
+ "name": "Chery Himava",
+ "url": "https://www.cheryuae.com/en/models/himava",
+ "body": "Pickup",
+ "size": "Large",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-06",
+ "price_aed": {
+  "from": 79900,
+  "to": 99900,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.cheryuae.com/en/models/himava",
+  "note": "The dealer's page now starts at AED 79,900, above the AED 59,900 advertised at launch, and the diesel price comes from a listing site."
+ },
+ "trims": [
+  "Comfort 2.4 petrol 5MT",
+  "Luxury 2.3T diesel 8AT"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 80,
+ "fuel_l100": null,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 158,
+ "torque_nm": 230,
+ "accel_0_100": null,
+ "drive": "AWD",
+ "dims": {
+  "l": 5335,
+  "w": 1920,
+  "h": 1890,
+  "wb": 3230
+ },
+ "boot_l": 1276,
+ "frunk_l": 0,
+ "ground_mm": 265,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "4 speakers, or 6 on the Luxury",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": null
+ },
+ "note": "The same truck is sold as the Himla in some other countries, and the tank size comes from there. Check the warranty for a pickup, because the terms may differ from Chery's cars.",
+ "sources": [
+  "https://www.cheryuae.com/en/models/himava",
+  "https://hotwheels-chery.awrdigital.io/content/HIMAVA_4627851e18/HIMAVA_4627851e18.pdf",
+  "https://www.suparide.ae/Chery/Himava/Luxury-2.3T-8AT/HYP002188",
+  "https://www.cheryuae.com/en/news/chery-showroom",
+  "https://www.arabikar.com/en/chery-truck/",
+  "https://www.cheryabc.com/wp-content/uploads/2026/03/Chery-Himla-Spec-Sheet-ARU.pdf",
+  "https://www.cherycr.com/wp-content/uploads/2025/09/F.T-HIMLA.pdf",
+  "https://www.arabwheels.ae/new-cars/chery/himava/comfort-438ef944-d4ff-416d-b9b2-b25ca5e7b705/"
+ ],
+ "variants": [
+  {
+   "name": "Comfort 2.4 petrol 5MT",
+   "price": 79900,
+   "vat_incl": null,
+   "price_source": "https://www.cheryuae.com/en/models/himava",
+   "f": {
+    "audio": "4 speakers"
+   },
+   "adds": [],
+   "note": "It has a five-speed manual gearbox, cloth seats, two airbags, 18-inch alloy wheels and a reversing camera. It has no locking differential."
+  },
+  {
+   "name": "Luxury 2.3T diesel 8AT",
+   "price": 99900,
+   "vat_incl": null,
+   "price_source": "https://www.suparide.ae/Chery/Himava/Luxury-2.3T-8AT/HYP002188",
+   "power_hp": 160,
+   "torque_nm": 420,
+   "f": {
+    "cam360": true,
+    "diff_lock": true,
+    "audio": "6 speakers"
+   },
+   "adds": [
+    "Diesel engine",
+    "Eight-speed automatic gearbox",
+    "Locking rear differential",
+    "Four airbags",
+    "360 degree camera",
+    "15.6-inch screen"
+   ],
+   "note": "The driver's seat is also electric.",
+   "fuel_tank_l": 80
+  }
+ ],
+ "refs": {
+  "ground_mm": {
+   "url": "https://www.cheryuae.com/en/models/himava",
+   "note": "The UAE page says 265 mm, but Chery's sheet for Peru says 220 mm, so measure it if you need the height."
+  },
+  "boot_l": {
+   "url": "https://www.cheryuae.com/en/models/himava",
+   "note": "This is the volume of the open load bed, not a closed boot."
+  },
+  "fuel_tank_l": {
+   "url": "https://www.arabwheels.ae/new-cars/chery/himava/comfort-438ef944-d4ff-416d-b9b2-b25ca5e7b705/",
+   "note": "Chery's sheets for Peru and Costa Rica give 80 litres for the diesel truck."
+  }
+ },
+ "summary": "A five-seat pickup with four-wheel drive for work during the week and tracks at the weekend. The diesel Luxury is the one to pick, with an automatic gearbox, a locking rear differential and a 360 degree camera for AED 99,900. No crash test was found, and fuel use is not published.",
+ "good": [
+  "Four-wheel drive on both trims",
+  "Load bed 1,530 mm long",
+  "Choice of petrol or diesel",
+  "Wireless phone connection",
+  "Dealer has three service centres"
+ ],
+ "bad": [
+  "No crash test found",
+  "Fuel use is not published",
+  "About 160 hp, low for a pickup",
+  "Petrol comes only with a manual gearbox",
+  "Two airbags on the cheaper trim"
+ ]
+}

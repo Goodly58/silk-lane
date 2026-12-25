@@ -1,0 +1,184 @@
+{
+ "id": "byd-seal",
+ "brand": "byd",
+ "name": "BYD Seal",
+ "url": "https://www.byduae.ae/en/new-cars/byd-seal/",
+ "body": "Sedan",
+ "size": "Mid",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-03",
+ "price_aed": {
+  "from": 149900,
+  "to": 169900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.byduae.ae/en/new-cars/byd-seal/",
+  "note": "It launched in March 2024 from AED 194,900 and now starts AED 45,000 lower, which shows how far new prices have been cut."
+ },
+ "trims": [
+  "Design RWD 149,900",
+  "Premium RWD 154,900",
+  "Performance AWD 169,900"
+ ],
+ "battery_kwh": [
+  82.5
+ ],
+ "range_km": {
+  "value": 570,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 150,
+ "v800": false,
+ "ac_kw": 11,
+ "power_hp": 523,
+ "torque_nm": 670,
+ "accel_0_100": 3.8,
+ "drive": "RWD/AWD",
+ "dims": {
+  "l": 4800,
+  "w": 1875,
+  "h": 1460,
+  "wb": 2920
+ },
+ "boot_l": 400,
+ "frunk_l": 53,
+ "ground_mm": 120,
+ "tow_kg": null,
+ "ncap": {
+  "body": "Euro NCAP",
+  "stars": 5,
+  "year": 2023,
+  "note": "Oct-2023; ANCAP 5 stars too"
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": true,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "Dynaudio, 12 speakers, or 10 speakers on Design",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The Performance trim is much quicker but goes about 40 km less on a charge than the other two.",
+ "sources": [
+  "https://www.byduae.ae/en/new-cars/byd-seal/",
+  "https://dam.alfuttaim.com/wps/wcm/connect/6cd00b73-e8e6-4c7c-b0aa-27c8103f57a4/Specs-sheet_Seal.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-6cd00b73-e8e6-4c7c-b0aa-27c8103f57a4-q3T4Jvd",
+  "https://press.bydauto.be/byd-seal-and-byd-dolphin-awarded-5-stars-in-euro-ncap-safety-tests",
+  "https://www.byduae.ae/en/news/byd-new-model-launches/"
+ ],
+ "variants": [
+  {
+   "name": "Design",
+   "price": 149900,
+   "vat_incl": true,
+   "price_source": "https://www.byduae.ae/en/configure/?material=BYSEAD26&modelName=afubyev05-2026&step=model",
+   "range_km": {
+    "value": 570,
+    "cycle": "WLTP"
+   },
+   "power_hp": 308,
+   "torque_nm": 360,
+   "accel_0_100": 5.9,
+   "drive": "RWD",
+   "f": {
+    "hud": false,
+    "vent_seats": false,
+    "audio": "10 speakers",
+    "awd": false
+   },
+   "adds": [],
+   "note": "It has the same battery, motor and range as the Premium, but no cooled seats."
+  },
+  {
+   "name": "Premium",
+   "price": 154900,
+   "vat_incl": true,
+   "price_source": "https://www.byduae.ae/en/configure/?material=BYSEAD26&modelName=afubyev05-2026&step=model",
+   "range_km": {
+    "value": 570,
+    "cycle": "WLTP"
+   },
+   "power_hp": 308,
+   "torque_nm": 360,
+   "accel_0_100": 5.9,
+   "drive": "RWD",
+   "f": {
+    "hud": false,
+    "vent_seats": true,
+    "audio": "Dynaudio, 12 speakers",
+    "awd": false
+   },
+   "adds": [
+    "Cooled and heated front seats",
+    "Dynaudio sound with 12 speakers",
+    "Powered boot lid",
+    "Leather steering wheel",
+    "Ambient lighting in several colours",
+    "Fine dust filter for the cabin"
+   ],
+   "note": "Cooled seats alone make the extra AED 5,000 easy to justify in this climate."
+  },
+  {
+   "name": "Performance",
+   "price": 169900,
+   "vat_incl": true,
+   "price_source": "https://www.byduae.ae/en/configure/?material=BYSEAD26&modelName=afubyev05-2026&step=model",
+   "range_km": {
+    "value": 520,
+    "cycle": "WLTP"
+   },
+   "power_hp": 523,
+   "torque_nm": 670,
+   "accel_0_100": 3.8,
+   "drive": "AWD",
+   "f": {
+    "hud": true,
+    "vent_seats": true,
+    "audio": "Dynaudio, 12 speakers",
+    "awd": true
+   },
+   "adds": [
+    "Second motor, four-wheel drive and 523 hp",
+    "Head-up display",
+    "Adaptive suspension",
+    "Better leather seats",
+    "Driver's lumbar support",
+    "Mirrors that remember their position"
+   ]
+  }
+ ],
+ "summary": "A sporty electric sedan for drivers who want a safe, proven car and do not carry much luggage. It goes about 460 km on a charge in summer and earned five Euro NCAP stars. The boot is only 400 litres, and BYD's price cuts have hurt resale.",
+ "good": [
+  "Five stars from Euro NCAP in 2023",
+  "About 460 km on a charge in summer",
+  "Performance trim reaches 100 km/h in 3.8 seconds",
+  "BYD has four service centres in the UAE",
+  "Can power appliances from its battery"
+ ],
+ "bad": [
+  "Boot of 400 litres, smaller than most rivals",
+  "Only 120 mm off the ground with a load",
+  "Other BYD models have lost value quickly here",
+  "No massage seats, even on the top trim",
+  "Head-up display only on the Performance"
+ ]
+}

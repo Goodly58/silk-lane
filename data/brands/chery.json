@@ -1,0 +1,119 @@
+{
+ "id": "chery",
+ "name": "Chery",
+ "group": "Chery, a carmaker backed by the Chinese state and listed in Hong Kong",
+ "ownership": "mixed",
+ "founded": 1997,
+ "global_sales_2025": 1700940,
+ "sales_2026_ytd": "Chery reported 1,868,601 sales from January to November 2026 for the brand itself, 21.1% more than a year earlier. The figure includes models that are not sold here.",
+ "countries": 130,
+ "markets_note": "Chery says it sells in more than 130 countries and regions.",
+ "financial_health": [
+  "2026-12: The Chery brand sold 179,894 vehicles in November, 8.7% more than a year earlier.",
+  "2026-10: Chery made a profit of 14.60 billion yuan in the first nine months of 2026, on revenue of 241.23 billion yuan.",
+  "2026-10: The part of that profit that belongs to its shareholders was slightly lower than a year earlier, at 13.96 instead of 14.37 billion yuan.",
+  "2026-01: The wider Chery group reported 2,806,393 vehicles sold in 2025, up 7.8%."
+ ],
+ "exit_risk": 1,
+ "exit_risk_why": [
+  "The company is listed, profitable and sells more cars than a year ago.",
+  "AW Rostamani, its dealer, has opened more sites since it became the dealer in 2023.",
+  "It has two showrooms in Dubai and four in other emirates.",
+  "The partnership with this dealer is still fairly young."
+ ],
+ "uae": {
+  "distributor": "AW Rostamani Automotive",
+  "since": "2023-10",
+  "showrooms": 6,
+  "service_centres": 3,
+  "emirates": [
+   "Dubai",
+   "Sharjah",
+   "Abu Dhabi",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "warranty_vehicle": {
+   "years": 6,
+   "km": 200000,
+   "text": "The dealer has advertised 6 years or 200,000 km. Check the terms for the model and the offer you choose, especially for a pickup."
+  },
+  "warranty_battery": {
+   "years": 8,
+   "km": null,
+   "text": "The dealer advertises 8 years on the batteries of the Super Hybrid models. Look in the warranty booklet for the km limit and the capacity that is promised."
+  },
+  "service_plan": "Some year-end offers include up to 3 years of servicing. We could confirm at least three service centres, in Dubai, Sharjah and Abu Dhabi.",
+  "roadside": "Six years of roadside help are advertised on some models.",
+  "home_charger": null,
+  "offers": "Until 31 December 2026, some Tiggo models come with up to AED 5,500 cashback, 0% finance for up to five years and one year of insurance. Ask which of these you can combine.",
+  "ota_updates": "unknown",
+  "ota_note": "The dealer publishes no update plan for the whole range.",
+  "carplay": "yes",
+  "android_auto": "yes",
+  "arabic_ui": "yes",
+  "app": null,
+  "website": "https://www.cheryuae.com/en",
+  "offers_until": "2026-12-31"
+ },
+ "resale_evidence": [
+  "2026-12: The dealer's own certified used cars included a 2026 Arrizo 5 with 9,057 km for AED 49,900, about 14% below the new price of AED 57,900.",
+  "2026-12: The dealer asked AED 57,900 for a 2025 Tiggo 7 Pro Max with 51,620 km.",
+  "2026-12: The dealer asked AED 74,900 for a 2024 Tiggo 8 Pro Max with 32,123 km.",
+  "Both used Tiggos are earlier versions, and all of these are asking prices, so compare them with new cars carefully."
+ ],
+ "reliability_evidence": [
+  "2025: Chery came first among Chinese brands in a J.D. Power dependability study in China, with 188 problems per 100 cars.",
+  "2025: The Arrizo 5 and the Tiggo 8 Pro were the best in their classes in the same study.",
+  "Australia recalled some 2024 Tiggo 4 cars over a faulty warning sound of the automatic brakes, and we could not confirm whether UAE cars are affected.",
+  "The Super Hybrid models are new here, so there is little long-term experience with them in the UAE."
+ ],
+ "pros": [
+  "Six showrooms in the UAE",
+  "Dealer sells certified used cars",
+  "Choice of sedans, SUVs and pickups",
+  "Four plug-in hybrid models",
+  "Arabic menus on some cars"
+ ],
+ "cons": [
+  "Driver assistance differs a lot between trims",
+  "Current hybrids are still new to the UAE",
+  "Few charging figures are published",
+  "Warranty terms differ between offers"
+ ],
+ "sources": [
+  "https://www.cheryuae.com/en",
+  "https://www.cheryuae.com/en/about-chery",
+  "https://www.cheryuae.com/en/contact-us",
+  "https://www.cheryuae.com/en/news/chery-deirashowroom",
+  "https://www.cheryuae.com/en/offers/Endofyear-offer",
+  "https://hotwheels-chery.awrdigital.io/content/Arrizo_5_Brochure_9faf8dbd15/Arrizo_5_Brochure_9faf8dbd15.pdf",
+  "https://www.cheryuae.com/en/certified-pre-owned",
+  "https://www.cheryuae.com/en/certified-pre-owned/47150791",
+  "https://www.cheryuae.com/en/certified-pre-owned/47139846",
+  "https://www.cheryuae.com/en/certified-pre-owned/47133378",
+  "https://www.awrgroup.com/chery-uae-unveils-new-dubai-showroom-on-sheikh-zayed-road",
+  "https://www.awrgroup.com/chery-strengthens-presence-in-abu-dhabi-with-new-showroom-and-service-centre",
+  "https://www.financemiddleeast.com/investments/built-on-trust-inside-chery-uaes-next-phase-of-growth/",
+  "https://www.godubai.com/citylife/press_release_page.asp?Pr=184369&Sname=offers",
+  "https://executive-bulletin.com/automotive/chery-uae-drives-back-to-school-with-exclusive-benefits",
+  "https://www.cheryinternational.com/global/aboutchery/introduction/index.html",
+  "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1201/2026120103691.pdf",
+  "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103000538.pdf",
+  "https://autonews.gasgoo.com/articles/market-industry/2008487816202076160",
+  "https://www.cheryholding.com/article/1085.html",
+  "https://cnevpost.com/2025/09/25/chery-goes-public-hong-kong/",
+  "https://www.jdpower.com/business/press-releases/2025-china-vehicle-dependability-study-vds",
+  "https://www.vehiclerecalls.gov.au/recalls/rec-006263"
+ ],
+ "calib": {
+  "flagship": "chery-tiggo-9-csh",
+  "group_short": "Chinese carmaker, state-backed and listed",
+  "dealer_short": "AW Rostamani",
+  "resale": 4.5,
+  "resale_why": "The dealer advertised a nearly new Arrizo 5 at 14% below new, but its used Tiggos are older versions that are hard to compare.",
+  "reliability": 5.5,
+  "reliability_why": "Established models did well in a Chinese dependability study, but few of the hybrids sold here have high mileage yet.",
+  "bottom_line": "Good for buyers who want a wide choice of prices and a dealer with six showrooms. The main worry is that safety equipment differs between trims, so check the airbags and driver aids of the exact car."
+ }
+}

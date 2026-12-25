@@ -1,0 +1,201 @@
+{
+ "id": "jaecoo-j8-petrol",
+ "brand": "omoda-jaecoo",
+ "name": "Jaecoo J8 (petrol)",
+ "url": "https://omodajaecoo-dubai.ae/en/product/jaecoo/j8/",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-02",
+ "price_aed": {
+  "from": 121900,
+  "to": 147490,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://omodajaecoo-dubai.ae/en/product/jaecoo/j8/",
+  "note": "Only the two four-wheel-drive trims appear in the dealer's price calculator, so ask whether the Luxury is in stock."
+ },
+ "trims": [
+  "Luxury",
+  "Premium S",
+  "Flagship S"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 65,
+ "fuel_l100": 8.0,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 261,
+ "torque_nm": 400,
+ "accel_0_100": 8.8,
+ "drive": "FWD",
+ "dims": {
+  "l": 4820,
+  "w": 1930,
+  "h": 1710,
+  "wb": 2820
+ },
+ "boot_l": 738,
+ "frunk_l": 0,
+ "ground_mm": 170,
+ "tow_kg": null,
+ "ncap": {
+  "body": null,
+  "stars": null,
+  "year": null,
+  "note": "Not counted: Euro NCAP 5 stars 2026 covers the plug-in Jaecoo 8 only, not the petrol car."
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "Sony, 12 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "Every trim has a seven-speed dual-clutch gearbox. Sources disagree on the acceleration, so do not rely on one figure. The five-star European crash test was done on the plug-in hybrid J8, not on this one.",
+ "sources": [
+  "https://omodajaecoo-dubai.ae/en/product/jaecoo/j8/",
+  "https://omodajaecoo-dubai.ae/en/catalogs/jaecoo/j8/",
+  "https://omodajaecoo-dubai.ae/wp-content/themes/hello-elementor-child/assets/js/product-calculator.js",
+  "https://omodajaecoo-auh.com/jaecoo-j8/",
+  "https://www.drivearabia.com/carprices/uae/jaecoo/jaecoo-j8/2027/",
+  "https://www.zigwheels.ae/car-news/omoda-c5-jaecoo-j7-and-j8-launched-in-uae",
+  "https://www.euroncap.com/assessments/jaecoo/8/1277/",
+  "https://www.mudah.my/malaysia/cars-for-sale/jaecoo/j8/interior",
+  "https://omodajaecoo-dubai.ae/en/terms-and-conditions/",
+  "https://motorclash.com/cars/jaecoo-j8/",
+  "https://www.omodajaecoo.cl/wp-content/uploads/2025/07/FICHA-TECNICA-J8-V2.pdf"
+ ],
+ "variants": [
+  {
+   "name": "Luxury",
+   "price": 121900,
+   "vat_incl": null,
+   "price_source": "https://omodajaecoo-dubai.ae/en/product/jaecoo/j8/",
+   "f": {},
+   "adds": [],
+   "note": "Front-wheel drive, with six airbags and 19-inch wheels."
+  },
+  {
+   "name": "Premium S",
+   "price": 134900,
+   "vat_incl": null,
+   "price_source": "https://omodajaecoo-dubai.ae/en/product/jaecoo/j8/",
+   "drive": "AWD",
+   "fuel_l100": 8.3,
+   "boot_l": 738,
+   "f": {
+    "awd": true,
+    "offroad_modes": true,
+    "massage": true,
+    "hud": true,
+    "audio": "Sony, 14 speakers"
+   },
+   "adds": [
+    "Four-wheel drive",
+    "Front massage seats",
+    "Head-up display",
+    "Softer Nappa leather",
+    "Suspension that adjusts itself",
+    "Ten airbags instead of six"
+   ],
+   "note": "The dealer's price calculator calls it Premium. The second row has cooled seats too.",
+   "boot_l_third": 200,
+   "ground_mm": 181,
+   "accel_0_100": 9
+  },
+  {
+   "name": "Flagship S",
+   "price": 147490,
+   "vat_incl": null,
+   "price_source": "https://omodajaecoo-dubai.ae/en/product/jaecoo/j8/",
+   "drive": "AWD",
+   "fuel_l100": 8.3,
+   "boot_l": 738,
+   "f": {
+    "awd": true,
+    "offroad_modes": true,
+    "massage": true,
+    "hud": true,
+    "audio": "Sony, 14 speakers"
+   },
+   "adds": [
+    "Four-wheel drive that shifts power between wheels",
+    "Automatic parking",
+    "Michelin tyres",
+    "Alcantara roof lining",
+    "Electric steering column adjustment"
+   ],
+   "note": "The dealer's price calculator calls it Flagship.",
+   "boot_l_third": 200,
+   "ground_mm": 181,
+   "accel_0_100": 9
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://omodajaecoo-dubai.ae/en/catalogs/jaecoo/j8/",
+   "note": "The 738 litres are behind the second row, while the 200 litres given for the four-wheel-drive trims are behind the third."
+  },
+  "boot_l_third": {
+   "url": "https://omodajaecoo-dubai.ae/en/catalogs/jaecoo/j8/",
+   "note": "This is the catalogue figure for the four-wheel-drive trims with all seats up."
+  },
+  "price_vat": {
+   "url": "https://omodajaecoo-dubai.ae/en/terms-and-conditions/",
+   "note": "The price comes from the website of AutoRun, the Dubai dealer."
+  },
+  "accel_0_100": {
+   "url": "https://motorclash.com/cars/jaecoo-j8/",
+   "note": "The official Malaysian sheet gives 8.8 seconds with front-wheel drive and 9 with four-wheel drive, while DriveArabia lists 8."
+  },
+  "ground_mm": {
+   "url": "https://www.omodajaecoo.cl/wp-content/uploads/2025/07/FICHA-TECNICA-J8-V2.pdf",
+   "note": "This comes from the official sheet for Chile for the front-wheel-drive car, and the brand lists 181 mm with four-wheel drive."
+  },
+  "ncap": {
+   "url": "https://www.euroncap.com/assessments/jaecoo/8/1277/"
+  }
+ },
+ "boot_l_third": 200,
+ "summary": "A comfortable seven-seat petrol SUV for families who need the third row only now and then. It is well equipped from AED 121,900, with 738 litres of boot when that row is folded. No crash test was found, and the seven-seat Chery Tiggo 8 is cheaper and stronger on safety.",
+ "good": [
+  "Boot of 738 litres with the third row folded",
+  "Cooled front seats and panoramic roof on every trim",
+  "Ten airbags on the Premium S",
+  "Premium S also cools the second row",
+  "Longer than the average SUV at this price"
+ ],
+ "bad": [
+  "No crash test found for the petrol car",
+  "Only 200 litres of boot with all seats up",
+  "Four-wheel drive starts at AED 134,900",
+  "Luxury has no head-up display or massage seats",
+  "No used prices yet to judge resale"
+ ]
+}

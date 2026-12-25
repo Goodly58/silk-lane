@@ -1,0 +1,94 @@
+{
+ "id": "im",
+ "name": "IM Motors",
+ "group": "SAIC Motor, owned by the government of Shanghai, holds 54%. Alibaba and Zhangjiang Hi-Tech hold 18% each",
+ "ownership": "mixed",
+ "founded": 2020,
+ "global_sales_2025": 81017,
+ "sales_2026_ytd": null,
+ "countries": null,
+ "markets_note": "It sells in China, Southeast Asia, the UAE, Egypt and Tunisia. In Britain, the rest of Europe and Australia its cars are sold as the MG IM5 and MG IM6.",
+ "financial_health": [
+  "2026-11: IM sold 7,762 cars in November, 42% fewer than a year earlier.",
+  "2026-11: The UAE site lists the IM5, IM6, LS7, LS8 and LS9 with their warranties, but without prices.",
+  "2026-02: The IM5 and IM6 were launched in the UAE, with the first deliveries due in March and April.",
+  "2025: IM sold 81,017 cars, up from 65,505 in 2024.",
+  "2025-04: Smart Mobility International became the only official dealer for the UAE and Saudi Arabia.",
+  "2024-03: Investors put more than 8 billion yuan into IM, among them a Bank of China company, the battery maker CATL and the software company Momenta."
+ ],
+ "exit_risk": 4,
+ "exit_risk_why": [
+  "It is small, with about 81,000 cars sold in 2025.",
+  "It has only two showrooms in the UAE, and its dealer is new.",
+  "Its main owner, SAIC, supports it."
+ ],
+ "uae": {
+  "distributor": "Smart Mobility International, the only official dealer for the UAE and Saudi Arabia.",
+  "since": "2025-04",
+  "showrooms": 2,
+  "service_centres": null,
+  "emirates": [
+   "Dubai"
+  ],
+  "warranty_vehicle": {
+   "years": 5,
+   "km": null,
+   "text": "5 years with no km limit on the IM5, IM6 and LS7. Some models have other limits.",
+   "unlimited": true
+  },
+  "warranty_battery": {
+   "years": 8,
+   "km": null,
+   "text": "8 years with no km limit. Some models have other limits.",
+   "unlimited": true
+  },
+  "service_plan": "The offers include a service contract for 3 years or 60,000 km.",
+  "roadside": null,
+  "home_charger": null,
+  "offers": "First-year insurance is included, and terms apply. Ask how long this offer lasts.",
+  "ota_updates": "unknown",
+  "ota_note": "IM says its driver assistance learns from local driving. We could not confirm that UAE cars get updates.",
+  "carplay": "unknown",
+  "android_auto": "unknown",
+  "arabic_ui": "unknown",
+  "app": null,
+  "website": null
+ },
+ "resale_evidence": [
+  "There are no used car prices for IM in the UAE yet, because the brand is new here."
+ ],
+ "reliability_evidence": [
+  "2025: The IM6 earned five stars from Euro NCAP and from ANCAP, the European and Australian crash tests.",
+  "The brand is too new in the UAE for reports from owners."
+ ],
+ "pros": [
+  "Backed by SAIC and Alibaba",
+  "Five crash-test stars for the IM6",
+  "Fast-charging 800-volt system on some models",
+  "Driver assistance from the software company Momenta"
+ ],
+ "cons": [
+  "Only two showrooms, both in Dubai",
+  "No prices published in the UAE",
+  "Number of service centres not published",
+  "Very small presence in the UAE"
+ ],
+ "sources": [
+  "https://en.sharikatmubasher.com/media-hub/news/21478500/smart-mobility-pacts-with-im-motors-to-expand-into-uae-saudi-arabia?lang=en",
+  "https://autonews.gasgoo.com/articles/news/im-motors-speeds-up-mena-push-with-2-models-launched-in-uae-tunisia-2019287252603924480",
+  "https://autotechinsight.spglobal.com/news/5286847/im-motors-launches-im5-and-im6-models-in-uae-and-tunisia-with-momenta-adas",
+  "https://en.wikipedia.org/wiki/IM_Motors",
+  "https://www.drivearabia.com/carprices/uae/im-motors/",
+  "https://uae.yallamotor.com/new-cars/im-motors"
+ ],
+ "calib": {
+  "flagship": "im-6",
+  "group_short": "SAIC holds 54%, Alibaba 18%",
+  "dealer_short": "Smart Mobility International",
+  "resale": 3.0,
+  "resale_why": "The brand is new here, so there are no used car prices to go by.",
+  "reliability": 5.0,
+  "reliability_why": "The IM6 did well in the European and Australian crash tests, but the brand is too new for reports from owners.",
+  "bottom_line": "IM suits buyers who want a lot of technology, and its IM6 has five stars for crash safety. The main worry is its small presence here, with two showrooms and no published prices."
+ }
+}

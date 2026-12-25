@@ -1,0 +1,117 @@
+/* What a year costs, and what you pay on day one. Used on every car page and on Running costs. */
+.wrap .cost.wrap { width: 100%; margin-top: 0; }
+.cost-year { display: grid; grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr); gap: 40px 72px; align-items: start; }
+.cost-sum { font: 650 var(--t-4xl) / 1 var(--font-display); letter-spacing: -0.03em; font-variant-numeric: normal; margin-top: 20px; }
+.cost-per { display: flex; flex-wrap: wrap; gap: 8px 40px; margin: 18px 0 12px; }
+.cost-per dt { color: var(--ink-2); font-size: var(--t-s); }
+.cost-per dd { font: 650 var(--t-xl) / 1.15 var(--font-display); }
+.cost-none { font-size: var(--t-l); line-height: 1.45; margin-top: 16px; }
+.cost-try { margin-top: 20px; max-width: 20rem; }
+.cost-controls { display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; margin-top: 32px; }
+.cost-controls output { white-space: nowrap; }
+.cost-home { display: grid; gap: 10px; justify-items: start; }
+.cost-say { font: 600 var(--t-xl) / 1.25 var(--font-display); letter-spacing: -0.01em; margin-bottom: 28px; text-wrap: pretty; }
+.cost-parts li { display: grid; grid-template-columns: 1fr auto; gap: 4px 20px; padding: 18px 0; border-top: 1px solid var(--line); }
+.cost-parts li:first-child { border: 0; padding-top: 0; }
+.cost-parts strong { font: 600 1.25rem / 1.25 var(--font-display); }
+.cost-parts b { font: 650 1.375rem / 1.2 var(--font-display); }
+.cost-parts .track { grid-column: 1 / -1; height: 16px; border-radius: 8px; margin: 4px 0; }
+.cost-parts .track > i { min-width: 6px; }
+.cost-parts p { grid-column: 1 / -1; color: var(--ink-2); }
+.cost-link { position: relative; padding: 0; border: 0; background: none; font-weight: 600; color: var(--ink); text-decoration: underline; text-underline-offset: 0.18em; }
+.cost-link::after { content: ''; position: absolute; inset: -12px -8px; }
+
+/* ---------- small price boxes ---------- */
+.cost-money { display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 16px; border-radius: var(--r-m); background: var(--slot, var(--surface)); font: 650 1.1875rem / 1 var(--font-display); }
+.cost-money > span { color: var(--ink-2); font-size: 1rem; }
+.cost-money:focus-within { outline: 3px solid var(--accent); outline-offset: 3px; }
+.cost-money input { width: 100%; min-width: 0; height: 48px; padding: 0; border: 0; background: none; outline: 0; font: inherit; }
+.cost-money input::placeholder { color: var(--ink-2); opacity: 0.85; font-weight: 500; }
+
+/* ---------- fold-outs ---------- */
+.cost-fold { border-top: 1px solid var(--line); interpolate-size: allow-keywords; }
+.cost-fold > summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; font: 600 1.1875rem / 1.25 var(--font-display); list-style: none; }
+.cost-fold > summary::-webkit-details-marker { display: none; }
+.cost-fold > summary .icon { transition: rotate 0.25s var(--ease); }
+.cost-fold[open] > summary .icon { rotate: 45deg; }
+.cost-fold::details-content { height: 0; overflow: clip; overflow-clip-margin: 6px; transition: height 0.3s var(--ease), content-visibility 0.3s allow-discrete; }
+.cost-fold[open]::details-content { height: auto; }
+.cost-fold-in { display: grid; gap: 24px; padding: 6px 0 24px; }
+.cost-fold-in > .text-btn { justify-self: start; }
+.cost-assume { border-bottom: 1px solid var(--line); margin-bottom: 16px; }
+.cost-ins { display: grid; gap: 14px; }
+.cost-ins .field { max-width: 22rem; }
+.cost-year .small + .small { margin-top: 8px; }
+
+/* ---------- when the warranty ends by distance ---------- */
+.cost-cover { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 14px; margin-top: 32px; padding: 20px 22px 18px; border-radius: var(--r-l); background: var(--soft); }
+.cost-cover > .icon { width: 26px; height: 26px; }
+.cost-cover > div { display: grid; gap: 8px; }
+.cost-cover h3 { font-size: 1.25rem; padding-top: 1px; }
+.cost-cover.early { background: var(--warn-bg); color: var(--ink); --ink-2: var(--ink); }
+.cost-cover.early > .icon { color: var(--warn); }
+.cost-spans { display: grid; gap: 10px; margin: 6px 0; }
+.cost-spans li { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: baseline; font-weight: 600; }
+.cost-spans .cost-why { grid-column: 1 / -1; font-weight: 400; }
+.cost-spans i { grid-column: 1 / -1; display: block; width: calc(var(--w) * 1%); height: 14px; border-radius: 7px; background: color-mix(in oklab, var(--warn) 22%, transparent); overflow: hidden; }
+.cost-spans i b { display: block; width: calc(var(--v) * 1%); height: 100%; border-radius: inherit; background: var(--warn); transition: width 0.45s var(--ease); }
+
+/* ---------- day one ---------- */
+.road { margin-top: var(--s-8); }
+.road-head { display: grid; gap: 8px; margin-bottom: 28px; max-width: 46rem; }
+.road-grid { display: grid; grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr); gap: 40px 72px; align-items: start; }
+.road-set { display: grid; gap: 24px; position: sticky; top: min(100px, calc(100vh - var(--tall, 0px) - 24px)); }
+.road-set > .seg { justify-self: start; }
+.road-set > .cost-fold + .cost-fold { margin-top: -24px; }
+.road-price { display: grid; gap: 4px; }
+.road-price .text-btn { justify-self: start; }
+.road-bill { padding: 32px 36px 44px; background: var(--surface); border-radius: var(--r-l) var(--r-l) 0 0; --track: var(--soft); --thumb: var(--surface);
+  /* a torn-off edge, like a till receipt */
+  mask: radial-gradient(8px at 50% 100%, transparent 96%, #000) 0 0 / 24px 100% round no-repeat; }
+.road-top > p:first-child { font: 600 1.25rem / 1.25 var(--font-display); }
+.road-top .cost-sum { margin: 6px 0 12px; }
+.road-lines { margin-top: 24px; }
+.road-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 20px; padding: 13px 0; border-top: 1px solid var(--line); }
+.road-what { display: grid; gap: 2px; align-content: start; }
+.road-row strong { font-weight: 600; }
+.road-aed { font: 650 1.1875rem / 1.35 var(--font-display); text-align: right; white-space: nowrap; }
+.road-row .tick { min-height: 32px; margin: -3px 0; align-items: center; position: relative; }
+.road-row .tick::after { content: ''; position: absolute; inset: -6px 0; }
+.road-row .tick input { --slot: var(--soft); }
+.road-row .tick ~ p, .road-row .tick ~ div { padding-left: 38px; }
+.road-row.off .road-aed, .road-row.off strong { color: var(--ink-2); font-weight: 450; }
+.road-row.off .road-aed { text-decoration: line-through; }
+.road-from { display: inline-flex; align-items: center; gap: 4px; color: var(--ink); white-space: nowrap; position: relative; }
+.road-from::after { content: ''; position: absolute; inset: -8px -4px; }
+.road-vat { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 8px; }
+.road-vat .seg button, .road-vat .seg label { padding: 0 13px; }
+.road-total { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; padding: 18px 0 4px; border-top: 3px solid var(--ink); font-family: var(--font-display); }
+.road-total strong { font-size: 1.375rem; font-weight: 650; }
+.road-total b { font-size: 1.75rem; font-weight: 650; letter-spacing: -0.02em; }
+.road-loan { display: grid; gap: 6px; margin-top: 16px; padding: 18px 20px; border-radius: var(--r-m); background: var(--soft); }
+.road-loan strong { font: 650 1.25rem / 1.25 var(--font-display); }
+.road-after { margin-top: 14px; }
+.road-send { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 22px; }
+.road-send p { width: 100%; }
+.road-extras li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr) 44px; gap: 8px; align-items: center; padding: 4px 0; }
+.road-extras li .icon-btn { justify-self: end; }
+.road-name { width: 100%; min-width: 0; min-height: 52px; padding: 0 16px; border: 0; border-radius: var(--r-m); background: var(--surface); }
+.road-name::placeholder { color: var(--ink-2); opacity: 1; }
+.road-ideas { display: flex; flex-wrap: wrap; gap: 8px; }
+.road-ideas button { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 16px 0 12px; border: 0; border-radius: var(--r-s); background: var(--soft); font-weight: 600; font-size: var(--t-s); }
+.road-ideas button:hover { background: var(--ground); }
+
+@media (max-width: 1023px) {
+  .cost-year, .road-grid { gap: 36px 40px; }
+}
+@media (max-width: 860px) {
+  .cost-year, .road-grid { grid-template-columns: minmax(0, 1fr); }
+  .road-set { position: static; }
+}
+@media (max-width: 640px) {
+  .road-bill { padding: 24px 20px 36px; margin-inline: -4px; }
+  .cost-cover { padding: 18px 18px 16px; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .road-extras li { grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr) 44px; }
+  .road-row { gap: 4px 12px; }
+}
+@media print { .road-bill { mask: none; } .road-set, .cost-controls, .cost-fold { display: none; } }

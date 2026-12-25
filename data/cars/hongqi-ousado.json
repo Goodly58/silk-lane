@@ -1,0 +1,157 @@
+{
+ "id": "hongqi-ousado",
+ "brand": "hongqi",
+ "name": "Hongqi Ousado",
+ "url": "https://www.hongqi-ae.com/en/car/ousado",
+ "body": "Sedan",
+ "size": "Large",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2023-02",
+ "price_aed": {
+  "from": 96900,
+  "to": 111900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.hongqi-ae.com/en/car/ousado",
+  "note": "These are Hongqi's UAE prices for the 2026 model, with VAT."
+ },
+ "trims": [
+  "2.0T Luxury",
+  "2.0T Flagship"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 58,
+ "fuel_l100": 6.6,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 221,
+ "torque_nm": 340,
+ "accel_0_100": 7.8,
+ "drive": "FWD",
+ "dims": {
+  "l": 4988,
+  "w": 1875,
+  "h": 1470,
+  "wb": 2920
+ },
+ "boot_l": null,
+ "frunk_l": 0,
+ "ground_mm": 160,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2022,
+  "note": "Chinese second-generation H5 2.0T, sold here as Ousado. Scored 88.2% under the 2021 protocol.",
+  "tested": "China tested its own car, sold there as the H5."
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "Dynaudio, 8 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "It is sold as the Hongqi H5 in other countries. Its five-star crash test is a Chinese one from 2022, which is easier than Euro NCAP.",
+ "sources": [
+  "https://www.hongqi-ae.com/en/car/ousado",
+  "https://www.hongqi-ae.com/assets/ousado/ousado.pdf?var=1",
+  "https://www.drivearabia.com/news/2023/02/13/hongqi-has-new-uae-dealer-altawkilat-launches-all-new-ousado/",
+  "https://hongqilebanon.com/assets/img/pdf/HONGQI%20Spec%20Sheets%20OUSADO%2020L.pdf",
+  "https://www.bitauto.com/global/hongqi/h5-1179/config-315/",
+  "https://www.c-ncap.org.cn/article-detail/1608271919575068674?type=2",
+  "https://hongqi.ru/models/h5",
+  "https://www.hongqi-ae.com/en/warranty"
+ ],
+ "variants": [
+  {
+   "name": "2.0T Luxury",
+   "price": 96900,
+   "vat_incl": true,
+   "price_source": "https://www.hongqi-ae.com/en/car/ousado",
+   "f": {},
+   "adds": [],
+   "note": "It has 17-inch wheels, an eight-speed automatic and a plain reversing camera."
+  },
+  {
+   "name": "2.0T Flagship",
+   "price": 111900,
+   "vat_incl": true,
+   "price_source": "https://www.hongqi-ae.com/en/car/ousado",
+   "f": {
+    "hud": true,
+    "massage": true,
+    "cam360": true,
+    "audio": "Dynaudio, 12 speakers"
+   },
+   "adds": [
+    "Head-up display",
+    "360 degree camera",
+    "Massage for the driver",
+    "12 speakers instead of 8",
+    "Wireless phone charger",
+    "18-inch wheels"
+   ],
+   "note": "The driver's seat also remembers its position."
+  }
+ ],
+ "refs": {
+  "ground_mm": {
+   "url": "https://hongqi.ru/models/h5",
+   "note": "This comes from Hongqi's Russian site, while a UAE listing site says 150 mm."
+  },
+  "warranty": {
+   "url": "https://www.hongqi-ae.com/en/warranty"
+  }
+ },
+ "warranty": {
+  "years": 7,
+  "km": null,
+  "text": "7 years with unlimited km",
+  "unlimited": true
+ },
+ "warranty_battery": {
+  "years": null,
+  "km": null,
+  "text": ""
+ },
+ "summary": "A five-metre petrol sedan at a small-car price, for drivers who care about space and calm. The Luxury costs AED 96,900 with cooled front seats, a panoramic roof and adaptive cruise control. The Geely Preface costs about the same and is much easier to get serviced.",
+ "good": [
+  "Five metres long for under AED 100,000",
+  "Cooled front seats and panoramic roof included",
+  "Adaptive cruise control on both trims",
+  "Dynaudio sound on both trims",
+  "About 750 km on a tank"
+ ],
+ "bad": [
+  "Only one service centre, in Abu Dhabi",
+  "Hongqi cars lose value fast",
+  "No 360 degree camera on the Luxury",
+  "Boot size not published",
+  "No Arabic menus or updates over the air"
+ ]
+}

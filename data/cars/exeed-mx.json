@@ -1,0 +1,123 @@
+{
+ "id": "exeed-mx",
+ "brand": "exeed",
+ "name": "Exeed MX",
+ "url": "https://exeed-uae.com/en/models/mx",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-10",
+ "price_aed": {
+  "from": 114999,
+  "to": 124999,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://exeed-uae.com/en/models/mx",
+  "note": "This is the dealer's list price, and it does not say whether VAT is included."
+ },
+ "trims": [
+  "Comfort AWD",
+  "Luxury AWD"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 55,
+ "fuel_l100": null,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 257,
+ "torque_nm": 400,
+ "accel_0_100": null,
+ "drive": "AWD",
+ "dims": {
+  "l": 4775,
+  "w": 1890,
+  "h": 1725,
+  "wb": 2800
+ },
+ "boot_l": 470,
+ "frunk_l": 0,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "14 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "It has been on sale here only since October 2026, and no independent test was found under this name. Owners of other Exeeds report long waits for body parts.",
+ "sources": [
+  "https://exeed-uae.com/en/models/mx",
+  "https://development.al-ghurair.com/dx/api/dam/v1/collections/4c1a734c-5677-4bf5-872d-181899c0cf85/items/3441cf38-2679-4c07-9cc9-cfa9e36c97ea/renditions/9ddb9bfb-64a7-4769-be92-48f04eb0ba3c?binary=true",
+  "https://exeed-uae.com/en/models",
+  "https://www.zigwheels.ae/car-news/exeed-mx-launched-in-uae-with-540-camera-and-aed-114999-entry-price"
+ ],
+ "variants": [
+  {
+   "name": "Comfort AWD",
+   "price": 114999,
+   "vat_incl": null,
+   "price_source": "https://exeed-uae.com/en/models/mx",
+   "f": {},
+   "adds": [],
+   "note": "It already has an eight-speed automatic, power front seats, a 12.3-inch passenger screen and a hands-free tailgate."
+  },
+  {
+   "name": "Luxury AWD",
+   "price": 124999,
+   "vat_incl": null,
+   "price_source": "https://exeed-uae.com/en/models/mx",
+   "f": {
+    "massage": true,
+    "audio": "21 speakers"
+   },
+   "adds": [
+    "Massage front seats",
+    "Cooled second-row seats",
+    "Automatic parking",
+    "Speaker in the driver's headrest"
+   ],
+   "note": "The engine and the seven drive modes are the same as on the Comfort."
+  }
+ ],
+ "summary": "A five-seat petrol SUV for comfort-minded buyers who want four-wheel drive on every trim. Cooled seats and 14 speakers are included from AED 114,999. Fuel use is not published, and the Geely Starray Plus has a much larger boot for about the same price.",
+ "good": [
+  "Four-wheel drive on every trim",
+  "Cooled front seats and 360 degree camera included",
+  "14 speakers even on the cheaper trim",
+  "Car warranty of seven years or 200,000 km"
+ ],
+ "bad": [
+  "Fuel use is not published",
+  "No crash test found",
+  "Boot of 470 litres, below the SUV average",
+  "Software updates need a workshop visit",
+  "Other Exeed models lose value quickly"
+ ]
+}

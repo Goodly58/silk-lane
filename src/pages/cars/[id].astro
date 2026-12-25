@@ -1,0 +1,68 @@
+---
+import type { GetStaticPaths } from 'astro';
+import Page from '@/layouts/Page.astro';
+import { cars, defaultEvaluation, defaultScores, defaultWeights, market } from '@/lib/data';
+import { DEFAULT_ANSWERS } from '@/lib/engine';
+import { averages, carData, jsonLd, marks, pagePhotos, pageRates, scoreBoard, startScore } from '@/features/car/page-data';
+import { sentence } from '@/features/brands/plain';
+import Cover from '@/features/car/Cover.astro';
+import Equipment from '@/features/car/Equipment';
+import Hero from '@/features/car/Hero';
+import Numbers from '@/features/car/Numbers';
+import { reasons } from '@/features/car/rival-words';
+import Rivals from '@/features/car/Rivals';
+import SlimBar from '@/features/car/SlimBar';
+import Sources from '@/features/car/Sources.astro';
+import Verdict from '@/features/car/Verdict.astro';
+import Versions from '@/features/car/Versions';
+import Why from '@/features/car/Why';
+import CostPanel from '@/features/costs/CostPanel';
+import { toQuoteCar } from '@/features/quote/model';
+import QuoteCheck from '@/features/quote/QuoteCheck';
+import SizeStage from '@/features/size/SizeStage';
+import { ownership } from '@/lib/cost';
+import { aed, date, round10 } from '@/lib/format';
+import { PAINT } from '@/lib/paint';
+import { carPics, carUrl, url } from '@/lib/pictures';
+import { rivals } from '@/lib/rivals';
+import { describe, fuelWords, sourceName } from '@/lib/words';
+import { costInputs } from '@/stores';
+import type { Car } from '@/lib/types';
+
+export const getStaticPaths = (() => cars.map((car) => ({ params: { id: car.id }, props: { car } }))) satisfies GetStaticPaths;
+interface Props { car: Car }
+const { car } = Astro.props;
+const { id, name, raw } = car;
+const photos = pagePhotos(id), pics = carPics(photos), data = carData(car), board = scoreBoard(car);
+const paint = pics.hero?.paint ?? pics.photo?.paint ?? PAINT.mist;
+const lead = raw.summary?.split(/(?<=[.!?])\s+(?=[A-Z])/)[0] || describe(car);
+const site = raw.url ? sourceName(raw.url) : null, maker = raw.url && site?.link ? { href: raw.url, label: site.site } : null;
+const priceNote = car.priceFrom == null && !(car.trims ?? []).some((t) => t.priceFrom != null) ? sentence(raw.price_aed.note) : '';
+const month = raw.price_aed.as_of && /^\d{4}-\d{2}/.test(raw.price_aed.as_of) ? new Date(`${raw.price_aed.as_of.slice(0, 7)}-01T00:00:00`).toLocaleDateString('en-GB', { month: 'long', year: 'numeric' }) : date(raw.price_aed.as_of);
+const near = rivals(car, cars, defaultEvaluation, DEFAULT_ANSWERS, defaultWeights), why = reasons(startScore(car), near);
+const list = near.map((r, i) => {
+  const c = r.car.base ?? r.car, d = carData(c);
+  return { raw: { ...d.raw, variants: d.raw.variants?.map((v) => ({ ...v, adds: undefined })) }, brand: d.brand, pics: carPics(pagePhotos(c.id)), total: defaultScores[c.id].total, month: round10(ownership(r.car, costInputs(pageRates, {}))?.perMonth ?? null), ...why[i] };
+});
+const title = car.priceFrom ? `${name}: price in the UAE, photos and score` : `${name}: photos, facts and score`;
+const description = `${name} in the UAE${car.priceFrom ? ` from ${aed(car.priceFrom)}` : ', no price yet'}. ${fuelWords(car).replace(/^./, (x) => x.toUpperCase())}${car.seats.length ? `, ${car.seats.length > 1 ? 'up to ' : ''}${car.seatsMax} seats` : ''}. ${photos.length ? 'Photos, trims' : 'Trims'}, running costs, size and a check of the dealer's price.`;
+const image = `/og/${id}.jpg`, abs = (p: string) => new URL(p, Astro.site).href;
+const sections = [{ id: 'versions', label: 'Trims' }, { id: 'numbers', label: 'Numbers' }, { id: 'equipment', label: 'Equipment' }, { id: 'score', label: 'Score' }, { id: 'costs', label: 'Costs' }, { id: 'size', label: 'Size' }, { id: 'warranty', label: 'Warranty' }, ...(list.length ? [{ id: 'rivals', label: 'Rivals' }] : [])];
+---
+<Page title={title} description={description} page="cars" tour="car" paint={paint} image={image} jsonLd={jsonLd(car, abs(carUrl(id)), abs(url(image)), description)}>
+  <noscript slot="head"><style is:inline>#size { display: none !important; }</style></noscript>
+  <Fragment slot="no-js">JavaScript is off, so you cannot change the trim, the photo or any price here. You can still read the rest.</Fragment>
+  <Hero slot="hero" client:load data={data} board={board} photos={photos} lead={lead} marks={marks(car)} rates={pageRates} maker={maker} priceNote={priceNote} />
+  <Verdict car={car} data={data} board={board} />
+  <section class="section wrap" id="versions" aria-labelledby="versions-h"><Versions client:visible data={data} priceNote={priceNote} read={month} /></section>
+  <section class="section wrap" id="numbers" aria-labelledby="numbers-h"><Numbers client:visible data={data} rates={pageRates} averages={averages} /></section>
+  <section class="section wrap" id="equipment" aria-labelledby="equipment-h"><Equipment client:visible data={data} /></section>
+  <section class="section wrap" id="score" aria-labelledby="score-h"><Why client:visible data={data} board={board} /></section>
+  <QuoteCheck client:visible car={id} seed={toQuoteCar(car, market)} trim={data.start} />
+  <CostPanel client:visible car={id} />
+  <SizeStage client:visible cars={[id]} pick />
+  <Cover car={car} />
+  {list.length > 0 && <section class="section wrap" id="rivals" aria-labelledby="rivals-h"><Rivals client:visible id={id} name={name} list={list} /></section>}
+  <Sources car={car} photos={photos} />
+  <SlimBar client:idle data={data} pics={pics} sections={sections} />
+</Page>

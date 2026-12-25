@@ -1,0 +1,110 @@
+{
+ "id": "baic212",
+ "name": "212",
+ "group": "212 Off-Road Vehicle, a company under Beijing Automobile Works (BAW), which the private group Weiqiao controls",
+ "ownership": "private",
+ "founded": 2024,
+ "global_sales_2025": 18078,
+ "sales_2026_ytd": "The industry site Gasgoo counts 18,539 T01 cars supplied to dealers from January to November 2026, including 1,543 in November. Worldwide deliveries of the brand are not available.",
+ "countries": 80,
+ "markets_note": "The brand is reported to sell in more than 80 countries and territories, including the Middle East, Europe, Central Asia and Africa. The first 212 dates from 1965, and BAW made 212 a separate brand in 2024.",
+ "financial_health": [
+  "2026-12: The T01, which brings in most of the sales, passed its 2025 total by the end of November.",
+  "2026-12: The company reported more than 20,000 orders from abroad in the first half of the year, but we could not confirm deliveries or payments.",
+  "2026-01: The company supplied 18,078 T01 cars to dealers in 2025, and we found no separate audited accounts for the brand.",
+  "2024-06: BAW launched 212 as a separate brand under the private industrial group Weiqiao, and BAIC Group holds no shares in it today."
+ ],
+ "exit_risk": 3,
+ "exit_risk_why": [
+  "The brand is small and depends on one car, the T01.",
+  "It has been sold in the UAE only since October 2025.",
+  "A large private industrial group stands behind it.",
+  "It has two showrooms here and its own warranty booklet."
+ ],
+ "uae": {
+  "distributor": "Legend Multi Motors, part of the Legend Holding Group",
+  "since": "2025-10",
+  "showrooms": 2,
+  "service_centres": 1,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "warranty_vehicle": {
+   "years": 5,
+   "km": 150000,
+   "text": "Five years or 150,000 km for private use, whichever comes first, and some parts have their own limits. Cars in commercial use get one year or 100,000 km."
+  },
+  "warranty_battery": {
+   "years": null,
+   "km": null,
+   "text": "The cars officially sold here are petrol, so they have no large battery."
+  },
+  "service_plan": "One year or 20,000 km of service was included when the Dubai showroom was announced, so ask the dealer what applies now.",
+  "roadside": "Roadside help is part of the dealer's promotion, and how long it lasts depends on the offer.",
+  "home_charger": null,
+  "offers": "The dealer advertises payments that start later, savings of up to AED 10,000, window tint, registration and a year of service. We do not know when this ends, so ask if you qualify.",
+  "ota_updates": "unknown",
+  "ota_note": "The dealer publishes no schedule of software updates for the UAE.",
+  "carplay": "unknown",
+  "android_auto": "unknown",
+  "arabic_ui": "unknown",
+  "app": null,
+  "website": "https://212uae.com/"
+ },
+ "resale_evidence": [
+  "2026-12: A 2026 T01 Adventurer made for the Gulf, with 16,149 km, was advertised on Dubizzle at AED 88,000.",
+  "A second Adventurer made for the Gulf, with 27,438 km, was also advertised at AED 88,000.",
+  "The launch price of a new Adventurer was AED 115,000 before VAT.",
+  "These are asking prices, so they give only an early idea of the loss in value."
+ ],
+ "reliability_evidence": [
+  "2025: A T01 that rolled over in China drew press coverage, but one accident does not show a fault in the whole model.",
+  "The UAE warranty booklet names one workshop, in Ras Al Khor Industrial Area 1 in Dubai.",
+  "We found no independent crash test rating for the T01.",
+  "The car has been sold here only since October 2025, so there is little long-term evidence."
+ ],
+ "pros": [
+  "Front and rear differential locks for off-road grip",
+  "Can tow up to 2,500 kg",
+  "Warranty booklet is published",
+  "Showrooms in Dubai and Abu Dhabi"
+ ],
+ "cons": [
+  "Only one model sold here",
+  "Only one confirmed service centre",
+  "Too few used cars to judge prices",
+  "No crash test rating that we could find"
+ ],
+ "sources": [
+  "https://212uae.com/",
+  "https://212uae.com/about-us",
+  "https://212uae.com/contact-us",
+  "https://212uae.com/services",
+  "https://212uae.com/brochure/warranty-en.pdf",
+  "https://212uae.com/offers",
+  "https://212uae.com/news/article1",
+  "https://212uae.com/news/article10",
+  "https://212uae.com/brochure/Specs%20Sheet%20212%20Navigator%20and%20Adventurer%2014.pdf",
+  "https://www.dubicars.com/news/new-212-t01-launched-in-uae.html",
+  "https://www.dubicars.com/news/212-t01-navigator-2027-adventurer-uae-launch.html",
+  "https://dubai.dubizzle.com/motors/used-cars/212/t01/2026/12/16/2026-212-t01-adventurer-aed-1440-monthly-4-2-738---9b9ce786c2bf4afea460e3bd66a2e40c/",
+  "https://dubai.dubizzle.com/motors/used-cars/212/t01/2026/11/27/212-t01-adventurer-aed-1413-monthly-4-year-2-674---e310149690274047a8df962ed5e36f6c/",
+  "https://www.212.com.cn/html/news/27.html",
+  "https://www.jiemian.com/article/14284160.html",
+  "https://autonews.gasgoo.com/autosales/model/212-t01-2430/2025/12.html",
+  "https://autonews.gasgoo.com/autosales/model/212-t01-2430/2026/11.html",
+  "https://finance.sina.com.cn/roll/2026-12-05/doc-inkcanzh4924081.shtml",
+  "https://auto.gasgoo.com/news/202406/7I70394949C109.shtml"
+ ],
+ "calib": {
+  "flagship": "baic212-t01",
+  "group_short": "BAW, controlled by the private group Weiqiao",
+  "dealer_short": "Legend Motors",
+  "resale": 4.0,
+  "resale_why": "Early adverts ask about AED 88,000, against AED 115,000 plus VAT new, and there is no three-year history yet.",
+  "reliability": 5.0,
+  "reliability_why": "The warranty is published and there is a local workshop, but the UAE history is too short to judge how the car lasts.",
+  "bottom_line": "Good for buyers who want serious off-road equipment at a competitive price. The main worry is support: there is one workshop, in Dubai, and little history here."
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "leapmotor",
+ "name": "Leapmotor",
+ "group": "A Chinese carmaker listed in Hong Kong. Stellantis, the group behind Peugeot and Jeep, owns about 19% and leads its export company. The Chinese state carmaker FAW has also invested",
+ "ownership": "private",
+ "founded": 2015,
+ "global_sales_2025": 596555,
+ "sales_2026_ytd": "It delivered 884,489 cars from January to November 2026, 65% more than a year earlier.",
+ "countries": null,
+ "markets_note": "Outside China it sells in the European Union, Australia, New Zealand, Southeast Asia, South Africa, Turkey, Israel, Brazil, Chile and Argentina, through a company led by Stellantis. It has not launched in the Gulf.",
+ "financial_health": [
+  "2026-11: It delivered a record 111,823 cars in November, but its profit for the third quarter fell 73% to 40 million yuan.",
+  "2026-11: The launch it promised for the Middle East has not happened.",
+  "2026-07: It kept its target of one million cars for 2026, after delivering 356,487 in the first half.",
+  "2026-03: It made its first yearly net profit in 2025, 540 million yuan, while revenue doubled to 64.7 billion yuan.",
+  "2025-12: The Chinese state carmaker FAW invested in Leapmotor, and Stellantis held 18.99%.",
+  "2025: It delivered 596,555 cars, about twice as many as the year before."
+ ],
+ "exit_risk": 2,
+ "exit_risk_why": [
+  "It has been profitable since 2025.",
+  "It is selling cars at a pace of nearly one million a year.",
+  "Stellantis and FAW are shareholders.",
+  "It is not officially in the UAE yet.",
+  "Private imports get no support from the brand here."
+ ],
+ "uae": {
+  "distributor": null,
+  "since": null,
+  "showrooms": 0,
+  "service_centres": 0,
+  "emirates": [],
+  "warranty_vehicle": {
+   "years": null,
+   "km": null,
+   "text": "Leapmotor gives no warranty in the UAE. Any cover comes from the seller who imported the car."
+  },
+  "warranty_battery": {
+   "years": null,
+   "km": null,
+   "text": "Leapmotor gives no battery warranty in the UAE."
+  },
+  "service_plan": null,
+  "roadside": null,
+  "home_charger": null,
+  "offers": "Only import sellers have offers. In October 2026 one Dubizzle advert asked AED 1,550 a month after a 20% down payment for a C10 range extender, and we found no end date.",
+  "ota_updates": "unknown",
+  "ota_note": "The cars here were made for China, and we could not confirm that software updates over the air work outside China.",
+  "carplay": "unknown",
+  "android_auto": "unknown",
+  "arabic_ui": "unknown",
+  "app": null,
+  "website": null
+ },
+ "resale_evidence": [
+  "2026-10: Dubizzle had only three Leapmotor adverts in the whole UAE.",
+  "Unused C10 range extenders made for China were advertised at AED 99,000 to AED 110,000.",
+  "A 2025 C16 range extender with lidar and 6,699 km, brought from China, was advertised at AED 99,000.",
+  "The car guide DriveArabia lists the C10 as coming soon, at an estimated AED 115,000 to AED 170,000."
+ ],
+ "reliability_evidence": [
+  "2026-08: Leapmotor recalled 371,200 C01 and C11 cars in China because of their door handles.",
+  "2025-11: The B10 scored five stars in the European crash test Euro NCAP.",
+  "2024-12: The C10 scored five stars in the European crash test Euro NCAP, and also has five in the Australian one, ANCAP.",
+  "No dealer in the UAE supports private imports."
+ ],
+ "pros": [
+  "Low prices for imported cars",
+  "Profitable since 2025",
+  "Stellantis owns about 19% of it",
+  "Five Euro NCAP stars for the C10"
+ ],
+ "cons": [
+  "No official dealer in the UAE",
+  "No brand warranty in the UAE",
+  "Software made for China",
+  "Very few used cars for sale"
+ ],
+ "sources": [
+  "https://www.drivearabia.com/carprices/uae/leapmotor/",
+  "https://www.drivearabia.com/carprices/uae/leapmotor/leapmotor-c10/2026/",
+  "https://www.icartea.com/en/news/leapmotor-a-new-chinese-wave-making-its-way-into-uae-streets?source=1",
+  "https://www.media.stellantis.com/me-en/leapmotor/press",
+  "https://cnevpost.com/2026/03/16/leapmotor-posts-1st-annual-profit/",
+  "https://cnevpost.com/2026/07/17/leapmotor-sticks-to-1-million-2026-sales-target/",
+  "https://cnevpost.com/2026/10/01/leapmotor-sept-2026-deliveries/",
+  "https://en.wikipedia.org/wiki/Leapmotor",
+  "https://vision-mobility.de/en/news/leapmotor-c10-chinese-electric-suv-receives-five-stars-in-euro-ncap-355347.html",
+  "https://cnevpost.com/2026/08/21/china-biggest-auto-recall-hits-tesla-xiaomi-leapmotor-others/",
+  "https://uae.dubizzle.com/motors/used-cars/leapmotor/"
+ ],
+ "calib": {
+  "flagship": "leapmotor-c10",
+  "group_short": "Listed in Hong Kong, Stellantis owns 19%",
+  "dealer_short": "No official dealer",
+  "resale": 2.5,
+  "resale_why": "The cars are only here as private imports, and the brand does not support them.",
+  "reliability": 5.5,
+  "reliability_why": "The C10 and B10 have five Euro NCAP stars, but older models had a large recall in China for their door handles.",
+  "bottom_line": "Only for buyers who accept a private import to get a low price. Leapmotor is not officially sold in the UAE, so there is no brand warranty or service."
+ }
+}

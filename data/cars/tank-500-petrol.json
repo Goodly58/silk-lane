@@ -1,0 +1,158 @@
+{
+ "id": "tank-500-petrol",
+ "brand": "gwm",
+ "name": "Tank 500 (petrol)",
+ "url": "https://gwmuae.com/Tank/Tank500",
+ "body": "Off-roader",
+ "size": "Large",
+ "powertrain": "ICE",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2023-06",
+ "price_aed": {
+  "from": 149900,
+  "to": 195000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://alnaboodah.com/en/Media/gwm-accelerates-uae-growth-with-expanding-suv-and-off-road-line-up-with-al-naboodah-group",
+  "note": "Sources disagree on whether these prices include VAT, so ask for the full amount in writing."
+ },
+ "trims": [
+  "Signature",
+  "Prestige"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 80,
+ "fuel_l100": 10.0,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 348,
+ "torque_nm": 500,
+ "accel_0_100": 7.3,
+ "drive": "AWD",
+ "dims": {
+  "l": 4886,
+  "w": 1934,
+  "h": 1905,
+  "wb": 2850
+ },
+ "boot_l": 795,
+ "frunk_l": 0,
+ "ground_mm": 224,
+ "tow_kg": null,
+ "ncap": {
+  "body": null,
+  "stars": null,
+  "year": null,
+  "note": "Not counted: ANCAP 5★ 2024 exists, but ANCAP covers the hybrid and plug-in only, not the petrol V6."
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "8 speakers",
+  "awd": true,
+  "diff_lock": true,
+  "offroad_modes": true
+ },
+ "note": "The UAE sheet lists tanks of 80 and 133 litres without saying which trim has which. We use the smaller one, so ask the dealer.",
+ "sources": [
+  "https://gwmuae.com/Tank/Tank500",
+  "https://gwmuae.com/Static/pdf/tank500.pdf",
+  "https://gwmuae.com/Static/pdf/Brochure_tank500.pdf",
+  "https://alnaboodah.com/en/Media/gwm-accelerates-uae-growth-with-expanding-suv-and-off-road-line-up-with-al-naboodah-group",
+  "https://www.zigwheels.ae/new-cars/tank/500",
+  "https://dubaicarindex.com/buy/new/tank/tank-500/signature",
+  "https://www.drivearabia.com/news/2023/06/13/swaidan-trading-launches-premium-suv-brand-gwm-tank-in-the-uae/",
+  "https://www.ancap.com.au/safety-ratings/great-wall-motors/tank-500/62fb09",
+  "https://www.gwm.cl/media/k3sdhs0q/tank-500-v09-2025.pdf",
+  "https://web.archive.org/web/20260516020428/https://gwmuae.com/Tank/Tank500",
+  "https://www.goauto.com.au/car-reviews/gwm/tank/500-vanta-3-0td/2026-gwm-tank-500-vanta-3-0d-review/2026-11-12/101013.html"
+ ],
+ "variants": [
+  {
+   "name": "Signature",
+   "price": 149900,
+   "vat_incl": "unclear",
+   "price_source": "https://alnaboodah.com/en/Media/gwm-accelerates-uae-growth-with-expanding-suv-and-off-road-line-up-with-al-naboodah-group",
+   "adds": [],
+   "note": "It has fixed side steps, a normal sunroof and a third row you fold by hand."
+  },
+  {
+   "name": "Prestige",
+   "price": 195000,
+   "vat_incl": "unclear",
+   "price_source": "https://www.zigwheels.ae/new-cars/tank/500",
+   "f": {
+    "hud": true,
+    "massage": true,
+    "vent_seats": true,
+    "pano_roof": true,
+    "audio": "Infinity, 12 speakers"
+   },
+   "adds": [
+    "Head-up display",
+    "Panoramic roof",
+    "Cooled seats with massage",
+    "Nappa leather",
+    "Third row that folds electrically",
+    "Electric side steps"
+   ],
+   "note": "It also adds parking assistance. The hybrid Prestige costs only AED 5,000 more and has a crash test."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://gwmuae.com/Static/pdf/tank500.pdf",
+   "note": "The test is not named and the figure looks optimistic, as Chile lists 11.6 litres for the same engine."
+  },
+  "boot_l": {
+   "url": "https://www.goauto.com.au/car-reviews/gwm/tank/500-vanta-3-0td/2026-gwm-tank-500-vanta-3-0d-review/2026-11-12/101013.html",
+   "note": "This comes from the Australian car with the same body, as the UAE brochure prints it only for the hybrid."
+  },
+  "price_vat": {
+   "url": "https://web.archive.org/web/20260516020428/https://gwmuae.com/Tank/Tank500",
+   "note": "The dealer's article says VAT is included, but the brand's own page and a listing site say it is extra."
+  },
+  "boot_l_third": {
+   "url": "https://www.goauto.com.au/car-reviews/gwm/tank/500-vanta-3-0td/2026-gwm-tank-500-vanta-3-0d-review/2026-11-12/101013.html",
+   "note": "This comes from the Australian car with the same body and a different engine."
+  }
+ },
+ "boot_l_third": 98,
+ "summary": "A fairly priced seven-seat off-roader with a twin-turbo V6, for families who drive in the sand. The Signature costs AED 149,900 with a locking rear differential, well below the average for its kind. The Australian crash test does not cover this engine, and real fuel use may be higher than published.",
+ "good": [
+  "Twin-turbo V6 with 348 hp",
+  "Locking rear differential on both trims",
+  "Seven seats",
+  "Signature costs far less than most off-roaders",
+  "Engine and gearbox covered for 10 years"
+ ],
+ "bad": [
+  "Crash test does not cover the V6",
+  "Fuel figure looks too low to trust",
+  "Only 98 litres of boot with seven seats",
+  "No cooled seats on the Signature",
+  "Prestige costs AED 45,100 more"
+ ]
+}

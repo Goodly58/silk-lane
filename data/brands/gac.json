@@ -1,0 +1,105 @@
+{
+ "id": "gac",
+ "name": "GAC",
+ "group": "GAC Group, a carmaker owned by the city government of Guangzhou in China. Aion and Hyptec are its brands for electric and plug-in cars",
+ "ownership": "state",
+ "founded": 2008,
+ "global_sales_2025": 1721500,
+ "sales_2026_ytd": "The group sold 773,100 cars in the first half of 2026, 2.4% more than a year earlier. In September it sold 128,634, which was 25.7% fewer than a year earlier.",
+ "countries": 87,
+ "markets_note": "In 2025 GAC sold cars in 87 countries through 630 outlets, including the Middle East, Southeast Asia, Latin America and Africa. Its own brands sold about 125,000 to 130,000 cars abroad that year, 48% more than the year before.",
+ "financial_health": [
+  "2026-10: GAC lost 7.0 billion yuan in the first nine months, 62% more than a year earlier, and it is selling its logistics business.",
+  "2026-10: The Aion V and the Hyptec HT are leaving the UAE range.",
+  "2026-09: Group sales fell 25.7% to 128,634 cars, while sales of its electric and plug-in cars rose 50.9% to 64,231.",
+  "2026-06: In the first half of the year sales of its own brands rose 35.7% to 346,000 cars, and exports rose 132% to 121,500.",
+  "2026-03: GAC lost 8.78 billion yuan in 2025, its first yearly loss since it was listed on the stock market in 2010.",
+  "2025: Group sales fell 14% to 1.72 million cars, and revenue fell about 10% to about 96 billion yuan."
+ ],
+ "exit_risk": 3,
+ "exit_risk_why": [
+  "In 2025 the group made its first yearly loss, of about 8.8 billion yuan.",
+  "It is a very large group that belongs to the state.",
+  "Gargash has been its UAE partner since 2013.",
+  "The price of the Hyptec HT was cut steeply here."
+ ],
+ "uae": {
+  "distributor": "Gargash Motors, part of the Gargash Group. It added Aion and Hyptec in May 2025",
+  "since": "2013",
+  "showrooms": 5,
+  "service_centres": 4,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Ras Al Khaimah"
+  ],
+  "warranty_vehicle": {
+   "years": 5,
+   "km": 150000,
+   "text": "5 years or 150,000 km, whichever comes first. The dealer only publishes the 5 years. The km limit comes from UAE car sites, so ask for it in writing. In May 2025 the dealer also announced 8 years for the Aion ES and Hyptec HT, without saying what that covers."
+  },
+  "warranty_battery": {
+   "years": 8,
+   "km": null,
+   "text": "Eight years, according to the launch press release and a dealer advert. The km limit is not published."
+  },
+  "service_plan": null,
+  "roadside": null,
+  "home_charger": null,
+  "offers": "In December 2026 the GS7 plug-in hybrid is offered at AED 159,900, but we do not know until when. The last two Hyptec HT cars were listed at AED 124,900, and both were already reserved.",
+  "ota_updates": "unknown",
+  "ota_note": "The dealer does not say if cars get software updates over the air.",
+  "carplay": "yes",
+  "android_auto": "some",
+  "arabic_ui": "unknown",
+  "app": "The GAC Customer App can start the car remotely and book a service.",
+  "website": "https://www.gargashgacmotor.com"
+ },
+ "resale_evidence": [
+  "2026: YallaMotor says that GAC cars keep about 43% to 48% of their price after three years.",
+  "The new price of the Hyptec HT fell from AED 177,900 to AED 139,900, which also pulls down used prices."
+ ],
+ "reliability_evidence": [
+  "2025-11: Gargash won a Best Customer Service award for its GAC business.",
+  "We searched for recalls of Hyptec and Aion cars in 2025 and 2026 and found none.",
+  "DriveArabia lists no known problems for the Hyptec HT."
+ ],
+ "pros": [
+  "Same UAE dealer since 2013",
+  "Five showrooms in three emirates",
+  "Large, state-owned carmaker behind it"
+ ],
+ "cons": [
+  "The group lost money in 2025 and 2026",
+  "Loses over half its price in three years",
+  "Warranty terms are vague",
+  "Aion V and Hyptec HT are leaving the UAE",
+  "Software updates over the air are not confirmed"
+ ],
+ "sources": [
+  "https://www.gargashgacmotor.com/",
+  "https://www.gargashgacmotor.com/new-stock/",
+  "https://esgmena.com/gargash-motors-launches-aion-and-hyptec-in-the-uae-as-it-reimagines-tomorrows-electric-mobility/",
+  "https://www.zawya.com/en/press-release/companies-news/gargash-motors-unveils-new-gac-motor-showroom-in-deiras-automotive-district-evkwzu1z",
+  "https://www.gacgroup.com/en/news/article/147",
+  "https://www.caixinglobal.com/2026-03-30/gac-posts-first-annual-loss-since-2010-102428995.html",
+  "https://filingreader.com/news-wire/hongkong/2026-03-27/gac-group-swings-to-rmb88bn-loss-as-vehicle-sales-slump",
+  "https://english.news18a.com/news/english_242991.html",
+  "https://kyodonewsprwire.jp/release/202607092324",
+  "https://www.marklines.com/en/news/352259",
+  "https://www.zigwheels.ae/car-news/gac-gs7-phev-launched-in-the-uae-501-hp-and-up-to-1020-km-of-range",
+  "https://www.yallamotor.com/news/how-do-chinese-cars-perform-in-resale-value-55049",
+  "https://motorclash.com/cars/gac-gs7-phev/"
+ ],
+ "calib": {
+  "name": "GAC (Aion / Hyptec)",
+  "flagship": "hyptec-ht",
+  "group_short": "GAC Group, owned by Guangzhou city",
+  "dealer_short": "Gargash Motors",
+  "resale": 3.5,
+  "resale_why": "GAC cars keep about 43% to 48% of their price after three years, and the price of a new Hyptec HT was cut steeply.",
+  "reliability": 5.0,
+  "reliability_why": "We found no recall of Hyptec or Aion cars, but there is little information from UAE owners.",
+  "bottom_line": "Good for buyers who want a large state-owned carmaker and a dealer that has sold it here since 2013. The main worries are the group's heavy losses and vague warranty terms."
+ }
+}

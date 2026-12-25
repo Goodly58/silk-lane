@@ -1,0 +1,188 @@
+{
+ "id": "byd-atto8",
+ "brand": "byd",
+ "name": "BYD Atto 8 DM",
+ "url": "https://www.byduae.ae/en/new-cars/atto8/",
+ "body": "SUV",
+ "size": "Large",
+ "powertrain": "PHEV",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026",
+ "price_aed": {
+  "from": 166900,
+  "to": 192900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.byduae.ae/en/new-cars/atto8/",
+  "note": "The Performance costs AED 26,000 more than the Premium, and that pays for four-wheel drive, a much bigger battery and 205 hp more."
+ },
+ "trims": [
+  "Premium FWD 166,900",
+  "Performance AWD 192,900"
+ ],
+ "battery_kwh": [
+  19,
+  35.6
+ ],
+ "range_km": {
+  "value": 728,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": 98,
+ "total_range_km": 728,
+ "fuel_tank_l": 60,
+ "fuel_l100": 8.5,
+ "dc_kw": 72,
+ "v800": false,
+ "ac_kw": 11,
+ "power_hp": 480,
+ "torque_nm": 580,
+ "accel_0_100": 4.9,
+ "drive": "FWD/AWD",
+ "dims": {
+  "l": 5040,
+  "w": 1996,
+  "h": 1760,
+  "wb": 2950
+ },
+ "boot_l": 960,
+ "frunk_l": null,
+ "ground_mm": 165,
+ "tow_kg": null,
+ "ncap": {
+  "body": "ANCAP",
+  "stars": 5,
+  "year": 2026,
+  "note": "Rated as Sealion 8 (AU twin, outgoing protocol)",
+  "tested": "Tested in Australia, where the car is called Sealion 8."
+ },
+ "f": {
+  "carplay": "listed",
+  "aa": "listed",
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "21 speakers on Performance, 10 on Premium",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "It is sold as the Tang L in China and as the Sealion 8 in Australia. Drive it on petrol alone and it uses about 8.5 litres per 100 km, so it makes most sense if you can charge at home.",
+ "sources": [
+  "https://www.byduae.ae/en/new-cars/atto8/",
+  "https://dam.alfuttaim.com/wps/wcm/connect/eee809e0-d705-45e6-9bf3-8513708488c4/2113211498+BYD+Leaflet+Enhancement+Brief+for+Web+%26+Showroom+Integration+ATTO8+21x29.7cm+E.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-eee809e0-d705-45e6-9bf3-8513708488c4-pZ6DU4f",
+  "https://www.carexpert.com.au/byd/sealion-8/2026",
+  "https://www.carexpert.com.au/car-news/byd-sealion-5-slapped-with-three-star-safety-rating",
+  "https://www.drivearabia.com/carprices/uae/byd/byd-atto-8/2027/",
+  "https://www.dubicars.com/news/byd-ramadan-offers-2026-uae.html"
+ ],
+ "variants": [
+  {
+   "name": "Premium",
+   "price": 166900,
+   "vat_incl": true,
+   "price_source": "https://www.byduae.ae/en/configure/?material=BYATTOF027&modelName=afubyev09-2027&step=model",
+   "battery_kwh": 19,
+   "range_km": {
+    "value": 728,
+    "cycle": "WLTP"
+   },
+   "ev_range_km": 58,
+   "ev_cycle": "WLTP",
+   "total_range_km": 728,
+   "dc_kw": 40,
+   "power_hp": 275,
+   "accel_0_100": 8.6,
+   "drive": "FWD",
+   "f": {
+    "hud": false,
+    "massage": false,
+    "pano_roof": false,
+    "audio": "10 speakers",
+    "awd": false,
+    "offroad_modes": false
+   },
+   "note": "Front-wheel drive with 275 hp. It has no head-up display, and the brochure lists the glass roof as an option.",
+   "adds": []
+  },
+  {
+   "name": "Performance",
+   "price": 192900,
+   "vat_incl": true,
+   "price_source": "https://www.byduae.ae/en/configure/?material=BYATTOF027&modelName=afubyev09-2027&step=model",
+   "battery_kwh": 35.6,
+   "range_km": {
+    "value": 668,
+    "cycle": "WLTP"
+   },
+   "ev_range_km": 98,
+   "ev_cycle": "WLTP",
+   "total_range_km": 668,
+   "dc_kw": 72,
+   "power_hp": 480,
+   "accel_0_100": 4.9,
+   "drive": "AWD",
+   "f": {
+    "hud": true,
+    "massage": true,
+    "pano_roof": true,
+    "audio": "21 speakers",
+    "awd": true,
+    "offroad_modes": true
+   },
+   "adds": [
+    "Four-wheel drive and 480 hp",
+    "Bigger 35.6 kWh battery with quicker fast charging",
+    "Head-up display and 21 speakers",
+    "Massage seats in the first two rows",
+    "Adaptive suspension",
+    "Glass roof and 21-inch wheels"
+   ],
+   "note": "It also gets cooled seats in the second row, mirrors that remember their position, and driving modes for mud and sand."
+  }
+ ],
+ "refs": {
+  "torque_nm": {
+   "url": "https://www.drivearabia.com/carprices/uae/byd/byd-atto-8/2027/"
+  },
+  "uae_launch": {
+   "url": "https://www.dubicars.com/news/byd-ramadan-offers-2026-uae.html",
+   "note": "Only the year is known, as we found no report of the UAE launch."
+  },
+  "boot_l": {
+   "url": "https://dam.alfuttaim.com/wps/wcm/connect/eee809e0-d705-45e6-9bf3-8513708488c4/2113211498+BYD+Leaflet+Enhancement+Brief+for+Web+%26+Showroom+Integration+ATTO8+21x29.7cm+E.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-eee809e0-d705-45e6-9bf3-8513708488c4-pZ6DU4f",
+   "note": "The boot holds 960 litres behind the second row and 270 litres behind the third."
+  },
+  "boot_l_third": {
+   "url": "https://dam.alfuttaim.com/wps/wcm/connect/eee809e0-d705-45e6-9bf3-8513708488c4/2113211498+BYD+Leaflet+Enhancement+Brief+for+Web+%26+Showroom+Integration+ATTO8+21x29.7cm+E.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-eee809e0-d705-45e6-9bf3-8513708488c4-pZ6DU4f"
+  }
+ },
+ "boot_l_third": 270,
+ "summary": "A big seven-seat plug-in hybrid SUV for families who want space, strong crash safety and a well-supported brand. The Performance trim has 480 hp and does about 80 km on electricity in summer. With all seven seats in use, the boot shrinks to 270 litres.",
+ "good": [
+  "Five stars in the 2026 Australian crash test",
+  "Boot of 960 litres with the third row folded",
+  "Performance trim reaches 100 km/h in 4.9 seconds",
+  "BYD has four service centres in the UAE",
+  "Can power appliances from its battery"
+ ],
+ "bad": [
+  "Only 270 litres of boot behind the third row",
+  "Premium trim manages only about 46 km on electricity",
+  "Sits lower than most SUVs, at 165 mm",
+  "Other BYD models have lost value quickly here",
+  "No air suspension or fridge"
+ ]
+}

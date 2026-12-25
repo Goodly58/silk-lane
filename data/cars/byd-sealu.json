@@ -1,0 +1,168 @@
+{
+ "id": "byd-sealu",
+ "brand": "byd",
+ "name": "BYD Song Plus DM-i",
+ "url": "https://www.byduae.ae/en/new-cars/byd-song-plus/",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "PHEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-03",
+ "price_aed": {
+  "from": 125900,
+  "to": 150900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.byduae.ae/en/new-cars/byd-song-plus/",
+  "note": "The Premium costs AED 25,000 more than the Comfort, a big step that brings four-wheel drive, cooled seats and the driver assistance systems."
+ },
+ "trims": [
+  "Comfort FWD 125,900",
+  "Premium AWD 150,900"
+ ],
+ "battery_kwh": [
+  18.3
+ ],
+ "range_km": {
+  "value": 890,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": 80,
+ "total_range_km": 890,
+ "fuel_tank_l": 60,
+ "fuel_l100": 6.9,
+ "dc_kw": 0,
+ "v800": false,
+ "ac_kw": 6.6,
+ "power_hp": 319,
+ "torque_nm": 550,
+ "accel_0_100": 5.9,
+ "drive": "FWD/AWD",
+ "dims": {
+  "l": 4775,
+  "w": 1890,
+  "h": 1670,
+  "wb": 2765
+ },
+ "boot_l": 552,
+ "frunk_l": null,
+ "ground_mm": 145,
+ "tow_kg": null,
+ "ncap": {
+  "body": "Euro NCAP",
+  "stars": 5,
+  "year": 2024,
+  "note": "Rated as Seal U DM-i (EU twin); ANCAP 5 stars as Sealion 6",
+  "tested": "Tested in Europe as the Seal U DM-i."
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": true,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "Infinity, 10 speakers, or 9 speakers on Comfort",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "It is sold as the Seal U in Europe and as the Sealion 6 in Australia, so look up those names when you read reviews.",
+ "sources": [
+  "https://www.byduae.ae/en/new-cars/byd-song-plus/",
+  "https://dam.alfuttaim.com/wps/wcm/connect/27e56289-cec7-4b24-a032-474fb9c88b09/2113211498+BYD+Leaflet+Enhancement+Brief+for+Web+%26+Showroom+Integration+SONG+PLUS+DMi+21x29.7cm+E.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-27e56289-cec7-4b24-a032-474fb9c88b09-pZ5QJAA",
+  "https://www.byd.com/es-es/news-list/el-byd-sealion-7-obtiene-las-cinco-estrellas-en-las-pruebas-de-s",
+  "https://draft.carsguide.com.au/car-news/new-plug-in-hybrid-byd-sealion-6-scores-five-star-safety-rating-to-help-it-battle",
+  "https://www.drivearabia.com/carprices/uae/byd/byd-song-plus/2027/"
+ ],
+ "variants": [
+  {
+   "name": "FWD Comfort",
+   "price": 125900,
+   "vat_incl": true,
+   "price_source": "https://www.byduae.ae/en/configure/?material=BYSONA027&modelName=afubyev03-2027&step=model",
+   "range_km": {
+    "value": 890,
+    "cycle": "WLTP"
+   },
+   "ev_range_km": 80,
+   "ev_cycle": "WLTP",
+   "total_range_km": 890,
+   "power_hp": 260,
+   "accel_0_100": 8.3,
+   "drive": "FWD",
+   "f": {
+    "hud": false,
+    "vent_seats": false,
+    "audio": "Dirac, 9 speakers",
+    "awd": false,
+    "offroad_modes": false
+   },
+   "note": "Front-wheel drive with 260 hp. BYD's site calls it by its front-wheel drive, and the brochure calls it Comfort.",
+   "adds": []
+  },
+  {
+   "name": "Premium AWD",
+   "price": 150900,
+   "vat_incl": true,
+   "price_source": "https://www.byduae.ae/en/configure/?material=BYSONA027&modelName=afubyev03-2027&step=model",
+   "range_km": {
+    "value": 765,
+    "cycle": "WLTP"
+   },
+   "ev_range_km": 70,
+   "ev_cycle": "WLTP",
+   "total_range_km": 765,
+   "power_hp": 319,
+   "accel_0_100": 5.9,
+   "drive": "AWD",
+   "f": {
+    "hud": true,
+    "vent_seats": true,
+    "audio": "Infinity, 10 speakers",
+    "awd": true,
+    "offroad_modes": true
+   },
+   "adds": [
+    "Four-wheel drive and 319 hp",
+    "Adaptive cruise control and automatic emergency braking",
+    "Blind spot warning",
+    "Head-up display and 15.6-inch screen",
+    "Cooled and heated front seats",
+    "Infinity sound with 10 speakers"
+   ],
+   "note": "It also has driving modes for snow, mud and sand, but it goes about 110 km less on a full tank and battery than the Comfort."
+  }
+ ],
+ "refs": {
+  "torque_nm": {
+   "url": "https://www.drivearabia.com/carprices/uae/byd/byd-song-plus/2027/"
+  }
+ },
+ "summary": "A comfortable five-seat plug-in hybrid SUV for families who can charge at home. It has five Euro NCAP stars, and the Premium adds four-wheel drive and cooled seats. Expect only 56 to 64 km on electricity in summer, while the similarly priced Geely Monjaro EM-i does 89 km and has a bigger boot.",
+ "good": [
+  "Five stars from Euro NCAP in 2024",
+  "Premium has four-wheel drive and 319 hp",
+  "Panoramic roof and 360 degree camera on both trims",
+  "Can power appliances from its battery",
+  "BYD has four service centres in the UAE"
+ ],
+ "bad": [
+  "No fast charging",
+  "Rivals go further on electricity",
+  "Cooled seats and driver assistance only on Premium",
+  "Other BYD models have lost value quickly here",
+  "Sits low for an SUV, at 145 mm"
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "id": "byd-seal7",
+ "brand": "byd",
+ "name": "BYD Seal 7 DM-i",
+ "url": "https://www.byduae.ae/en/new-cars/byd-seal7/",
+ "body": "Sedan",
+ "size": "Large",
+ "powertrain": "PHEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-05",
+ "price_aed": {
+  "from": 115900,
+  "to": 135900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.byduae.ae/en/new-cars/byd-seal7/",
+  "note": "The Premium costs AED 20,000 more than the Design, a big step, but it brings the driver assistance systems and cooled seats."
+ },
+ "trims": [
+  "Design 115,900",
+  "Premium 135,900"
+ ],
+ "battery_kwh": [
+  17.6
+ ],
+ "range_km": {
+  "value": 840,
+  "cycle": "unknown"
+ },
+ "ev_range_km": 75,
+ "total_range_km": 840,
+ "fuel_tank_l": 50,
+ "fuel_l100": 6.2,
+ "dc_kw": 0,
+ "v800": false,
+ "ac_kw": 6.6,
+ "power_hp": 270,
+ "torque_nm": 325,
+ "accel_0_100": 7.9,
+ "drive": "FWD",
+ "dims": {
+  "l": 4980,
+  "w": 1890,
+  "h": 1495,
+  "wb": 2900
+ },
+ "boot_l": 465,
+ "frunk_l": null,
+ "ground_mm": 120,
+ "tow_kg": null,
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "No NCAP rating found"
+ },
+ "f": {
+  "carplay": "listed",
+  "aa": "listed",
+  "hud": false,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": false,
+  "pano_roof": null,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "Dynaudio, 12 speakers, or 6 speakers on Design",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "In China it is called the Seal 07. The smaller BYD Seal 6 has five Euro NCAP stars and costs less, so compare the two before you decide.",
+ "sources": [
+  "https://www.byduae.ae/en/new-cars/byd-seal7/",
+  "https://dam.alfuttaim.com/wps/wcm/connect/531e08d1-938a-40d2-a6d9-8d6dde1309ba/2113211498+BYD+Leaflet+Enhancement+Brief+for+Web+%26+Showroom+Integration+SEAL7+DMi+21x29.7cm+E.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-531e08d1-938a-40d2-a6d9-8d6dde1309ba-pZ5RiBP",
+  "https://carnewschina.com/2024/07/31/byd-seal-07-to-launch-on-august-8-in-both-ev-and-phev-forms/",
+  "https://www.alfuttaim.com/en/articles/al-futtaim-electric-mobility-launches-the-all-new-byd-seal-7-dm-i-hybrid-in-the-uae/",
+  "https://www.dubicars.com/news/new-byd-seal-07-dmi-hybrid-launched-in-uae.html"
+ ],
+ "variants": [
+  {
+   "name": "Design",
+   "price": 115900,
+   "vat_incl": true,
+   "price_source": "https://www.byduae.ae/en/configure/?material=BYSEAL7PF027&modelName=afubyev08-2027&step=model",
+   "range_km": {
+    "value": 850,
+    "cycle": "WLTP"
+   },
+   "ev_range_km": 75,
+   "ev_cycle": "WLTP",
+   "total_range_km": 850,
+   "f": {
+    "vent_seats": false,
+    "pano_roof": false,
+    "cam360": false,
+    "audio": "Dirac, 6 speakers"
+   },
+   "note": "The UAE brochure calls this trim Comfort. It has a smaller 12.8-inch screen and ordinary cruise control.",
+   "adds": []
+  },
+  {
+   "name": "Premium",
+   "price": 135900,
+   "vat_incl": true,
+   "price_source": "https://www.byduae.ae/en/configure/?material=BYSEAL7PF027&modelName=afubyev08-2027&step=model",
+   "range_km": {
+    "value": 850,
+    "cycle": "WLTP"
+   },
+   "ev_range_km": 75,
+   "ev_cycle": "WLTP",
+   "total_range_km": 850,
+   "f": {
+    "vent_seats": true,
+    "cam360": true,
+    "audio": "Dynaudio, 12 speakers"
+   },
+   "adds": [
+    "Full driver assistance and 13 airbags",
+    "Dynaudio sound with 12 speakers",
+    "15.6-inch screen and 360 degree camera",
+    "Cooled front seats and a sunroof",
+    "Boot that opens with a foot movement",
+    "50 W phone charger"
+   ],
+   "note": "The UAE brochure calls this trim Luxury. It lists an opening sunroof but does not say whether it is panoramic."
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://www.alfuttaim.com/en/articles/al-futtaim-electric-mobility-launches-the-all-new-byd-seal-7-dm-i-hybrid-in-the-uae/"
+  },
+  "torque_nm": {
+   "url": "https://www.dubicars.com/news/new-byd-seal-07-dmi-hybrid-launched-in-uae.html"
+  }
+ },
+ "summary": "A nearly five-metre plug-in hybrid sedan for people who want a big, calm car from a well-supported brand. The Premium has 13 airbags and Dynaudio sound, but we found no crash test. The Dongfeng 007 costs less, goes about 130 km on electricity and has a bigger boot.",
+ "good": [
+  "4.98 m long, larger than most sedans here",
+  "About 765 km on a full tank and battery",
+  "Can power appliances from its battery",
+  "13 airbags on the Premium trim",
+  "BYD has four service centres in the UAE"
+ ],
+ "bad": [
+  "No crash test found",
+  "No fast charging",
+  "About 60 km on electricity, less than its rivals",
+  "Design trim lacks cooled seats and 360 degree camera",
+  "Other BYD models have lost value quickly here"
+ ]
+}

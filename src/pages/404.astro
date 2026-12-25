@@ -1,0 +1,64 @@
+---
+import LostHelp from '@/features/guide/LostHelp';
+import { CarPic, shapeOf } from '@/components/Pictures';
+import Page from '@/layouts/Page.astro';
+import { cars, defaultScores, photos } from '@/lib/data';
+import { NAV } from '@/lib/nav';
+import { PAINT, type Paint } from '@/lib/paint';
+import { carPics, carUrl, url } from '@/lib/pictures';
+import { SITE } from '@/site.config';
+
+// Somebody who is lost should at least have the right car: the best off-roader, seen from behind if we have that photo.
+const good = cars.filter((c) => c.body === 'Off-roader' && c.status === 'sale').sort((a, b) => defaultScores[b.id].total - defaultScores[a.id].total);
+const car = good.find((c) => carPics(photos[c.id]).rear) ?? good.find((c) => carPics(photos[c.id]).hero) ?? good[0], pics = carPics(photos[car.id]);
+const paint = (pics.rear?.paint ?? pics.hero?.paint ?? PAINT.clay) as Paint;
+---
+<Page title="Page not found" noindex paint={paint} tray={false} description="This page does not exist. Search the site or start from one of these pages.">
+  <div slot="hero" class="nf">
+    <div>
+      <h1>This road just stops</h1>
+      <p class="lead">There is no page at this address. The car is fine. Turn around, or search for what you wanted.</p>
+      <LostHelp client:load />
+    </div>
+    <a class="nf-car" href={carUrl(car.id)} aria-label={`See the ${car.name}`}><CarPic pics={pics} name={car.name} shape={shapeOf(car)} view="rear" eager large sameSize decorative /></a>
+  </div>
+  <div class="wrap">
+    <section class="section">
+      <h2>Good places to start</h2>
+      <ul class="nf-links">{NAV.map((n) => <li><a href={url(n.path)}><strong>{n.label}</strong><span>{n.help}</span></a></li>)}</ul>
+      <p class="quiet nf-old">Did an old link bring you here? The first version of this site had one long page and other addresses, so links to it no longer work. All the cars, prices and guides moved here and are newer. If a link on {SITE.name} itself is broken, please <a href={`${SITE.repo}/issues`}>tell us</a>.</p>
+    </section>
+  </div>
+</Page>
+<style is:global>
+  .hero:has(.nf) > .ground { --floor-h: 46%; }
+  .nf { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 32px 56px; align-items: center; padding: 24px 0 72px; }
+  .nf > div { display: grid; gap: 18px; }
+  .nf .lead { max-width: 32rem; }
+  .nf-car { position: relative; display: block; height: 420px; }
+  .nf-car .car { --fit: 92%; --stand: 24px; transition: translate 0.8s var(--ease); }
+  .nf-car:hover .car { translate: -46% 0; }
+  .lost { display: grid; gap: 24px; justify-items: start; }
+  .lost > div { width: 100%; }
+  .lost-guess { padding: 22px 26px 10px; border-radius: var(--r-l); background: var(--surface); max-width: 34rem; }
+  .lost-guess h2 { font-size: 1.25rem; margin-bottom: 8px; }
+  .lost-guess li { position: relative; display: grid; grid-template-columns: 92px minmax(0, 1fr) auto; gap: 18px; align-items: center; padding: 10px 0; }
+  .lost-guess li + li { border-top: 1px solid var(--line); }
+  .lost-guess .lost-brand { grid-template-columns: minmax(0, 1fr) auto; min-height: 60px; }
+  .lost-pic { position: relative; height: 58px; border-radius: 14px; isolation: isolate; }
+  .lost-pic .ground, .lost-pic .framed { border-radius: inherit; }
+  .lost-pic .car { --fit: 94%; }
+  .lost-guess a { text-decoration: none; }
+  .lost-guess a::before { content: ''; position: absolute; inset: 0; border-radius: var(--r-s); }
+  .lost-guess a:hover strong { text-decoration: underline; }
+  .lost-guess strong { display: block; font: 650 1.125rem / 1.2 var(--font-display); }
+  .lost-guess small { font-size: var(--t-s); color: var(--ink-2); }
+  .nf-links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 48px; margin-top: var(--s-5); }
+  .nf-links a { display: grid; gap: 4px; align-content: center; min-height: 92px; padding: 16px 0; border-top: 1px solid var(--line); text-decoration: none; }
+  .nf-links strong { font: 650 1.3125rem / 1.2 var(--font-display); }
+  .nf-links a:hover strong { text-decoration: underline; text-decoration-thickness: 2px; }
+  .nf-links span { color: var(--ink-2); }
+  .nf-old { margin-top: var(--s-6); max-width: 46rem; }
+  @media (max-width: 1023px) { .nf { grid-template-columns: minmax(0, 1fr); padding-bottom: 32px; } .nf-car { height: 320px; } .nf-links { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; } }
+  @media (max-width: 640px) { .nf-car { height: 250px; } .nf-links { grid-template-columns: minmax(0, 1fr); } .nf-links a { min-height: 76px; } }
+</style>

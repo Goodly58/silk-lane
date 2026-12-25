@@ -1,0 +1,90 @@
+---
+import '@/features/home/home.css';
+import { getCollection } from 'astro:content';
+import { ArrowRight } from 'lucide-react';
+import { factsText, priceText } from '@/components/CarCard';
+import { CarPic, picPaint, pickPic, shapeOf } from '@/components/Pictures';
+import { Pot } from '@/components/Score';
+import HomeHero from '@/features/home/HomeHero';
+import { NeedCard } from '@/features/home/NeedCard';
+import { arrivals, bands, brandList, hero, needs } from '@/features/home/picks';
+import { toQuoteCar } from '@/features/quote/model';
+import QuoteCheck from '@/features/quote/QuoteCheck';
+import Page from '@/layouts/Page.astro';
+import { carById, market, photos } from '@/lib/data';
+import { date, plural } from '@/lib/format';
+import { PAINT } from '@/lib/paint';
+import { brandUrl, carPics, carUrl, url } from '@/lib/pictures';
+import { SITE } from '@/site.config';
+
+const best = hero.top[0];
+const paint = pickPic(best.pics)?.paint ?? best.pics.photo?.paint ?? PAINT.mist;
+const quoteSeed = toQuoteCar(carById['jetour-t2'], market, carPics(photos['jetour-t2']));
+const guides = await getCollection('guide');
+const reading = ['on-the-road', 'which-power', 'warranty', 'brand-risk'].flatMap((id) => guides.find((g) => g.id === id) ?? []);
+const month = (iso: string) => date(`${iso.slice(0, 7)}-01`, { month: 'long', year: 'numeric' });
+const jsonLd = { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, description: SITE.description, url: new URL(url('/'), Astro.site).href, inLanguage: 'en-AE' };
+---
+<Page title="Which Chinese car should you buy in the UAE?" page="home" paint={paint} jsonLd={jsonLd}>
+  <link slot="head" rel="preload" as="fetch" crossorigin="anonymous" fetchpriority="low" href={url('/data/index.json')} />
+  <Fragment slot="no-js">JavaScript is off, so you cannot search or choose here. You can still <a href={url('/cars/')}>look through every car</a>.</Fragment>
+  <HomeHero slot="hero" client:load count={hero.count} top={hero.top} />
+
+  <section class="section wrap" aria-labelledby="needs-h">
+    <div class="section-head"><h2 id="needs-h">Start from what you need</h2></div>
+    <ul class="needs">{needs.map((n) => <NeedCard need={n} />)}</ul>
+    <p class="needs-note small quiet">Prices are list prices. When the source does not say if VAT is included, the page of the car says so and shows the price with VAT too.</p>
+  </section>
+
+  <section class="section wrap" aria-labelledby="new-h">
+    <div class="section-head"><h2 id="new-h">New in the UAE</h2></div>
+    <ul class="strip">
+      {arrivals.map(({ car, pics, date: on }) => (
+        <li class="paint" style={picPaint(pics)}>
+          <a href={carUrl(car.id)} data-morph={car.id}>
+            <span class="ground"></span>
+            <time datetime={on}>{month(on)}</time>
+            <div class="strip-pic"><CarPic pics={pics} name={car.name} shape={shapeOf(car)} decorative /></div>
+            <div><strong>{car.name}</strong>{factsText(car)}<br />{priceText(car)}</div>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <p class="section-more"><a class="link" href={url('/new/')}>More arrivals and price changes <ArrowRight className="icon" aria-hidden /></a></p>
+  </section>
+
+  <QuoteCheck client:visible car="jetour-t2" teaser seed={quoteSeed} />
+
+  <section class="section wrap" aria-labelledby="brands-h">
+    <div class="section-head">
+      <h2 id="brands-h">{brandList.length} brands, some you may not know yet</h2>
+      <p>We look at how likely each one is to stay in the UAE, how many service centres it has, and how well its cars hold their value.</p>
+    </div>
+    <ul class="home-brands">
+      {brandList.slice(0, 20).map((b) => <li><a href={brandUrl(b.id)}><span>{b.name}{b.also && <small class="also"> {b.also}</small>}</span><small>{plural(b.n, 'car')}</small></a></li>)}
+    </ul>
+    <p class="section-more"><a class="link" href={url('/brands/')}>See all {brandList.length} brands <ArrowRight className="icon" aria-hidden /></a></p>
+  </section>
+
+  <section class="section wrap home-guide" aria-labelledby="guide-h">
+    <div class="section-head">
+      <h2 id="guide-h">Read before you sign</h2>
+      <p>Short answers to the questions that cost people money.</p>
+      <p><a class="link" href={url('/guide/')}>All {guides.length} guides <ArrowRight className="icon" aria-hidden /></a></p>
+    </div>
+    <ul>
+      {reading.map((g) => <li><a href={url(`/guide/${g.id}/`)}><h3>{g.data.title.split(/(\S+-\S+)/).map((t: string, i: number) => (i % 2 ? <span class="nowrap">{t}</span> : t))}</h3><p>{g.data.summary}</p><ArrowRight className="icon" aria-hidden /></a></li>)}
+    </ul>
+  </section>
+
+  <section class="section wrap" aria-labelledby="scores-h">
+    <div class="home-scores">
+      <div>
+        <h2 id="scores-h">Nobody pays to be here</h2>
+        <p>Every car is scored out of 100 on the same twelve things, such as crash safety, resale value and how likely the brand is to stay. No brand or dealer can buy a place or a better score.</p>
+        <p><a class="link" href={url('/scores/')}>How the scores work <ArrowRight className="icon" aria-hidden /></a></p>
+      </div>
+      <ul class="home-bands">{bands.map((b) => <li><Pot v={b.v} /><span>{b.word}<small>{b.from}</small><small>{plural(b.n, 'car')}</small></span></li>)}</ul>
+    </div>
+  </section>
+</Page>

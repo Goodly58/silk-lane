@@ -1,0 +1,120 @@
+/*
+ * Car colour.
+ * Every colour on a page comes from two numbers, --h (hue) and --c (chroma), measured from the paint of the car in the picture.
+ * Lightness never comes from the car. It is fixed for each theme by the --L tokens, so every car gives the same calm contrast.
+ */
+@property --a { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --b { syntax: '<number>'; inherits: true; initial-value: 0; }
+
+:root {
+  --h: 227;
+  --c: 0.024;
+
+  --font-display: 'Gabarito Variable', 'Trebuchet MS', sans-serif;
+  --font-body: 'Reddit Sans Variable', 'Segoe UI', sans-serif;
+  --t-s: 0.9375rem;
+  --t-m: 1.0625rem;
+  --t-l: 1.25rem;
+  --t-xl: clamp(1.375rem, 1.2rem + 0.7vw, 1.75rem);
+  --t-2xl: clamp(1.625rem, 1.35rem + 1.25vw, 2.25rem);
+  --t-3xl: clamp(1.875rem, 1.45rem + 1.9vw, 2.875rem);
+  --t-4xl: clamp(2.375rem, 1.6rem + 3.3vw, 4.25rem);
+
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 72px;
+  --s-9: 112px;
+
+  --r-s: 12px;
+  --r-m: 18px;
+  --r-l: 28px;
+  --r-xl: 40px;
+  --r-2xl: 64px;
+
+  --gutter: 32px;
+  --ease: cubic-bezier(0.3, 0.75, 0.25, 1);
+  --glide: 0.7s;
+}
+
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+  --L-page: 0.966;
+  --L-surface: 0.986;
+  --L-soft: 0.938;
+  --L-ground: 0.885;
+  --L-floor: 0.838;
+  --L-line: 0.862;
+  --L-fill: 0.725;
+  --L-ink: 0.255;
+  --L-ink2: 0.425;
+  --L-accent: 0.345;
+  --L-on: 0.985;
+  --shadow: 0.3;
+  --good: oklch(0.43 0.095 155);
+  --warn: oklch(0.46 0.095 70);
+  --bad: oklch(0.46 0.15 27);
+  --good-bg: oklch(0.9 0.055 155);
+  --warn-bg: oklch(0.91 0.065 82);
+  --bad-bg: oklch(0.9 0.045 27);
+}
+
+/* One step for each job again, tuned so that black cars still stand clear of the ground. */
+[data-theme='dark'] {
+  color-scheme: dark;
+  --L-page: 0.205;
+  --L-surface: 0.248;
+  --L-soft: 0.305;
+  --L-ground: 0.392;
+  --L-floor: 0.332;
+  --L-line: 0.345;
+  --L-fill: 0.535;
+  --L-ink: 0.952;
+  --L-ink2: 0.8;
+  --L-accent: 0.885;
+  --L-on: 0.215;
+  --shadow: 0.55;
+  --good: oklch(0.86 0.115 155);
+  --warn: oklch(0.87 0.105 82);
+  --bad: oklch(0.83 0.095 27);
+  --good-bg: oklch(0.36 0.06 155);
+  --warn-bg: oklch(0.38 0.06 75);
+  --bad-bg: oklch(0.37 0.075 27);
+}
+
+/* Any element with class "paint" and its own --h and --c gets its own full set of tints. */
+:root,
+.paint {
+  --a: calc(var(--c) * cos(var(--h) * 1deg));
+  --b: calc(var(--c) * sin(var(--h) * 1deg));
+  transition:
+    --a var(--glide) var(--ease),
+    --b var(--glide) var(--ease);
+
+  --page: oklab(var(--L-page) calc(var(--a) * 0.17) calc(var(--b) * 0.17));
+  --surface: oklab(var(--L-surface) calc(var(--a) * 0.1) calc(var(--b) * 0.1));
+  --soft: oklab(var(--L-soft) calc(var(--a) * 0.5) calc(var(--b) * 0.5));
+  --ground: oklab(var(--L-ground) var(--a) var(--b));
+  --floor: oklab(var(--L-floor) calc(var(--a) * 1.22) calc(var(--b) * 1.22));
+  --line: oklab(var(--L-line) calc(var(--a) * 0.55) calc(var(--b) * 0.55));
+  --fill: oklab(var(--L-fill) calc(var(--a) * 1.75) calc(var(--b) * 1.75));
+  --ink: oklab(var(--L-ink) calc(var(--a) * 0.45) calc(var(--b) * 0.45));
+  --ink-2: oklab(var(--L-ink2) calc(var(--a) * 0.5) calc(var(--b) * 0.5));
+  --accent: oklab(var(--L-accent) calc(var(--a) * 1.35) calc(var(--b) * 1.35));
+  --on-accent: oklab(var(--L-on) calc(var(--a) * 0.25) calc(var(--b) * 0.25));
+}
+
+@media (max-width: 1023px) {
+  :root { --gutter: 24px; }
+}
+@media (max-width: 640px) {
+  :root { --gutter: 18px; --s-9: 80px; --r-xl: 32px; --r-2xl: 40px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --glide: 0s; }
+}

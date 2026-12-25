@@ -1,0 +1,154 @@
+{
+ "id": "dongfeng-007",
+ "brand": "dongfeng",
+ "name": "Dongfeng 007",
+ "url": "https://dongfeng-uae.com/007/",
+ "body": "Sedan",
+ "size": "Mid",
+ "powertrain": "EREV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-04",
+ "price_aed": {
+  "from": 109900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://carswitch.com/uae/new-cars/dongfeng/007-reev",
+  "note": "The E1 price is a starting price for the 2026 car from a listing site, which does not name the trim."
+ },
+ "trims": [
+  "E1",
+  "E2"
+ ],
+ "battery_kwh": [
+  28.4
+ ],
+ "range_km": {
+  "value": 163,
+  "cycle": "WLTC"
+ },
+ "ev_range_km": 163,
+ "ev_cycle": "WLTC",
+ "total_range_km": 1200,
+ "fuel_tank_l": 45,
+ "fuel_l100": 4.79,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 215,
+ "torque_nm": 310,
+ "accel_0_100": 7.3,
+ "drive": "RWD",
+ "dims": {
+  "l": 4880,
+  "w": 1895,
+  "h": 1460,
+  "wb": 2915
+ },
+ "boot_l": 672,
+ "frunk_l": null,
+ "ground_mm": 163,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "year": 2024,
+  "stars": 5,
+  "note": "China eπ007 530 Pro BEV scored 89.3%. The UAE range extender was not separately rated.",
+  "tested": "China tested the electric 007, not the one with a petrol generator sold here.",
+  "other": true
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": null,
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": null,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "19 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The crash test was done in China on the fully electric 007, not on this car with a petrol engine, and it is easier than the European one. The boot size is an estimate from a listing site.",
+ "sources": [
+  "https://dongfeng-uae.com/007/",
+  "https://dongfeng-uae.com/wp-content/uploads/2026/12/007-E2-2027.pdf",
+  "https://dongfeng-uae.com/models/",
+  "https://gulfnews.com/auto/autodongfeng-007-is-transforming-the-ev-landscape-in-the-uae-1500265337-1.500265337",
+  "https://c-ncap.org.cn/evaluation/8fc111f9322d0ee8454f518a8ba51db7",
+  "https://www.dfmc.com.cn/news/company/news_20240729_1006.html",
+  "https://carswitch.com/uae/new-cars/dongfeng/007-reev",
+  "https://www.dgngate.com/en/2025/04/20/241824/",
+  "https://www.drivearabia.com/news/2025/05/01/dongfeng-007-electric-suv-uae-debut-with-1200-km-range/",
+  "https://www.zigwheels.ae/new-cars/dongfeng/007",
+  "https://www.arabwheels.ae/new-cars/dongfeng/007/specifications/",
+  "https://www.autohome.com.cn/config/spec/66349.html"
+ ],
+ "variants": [
+  {
+   "name": "E1",
+   "price": 109900,
+   "vat_incl": null,
+   "price_source": "https://carswitch.com/uae/new-cars/dongfeng/007-reev",
+   "f": {},
+   "adds": [],
+   "note": "It has 18-inch wheels, frameless doors and a massaging driver's seat."
+  },
+  {
+   "name": "E2",
+   "price": null,
+   "vat_incl": null,
+   "price_source": null,
+   "f": {
+    "hud": true
+   },
+   "adds": [
+    "Head-up display",
+    "Moving rear spoiler",
+    "19-inch wheels",
+    "Red brake calipers"
+   ],
+   "note": "No separate price for the 2027 car was found, so ask the dealer."
+  }
+ ],
+ "refs": {
+  "ground_mm": {
+   "url": "https://www.arabwheels.ae/new-cars/dongfeng/007/specifications/",
+   "note": "This is for an empty car, and the Chinese figure when fully loaded is 120 mm."
+  },
+  "fuel_l100": {
+   "url": "https://www.autohome.com.cn/config/spec/66349.html",
+   "note": "This is the Chinese figure with an empty battery, because the UAE dealer does not publish one."
+  },
+  "f.aa": {
+   "url": "https://www.zigwheels.ae/new-cars/dongfeng/007",
+   "note": "A listing site says it has Android Auto, but the dealer's sheet does not mention it, so try it with your phone."
+  }
+ },
+ "summary": "A comfortable plug-in sedan for commuters who want electric days and petrol for long trips. It drives about 130 km on electricity in a UAE summer, far more than the similar BYD Seal 7 hybrid at about 60 km. The brand is still new here, with two service centres, and the car is likely to lose value fast.",
+ "good": [
+  "About 130 km electric in a UAE summer",
+  "About 1,080 km with a full tank and battery",
+  "Cooled seats and driver's massage on both trims",
+  "Boot of about 672 litres, large for a sedan",
+  "Five stars in the Chinese crash test, 2024"
+ ],
+ "bad": [
+  "Likely to lose value fast",
+  "Only two service centres in the UAE",
+  "Battery warranty terms not confirmed",
+  "Fast charging not confirmed",
+  "Price of the E2 not published"
+ ]
+}

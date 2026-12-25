@@ -1,0 +1,173 @@
+{
+ "id": "hongqi-hs5",
+ "brand": "hongqi",
+ "name": "Hongqi HS5",
+ "url": "https://www.hongqi-ae.com/en/car/hs5-fl",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": null,
+ "price_aed": {
+  "from": 99900,
+  "to": 124900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.hongqi-ae.com/en/car/hs5-fl",
+  "note": "Prices include VAT, and the Deluxe is a 2026 model while the other two are 2025 models."
+ },
+ "trims": [
+  "Comfortable 2WD",
+  "Deluxe 2WD",
+  "Deluxe Pro 4WD"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 64,
+ "fuel_l100": 7.34,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 248,
+ "torque_nm": 380,
+ "accel_0_100": 7.6,
+ "drive": "FWD",
+ "dims": {
+  "l": 4785,
+  "w": 1905,
+  "h": 1700,
+  "wb": 2870
+ },
+ "boot_l": 453,
+ "frunk_l": 0,
+ "ground_mm": 200,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2020,
+  "note": "Chinese 2.0T before the facelift, 91.8% under the 2018 protocol.",
+  "tested": "China tested the car before its update.",
+  "other": true
+ },
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": true,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "Bose, 12 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The UAE site promises only screen mirroring and does not name Apple CarPlay or Android Auto, so try your phone in the car. Power, tank and boot figures come from cars sold abroad.",
+ "sources": [
+  "https://www.hongqi-ae.com/en/car/hs5-fl",
+  "https://www.hongqi-ae.com/assets/hs5-fl/hs5-fl.pdf?var=1",
+  "https://www.hongqi-auto.com/pages/cartype/cartype_hs5.html",
+  "https://www.bitauto.com/us/hongqi/hs5/config/",
+  "https://www.automarsch.cz/hongqi-hs5-hongqi-hs5-1278",
+  "https://www.c-ncap.org.cn/evaluation/3c958d2f55fe46a6ab3671e471a6fe17",
+  "https://www.zigwheels.ae/new-cars/hongqi/hs5",
+  "https://www.hongqi-ae.com/en/warranty"
+ ],
+ "variants": [
+  {
+   "name": "Comfortable 2WD",
+   "price": 99900,
+   "vat_incl": true,
+   "price_source": "https://www.hongqi-ae.com/en/car/hs5-fl",
+   "f": {},
+   "adds": [],
+   "note": "This 2025 model has ordinary cruise control and no lane assist."
+  },
+  {
+   "name": "Deluxe 2WD",
+   "price": 119900,
+   "vat_incl": true,
+   "price_source": "https://www.hongqi-ae.com/en/car/hs5-fl",
+   "f": {},
+   "adds": [
+    "More advanced cruise control",
+    "Lane assist",
+    "Automatic parking",
+    "Memory for driver's seat and mirrors"
+   ],
+   "note": "This is the only 2026 model of the three."
+  },
+  {
+   "name": "Deluxe Pro 4WD",
+   "price": 124900,
+   "vat_incl": true,
+   "price_source": "https://www.hongqi-ae.com/en/car/hs5-fl",
+   "drive": "AWD",
+   "fuel_l100": 7.92,
+   "accel_0_100": 7.7,
+   "f": {
+    "awd": true
+   },
+   "adds": [
+    "Four-wheel drive",
+    "Suspension that adapts to the road"
+   ],
+   "note": "This is a 2025 model. Hongqi's web table says front-wheel drive, but its brochure says four-wheel drive, so confirm it."
+  }
+ ],
+ "refs": {
+  "f.carplay": {
+   "url": "https://www.zigwheels.ae/new-cars/hongqi/hs5",
+   "note": "The official UAE page mentions only screen mirroring."
+  },
+  "f.aa": {
+   "url": "https://www.zigwheels.ae/new-cars/hongqi/hs5",
+   "note": "The official UAE page mentions only screen mirroring."
+  },
+  "warranty": {
+   "url": "https://www.hongqi-ae.com/en/warranty"
+  }
+ },
+ "warranty": {
+  "years": 7,
+  "km": null,
+  "text": "7 years with unlimited km",
+  "unlimited": true
+ },
+ "warranty_battery": {
+  "years": null,
+  "km": null,
+  "text": ""
+ },
+ "summary": "A comfortable five-seat petrol SUV for families who want a lot of equipment for about AED 100,000. Bose sound, cooled front seats and a head-up display come on every trim. The Haval H6 costs about the same, with a bigger boot and a stronger brand behind it.",
+ "good": [
+  "Head-up display on every trim",
+  "Bose sound with 12 speakers",
+  "Cooled front seats and 360 degree camera",
+  "Longer than the average Chinese SUV",
+  "Warranty of 7 years with no km limit"
+ ],
+ "bad": [
+  "Only one service centre, in Abu Dhabi",
+  "Hongqi cars lose value fast",
+  "No lane assist on the cheapest trim",
+  "Crash test is Chinese and dates from 2020",
+  "Boot of 453 litres, smaller than average"
+ ]
+}

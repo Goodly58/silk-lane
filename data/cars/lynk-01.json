@@ -1,0 +1,162 @@
+{
+ "id": "lynk-01",
+ "brand": "lynk",
+ "name": "Lynk & Co 01",
+ "url": "https://lynkco.ae/model/co-01",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-12",
+ "price_aed": {
+  "from": 99900,
+  "to": 105500,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/lynk-and-co/lynk-and-co-01/2026/",
+  "note": "These are DriveArabia's starting prices for each trim."
+ },
+ "trims": [
+  "Hyper",
+  "Hyper Pro",
+  "Louder Pro"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 54,
+ "fuel_l100": 7.4,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 215,
+ "torque_nm": 325,
+ "accel_0_100": 7.7,
+ "drive": "FWD",
+ "dims": {
+  "l": 4549,
+  "w": 1860,
+  "h": 1689,
+  "wb": 2734
+ },
+ "boot_l": 509,
+ "frunk_l": 0,
+ "ground_mm": 213,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2018,
+  "note": "5+ (60.1 points, 2015 rules); Chinese pre-facelift 01 2.0T petrol FWD. Euro NCAP 5 stars 2021 covers the hybrid and plug-in only",
+  "tested": "China tested the car in 2018, before its update.",
+  "other": true
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "8 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "Its five stars come from the Chinese crash test, which is easier than the European one. We found no Euro NCAP result for the petrol car.",
+ "sources": [
+  "https://lynkco.ae/model/co-01",
+  "https://lynkco.ae/assets/brochures/01.pdf",
+  "https://lynkco.ae/brochure",
+  "https://lynkco.ae/special-offers",
+  "https://www.drivearabia.com/carprices/uae/lynk-and-co/lynk-and-co-01/2026/",
+  "https://www.khaleejtimes.com/business/auto/lynk-co-officially-launches-in-the-uae-with-a-unique-lifestyle-and-performance-experience",
+  "https://uae.yallamotor.com/new-cars/lynk-co/01/2-0t-hyper",
+  "https://www.bitauto.hk/en/lynkco/01/config-778/",
+  "https://www.euroncap.com/assessments/lynk%20%26%20co/01/0877/",
+  "https://cdn.euroncap.com/media/67549/euroncap-2021-lynk-co-01-datasheet.pdf",
+  "https://www.bitauto.com/en-ae/lynk-co/01/config/",
+  "https://www.c-ncap.org.cn/evaluation/cef34e936b0e4d479b00a1457ee6118c"
+ ],
+ "variants": [
+  {
+   "name": "Hyper",
+   "price": 99900,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/lynk-and-co/lynk-and-co-01/2026/",
+   "adds": [],
+   "note": "It already has 19-inch wheels, a powered tailgate, two-zone air conditioning, motorway driving assistance and a powered driver's seat."
+  },
+  {
+   "name": "Hyper Pro",
+   "price": 104000,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/lynk-and-co/lynk-and-co-01/2026/",
+   "f": {
+    "vent_seats": true,
+    "audio": "Infinity, 10 speakers"
+   },
+   "adds": [
+    "Cooled driver's seat with memory",
+    "Heated front seats",
+    "Infinity sound system",
+    "Blind-spot warning",
+    "Parking assistance",
+    "20-inch wheels"
+   ],
+   "note": "It also has leather and nubuck seats, quieter front windows and adaptive headlights. For AED 4,100 more than the Hyper, this is the trim to choose."
+  },
+  {
+   "name": "Louder Pro",
+   "price": 105500,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/lynk-and-co/lynk-and-co-01/2026/",
+   "f": {
+    "vent_seats": true,
+    "audio": "Infinity, 10 speakers"
+   },
+   "adds": [
+    "Contrast finish on the wheels",
+    "Two-tone roof",
+    "Genuine leather seats"
+   ],
+   "note": "The differences from the Hyper Pro are mostly about looks."
+  }
+ ],
+ "refs": {
+  "ncap": {
+   "url": "https://www.c-ncap.org.cn/evaluation/cef34e936b0e4d479b00a1457ee6118c",
+   "note": "The test page shows a score and no stars, and Chinese press reports say five stars or more. The car tested had the same engine size but an older body."
+  }
+ },
+ "summary": "A compact petrol SUV for city drivers who want a well-equipped five-seater for about AED 100,000. All trims have wireless phone connection, a panoramic roof and a 360 degree camera. Expect it to lose value fast, and compare the Chery Tiggo 7, which costs about the same and does better on safety and warranty.",
+ "good": [
+  "Panoramic roof and 360 degree camera on every trim",
+  "Seven service centres in the UAE",
+  "High ground clearance of 213 mm",
+  "Wireless Apple CarPlay and Android Auto",
+  "Adaptive cruise control"
+ ],
+ "bad": [
+  "Likely to lose value fast",
+  "Crash test is from 2018, on an older body",
+  "Two-wheel drive only",
+  "Blind-spot warning only on the Pro trims",
+  "Warranty length not confirmed by the official site"
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "id": "haval-h9",
+ "brand": "gwm",
+ "name": "Haval H9",
+ "url": "https://gwmuae.com/Haval/H9",
+ "body": "Off-roader",
+ "size": "Large",
+ "powertrain": "ICE",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-12",
+ "price_aed": {
+  "from": 119900,
+  "to": 129900,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://gwmuae.com/Static/pdf/H9.pdf",
+  "note": "Sources disagree on whether these prices include VAT, so ask for the full amount in writing."
+ },
+ "trims": [
+  "Medium",
+  "Deluxe"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 90,
+ "fuel_l100": 11.0,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 214,
+ "torque_nm": 380,
+ "accel_0_100": 10.8,
+ "drive": "AWD",
+ "dims": {
+  "l": 4950,
+  "w": 1976,
+  "h": 1930,
+  "wb": 2850
+ },
+ "boot_l": 791,
+ "frunk_l": 0,
+ "ground_mm": 224,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": null,
+  "massage": null,
+  "vent_seats": null,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": null,
+  "cam360": null,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": null,
+  "awd": true,
+  "diff_lock": true,
+  "offroad_modes": true
+ },
+ "note": "An Australian crash test from 2015 is for the previous H9, so do not let anyone quote it for this one.",
+ "sources": [
+  "https://gwmuae.com/Haval/H9",
+  "https://gwmuae.com/Static/pdf/H9.pdf",
+  "https://alnaboodah.com/en/Media/gwm-accelerates-uae-growth-with-expanding-suv-and-off-road-line-up-with-al-naboodah-group",
+  "https://www.alnaboodah.com/Media/haval-h9-and-h7-launch-in-the-uae",
+  "https://www.drivearabia.com/carprices/uae/haval/haval-h9/2027/",
+  "https://www.ancap.com.au/safety-ratings/great-wall-motors/haval-h9/e71f1b",
+  "https://web.archive.org/web/20260516024838/https://gwmuae.com/Haval/H9",
+  "https://haval.ru/models/haval-h9/",
+  "https://carsizecomparison.com/en/gwm-haval-h9-2026-suv/side"
+ ],
+ "variants": [
+  {
+   "name": "Medium",
+   "price": 119900,
+   "vat_incl": true,
+   "price_source": "https://gwmuae.com/Static/pdf/H9.pdf",
+   "adds": [],
+   "note": "The UAE sheet lists cabin features only for the Deluxe. Ask if this one has Apple CarPlay and a camera."
+  },
+  {
+   "name": "Deluxe",
+   "price": 129900,
+   "vat_incl": null,
+   "price_source": "https://gwmuae.com/Static/pdf/H9.pdf",
+   "f": {
+    "carplay": true,
+    "aa": true,
+    "massage": true,
+    "vent_seats": true,
+    "pano_roof": true,
+    "cam360": true,
+    "audio": "DTS, 10 speakers"
+   },
+   "adds": [
+    "Panoramic roof",
+    "Cooled front seats with massage",
+    "Adaptive cruise control",
+    "360 degree camera",
+    "DTS sound system"
+   ],
+   "note": "One UAE car site calls this trim Dignity."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://gwmuae.com/Static/pdf/H9.pdf",
+   "note": "The test is not named, and a UAE car site says 12.1 litres."
+  },
+  "price_vat": {
+   "url": "https://web.archive.org/web/20260516024838/https://gwmuae.com/Haval/H9",
+   "note": "The brand's page and two listing sites say VAT is extra, while the dealer's article says it is included."
+  },
+  "boot_l": {
+   "url": "https://carsizecomparison.com/en/gwm-haval-h9-2026-suv/side",
+   "note": "This comes from a Russian car site, and the largest figure on the UAE page fits with it."
+  },
+  "boot_l_third": {
+   "url": "https://carsizecomparison.com/en/gwm-haval-h9-2026-suv/side",
+   "note": "This comes from a Russian car site."
+  }
+ },
+ "boot_l_third": 88,
+ "summary": "A seven-seat petrol off-roader for families who really drive in the sand. It has a locking rear differential, can wade through 800 mm of water and costs far less than most off-roaders. It is slow, and with all seven seats up only 88 litres of boot remain.",
+ "good": [
+  "Seven seats and a locking rear differential",
+  "Can drive through 800 mm of water",
+  "Boot of 791 litres with five seats",
+  "Much cheaper than the average off-roader",
+  "Massage and cooled front seats on the Deluxe"
+ ],
+ "bad": [
+  "No crash test found for this generation",
+  "Only 88 litres of boot with seven seats",
+  "Slow, 0 to 100 km/h in 10.8 seconds",
+  "Uses about 11 litres per 100 km",
+  "Equipment on the Medium is unclear"
+ ],
+ "calib": {
+  "reliability": 5.0,
+  "reliability_why": "We found little about how Haval cars last here. The good reports are about Tank, which has the same maker.",
+  "resale": 4.5,
+  "resale_why": "We found few used prices for Haval cars. YallaMotor says Chinese brands keep about 50% to 55% of their value after three years."
+ }
+}

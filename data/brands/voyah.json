@@ -1,0 +1,127 @@
+{
+ "id": "voyah",
+ "name": "Voyah",
+ "group": "Dongfeng Motor Corporation, owned by the Chinese state, holds about 70% together with related companies. Voyah is listed in Hong Kong",
+ "ownership": "state",
+ "founded": 2020,
+ "global_sales_2025": 150169,
+ "sales_2026_ytd": "Voyah delivered 115,481 cars from January to September 2026, 19% more than a year earlier. In November it delivered 13,047, which was 35% fewer than a year earlier.",
+ "countries": 40,
+ "markets_note": "China is its main market. It has more than 240 outlets abroad and sells in over 40 countries and regions, including Norway, Italy, Israel, Lebanon, Belarus and the UAE.",
+ "financial_health": [
+  "2026-11: Voyah delivered 13,047 cars in November, 35% fewer than a year earlier and the fourth fall in a row.",
+  "2026-11: Its UAE dealer, Performance Plus Motors, also took on the rival brand AITO on 28 November.",
+  "2026-08: Voyah lost 389 million yuan in the first half of the year, after a profit of about 460 million yuan a year earlier.",
+  "2026-08: Revenue for the first half rose 42% to 18.16 billion yuan, and Voyah blamed its loss on the cost of lithium and chips.",
+  "2026-03: Voyah joined the Hong Kong stock exchange without raising new money, and its shares fell 13.2% on the first day.",
+  "2025: Deliveries rose 87% to 150,169, and Voyah made its first yearly profit, 1.02 billion yuan, largely thanks to government subsidies."
+ ],
+ "exit_risk": 3,
+ "exit_risk_why": [
+  "The state-owned Dongfeng group controls about 70% of Voyah.",
+  "It lost 389 million yuan in the first half of 2026.",
+  "Its profit in 2025 depended on government subsidies.",
+  "The UAE network is small, with two showrooms, and two more models, the Taishan and Passion L, are arriving later than planned.",
+  "Its dealer belongs to the Abu Dhabi Motors group."
+ ],
+ "uae": {
+  "distributor": "Performance Plus Motors, the only official dealer and part of the Abu Dhabi Motors group",
+  "since": "2025-05",
+  "showrooms": 2,
+  "service_centres": 2,
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai"
+  ],
+  "warranty_vehicle": {
+   "years": 5,
+   "km": 150000,
+   "text": "5 years or 150,000 km on the Voyah Free, whichever comes first. Some models have other limits."
+  },
+  "warranty_battery": {
+   "years": 8,
+   "km": 200000,
+   "text": "8 years or 200,000 km on the Voyah Free, whichever comes first, for the main battery, the motor and the electric drive. Some models have other limits."
+  },
+  "service_plan": null,
+  "roadside": null,
+  "home_charger": null,
+  "offers": "In October 2026 the rear-wheel-drive Voyah Free cost AED 155,000, including one year of comprehensive insurance and registration, and free window tint. We found no end date, so ask the dealer.",
+  "ota_updates": "unknown",
+  "ota_note": "The UAE website says software updates are done by the service centres. The Voyah Free sold in China can update over the air, but we could not confirm this for UAE cars.",
+  "carplay": "some",
+  "android_auto": "unknown",
+  "arabic_ui": "yes",
+  "app": "No phone app is listed on the UAE website.",
+  "website": "https://voyahuae.com"
+ },
+ "resale_evidence": [
+  "2026-12: Few cars built for the Gulf are for sale: 2025 Voyah Frees with 1,500 to 15,000 km were advertised at AED 139,000 to AED 155,000.",
+  "2026-12: Imported 2022 Voyah Frees, built for China, were advertised at AED 59,000 to AED 69,000, which is 58% to 64% below a new one here.",
+  "2026-12: Imported Dreams from 2023 and 2024, also built for China, were advertised at AED 145,000, about 48% below a new one here.",
+  "2026-10: The only two used Voyah Frees we found, both from 2025, were advertised at AED 125,000 and AED 139,000, about 25% to 32% below the launch price.",
+  "2026-10: The all-wheel-drive Voyah Free cost AED 165,000 new, down from AED 185,000 when it was launched in 2025.",
+  "2026-10: We found no promise to buy cars back, and the dealer's page for approved used cars was empty."
+ ],
+ "reliability_evidence": [
+  "2026-10: We found no recall of the Free or the Dream online, but we did not check the official Chinese and UAE recall lists.",
+  "2026-04: Dubai Police added two Voyah Frees to its patrol cars.",
+  "2025: The Courage got 5 stars in the European crash test, with 90% for adult protection and 87% for safety assistance.",
+  "2022-02: The Free was reported to have 5 stars in China's own crash test, with a score of 91.3%.",
+  "The Dream is also reported to have 5 stars in China's crash test.",
+  "The car guide DriveArabia lists no known problems for the 2026 Dream."
+ ],
+ "pros": [
+  "1,357 km of range on battery and petrol",
+  "The all-wheel-drive trim reaches 100 km/h in 4.5 seconds",
+  "Seats with massage and ventilation",
+  "Backed by the state-owned Dongfeng group",
+  "Sold by a strong local dealer group"
+ ],
+ "cons": [
+  "Only two models on sale here",
+  "Only two showrooms in the UAE",
+  "No CarPlay from the factory",
+  "Few used cars to compare prices",
+  "Made a loss in the first half of 2026"
+ ],
+ "sources": [
+  "https://voyahuae.com/",
+  "https://voyahuae.com/location",
+  "https://voyahuae.com/voyah-service",
+  "https://voyahuae.com/offers/free-rwd-offer",
+  "https://voyahuae.com/discover-voyah/about-voyah",
+  "https://voyahuae.com/articles-blogs/a-step-forward-in-shaping-smarter-more-sustainable-mobility-in-the-uae",
+  "https://www.zawya.com/en/press-release/companies-news/voyah-uae-participates-in-the-2026-passenger-vehicle-global-partnership-summit-in-xiamen-esw2j365",
+  "https://www.tradingview.com/news/reuters.com,2026-04-28:newsml_Zaw97zrY:0-zawya-voyah-free-erev-joins-dubai-police-patrol-fleet/",
+  "https://www.yallamotor.com/en/news/voyah-launches-luxury-electric-vehicles-in-the-uae-53588",
+  "https://www.drivearabia.com/car-reviews/2025-voyah-free/",
+  "https://cnevpost.com/2026/08/27/voyah-swings-to-h1-2026-loss/",
+  "https://cnevpost.com/2026/10/01/roundup-sept-2026-deliveries-china-automakers/",
+  "https://www.tipranks.com/news/company-announcements/voyah-boosts-deliveries-launches-flagship-mpv-and-gains-national-recognition",
+  "https://cnevpost.com/2026/01/28/voyah-gets-csrc-nod-hong-kong-listing/",
+  "https://cnevpost.com/2026/03/19/dongfeng-voyah-makes-hk-stock-market-debut/",
+  "https://cnevpost.com/2026/05/13/dongfeng-tightens-grip-on-voyah-with-share-purchase/",
+  "https://autonews.gasgoo.com/articles/market-industry/sales-breakthrough-listing-move-what-report-card-did-voyah-submit-2039338301729714176",
+  "https://en.wikipedia.org/wiki/Voyah",
+  "https://uae.dubizzle.com/motors/used-cars/voyah/free/",
+  "https://carnewschina.com/?p=113377",
+  "https://news.euroncap.com/safercars/voyah-courage---euro-ncap-2025-results---5-stars/s/ec897d58-3a26-4dd7-9b47-93cda6555d57",
+  "https://cnevpost.com/2025/12/30/voyahs-taishan-5000-deliveries-26-days/",
+  "https://ev-database.org/car/3136/Voyah-Courage-80-kWh-RWD",
+  "https://cdn.euroncap.com/media/87549/euroncap-2025-voyah-courage-datasheet.pdf",
+  "https://uae.yallamotor.com/used-cars/voyah/free/2022/used-voyah-free-2022-dubai-2135713",
+  "https://uae.yallamotor.com/used-cars/voyah/dream/2023/used-voyah-dream-2023-dubai-2111249",
+  "https://www.dubicars.com/2026-voyah-dreamer-luxury-chinese-specs-1045519.html"
+ ],
+ "calib": {
+  "flagship": "voyah-free",
+  "group_short": "About 70% owned by state-owned Dongfeng",
+  "dealer_short": "Performance Plus Motors",
+  "resale": 3.5,
+  "resale_why": "The few Voyah Frees built for the Gulf hold up in the first year, but imported 2022 cars fell by 58% to 64%.",
+  "reliability": 5.5,
+  "reliability_why": "It has 5 stars in China's crash test, and the Voyah Dreamer won its class in J.D. Power China's 2026 quality study.",
+  "bottom_line": "Good for families who want a long-range SUV with a petrol engine as backup, or a seven-seat van. The main worry is a brand that lost money in the first half of 2026 and has only two showrooms here."
+ }
+}

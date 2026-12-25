@@ -1,0 +1,146 @@
+{
+ "id": "soueast-s07",
+ "brand": "soueast",
+ "name": "Soueast S07",
+ "url": "https://soueastuae.com/s07",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-01",
+ "price_aed": {
+  "from": 79900,
+  "to": 89900,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/soueast/soueast-s07/2027/",
+  "note": "These are starting prices from a UAE car site for the 2027 model year."
+ },
+ "trims": [
+  "Comfort",
+  "Luxury"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 57,
+ "fuel_l100": 7.3,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 194,
+ "torque_nm": 290,
+ "accel_0_100": 8.5,
+ "drive": "FWD",
+ "dims": {
+  "l": 4724,
+  "w": 1900,
+  "h": 1720,
+  "wb": 2720
+ },
+ "boot_l": 438,
+ "frunk_l": null,
+ "ground_mm": 190,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": null,
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The Jetour X70 is a close rival with a larger boot and a stronger brand here. The boot sizes do not come from the UAE brochure, which gives none.",
+ "sources": [
+  "https://soueastuae.com/s07",
+  "https://soueastuae.com/front-asset/brochure/Brochure-S07.pdf",
+  "https://soueastuae.com/blog/elite-group-holding-unveils-soueast-motor-in-the-uae-redefining-the-future-of-mobility",
+  "https://www.drivearabia.com/carprices/uae/soueast/soueast-s07/2027/",
+  "https://uae.yallamotor.com/new-cars/soueast/s07/2026/1-6t-comfort",
+  "https://www.dubicars.com/new-cars/soueast/s07/specifications",
+  "https://www.autosize.org/model/soueast/s07/current"
+ ],
+ "variants": [
+  {
+   "name": "Comfort",
+   "price": 79900,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/soueast/soueast-s07/2027/",
+   "f": {},
+   "adds": [],
+   "note": "It has two-zone air conditioning, powered front seats and four airbags."
+  },
+  {
+   "name": "Luxury",
+   "price": 89900,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/soueast/soueast-s07/2027/",
+   "f": {
+    "audio": "Sony, 8 speakers"
+   },
+   "adds": [
+    "Automatic emergency braking",
+    "Eight airbags",
+    "Adaptive cruise control",
+    "Lane assistance and blind-spot monitoring",
+    "Three-zone air conditioning",
+    "Sony sound system"
+   ]
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/soueast/soueast-s07/2027/",
+   "note": "The car site does not name the test."
+  },
+  "boot_l": {
+   "url": "https://www.autosize.org/model/soueast/s07/current",
+   "note": "This is with the third row folded, and an owners' club gives the same figure."
+  },
+  "ground_mm": {
+   "url": "https://www.dubicars.com/new-cars/soueast/s07/specifications",
+   "note": "Another UAE car site gives 200 mm for the Comfort and 185 mm for the Luxury."
+  },
+  "boot_l_third": {
+   "url": "https://www.autosize.org/model/soueast/s07/current",
+   "note": "This is with all seven seats in use, and the UAE brochure gives no figure."
+  }
+ },
+ "boot_l_third": 94,
+ "summary": "A seven-seat petrol SUV for families on a budget, starting at AED 79,900. Even the cheaper trim has cooled front seats, a panoramic roof and a surround camera. The Luxury at AED 89,900 is the one to buy, because only it has automatic emergency braking and eight airbags.",
+ "good": [
+  "Seven seats from AED 79,900",
+  "Cooled front seats on both trims",
+  "Surround camera and panoramic roof on both trims",
+  "Apple CarPlay and Android Auto",
+  "Fast 50 W wireless phone charger"
+ ],
+ "bad": [
+  "Only 94 litres of boot with seven aboard",
+  "Automatic emergency braking only on the Luxury",
+  "Four airbags on the Comfort",
+  "No crash test found",
+  "Warranty terms for this model are unconfirmed"
+ ]
+}

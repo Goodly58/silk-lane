@@ -1,0 +1,121 @@
+---
+import '@/styles/global.css';
+import Header from '@/components/Header.astro';
+import Footer from '@/components/Footer.astro';
+import CompareTray from '@/components/CompareTray';
+import { paintCss, PAINT, type Paint } from '@/lib/paint';
+import { TOUR_OF, type PageId } from '@/lib/nav';
+import { url } from '@/lib/pictures';
+import { THEME_SCRIPT } from '@/lib/theme';
+import { EARLY_SCRIPT } from '@/lib/early';
+import { SITE } from '@/site.config';
+import type { TourId } from '@/tours/types';
+
+interface Props {
+  title: string;
+  description?: string;
+  page?: PageId;
+  /** the intro for this page, when it is not the one that belongs to "page" */
+  tour?: TourId;
+  paint?: Paint;
+  /** share picture, as a path on this site */
+  image?: string;
+  /** false when the page draws its own tinted top area through the "hero" slot */
+  tray?: boolean;
+  noindex?: boolean;
+  jsonLd?: Record<string, unknown>;
+}
+const { title, description = SITE.description, page, tour = page && TOUR_OF[page], paint = PAINT.mist, image = `/og/${page && page !== 'home' && page !== 'credits' ? page : 'home'}.jpg`, tray = true, noindex, jsonLd } = Astro.props;
+const full = title === SITE.name ? `${SITE.name}: ${SITE.tagline.toLowerCase()}` : `${title} | ${SITE.name}`;
+const here = new URL(Astro.url.pathname, Astro.site).href, share = new URL(url(image), Astro.site).href;
+---
+<!doctype html>
+<html lang="en" data-theme="light" style={paintCss(paint)}>
+  <head>
+    <meta charset="utf-8" />
+    {/* Pages melt into each other. The browser has to know this before it draws the new page, so it does not wait in a stylesheet. */}
+    <style is:inline>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }</style>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{full}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={here} />
+    <link rel="icon" type="image/svg+xml" href={url('/favicon.svg')} />
+    <link rel="apple-touch-icon" href={url('/apple-touch-icon.png')} />
+    <link rel="manifest" href={url('/manifest.webmanifest')} />
+    <meta name="theme-color" content="#d9e3e7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#3d484c" media="(prefers-color-scheme: dark)" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={here} />
+    <meta property="og:image" content={share} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    {noindex && <meta name="robots" content="noindex" />}
+    <link rel="sitemap" href={url('/sitemap-index.xml')} />
+    <script is:inline set:html={THEME_SCRIPT} />
+    <script is:inline set:html={EARLY_SCRIPT} />
+    {jsonLd && <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, '\\u003c')} />}
+    {/* Without JavaScript the buttons at the top do nothing, so the list of pages takes their place. */}
+    <noscript><style is:inline>.head-tools { display: none !important; } .site-head { flex-wrap: wrap; height: auto !important; min-height: 84px; padding-block: 12px; } .site-nav { display: flex !important; flex-wrap: wrap; }</style></noscript>
+    <slot name="head" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the page</a>
+    <header class="hero">
+      <div class="ground"></div>
+      <div class="wrap">
+        <Header page={page} tour={tour} />
+        {/* A page with a tool says here what still works. Every other page says the same thing. */}
+        <noscript><p class="no-js"><slot name="no-js">JavaScript is off, so searches, filters and sliders do nothing. You can still read every page.</slot></p></noscript>
+        <slot name="hero" />
+      </div>
+    </header>
+    <main id="main" tabindex="-1"><slot /></main>
+    <Footer />
+    {tray && <CompareTray client:idle />}
+    <script>
+      // A page that stayed open while a new version went online asks for files that are gone. Loading it again gets the new ones.
+      // Once at most: never when this page is itself the result of a reload, and only if the site answers, so nobody loses the page while offline.
+      let done = (performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined)?.type === 'reload';
+      const again = () => {
+        if (done) return;
+        done = true;
+        fetch(location.href, { method: 'HEAD', cache: 'no-store' }).then((r) => { if (r.ok) location.reload(); }, () => {});
+      };
+      addEventListener('vite:preloadError', again); // a part loaded by React, such as the search
+      document.addEventListener('astro:hydration-error', again); // a part loaded by Astro when it scrolls into view
+    </script>
+    <script>
+      // Carries the picture of the car you tapped across to its own page.
+      const name = (id: string) => `car-${id.replace(/[^a-z0-9]/g, '-')}`;
+      const idOf = (u: string | null | undefined) => u?.match(/\/cars\/([a-z0-9-]+)\//)?.[1];
+      const mark = (id: string | undefined, t: ViewTransition | null) => {
+        if (!t) return;
+        // The browser may call the movement off, for example when the page is slow. The new page still opens, so that is not an error.
+        for (const step of [t.ready, t.updateCallbackDone, t.finished]) step.catch(() => {});
+        if (!id) return;
+        const el = document.querySelector<HTMLElement>(`[data-hero-car="${id}"]`) ?? document.querySelector(`[data-morph="${id}"]`)?.closest('.card, .paint')?.querySelector<HTMLElement>('.car');
+        if (!el) return;
+        el.style.viewTransitionName = name(id);
+        const clean = () => { el.style.viewTransitionName = ''; };
+        t.finished.then(clean, clean);
+      };
+      addEventListener('pageswap', (e) => mark(idOf((e as PageSwapEvent).activation?.entry?.url) ?? idOf(location.pathname), (e as PageSwapEvent).viewTransition));
+      addEventListener('pagereveal', (e) => mark(idOf(location.pathname) ?? idOf((window as unknown as { navigation?: { activation?: { from?: { url?: string } } } }).navigation?.activation?.from?.url), (e as PageRevealEvent).viewTransition));
+    </script>
+  </body>
+</html>
+<style is:global>
+  .hero { position: relative; isolation: isolate; z-index: 5; }
+  .hero > .ground { border-radius: 0 0 var(--r-2xl) var(--r-2xl); --floor-h: 0%; z-index: -1; }
+  .hero.has-floor > .ground { --floor-h: 46%; }
+  .hero > .wrap { position: relative; }
+  .hero { --pot: var(--soft); }
+  .hero-text { display: grid; gap: var(--s-4); padding: 24px 0 56px; max-width: 48rem; }
+  .hero-text .lead, .lead { font-size: var(--t-l); line-height: 1.45; }
+  .no-js { width: fit-content; max-width: 46rem; margin-bottom: var(--s-3); padding: 12px 16px; border-radius: var(--r-s); background: var(--soft); }
+  @media (max-width: 640px) { .hero-text { padding: 8px 0 32px; } .lead { font-size: var(--t-m); } }
+</style>

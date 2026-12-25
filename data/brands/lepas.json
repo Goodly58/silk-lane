@@ -1,0 +1,120 @@
+{
+ "id": "lepas",
+ "name": "LEPAS",
+ "group": "Chery, a carmaker listed in Hong Kong and backed by the city of Wuhu. Lepas is its premium brand for export only",
+ "ownership": "mixed",
+ "founded": 2025,
+ "global_sales_2025": null,
+ "sales_2026_ytd": "Lepas does not publish its sales. Its parent, Chery Group, exported 1,936,365 vehicles from January to November 2026, 61.4% more than a year earlier.",
+ "countries": null,
+ "markets_note": "Not sold in China. It sells in Europe, Southeast Asia, Australia, the UAE and Kuwait, has more than 500 outlets, and wants to be in 45 countries by 2027.",
+ "financial_health": [
+  "2026-12: Chery sold 258,078 cars in November, up 0.9%: exports rose 32.9%, but sales in China fell 33.2%.",
+  "2026-11: Lepas plans six models for the Middle East within two years, and a parts warehouse in Jebel Ali will supply six Gulf countries.",
+  "2026-10: Chery made about 5.40 billion yuan in profit from July to September, up 16%, and holds 89.2 billion yuan in net cash.",
+  "2026-07: Lepas had more than 500 sales and service outlets worldwide.",
+  "2025-04: Lepas was launched for export only, with a target of 500,000 sales within three years."
+ ],
+ "exit_risk": 2,
+ "exit_risk_why": [
+  "Chery, its parent company, is profitable and holds 89 billion yuan in net cash.",
+  "Chery's exports grew by 61% from January to November 2026.",
+  "Al Ghurair, its dealer, is a large UAE group that also sells Exeed and Rely.",
+  "The brand only started in April 2025 and does not publish its sales.",
+  "Chery runs many brands that overlap with each other."
+ ],
+ "uae": {
+  "distributor": "Al Ghurair Mobility, the only official dealer, which also sells Exeed and Rely",
+  "since": "2026-10",
+  "showrooms": 2,
+  "service_centres": 1,
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "warranty_vehicle": {
+   "years": 7,
+   "km": 200000,
+   "text": "The car is covered for 7 years or 200,000 km.",
+   "headline": {
+    "years": 10,
+    "km": 1000000,
+    "covers": "the engine"
+   }
+  },
+  "warranty_battery": {
+   "years": 8,
+   "km": 160000,
+   "text": "The battery of the plug-in hybrid is covered for 8 years or 160,000 km."
+  },
+  "service_plan": "The first 100 customers get 3 years of free servicing. We found no standard service plan for later buyers.",
+  "roadside": "Roadside help is available day and night on 800 74335. The first 100 customers get it free for 7 years.",
+  "home_charger": null,
+  "offers": "The first 100 customers get one year of insurance, three years of servicing, seven years of roadside help and free window tint. We last saw this in November 2026, so ask whether any places are left.",
+  "ota_updates": "unknown",
+  "ota_note": null,
+  "carplay": "unknown",
+  "android_auto": "unknown",
+  "arabic_ui": "unknown",
+  "app": "The UAE brochure lists a phone app that shows the state of the car, helps you find it, runs the air conditioning and unlocks the doors.",
+  "website": "https://www.lepasuae.com"
+ },
+ "resale_evidence": [
+  "Sales only began in October 2026, so there are no used Lepas cars in the UAE yet.",
+  "YallaMotor estimated in 2026 that Chinese brands keep about 50% to 55% of their price after three years.",
+  "Sources differ on the launch price: two say AED 123,000 and one says AED 150,000, and the official website shows none."
+ ],
+ "reliability_evidence": [
+  "2026-11: The L8 plug-in hybrid, the L6 and the L4 all got five stars in the European crash test.",
+  "2026-11: The L8 scored 87% for protection in a crash, mostly based on tests of the L6, and chest protection was rated only as marginal.",
+  "The plug-in hybrid system is the same as in the Jaecoo J7 and the Omoda O7.",
+  "Lepas says it tested the L8 plug-in hybrid over 10,000 km in Gulf heat.",
+  "We found no Lepas recall in a limited search, and the brand is too new for owner reports."
+ ],
+ "pros": [
+  "7-year or 200,000 km warranty on the car",
+  "10-year or 1 million km engine warranty",
+  "Five stars in the European crash test",
+  "Plug-in hybrid from about AED 123,000",
+  "Massaging and ventilated seats",
+  "Backed by Al Ghurair, a large UAE group"
+ ],
+ "cons": [
+  "Fast charging reaches only 40 kW",
+  "Only two showrooms",
+  "No prices on the official website",
+  "New brand without any used prices",
+  "Arabic menus and software updates not confirmed"
+ ],
+ "sources": [
+  "https://www.lepasuae.com/l8",
+  "https://www.lepasuae.com/services",
+  "https://www.lepasuae.com/offers",
+  "https://www.lepasuae.com/offers/l8-super-hybrid",
+  "https://www.lepasuae.com/contact",
+  "https://www.lepasuae.com/faqs",
+  "https://www.lepasuae.com/news/a-new-home-for-lepas-deira-showroom-now-open",
+  "https://www.lepasuae.com/brochures/lepas-l8-phev.pdf",
+  "https://www.dubicars.com/news/lepas-uae-prices-l4-l8.html",
+  "https://www.arabwheels.ae/blog/chery-lepas-l8-uae-launch-price-specs/",
+  "https://tbreak.com/lepas-uae-offer-first-100-customers/",
+  "https://www.globenewswire.com/news-release/2026/11/20/3407239/0/en/lepas-officially-enters-the-middle-east-with-elegance-unbound.html",
+  "https://www.globenewswire.com/news-release/2026/12/07/3416054/0/en/lepas-november-highlights-middle-east-debut-and-five-star-euro-ncap-ratings-for-all-three-models.html",
+  "https://www.globenewswire.com/news-release/2026/07/27/3333720/0/en/lepas-accelerates-global-expansion-with-strong-nev-product-offensive.html",
+  "https://carsauce.com/news/2027-lepas-l8-phev-five-star-euro-ncap-safety-rating",
+  "https://en.wikipedia.org/wiki/Lepas_(marque)",
+  "https://cnevpost.com/2026/12/02/chery-group-sales-nov-2026/",
+  "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103000538.pdf",
+  "https://www.yallamotor.com/news/how-do-chinese-cars-perform-in-resale-value-55049"
+ ],
+ "calib": {
+  "flagship": "lepas-l8",
+  "group_short": "Chery's premium brand, for export only",
+  "dealer_short": "Al Ghurair Mobility",
+  "resale": 4.0,
+  "resale_why": "The brand is new and there are no used cars yet, and Chery runs many brands that overlap with each other.",
+  "reliability": 5.5,
+  "reliability_why": "It has five European crash-test stars and shares its hybrid system with the Jaecoo J7, but it is too new to judge.",
+  "bottom_line": "Good for buyers who want a well-equipped plug-in hybrid from about AED 123,000 with a 7-year warranty. The main worry is that nobody knows yet what a used one will be worth."
+ }
+}

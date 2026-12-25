@@ -1,0 +1,97 @@
+{
+ "id": "yangwang",
+ "name": "Yangwang",
+ "group": "BYD, which launched Yangwang in 2023 as its most expensive brand",
+ "ownership": "private",
+ "founded": 2023,
+ "global_sales_2025": 4785,
+ "sales_2026_ytd": null,
+ "countries": null,
+ "markets_note": "Sold in China. The Middle East, starting with the UAE, is its first market abroad.",
+ "financial_health": [
+  "2026-11: The Altior, a large luxury sedan, was shown to the world for the first time in Abu Dhabi on 7 November.",
+  "2026-11: The U9 Xtreme reached a record speed of 503 km/h on the E11 motorway in Abu Dhabi.",
+  "2026-03: Its parent company BYD made about 32.6 billion yuan in net profit in 2025.",
+  "2025: Yangwang sold about 4,800 cars in China, down from about 7,500 in 2024.",
+  "2025-11: BYD said that sales of Yangwang outside China would start in the Middle East in early 2026.",
+  "2025-10: Buyers in the UAE could start booking the U8 Arabian Edition."
+ ],
+ "exit_risk": 3,
+ "exit_risk_why": [
+  "It sells very few cars, and sales fell in 2025.",
+  "It probably loses money on so few cars.",
+  "It has strong backing from BYD.",
+  "It sells only one model in the UAE."
+ ],
+ "uae": {
+  "distributor": "Al-Futtaim Electric Mobility, which also sells BYD here",
+  "since": "2025-10",
+  "showrooms": 3,
+  "service_centres": 1,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "warranty_vehicle": {
+   "years": 6,
+   "km": 150000,
+   "text": "The car is covered for 6 years or 150,000 km, according to the specification sheet of the U8 Arabian Edition."
+  },
+  "warranty_battery": {
+   "years": 8,
+   "km": null,
+   "text": "The battery is covered for 8 years with no km limit.",
+   "unlimited": true
+  },
+  "service_plan": null,
+  "roadside": null,
+  "home_charger": "The U8 comes with an 11 kW home charging box and an adapter for running appliances from the car.",
+  "offers": null,
+  "ota_updates": "yes",
+  "ota_note": "The UAE specification sheet of the U8 lists these updates.",
+  "carplay": "unknown",
+  "android_auto": "unknown",
+  "arabic_ui": "yes",
+  "app": "The phone app can control the car from a distance.",
+  "website": "https://www.yangwanguae.ae/en/"
+ },
+ "resale_evidence": [
+  "2026-10: Only one used U8 was advertised on Dubizzle, so there are no real used prices to go by.",
+  "The U8 costs about AED 660,000 new, so we expect few buyers for a used one and a slow sale."
+ ],
+ "reliability_evidence": [
+  "We found no recall of the U8 in the UAE.",
+  "It has no independent crash-test result.",
+  "The technology is complex, with four motors, a special suspension and a mode that lets the car float in water."
+ ],
+ "pros": [
+  "1,180 hp, and 100 km/h in 3.6 seconds",
+  "Locking differentials and 1 m of wading depth",
+  "8-year battery cover without a km limit",
+  "Lavish cabin with a fridge"
+ ],
+ "cons": [
+  "Costs AED 659,900",
+  "Only one model in the UAE",
+  "Very few sold worldwide",
+  "Few buyers for a used one"
+ ],
+ "sources": [
+  "https://www.yangwanguae.ae/en/",
+  "https://www.yangwanguae.ae/en/locations/",
+  "https://dam.alfuttaim.com/wps/wcm/connect/072a0064-ea96-40d7-960d-9cb5602d8391/YW-specsheet-v5_compressed.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-072a0064-ea96-40d7-960d-9cb5602d8391-pXVPjhz",
+  "https://www.cars24.ae/news/en/car-news/yangwang-u8-arabian-edition-launched-in-the-uae-at-aed-650900-see-details",
+  "https://cnevpost.com/2025/11/05/byd-to-launch-yangwang-middle-east-2026/",
+  "https://cnevpost.com/2026/01/03/byd-dec-2025-sales-breakdown/"
+ ],
+ "calib": {
+  "flagship": "yangwang-u8",
+  "group_short": "BYD's most expensive brand",
+  "dealer_short": "Al-Futtaim Electric Mobility",
+  "resale": 2.5,
+  "resale_why": "We found only one used U8 for sale in the UAE, and few people look for a car that costs AED 660,000.",
+  "reliability": 5.0,
+  "reliability_why": "The technology with four motors is very complex, and we found no recalls and no owner reports to judge it by.",
+  "bottom_line": "For buyers who want a very powerful showpiece that can even float. The main worry is selling it later, because few people look for a used one."
+ }
+}

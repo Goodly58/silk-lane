@@ -1,0 +1,179 @@
+{
+ "id": "icaur-v27",
+ "brand": "icaur",
+ "name": "iCAUR V27 REEV",
+ "url": "https://icaurdubai.ae/en/product/v27/",
+ "body": "SUV",
+ "size": "Large",
+ "powertrain": "EREV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-02",
+ "price_aed": {
+  "from": 139999,
+  "to": 169999,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://icaurdubai.ae/en/financing-calculator/",
+  "note": "These are the cash prices of the Dubai dealer, with VAT included."
+ },
+ "trims": [
+  "Classic",
+  "Premium",
+  "Flagship"
+ ],
+ "battery_kwh": [
+  20.47
+ ],
+ "range_km": {
+  "value": 95,
+  "cycle": "NEDC"
+ },
+ "ev_range_km": 95,
+ "ev_cycle": "NEDC",
+ "total_range_km": 991,
+ "fuel_tank_l": 60,
+ "fuel_l100": 6.5,
+ "dc_kw": 40,
+ "v800": null,
+ "ac_kw": 6.6,
+ "power_hp": 248,
+ "torque_nm": 300,
+ "accel_0_100": 8.5,
+ "drive": "RWD",
+ "dims": {
+  "l": 5045,
+  "w": 1976,
+  "h": 1894,
+  "wb": 2900
+ },
+ "boot_l": 715,
+ "frunk_l": null,
+ "ground_mm": 224,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": null,
+  "pano_roof": false,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "8 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "Fast charging speed and the power supply for appliances come from the Saudi specification for the same two batteries.",
+ "sources": [
+  "https://icaurdubai.ae/en/product/v27/",
+  "https://icaurdubai.ae/wp-content/uploads/2026/11/V27-Brochure.pdf",
+  "https://icaurdubai.ae/en/financing-calculator/",
+  "https://www.icauruae.com/model/icaur-v27/",
+  "https://icaurdubai.ae/en/blog/buying-guides/everything-you-need-to-know-about-the-icaur-v27-reev-in-dubai/",
+  "https://www.icaurglobal.com/global/newsDetail/159/",
+  "https://www.dubicars.com/new-cars/icaur/v27",
+  "https://www.asianmotors.com.sa/iCAURV27REEV.html"
+ ],
+ "variants": [
+  {
+   "name": "Classic",
+   "price": 139999,
+   "vat_incl": true,
+   "price_source": "https://icaurdubai.ae/en/financing-calculator/",
+   "f": {},
+   "adds": [],
+   "note": "It has one motor, six airbags, 19-inch wheels, lane centring and blind-spot monitoring. Its summer electric range is about 65 km."
+  },
+  {
+   "name": "Premium",
+   "price": 159999,
+   "vat_incl": true,
+   "price_source": "https://icaurdubai.ae/en/financing-calculator/",
+   "drive": "AWD",
+   "accel_0_100": 5.9,
+   "power_hp": 449,
+   "torque_nm": 505,
+   "battery_kwh": 34.31,
+   "ev_range_km": 150,
+   "range_km": {
+    "value": 150,
+    "cycle": "NEDC"
+   },
+   "total_range_km": 995,
+   "tow_kg": 1600,
+   "fuel_l100": 6.9,
+   "f": {
+    "awd": true,
+    "vent_seats": true,
+    "pano_roof": true,
+    "audio": "15 speakers"
+   },
+   "adds": [
+    "Four-wheel drive and 449 hp",
+    "Larger battery with more electric range",
+    "Cooled seats",
+    "Glass roof in two sections"
+   ],
+   "note": "It can tow up to 1,600 kg with a braked trailer and 750 kg without trailer brakes.",
+   "dc_kw": 60
+  },
+  {
+   "name": "Flagship",
+   "price": 169999,
+   "vat_incl": true,
+   "price_source": "https://icaurdubai.ae/en/financing-calculator/",
+   "drive": "AWD",
+   "accel_0_100": 5.9,
+   "power_hp": 449,
+   "torque_nm": 505,
+   "battery_kwh": 34.31,
+   "ev_range_km": 150,
+   "range_km": {
+    "value": 150,
+    "cycle": "NEDC"
+   },
+   "total_range_km": 995,
+   "tow_kg": 1600,
+   "fuel_l100": 6.9,
+   "f": {
+    "awd": true,
+    "vent_seats": true,
+    "pano_roof": true,
+    "audio": "15 speakers"
+   },
+   "adds": [
+    "Automatic parking",
+    "Driver attention monitoring",
+    "Soft-closing powered tailgate",
+    "Full-size 21-inch spare wheel"
+   ],
+   "dc_kw": 60
+  }
+ ],
+ "summary": "A big five-seat SUV with a 715 litre boot, for families who can charge at home for daily trips. The Premium has four-wheel drive, 449 hp and about 100 km of summer electric range. The Exeed ET costs AED 10,000 less than the Premium and has a crash test, while we found none for this car.",
+ "good": [
+  "Boot of 715 litres, larger than average",
+  "Surround camera on every trim",
+  "Six airbags and blind-spot monitoring as standard",
+  "Battery covered for 8 years or 200,000 km",
+  "Five service centres in the UAE"
+ ],
+ "bad": [
+  "No crash test found",
+  "No cooled seats on the Classic",
+  "Four-wheel drive only from AED 159,999",
+  "Only five seats despite its size",
+  "Little resale evidence for this new brand"
+ ]
+}

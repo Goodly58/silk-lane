@@ -1,0 +1,116 @@
+{
+ "id": "dongfeng-shine-max",
+ "brand": "dongfeng",
+ "name": "Dongfeng Shine Max",
+ "url": "https://dongfeng-uae.com/shine-max/",
+ "body": "Sedan",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-10",
+ "price_aed": {
+  "from": 74900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://carswitch.com/uae/new-cars/dongfeng/shine-max",
+  "note": "The price comes from a listing site, and another site quotes a different trim."
+ },
+ "trims": [
+  "E2"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 52,
+ "fuel_l100": 6.2,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 188,
+ "torque_nm": 300,
+ "accel_0_100": 10,
+ "drive": "FWD",
+ "dims": {
+  "l": 4797,
+  "w": 1870,
+  "h": 1475,
+  "wb": 2770
+ },
+ "boot_l": 455,
+ "frunk_l": null,
+ "ground_mm": 150,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The dealer still lists this car but leaves it out of its current offers, so ask about stock. The boot size and height off the ground come from a listing site.",
+ "sources": [
+  "https://dongfeng-uae.com/shine-max/",
+  "https://dongfeng-uae.com/wp-content/uploads/2026/04/SHINE-MAX-E2.pdf",
+  "https://dongfeng-uae.com/models/",
+  "https://dongfeng-uae.com/offers/",
+  "https://www.drivearabia.com/news/2024/10/31/dongfeng-motor-debuts-in-uae-with-first-dubai-showroom/",
+  "https://imagecdnsa.zigwheels.ae/brochures/123/2056/dongfeng-shine-max-985871.pdf",
+  "https://carswitch.com/uae/new-cars/dongfeng/shine-max",
+  "https://www.dubicars.com/new-cars/dongfeng/shine-max/specifications"
+ ],
+ "variants": [
+  {
+   "name": "E2",
+   "price": 74900,
+   "vat_incl": null,
+   "price_source": "https://carswitch.com/uae/new-cars/dongfeng/shine-max",
+   "f": {},
+   "adds": [],
+   "note": "An older sheet also shows an E1 and an E3. The massaging driver's seat is not part of the E2."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://imagecdnsa.zigwheels.ae/brochures/123/2056/dongfeng-shine-max-985871.pdf",
+   "note": "The source does not say which test this figure comes from."
+  }
+ },
+ "summary": "A mid-size petrol sedan for buyers who want extras like a panoramic roof without a high price. It costs AED 74,900, far below the average sedan, and has a 360 degree camera. Compare the JAC J7 at AED 69,400, which has a bigger boot and a stronger brand here.",
+ "good": [
+  "Far cheaper than the average sedan",
+  "Panoramic roof and 360 degree camera",
+  "About 710 km on a tank",
+  "Electric driver's seat",
+  "Curtain airbags"
+ ],
+ "bad": [
+  "No crash test found",
+  "Likely to lose value fast",
+  "No blind spot warning on this trim",
+  "188 hp, below the sedan average",
+  "Only two service centres in the UAE"
+ ]
+}

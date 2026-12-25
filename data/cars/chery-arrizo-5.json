@@ -1,0 +1,129 @@
+{
+ "id": "chery-arrizo-5",
+ "brand": "chery",
+ "name": "Chery Arrizo 5",
+ "url": "https://www.cheryuae.com/en/models/arrizo-5",
+ "body": "Sedan",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2016-12",
+ "price_aed": {
+  "from": 57900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.cheryuae.com/en/models/arrizo-5",
+  "note": "This is the dealer's list price, and it does not say whether VAT is included."
+ },
+ "trims": [
+  "1.5 Comfort"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 48,
+ "fuel_l100": 7.0,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 117,
+ "torque_nm": 148,
+ "accel_0_100": 11.5,
+ "drive": "FWD",
+ "dims": {
+  "l": 4572,
+  "w": 1825,
+  "h": 1482,
+  "wb": 2670
+ },
+ "boot_l": 430,
+ "frunk_l": 0,
+ "ground_mm": 117,
+ "tow_kg": null,
+ "ncap": {
+  "body": null,
+  "stars": null,
+  "year": null,
+  "note": "Not counted: C-NCAP 5★ 2016 exists, but a 2016 test of the original Chinese manual; the UAE CVT facelift is untested."
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "4 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The tank and boot sizes come from a listing site, so the distance on a tank is a guide.",
+ "sources": [
+  "https://www.cheryuae.com/en/models/arrizo-5",
+  "https://hotwheels-chery.awrdigital.io/content/Arrizo_5_Brochure_9faf8dbd15/Arrizo_5_Brochure_9faf8dbd15.pdf",
+  "https://www.autohome.com.cn/news/201612/897267.html",
+  "https://www.dubicars.com/new-cars/chery/arrizo5",
+  "https://motorclash.com/cars/chery-arrizo-5/",
+  "https://www.drivearabia.com/carprices/uae/chery/chery-arrizo-5/2026/",
+  "https://www.bitauto.com/en-ae/chery/arrizo-5/config/",
+  "https://www.khaleejtimes.com/business/al-habtoor-chery-launch-arrizo5-in-uae"
+ ],
+ "variants": [
+  {
+   "name": "1.5 Comfort",
+   "price": 57900,
+   "vat_incl": null,
+   "price_source": "https://www.cheryuae.com/en/models/arrizo-5",
+   "f": {},
+   "adds": [],
+   "note": "The only trim has an automatic gearbox, 16-inch alloy wheels, tyre pressure monitoring and rear parking sensors."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/chery/chery-arrizo-5/2026/",
+   "note": "The source does not say which test this figure comes from."
+  },
+  "ground_mm": {
+   "url": "https://www.bitauto.com/en-ae/chery/arrizo-5/config/",
+   "note": "This was measured on the Chinese car when fully loaded, so it looks lower than most quoted figures."
+  },
+  "uae_launch": {
+   "url": "https://www.khaleejtimes.com/business/al-habtoor-chery-launch-arrizo5-in-uae",
+   "note": "The car left with the previous dealer and came back under AW Rostamani in August or September 2025."
+  }
+ },
+ "summary": "A basic petrol sedan for buyers who want a new car for as little money as possible. It costs AED 57,900 and comes from a dealer with three service centres. It has 117 hp and front airbags only, while the MG 5 Deluxe costs AED 100 more with curtain airbags and a 360 degree camera.",
+ "good": [
+  "One of the cheapest new sedans here",
+  "Dealer has three service centres",
+  "Apple CarPlay and Android Auto",
+  "Screens and menus in Arabic",
+  "Cruise control and reversing camera"
+ ],
+ "bad": [
+  "Front airbags only",
+  "No crash test found",
+  "Slow, 0 to 100 km/h in 11.5 seconds",
+  "Boot of 430 litres, below average for a sedan",
+  "Seats adjust by hand"
+ ]
+}

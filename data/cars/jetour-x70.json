@@ -1,0 +1,124 @@
+{
+ "id": "jetour-x70",
+ "brand": "jetour",
+ "name": "Jetour X70 FL",
+ "url": "https://www.jetouruae.com/en/new-models/jetour-x70-fl/",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5,
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": null,
+ "price_aed": {
+  "from": 79000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/jetour/jetour-x70/2026/",
+  "note": "DriveArabia lists it at AED 79,000 to AED 84,000 and does not say whether VAT is included."
+ },
+ "trims": [
+  "Luxury"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 57,
+ "fuel_l100": 7.4,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 154,
+ "torque_nm": 230,
+ "accel_0_100": 11.0,
+ "drive": "FWD",
+ "dims": {
+  "l": 4743,
+  "w": 1900,
+  "h": 1720,
+  "wb": 2720
+ },
+ "boot_l": 563,
+ "frunk_l": 0,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "8 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "It can have five seats or seven, so check which one you are being quoted for. Jetour's six-year warranty is confirmed only for some T1 and T2 cars, so ask for this car's cover in writing.",
+ "sources": [
+  "https://www.jetouruae.com/en/new-models/jetour-x70-fl/",
+  "https://www.jetouruae.com/static/pdfs/x70-updated-eng.pdf",
+  "https://www.drivearabia.com/carprices/uae/jetour/jetour-x70/2026/",
+  "https://asset.jetourqatar.com/brands/cmnfyj7yy0000hikhv1uf9atg/vehicles/2026/09/7a49c125-a336-414e-831f-3aa8373e758f-X70_Product_Brochure___QATAR.pdf"
+ ],
+ "variants": [
+  {
+   "name": "Luxury",
+   "price": 79000,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/jetour/jetour-x70/2026/",
+   "note": "This is the only trim sold in the UAE. It has 20-inch wheels and a 10.2-inch screen.",
+   "adds": []
+  }
+ ],
+ "added": "2026-12",
+ "refs": {
+  "boot_l": {
+   "url": "https://asset.jetourqatar.com/brands/cmnfyj7yy0000hikhv1uf9atg/vehicles/2026/09/7a49c125-a336-414e-831f-3aa8373e758f-X70_Product_Brochure___QATAR.pdf",
+   "note": "This is the space behind the second row, measured up to the roof, from Jetour's Qatar brochure for the same car. We found no figure with the third row in use."
+  },
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/jetour/jetour-x70/2026/",
+   "note": "The figure is from DriveArabia, which does not say which test it comes from. Jetour in Saudi Arabia claims slightly lower use."
+  }
+ },
+ "summary": "A low-cost petrol SUV for families who want up to seven seats and are in no hurry. At AED 79,000 it costs far less than most SUVs, and Jetour has seven service centres here. Accept that we found no crash test, and that automatic emergency braking and curtain airbags are not listed.",
+ "good": [
+  "Up to seven seats from AED 79,000",
+  "Seven service centres in the UAE",
+  "Panoramic roof and 360 degree camera included",
+  "Wireless Apple CarPlay and Android Auto",
+  "Powered tailgate"
+ ],
+ "bad": [
+  "No crash test found",
+  "No automatic emergency braking or lane assist listed",
+  "Only front and front-side airbags listed",
+  "Slow, about 11 seconds to 100 km/h",
+  "Older design that dates from 2018"
+ ],
+ "brand_uae": {
+  "ota_updates": "unknown"
+ },
+ "warranty": {
+  "years": null,
+  "km": null,
+  "text": "Not published, apart from 10 years or 1 million km on the engine. Ask the dealer in writing"
+ }
+}

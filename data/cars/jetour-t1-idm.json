@@ -1,0 +1,141 @@
+{
+ "id": "jetour-t1-idm",
+ "brand": "jetour",
+ "name": "Jetour T1 i-DM",
+ "url": "https://www.jetouruae.com/en/new-models/jetour-t1-idm/",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "PHEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": null,
+ "price_aed": {
+  "from": 129000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.jetouruae.com/en/new-models/jetour-t1-idm/",
+  "note": "Jetour publishes no price, and UAE sites quote anything from AED 129,000 to AED 144,000, so get a written quote with VAT."
+ },
+ "trims": [
+  "i-DM (single trim)"
+ ],
+ "battery_kwh": [
+  26.7
+ ],
+ "range_km": {
+  "value": 117,
+  "cycle": "WLTC"
+ },
+ "ev_range_km": 117,
+ "total_range_km": 1000,
+ "fuel_tank_l": 70,
+ "fuel_l100": 5.2,
+ "dc_kw": "~27",
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 335,
+ "torque_nm": 530,
+ "accel_0_100": 8.6,
+ "drive": "FWD",
+ "dims": {
+  "l": 4705,
+  "w": 1967,
+  "h": 1843,
+  "wb": 2800
+ },
+ "boot_l": 574,
+ "frunk_l": 0,
+ "ground_mm": 160,
+ "tow_kg": null,
+ "ncap": {
+  "body": "ASEAN NCAP",
+  "stars": 5,
+  "year": 2026,
+  "note": "T1 2.0T petrol tested (87.66 pts); i-DM not separately rated",
+  "tested": "The petrol T1 was tested, not this plug-in hybrid.",
+  "other": true
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": null,
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "Our 5.2 litres per 100 km with an empty battery comes from Russia and is probably optimistic. Other sources say 6.0 to 6.6. The five-star crash test is a regional one, easier than Euro NCAP.",
+ "sources": [
+  "https://www.jetouruae.com/en/new-models/jetour-t1-idm/",
+  "https://www.drivearabia.com/carprices/uae/jetour/jetour-t1/2027/",
+  "https://carswitch.com/uae/new-cars/jetour/t1",
+  "https://www.zigwheels.ae/new-cars/jetour/t1-i-dm",
+  "http://www.aseancap.org/x/result.php?slug=jetour-t1",
+  "https://jetour-ru.com/models/t1-hybrid",
+  "https://www.jetouruae.com/static/pdfs/t1-i-dm-updated-eng.pdf"
+ ],
+ "variants": [
+  {
+   "name": "Standard",
+   "price": 129000,
+   "price_source": "https://www.drivearabia.com/carprices/uae/jetour/jetour-t1/2027/",
+   "f": {
+    "carplay": "wireless",
+    "aa": "wireless",
+    "hud": false,
+    "massage": false,
+    "v2l": true,
+    "fridge": false,
+    "pano_roof": true,
+    "cam360": true,
+    "audio": "9 speakers",
+    "offroad_modes": true
+   },
+   "note": "This is the only UAE trim. It has wireless Apple CarPlay and Android Auto, a 360 degree camera and memory for the driver's seat.",
+   "adds": []
+  }
+ ],
+ "refs": {
+  "accel_0_100": {
+   "url": "https://jetour-ru.com/models/t1-hybrid",
+   "note": "This comes from Jetour's Russian site, for the same car and battery."
+  },
+  "fuel_l100": {
+   "url": "https://jetour-ru.com/models/t1-hybrid",
+   "note": "This is with an empty battery and probably optimistic, as other sources say 6.0 to 6.6."
+  },
+  "f.hud": {
+   "url": "https://www.jetouruae.com/static/pdfs/t1-i-dm-updated-eng.pdf",
+   "note": "The full UAE equipment table does not list one."
+  }
+ },
+ "summary": "A plug-in hybrid family SUV for daily trips on electricity and long trips on petrol. It covers about 90 km on battery in summer, against about 70 km for the Omoda O7 SHS and LEPAS L8. It drives only the front wheels and sits low at 160 mm, so the rugged looks do not mean desert ability.",
+ "good": [
+  "About 90 km on battery in summer",
+  "Boot of 574 litres, larger than average",
+  "Panoramic roof and cooled front seats included",
+  "Can power appliances from its battery",
+  "6-year warranty with no km limit"
+ ],
+ "bad": [
+  "No four-wheel drive despite the rugged looks",
+  "Only 160 mm of ground clearance",
+  "Crash test was done on the petrol T1",
+  "Fast charging is slow, 30 minutes from 30% to 80%",
+  "Some owners report screen faults and parts delays"
+ ]
+}

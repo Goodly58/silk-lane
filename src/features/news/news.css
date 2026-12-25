@@ -1,0 +1,91 @@
+/* What's new: the latest cars as one painted strip, then what is coming, then everything that changed. */
+.n-strip { display: flex; overflow-x: auto; margin-top: var(--s-6); border-radius: var(--r-xl); scroll-snap-type: x proximity; scrollbar-width: thin; scrollbar-color: var(--fill) transparent; }
+.n-new { position: relative; flex: 1 0 252px; display: grid; grid-template-rows: auto 176px auto; align-content: start; padding: 24px 26px 26px; background: var(--ground); isolation: isolate; scroll-snap-align: start; }
+.n-new time { font-weight: 600; }
+.n-new .n-stand { position: relative; margin: 0 -14px; }
+.n-new .car { --fit: 104%; --stand: 12%; transition: translate 0.4s var(--ease); }
+.n-new:hover .car { translate: -50% -6px; }
+.n-new .framed { border-radius: var(--r-m); inset: 14px 14px 8px; }
+.n-new h3 { font-size: 1.375rem; }
+.n-new h3 a { text-decoration: none; }
+.n-new h3 a::before { content: ''; position: absolute; inset: 0; }
+.n-new h3 a:focus-visible { outline: 0; }
+.n-new:has(a:focus-visible) { outline: 3px solid var(--accent); outline-offset: -5px; }
+.n-new:hover h3 a { text-decoration: underline; text-decoration-thickness: 2px; }
+.n-new p { margin-top: 4px; }
+
+.n-soon { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.n-soon > li { position: relative; isolation: isolate; display: grid; align-content: start; gap: 8px; min-height: 236px; padding: 28px 47% 28px 32px; border-radius: var(--r-xl); background: var(--ground); }
+.n-soon > li::after { content: ''; position: absolute; inset: 0; z-index: -2; border-radius: inherit; background: radial-gradient(58% 46% at 80% 104%, var(--floor) 99%, transparent); }
+.n-soon time { font-weight: 600; }
+.n-soon h3 { font-size: 1.375rem; }
+.n-soon h3 a { text-decoration: none; }
+.n-soon h3 a::before { content: ''; position: absolute; inset: 0; z-index: 1; border-radius: var(--r-xl); }
+.n-soon li:hover h3 a { text-decoration: underline; text-decoration-thickness: 2px; }
+.n-soon .n-stand { position: absolute; right: 14px; bottom: 0; width: 44%; height: 100%; z-index: -1; }
+.n-soon .car { --fit: 104%; --stand: 30px; }
+.n-soon .framed { inset: 24px 6px 24px 24px; border-radius: var(--r-m); }
+.n-soon .plain-note { padding-right: 32px; }
+.n-soon .plain-note::after { display: none; }
+.n-waiting { margin-top: var(--s-5); }
+.n-waiting a { white-space: nowrap; font-weight: 600; }
+
+.n-since { font-size: var(--t-l); }
+.n-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 8px; }
+.n-chips button { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 18px; border: 0; border-radius: var(--r-m); background: var(--soft); font-weight: 600; transition: background 0.2s; }
+.n-chips button:hover { background: var(--line); }
+.n-chips button span { font-weight: 400; opacity: 0.8; }
+.n-chips button[aria-pressed='true'] { background: var(--accent); color: var(--on-accent); }
+.n-month { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 0 40px; margin-top: var(--s-6); }
+.n-month > h3 { position: sticky; top: 20px; align-self: start; padding-top: 20px; font-size: var(--t-xl); }
+.n-line { position: relative; display: grid; grid-template-columns: 168px minmax(0, 1fr); gap: 28px; align-items: center; padding: 18px 0; border-top: 1px solid var(--line); }
+.n-pic { position: relative; display: grid; place-items: center; height: 108px; border-radius: var(--r-m); isolation: isolate; color: var(--ink-2); }
+.n-pic .ground, .n-pic .framed { border-radius: inherit; }
+.n-pic .ground { z-index: -1; }
+.n-pic .car { --fit: 92%; --stand: 12%; transition: translate 0.35s var(--ease); }
+.n-line:hover .car { translate: -50% -4px; }
+.n-pic > svg { width: 40px; height: 40px; }
+.n-line h4 { font-size: 1.375rem; margin-top: 6px; }
+.n-line h4 a { text-decoration: none; }
+.n-line h4 a::before { content: ''; position: absolute; inset: 0; border-radius: var(--r-s); }
+.n-line:hover h4 a { text-decoration: underline; text-decoration-thickness: 2px; }
+.n-line h4 + p { margin-top: 4px; max-width: 44rem; }
+.n-kind { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; font-size: var(--t-s); font-weight: 600; }
+.n-kind time { font-weight: 400; color: var(--ink-2); }
+.n-kind b { padding: 3px 10px; border-radius: 9px; background: var(--accent); color: var(--on-accent); font-weight: 600; }
+.n-kind b.own { background: var(--ground); color: var(--ink); }
+
+.n-all { columns: 3; column-gap: 48px; margin-top: 20px; }
+.n-all li { break-inside: avoid; padding-bottom: 22px; }
+.n-all h3 { font-size: 1.125rem; margin-bottom: 6px; }
+.n-all a { display: block; padding: 5px 0; text-decoration: none; }
+.n-all a:hover { text-decoration: underline; }
+.n-more summary { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-decoration: underline; text-underline-offset: 0.2em; list-style: none; }
+.n-more summary::-webkit-details-marker { display: none; }
+
+@media (max-width: 1023px) {
+  .n-month { grid-template-columns: minmax(0, 1fr); }
+  .n-month > h3 { position: static; padding: 0 0 14px; }
+  .n-all { columns: 2; }
+}
+@media (max-width: 760px) {
+  .n-soon { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .n-soon .plain-note { min-height: 0; }
+}
+@media (max-width: 640px) {
+  .n-strip { margin-inline: calc(var(--gutter) * -1); border-radius: 0; }
+  .n-new { flex-basis: 232px; padding: 20px 20px 24px; grid-template-rows: auto 156px auto; }
+  .n-soon > li { padding: 22px 22px 180px; min-height: 0; border-radius: var(--r-l); }
+  .n-soon > li::after { background: radial-gradient(90% 76px at 60% 104%, var(--floor) 99%, transparent); }
+  .n-soon .n-stand { width: 230px; height: 150px; }
+  .n-soon .car { --stand: 22px; --fit: 100%; }
+  .n-soon .framed { inset: 8px 8px 16px; }
+  .n-soon .plain-note { padding: 22px; }
+  .n-soon h3 { font-size: 1.1875rem; }
+  .n-chips { flex-wrap: nowrap; overflow-x: auto; margin-inline: calc(var(--gutter) * -1); padding-inline: var(--gutter); scrollbar-width: none; }
+  .n-chips button { flex: none; white-space: nowrap; }
+  .n-line { grid-template-columns: 104px minmax(0, 1fr); gap: 16px; align-items: start; }
+  .n-pic { height: 76px; }
+  .n-line h4 { font-size: 1.1875rem; }
+  .n-all { columns: 2; column-gap: 20px; }
+}

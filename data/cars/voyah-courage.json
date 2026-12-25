@@ -1,0 +1,103 @@
+{
+ "id": "voyah-courage",
+ "brand": "voyah",
+ "name": "Voyah Courage",
+ "url": null,
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "announced",
+ "uae_launch": null,
+ "price_aed": {
+  "from": null,
+  "to": null,
+  "as_of": null,
+  "vat_incl": null,
+  "source": null,
+  "note": "There is no UAE price, but in the Netherlands it costs EUR 44,990 with rear-wheel drive and EUR 49,990 with four-wheel drive."
+ },
+ "trims": [],
+ "battery_kwh": [
+  80
+ ],
+ "range_km": {
+  "value": 476,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 200,
+ "v800": false,
+ "ac_kw": 11,
+ "power_hp": 429,
+ "torque_nm": 620,
+ "accel_0_100": 4.9,
+ "drive": "RWD/AWD",
+ "dims": {
+  "l": 4725,
+  "w": 1900,
+  "h": 1653,
+  "wb": 2900
+ },
+ "boot_l": 527,
+ "frunk_l": 0,
+ "ground_mm": null,
+ "tow_kg": 1700,
+ "ncap": {
+  "body": "Euro NCAP",
+  "stars": 5,
+  "year": 2025,
+  "note": "AOP 90%, COP 88%, VRU 76%, SA 87%; Flagship LHD tested, all variants"
+ },
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": null,
+  "massage": null,
+  "vent_seats": null,
+  "air_susp": null,
+  "lidar": null,
+  "noa": null,
+  "v2l": true,
+  "fridge": null,
+  "pano_roof": null,
+  "cam360": null,
+  "rear_screen": null,
+  "heat_pump": true,
+  "audio": null,
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": null
+ },
+ "note": "It was shown at Voyah's UAE launch in May 2025 as a car for later. All figures are for the European car with four-wheel drive, and Europe also has a rear-wheel-drive one with 288 hp.",
+ "sources": [
+  "https://www.drivearabia.com/news/2025/05/20/voyah-enters-uae-market-with-two-new-ev-models/",
+  "https://www.yallamotor.com/en/news/voyah-launches-luxury-electric-vehicles-in-the-uae-53588",
+  "https://ev-database.org/car/3136/Voyah-Courage-80-kWh-RWD",
+  "https://ev-database.org/car/3137/Voyah-Courage-80-kWh-AWD",
+  "https://newmobility.news/2025/06/23/another-chinese-ev-voyah-courage-comes-to-belgium/",
+  "https://cdn.euroncap.com/media/87549/euroncap-2025-voyah-courage-datasheet.pdf",
+  "https://evkx.net/models/voyah/courage/courage_awd/specifications/",
+  "https://evkx.net/models/voyah/courage/courage_awd/"
+ ],
+ "refs": {},
+ "summary": "A quick electric family SUV that was shown in the UAE but is not on sale here yet. The European car has five Euro NCAP stars and reaches 100 km/h in 4.9 seconds. The UAE price, date and equipment are not known, and the Zeekr 7X already goes further in summer.",
+ "good": [
+  "Five stars from Euro NCAP in 2025",
+  "Fast charging at up to 200 kW",
+  "Reaches 100 km/h in 4.9 seconds",
+  "Cooled seats, head-up display and panoramic roof in Europe",
+  "Can tow up to 1,700 kg in Europe"
+ ],
+ "bad": [
+  "No UAE price or launch date",
+  "About 380 km in summer, less than close rivals",
+  "UAE equipment not announced",
+  "No storage space under the bonnet"
+ ]
+}

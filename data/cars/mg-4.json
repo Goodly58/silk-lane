@@ -1,0 +1,276 @@
+{
+ "id": "mg-4",
+ "brand": "mg",
+ "name": "MG4 EV",
+ "url": "https://www.mg-uae.com/models/mg-4-ev/",
+ "body": "Hatch",
+ "size": "Compact",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2023-10",
+ "price_aed": {
+  "from": 102060,
+  "to": 137760,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.drivearabia.com/carprices/uae/mg/mg-4-ev/2026/",
+  "note": "These are DriveArabia's prices, and ZigWheels lists nearly the same ones rounded up."
+ },
+ "trims": [
+  "51 kWh Comfort",
+  "64 kWh Comfort",
+  "64 kWh Luxury",
+  "77 kWh Luxury",
+  "64 kWh XPower AWD"
+ ],
+ "battery_kwh": [
+  51,
+  64,
+  77
+ ],
+ "range_km": {
+  "value": 530,
+  "cycle": "UAE-claimed"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 144,
+ "v800": false,
+ "ac_kw": 6.6,
+ "power_hp": 429,
+ "torque_nm": 600,
+ "accel_0_100": 3.8,
+ "drive": "RWD/AWD",
+ "dims": {
+  "l": 4287,
+  "w": 1836,
+  "h": 1504,
+  "wb": 2705
+ },
+ "boot_l": 363,
+ "frunk_l": null,
+ "ground_mm": 150,
+ "tow_kg": null,
+ "ncap": {
+  "body": "Euro NCAP",
+  "stars": 5,
+  "year": 2022,
+  "note": "ANCAP 5-star 2022 too"
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": null,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": null,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": null,
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "Power, range and charging speeds come from cars sold abroad. MG's own Middle East site claims longer ranges without naming the test, so do not plan around them.",
+ "sources": [
+  "https://www.mg-uae.com/models/mg-4-ev/",
+  "https://www.drivearabia.com/carprices/uae/mg/mg-4-ev/2026/",
+  "https://en.wikipedia.org/wiki/MG4_EV",
+  "https://zigwheels.ae/car-news/mg-motor-reveals-the-2025-mg4-ev-in-the-uae-at-the-starting-price-of-aed-103000",
+  "https://www.zawya.com/en/press-release/companies-news/inter-emirates-motors-ushers-in-a-new-era-of-sustainable-mobility-carh4zrg",
+  "https://www.zigwheels.ae/car-feature-stories/2025-mg4-ev-first-impression",
+  "https://cdn.mgmotor.eu/images/model/brochure/MG-Brochure_web_new-EN.pdf",
+  "https://drive-ev.ae/cars/mg-4/"
+ ],
+ "variants": [
+  {
+   "name": "51 kWh Comfort",
+   "price": 102060,
+   "price_source": "https://www.drivearabia.com/carprices/uae/mg/mg-4-ev/2026/",
+   "battery_kwh": 51,
+   "range_km": {
+    "value": 350,
+    "cycle": "WLTP"
+   },
+   "dc_kw": 88,
+   "ac_kw": 7,
+   "power_hp": 168,
+   "torque_nm": 250,
+   "accel_0_100": 7.7,
+   "drive": "RWD",
+   "f": {
+    "cam360": false,
+    "awd": false
+   },
+   "note": "It covers about 280 km in a UAE summer, which suits city use more than trips between emirates. DriveArabia calls it front-wheel drive, but it is rear-wheel drive.",
+   "adds": []
+  },
+  {
+   "name": "64 kWh Comfort",
+   "price": 110710,
+   "price_source": "https://www.drivearabia.com/carprices/uae/mg/mg-4-ev/2026/",
+   "battery_kwh": 64,
+   "range_km": {
+    "value": 450,
+    "cycle": "WLTP"
+   },
+   "dc_kw": 140,
+   "power_hp": 201,
+   "torque_nm": 250,
+   "accel_0_100": 7.9,
+   "drive": "RWD",
+   "f": {
+    "cam360": false,
+    "awd": false
+   },
+   "adds": [
+    "Bigger 64 kWh battery",
+    "About 80 km more summer range",
+    "Faster charging, up to 140 kW",
+    "Stronger 201 hp motor"
+   ]
+  },
+  {
+   "name": "64 kWh Luxury",
+   "price": 119910,
+   "price_source": "https://www.drivearabia.com/carprices/uae/mg/mg-4-ev/2026/",
+   "battery_kwh": 64,
+   "range_km": {
+    "value": 435,
+    "cycle": "WLTP"
+   },
+   "dc_kw": 140,
+   "power_hp": 201,
+   "torque_nm": 250,
+   "accel_0_100": 7.9,
+   "drive": "RWD",
+   "f": {
+    "cam360": true,
+    "awd": false
+   },
+   "adds": [
+    "360 degree camera",
+    "Blind-spot warning",
+    "Warning of traffic crossing behind",
+    "Wireless phone charger",
+    "18-inch alloy wheels",
+    "Larger rear spoiler"
+   ],
+   "note": "Its range is slightly shorter than that of the cheaper 64 kWh Comfort.",
+   "boot_l": 350,
+   "ground_mm": 160
+  },
+  {
+   "name": "77 kWh Luxury",
+   "price": 131460,
+   "price_source": "https://www.drivearabia.com/carprices/uae/mg/mg-4-ev/2026/",
+   "battery_kwh": 77,
+   "range_km": {
+    "value": 520,
+    "cycle": "WLTP"
+   },
+   "dc_kw": 144,
+   "power_hp": 241,
+   "torque_nm": 350,
+   "accel_0_100": 6.5,
+   "drive": "RWD",
+   "f": {
+    "cam360": true,
+    "awd": false
+   },
+   "adds": [
+    "Bigger 77 kWh battery",
+    "About 68 km more summer range",
+    "Stronger 241 hp motor",
+    "Quicker, 6.5 seconds to 100 km/h"
+   ],
+   "note": "This has the longest range of the five, so choose it if you often drive between emirates.",
+   "ground_mm": 160
+  },
+  {
+   "name": "64 kWh XPower AWD",
+   "price": 137760,
+   "price_source": "https://www.drivearabia.com/carprices/uae/mg/mg-4-ev/2026/",
+   "battery_kwh": 64,
+   "range_km": {
+    "value": 385,
+    "cycle": "WLTP"
+   },
+   "dc_kw": 140,
+   "power_hp": 429,
+   "torque_nm": 600,
+   "accel_0_100": 3.8,
+   "drive": "AWD",
+   "f": {
+    "cam360": true,
+    "awd": true
+   },
+   "adds": [
+    "Four-wheel drive with two motors",
+    "429 hp and 3.8 seconds to 100 km/h",
+    "Launch control and track mode",
+    "Upgraded brakes and stiffer suspension",
+    "Alcantara trim"
+   ],
+   "note": "It goes back to the smaller battery, so it covers about 308 km in a UAE summer, over 100 km less than the 77 kWh Luxury.",
+   "ground_mm": 160
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://www.zawya.com/en/press-release/companies-news/inter-emirates-motors-ushers-in-a-new-era-of-sustainable-mobility-carh4zrg",
+   "note": "The car was unveiled in Dubai in October 2023, and the 2025 model followed in October 2024."
+  },
+  "boot_l": {
+   "url": "https://www.zigwheels.ae/car-feature-stories/2025-mg4-ev-first-impression",
+   "note": "MG in Europe gives 363 litres for most trims and 350 litres for the 64 kWh Luxury."
+  },
+  "ground_mm": {
+   "url": "https://cdn.mgmotor.eu/images/model/brochure/MG-Brochure_web_new-EN.pdf",
+   "note": "This is for the two Comfort trims when empty. The Luxury and XPower trims sit at 160 mm."
+  },
+  "ac_kw": {
+   "url": "https://drive-ev.ae/cars/mg-4/",
+   "note": "This is from a UAE guide, because the UAE brochure gives no home charging speed. Some European cars charge faster."
+  },
+  "f.carplay": {
+   "url": "https://www.mg-uae.com/models/mg-4-ev/"
+  },
+  "f.aa": {
+   "url": "https://www.mg-uae.com/models/mg-4-ev/"
+  },
+  "f.vent_seats": {
+   "url": "https://www.zigwheels.ae/car-feature-stories/2025-mg4-ev-first-impression",
+   "note": "The UAE brochure lists only heated front seats."
+  },
+  "price_vat": {
+   "url": "https://www.zigwheels.ae/car-feature-stories/2025-mg4-ev-first-impression"
+  }
+ },
+ "summary": "An electric hatchback for city drivers who can charge at home and want a safe, simple car. It has five Euro NCAP stars, and the 77 kWh trim covers about 416 km in a UAE summer. The catch is resale, because MG4 demonstration cars are advertised at 36% to 42% below new after 18 months.",
+ "good": [
+  "Five stars from Euro NCAP in 2022",
+  "Up to about 416 km in a UAE summer",
+  "Apple CarPlay and Android Auto on every trim",
+  "Battery covered for 8 years or 200,000 km",
+  "Five trims, one with four-wheel drive"
+ ],
+ "bad": [
+  "Loses value very fast",
+  "No cooled seats on any trim",
+  "Basic cabin",
+  "The dealer does not say if it gets updates",
+  "Cheapest trim covers only about 280 km in summer"
+ ]
+}

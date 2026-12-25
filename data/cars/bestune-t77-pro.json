@@ -1,0 +1,149 @@
+{
+ "id": "bestune-t77-pro",
+ "brand": "bestune",
+ "name": "Bestune T77 Pro",
+ "url": "https://bestuneae.com/t77/",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": null,
+ "price_aed": {
+  "from": 79500,
+  "to": 91000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://bestuneae.com/t77-financial-calculator/",
+  "note": "The prices do not say whether VAT is included, so ask for the full amount."
+ },
+ "trims": [
+  "1.5T Deluxe",
+  "1.5T Premium",
+  "1.5T Limousine"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 45,
+ "fuel_l100": 6.5,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 166,
+ "torque_nm": 258,
+ "accel_0_100": 9,
+ "drive": "FWD",
+ "dims": {
+  "l": 4525,
+  "w": 1845,
+  "h": 1615,
+  "wb": 2700
+ },
+ "boot_l": 342,
+ "frunk_l": 0,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The dealer advertises five safety stars, but we could not find the test behind the claim. Ask to see it.",
+ "sources": [
+  "https://bestuneae.com/t77/",
+  "https://bestuneae.com/wp-content/uploads/2025/02/T77-Flyer-AKA.pdf",
+  "https://bestuneae.com/t77-financial-calculator/",
+  "https://bestuneae.com/blo/why-besttune-t77-is-a-practical-car-in-uae/",
+  "https://bestuneae.com/",
+  "https://bestuneae.com/wp-content/uploads/2026/04/Copy-of-T77-1080-x-1080-ENG-1024x1024.png",
+  "https://www.driveninja.com/provider/al-khalid-auto-bestune/",
+  "https://www.drivearabia.com/carprices/uae/bestune/bestune-t77-pro/2026/",
+  "https://drivemeonline.com/bestune-t77-review-cut-for-the-urban-life/?rel=author",
+  "https://motorclash.com/cars/bestune-t77-pro/?market=AE",
+  "https://www.autotec.com.cn/ueditor/php/upload/file/20250416/1744771636797226.pdf"
+ ],
+ "variants": [
+  {
+   "name": "1.5T Deluxe",
+   "price": 79500,
+   "vat_incl": null,
+   "price_source": "https://bestuneae.com/t77-financial-calculator/",
+   "f": {},
+   "adds": [],
+   "note": "The starting trim, which one listing site calls Luxury at the same price."
+  },
+  {
+   "name": "1.5T Premium",
+   "price": 82500,
+   "vat_incl": null,
+   "price_source": "https://bestuneae.com/t77-financial-calculator/",
+   "f": {},
+   "adds": [
+    "Adaptive cruise control",
+    "Automatic emergency braking",
+    "Curtain airbags",
+    "Lane departure warning"
+   ],
+   "note": "The trim to choose, because this safety equipment costs only AED 3,000 more than the Deluxe."
+  },
+  {
+   "name": "1.5T Limousine",
+   "price": 91000,
+   "vat_incl": null,
+   "price_source": "https://bestuneae.com/t77-financial-calculator/",
+   "f": {
+    "cam360": true
+   },
+   "adds": [
+    "360 degree camera",
+    "Automatic parking",
+    "Electric passenger seat",
+    "Blind spot warning",
+    "Front parking sensors"
+   ]
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/bestune/bestune-t77-pro/2026/",
+   "note": "Sheets from Qatar and Spain give 6.8 to 7.1 litres per 100 km for the same engine, so expect to use more than 6.5."
+  }
+ },
+ "summary": "A small petrol SUV with a low price and a long warranty, for buyers who carry little luggage. The boot holds only 342 litres and we found no crash test. The Haval Jolion Max costs AED 83,895 and offers a bigger boot, a stronger brand and better resale.",
+ "good": [
+  "Warranty of six years or 200,000 km",
+  "Apple CarPlay and Android Auto on every trim",
+  "Panoramic roof on every trim",
+  "Heated front seats"
+ ],
+ "bad": [
+  "No crash test found",
+  "Boot of 342 litres, much smaller than rivals",
+  "Only one service centre in the UAE",
+  "Cheapest trim lacks curtain airbags and emergency braking",
+  "Loses value quickly, judging by used prices"
+ ]
+}

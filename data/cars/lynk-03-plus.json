@@ -1,0 +1,119 @@
+{
+ "id": "lynk-03-plus",
+ "brand": "lynk",
+ "name": "Lynk & Co 03+",
+ "url": "https://lynkco.ae/model/co-03-plus",
+ "body": "Sedan",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-12",
+ "price_aed": {
+  "from": 149900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/lynk-and-co/lynk-and-co-03/2026/",
+  "note": "DriveArabia lists it at AED 149,900 to AED 151,000."
+ },
+ "trims": [
+  "03+"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 50,
+ "fuel_l100": 7.09,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 261,
+ "torque_nm": 380,
+ "accel_0_100": 5.7,
+ "drive": "AWD",
+ "dims": {
+  "l": 4697,
+  "w": 1843,
+  "h": 1448,
+  "wb": 2730
+ },
+ "boot_l": 414,
+ "frunk_l": 0,
+ "ground_mm": 132,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "Infinity, 10 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "This is the fast one in the 03 family and has its own engine tune and an eight-speed automatic gearbox. The range on a tank assumes the 50-litre tank of the matching Chinese car.",
+ "sources": [
+  "https://lynkco.ae/model/co-03-plus",
+  "https://lynkco.ae/assets/brochures/03.pdf",
+  "https://lynkco.ae/brochure",
+  "https://lynkco.ae/special-offers",
+  "https://www.drivearabia.com/carprices/uae/lynk-and-co/lynk-and-co-03/2026/",
+  "https://www.khaleejtimes.com/business/auto/lynk-co-officially-launches-in-the-uae-with-a-unique-lifestyle-and-performance-experience",
+  "https://en.17vin.com/model/uy1l1.html",
+  "https://www.bitauto.hk/en/cars/lynkco/03/config/",
+  "https://detail.zol.com.cn/2113/2112146/param.shtml"
+ ],
+ "variants": [
+  {
+   "name": "03+",
+   "price": 149900,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/lynk-and-co/lynk-and-co-03/2026/",
+   "adds": [],
+   "note": "There is only one trim. It has 19-inch wheels, adaptive cruise control and a carbon-fibre body kit."
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://www.bitauto.hk/en/cars/lynkco/03/config/",
+   "note": "This comes from a Chinese table for a car that matches the UAE one in size, weight and speed."
+  },
+  "ground_mm": {
+   "url": "https://detail.zol.com.cn/2113/2112146/param.shtml",
+   "note": "This is for an empty car and falls to 117 mm when fully loaded. It comes from a Chinese table, because no UAE figure is published."
+  }
+ },
+ "summary": "A sporty petrol sedan with four-wheel drive, for keen drivers who do not want an electric car. It needs 5.7 seconds to reach 100 km/h and has front sports seats. We found no crash test, and the electric BYD Seal starts at the same price and does better on safety and warranty.",
+ "good": [
+  "Quick, 5.7 seconds to 100 km/h",
+  "Four-wheel drive",
+  "Front sports seats with Alcantara and leather",
+  "Cooled driver's seat",
+  "Infinity sound system with 10 speakers"
+ ],
+ "bad": [
+  "No crash test found",
+  "Likely to lose value fast",
+  "Boot of 414 litres, small for a sedan",
+  "Only about 600 km on a tank",
+  "Warranty length not confirmed by the official site"
+ ]
+}

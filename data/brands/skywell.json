@@ -1,0 +1,108 @@
+{
+ "id": "skywell",
+ "name": "Skywell",
+ "group": "Skywell Group, also known as Kaiwo, a private Chinese company founded by Huang Hongsheng. In China its cars are called Skyworth",
+ "ownership": "private",
+ "founded": 2019,
+ "global_sales_2025": 3763,
+ "sales_2026_ytd": "Dealers received 1,250 of its EV6, the Chinese version of the ET5, from January to October 2026. Only 387 cars were reported sold in China in the first half.",
+ "countries": null,
+ "markets_note": "The group says it sells in more than 45 countries, counting all kinds of vehicles. The countries where it sells cars include China, the UAE and some in Europe, but the UK importer closed in 2026.",
+ "financial_health": [
+  "2026-12: Dealers received only 45 of its EV6 in October, 82.5% fewer than a year earlier, according to the China Passenger Car Association.",
+  "2026-07: The UK importer closed, and sales there were paused while Skywell looked for a new importer.",
+  "2026-07: Chinese media reported only 387 car sales in China in the first half of the year.",
+  "2025: The total of 3,763 cars worldwide is a press estimate, and it is unclear which exports it counts."
+ ],
+ "exit_risk": 5,
+ "exit_risk_why": [
+  "It sells very few cars and publishes little about its finances.",
+  "Its UK importer closed in 2026, which shows that support can really disappear.",
+  "Only one model is sold here, so owners depend on parts for the ET5 staying available.",
+  "On the good side, two named companies still service it in the UAE."
+ ],
+ "uae": {
+  "distributor": "Legend Motors, part of Legend Holding Group. Emirates Global Motor Electric looks after Abu Dhabi",
+  "since": "2022-05",
+  "showrooms": 2,
+  "service_centres": 2,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "warranty_vehicle": {
+   "years": null,
+   "km": null,
+   "text": "We could not confirm how long a new ET5 is covered in the UAE. Ask for the written policy."
+  },
+  "warranty_battery": {
+   "years": 8,
+   "km": 200000,
+   "text": "The battery is covered for 8 years or 200,000 km. Skywell's UAE website says it is replaced after losing more than 30% of its capacity, if the conditions of use are met."
+  },
+  "service_plan": "We could not confirm that servicing is included now, though a 2024 review described a two-year package.",
+  "roadside": "Skywell advertises support at any hour, but we could not confirm towing or how long the cover lasts.",
+  "home_charger": "The brochure of the Comfort trim lists a portable charging cable, but we could not confirm a wall charger or its installation. The car can take 11 kW from a home charger.",
+  "offers": null,
+  "ota_updates": "partial",
+  "ota_note": "Skywell's UAE website mentions software updates over the air, but we found no record of any update here.",
+  "carplay": "unknown",
+  "android_auto": "unknown",
+  "arabic_ui": "unknown",
+  "app": "Not confirmed. Skywell advertises remote control for the ET5, but we could not confirm that the app is available and works here.",
+  "website": "https://www.skywell-uae.com/"
+ },
+ "resale_evidence": [
+  "2026-12: A 2023 ET5 Luxury made for the Gulf, with 40,000 km, was advertised at AED 48,000 on DubiCars.",
+  "2024: New cars were offered at AED 115,000 without VAT, well below the current guide price of AED 180,000 for the ET5 Luxury.",
+  "We found only a few adverts, so these prices are a weak guide."
+ ],
+ "reliability_evidence": [
+  "The Chinese version of the ET5, the Skyworth EV6, scored only one star in the crash test C-NCAP.",
+  "We found no separate crash test result for the UAE version.",
+  "The car guide DriveArabia has no reliability score for the 2026 ET5.",
+  "The battery warranty is published and two companies are authorised to repair the car, but there is little data on faults in the UAE."
+ ],
+ "pros": [
+  "Eight years of battery cover",
+  "Service in Dubai and Abu Dhabi",
+  "Home charging at up to 11 kW",
+  "Ventilated seats in the ET5"
+ ],
+ "cons": [
+  "Very low car sales",
+  "Chinese version has one crash-test star",
+  "Low prices for used cars",
+  "Warranty on the whole car is unclear"
+ ],
+ "sources": [
+  "https://www.skywell-uae.com/",
+  "https://www.skywell-uae.com/models/et5",
+  "https://www.skywell-uae.com/downloads/Skywell-ET5-Full-Specifications.pdf",
+  "https://www.skywell-uae.com/faq",
+  "https://www.skywell-uae.com/contact-us",
+  "https://www.youtube.com/watch?v=_wdWdBKiOXk",
+  "https://www.drivearabia.com/carprices/uae/skywell/skywell-et5/2026/",
+  "https://www.zigwheels.ae/new-cars/skywell/et5",
+  "https://www.dubicars.com/news/?p=76177",
+  "https://www.dubicars.com/dubai/used/skywell/electric-cars",
+  "https://en.skywellcorp.com/",
+  "https://finance.jrj.com.cn/2026/07/27172757910021.shtml",
+  "https://finance.sina.com.cn/wm/2026-07-25/doc-iniizrez4256118.shtml",
+  "https://auto.gasgoo.com/qcxl/article/82268.html",
+  "https://www.which.co.uk/news/article/why-chinese-car-brand-skywells-uk-exit-is-a-warning-for-everyone-aXg9f0j8ZHSE",
+  "https://www.electrive.com/2026/07/16/skywell-pauses-uk-sales-as-importer-ceases-operations/",
+  "https://www.c-ncap.org.cn/article-detail/1610918869323530242?type=2",
+  "https://carnewschina.com/2023/01/11/skyworth-ev6-skywell-et5-scores-only-1-star-in-c-ncap-crash-test/"
+ ],
+ "calib": {
+  "flagship": "skywell-et5",
+  "group_short": "Private Chinese company, also called Kaiwo",
+  "dealer_short": "Legend Motors",
+  "resale": 2.5,
+  "resale_why": "A 2023 ET5 was advertised at AED 48,000, but with few adverts and very different new prices, its value is hard to predict.",
+  "reliability": 4.5,
+  "reliability_why": "Two repair companies and a published battery warranty help, but its durability here and the long-term supply of parts are uncertain.",
+  "bottom_line": "Only for buyers who accept extra risk and get the warranty and parts supply in writing. Sales are very low, and the Chinese version did badly in a crash test."
+ }
+}

@@ -1,0 +1,229 @@
+{
+ "id": "geely-m9",
+ "brand": "geely",
+ "name": "Geely M9",
+ "url": "https://www.geely.ae/en/geely-m9",
+ "body": "SUV",
+ "size": "Full",
+ "powertrain": "PHEV",
+ "seats": [
+  6
+ ],
+ "uae_status": "pre-order",
+ "uae_launch": "2026-09",
+ "price_aed": {
+  "from": 159900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.geely.ae/en/offers/m9_prebooking",
+  "note": "This is a pre-booking price for a limited number of cars. The dealer does not say if VAT is included, and the regular price comes later."
+ },
+ "trims": [
+  "Single trim AED 159,900 (pre-book)"
+ ],
+ "battery_kwh": [
+  41.46
+ ],
+ "range_km": {
+  "value": 172,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": 172,
+ "total_range_km": 1000,
+ "fuel_tank_l": 60,
+ "fuel_l100": 6.5,
+ "dc_kw": 135,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 825,
+ "torque_nm": 1162,
+ "accel_0_100": 4.5,
+ "drive": "FWD/AWD",
+ "dims": {
+  "l": 5205,
+  "w": 1999,
+  "h": 1800,
+  "wb": 3030
+ },
+ "boot_l": 1025,
+ "frunk_l": null,
+ "ground_mm": null,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2025,
+  "note": "5+ (C-NCAP's page draws six stars, its top grade), 94.0% under the 2024 protocol: occupants 95.74%, vulnerable road users 88.65%, active safety 96.05%. Tested as China-market Galaxy M9 230 km FWD; published 25 Mar 2026.",
+  "tested": "China tested its own car, sold there as the Galaxy M9."
+ },
+ "f": {
+  "carplay": "listed",
+  "aa": "listed",
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": null,
+  "lidar": null,
+  "noa": null,
+  "v2l": null,
+  "fridge": true,
+  "pano_roof": null,
+  "cam360": true,
+  "rear_screen": true,
+  "heat_pump": null,
+  "audio": "Flyme Sound, 27 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": null
+ },
+ "note": "It is sold as the Galaxy M9 in China. The published warranty names other Geely models, so ask for this car's cover in writing before you pay the AED 5,000 deposit.",
+ "sources": [
+  "https://www.geely.ae/en/geely-m9",
+  "https://www.geely.ae/en/geely-m9-prebooking",
+  "https://www.geely.ae/en/offers/m9_prebooking",
+  "https://carnewschina.com/2026/09/21/geely-galaxy-m9-praised-by-edmunds-and-nyt-entered-uae-at-43540-usd/",
+  "https://www.drivearabia.com/carprices/uae/geely/",
+  "https://en.wikipedia.org/wiki/Geely_Galaxy_M9",
+  "https://carnewschina.com/2026/08/25/geely-recalls-nearly-93000-vehicles-due-to-lidar-failures-primarily-affecting-lynk-co-models/",
+  "https://nev.geely.ae/en/compare-models",
+  "https://data.carnewschina.com/database/geely-galaxy/galaxy-m9/2026/params",
+  "https://carprices.ae/brands/geely/2026/m9",
+  "https://www.c-ncap.org.cn/evaluation/aae7caa16efd4d8dfb4d4bd24492b087",
+  "https://nev.geely.ae/en/models/geely-m9"
+ ],
+ "variants": [
+  {
+   "name": "Max",
+   "price": 159900,
+   "price_source": "https://nev.geely.ae/en/finance-calculator",
+   "battery_kwh": 41.46,
+   "range_km": {
+    "value": 185,
+    "cycle": "NEDC"
+   },
+   "ev_range_km": 185,
+   "ev_cycle": "NEDC",
+   "total_range_km": 1000,
+   "power_hp": 369,
+   "torque_nm": 602,
+   "accel_0_100": 7.3,
+   "drive": "FWD",
+   "f": {
+    "carplay": "listed",
+    "aa": "listed",
+    "hud": false,
+    "massage": false,
+    "vent_seats": true,
+    "air_susp": false,
+    "fridge": false,
+    "cam360": true,
+    "rear_screen": false,
+    "audio": "Flyme Sound, 27 speakers",
+    "awd": false,
+    "offroad_modes": false
+   },
+   "note": "It has front-wheel drive and no air suspension. The central screen measures 30 inches.",
+   "adds": [],
+   "boot_l_third": 359
+  },
+  {
+   "name": "Ultra",
+   "battery_kwh": 41.46,
+   "range_km": {
+    "value": 155,
+    "cycle": "NEDC"
+   },
+   "ev_range_km": 155,
+   "ev_cycle": "NEDC",
+   "total_range_km": 900,
+   "power_hp": 825,
+   "torque_nm": 1162,
+   "accel_0_100": 4.5,
+   "drive": "AWD",
+   "f": {
+    "carplay": "listed",
+    "aa": "listed",
+    "hud": true,
+    "massage": true,
+    "vent_seats": true,
+    "air_susp": true,
+    "fridge": true,
+    "cam360": true,
+    "rear_screen": true,
+    "audio": "Flyme Sound, 27 speakers",
+    "awd": true,
+    "offroad_modes": true
+   },
+   "adds": [
+    "Four-wheel drive with 825 hp",
+    "Air suspension",
+    "Head-up display",
+    "Front seat massage",
+    "Built-in fridge",
+    "17.3-inch screen for the second row"
+   ],
+   "note": "Its electric range is shorter, about 107 km in summer. Do not trust a price until the dealer publishes one.",
+   "boot_l_third": 328
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://nev.geely.ae/en/compare-models",
+   "note": "This is with the back row folded. With all the rear seats folded it grows to 2,171 litres."
+  },
+  "boot_l_third": {
+   "url": "https://nev.geely.ae/en/compare-models",
+   "note": "This is for the Max, and the Ultra has 328 litres."
+  },
+  "torque_nm": {
+   "url": "https://nev.geely.ae/en/compare-models",
+   "note": "This is for the Ultra, and the Max has 602 Nm."
+  },
+  "fuel_tank_l": {
+   "url": "https://nev.geely.ae/en/compare-models"
+  },
+  "fuel_l100": {
+   "url": "https://nev.geely.ae/en/compare-models",
+   "note": "This is for the Max, and the Ultra uses 7.2 litres."
+  },
+  "dc_kw": {
+   "url": "https://data.carnewschina.com/database/geely-galaxy/galaxy-m9/2026/params",
+   "note": "This is for the Chinese four-wheel-drive car, as the UAE site gives only a time of 15 minutes from 30% to 80%."
+  },
+  "price_vat": {
+   "url": "https://carprices.ae/brands/geely/2026/m9",
+   "note": "Only one source mentions VAT, and it uses the same note on all its pages."
+  },
+  "ncap": {
+   "url": "https://www.c-ncap.org.cn/evaluation/aae7caa16efd4d8dfb4d4bd24492b087"
+  },
+  "power_hp": {
+   "url": "https://nev.geely.ae/en/models/geely-m9"
+  },
+  "drive": {
+   "url": "https://nev.geely.ae/en/compare-models"
+  }
+ },
+ "boot_l_third": 359,
+ "summary": "A large six-seat plug-in hybrid SUV for big families, open for pre-order and not delivered yet. The Max drives about 127 km on electricity in summer and costs AED 159,900, perhaps before VAT. The regular price is not known, and the 825 hp Ultra has no official price at all.",
+ "good": [
+  "About 127 km of electric driving in summer",
+  "Six seats with cooled first and second rows",
+  "27 speakers on both trims",
+  "Fast charging from 30% to 80% in 15 minutes",
+  "Boot of 359 litres with all six seats used"
+ ],
+ "bad": [
+  "Not delivered yet, expected early 2027",
+  "Regular price after pre-booking not known",
+  "Price of the Ultra not published",
+  "Crash tested only in China, an easier test",
+  "China recalled it over a laser sensor"
+ ],
+ "warranty": {
+  "years": null,
+  "km": null,
+  "text": "Not published for the M9 yet. Ask the dealer"
+ }
+}

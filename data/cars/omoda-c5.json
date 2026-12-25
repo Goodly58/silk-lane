@@ -1,0 +1,170 @@
+{
+ "id": "omoda-c5",
+ "brand": "omoda-jaecoo",
+ "name": "Omoda C5",
+ "url": "https://omodajaecoo-dubai.ae/en/product/omoda/c5/",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-02",
+ "price_aed": {
+  "from": 69900,
+  "to": 88400,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://omodajaecoo-dubai.ae/en/product/omoda/c5/",
+  "note": "These are the Dubai dealer's prices, and the Luxury is missing from its price calculator, so ask if it is in stock."
+ },
+ "trims": [
+  "Comfort",
+  "Luxury",
+  "Sport"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 51,
+ "fuel_l100": 6.8,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 156,
+ "torque_nm": 230,
+ "accel_0_100": 9.5,
+ "drive": "FWD",
+ "dims": {
+  "l": 4400,
+  "w": 1830,
+  "h": 1588,
+  "wb": 2630
+ },
+ "boot_l": 360,
+ "frunk_l": 0,
+ "ground_mm": 150,
+ "tow_kg": null,
+ "ncap": {
+  "body": "ASEAN NCAP",
+  "stars": 5,
+  "year": 2024,
+  "note": "Malaysian Omoda 5, 88.64 points. UAE base equipment differs.",
+  "tested": "Tested in Malaysia, and the cheapest trim here has other equipment."
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The crash test is a regional one from 2024 and is easier than the European one. The acceleration times come from the car site DriveArabia.",
+ "sources": [
+  "https://omodajaecoo-dubai.ae/en/product/omoda/c5/",
+  "https://omodajaecoo-dubai.ae/en/catalogs/omoda/c5/",
+  "https://omodajaecoo-dubai.ae/wp-content/themes/hello-elementor-child/assets/js/product-calculator.js",
+  "https://omodajaecoo-auh.com/omoda-c5/",
+  "https://www.drivearabia.com/carprices/uae/omoda/omoda-05/2026/",
+  "https://www.zigwheels.ae/car-news/omoda-c5-jaecoo-j7-and-j8-launched-in-uae",
+  "https://www.aseancap.org/x/result.php?slug=chery-omoda-5",
+  "https://omodajaecoo-dubai.ae/en/terms-and-conditions/",
+  "https://www.omodajaecoo.cl/wp-content/uploads/2025/11/NUEVA_FICHA-TECNICA_OMODA-C5_V04.pdf"
+ ],
+ "variants": [
+  {
+   "name": "Comfort",
+   "price": 69900,
+   "vat_incl": null,
+   "price_source": "https://omodajaecoo-dubai.ae/en/product/omoda/c5/",
+   "f": {},
+   "adds": [],
+   "note": "It has four airbags, a reversing camera, 17-inch wheels and two 10.25-inch screens."
+  },
+  {
+   "name": "Luxury",
+   "price": 80900,
+   "vat_incl": null,
+   "price_source": "https://omodajaecoo-dubai.ae/en/product/omoda/c5/",
+   "f": {
+    "vent_seats": true,
+    "cam360": true
+   },
+   "adds": [
+    "Six airbags instead of four",
+    "Cooled front seats",
+    "Normal sunroof, not a panoramic one",
+    "Two-zone climate control",
+    "Two 12.3-inch screens"
+   ],
+   "note": "It has the same 156 hp engine as the Comfort."
+  },
+  {
+   "name": "Sport",
+   "price": 88400,
+   "vat_incl": null,
+   "price_source": "https://omodajaecoo-dubai.ae/en/product/omoda/c5/",
+   "power_hp": 197,
+   "torque_nm": 290,
+   "accel_0_100": 7.5,
+   "fuel_l100": 7.4,
+   "f": {
+    "vent_seats": true,
+    "cam360": true,
+    "audio": "Sony, 8 speakers"
+   },
+   "adds": [
+    "Stronger 197 hp engine",
+    "Seven-speed dual-clutch gearbox",
+    "More advanced rear suspension",
+    "Electric tailgate",
+    "Electric passenger seat"
+   ],
+   "note": "It uses a little more petrol, 7.4 litres per 100 km against 6.8."
+  }
+ ],
+ "refs": {
+  "price_vat": {
+   "url": "https://omodajaecoo-dubai.ae/en/terms-and-conditions/",
+   "note": "The price comes from the website of AutoRun, the Dubai dealer."
+  },
+  "ground_mm": {
+   "url": "https://www.omodajaecoo.cl/wp-content/uploads/2025/11/NUEVA_FICHA-TECNICA_OMODA-C5_V04.pdf",
+   "note": "This comes from the official sheet for Chile, as no UAE figure is published."
+  }
+ },
+ "summary": "A small petrol SUV for singles and couples who put style and price before space. The Sport is the one to want, with 197 hp and 100 km/h in 7.5 seconds for AED 88,400. Check the 360-litre boot first, as it is well below average.",
+ "good": [
+  "Five stars in the Southeast Asian crash test",
+  "Sport reaches 100 km/h in 7.5 seconds",
+  "Cooled front seats from the Luxury trim",
+  "Starts at AED 69,900",
+  "Voice control works in Arabic"
+ ],
+ "bad": [
+  "Boot of 360 litres, small for an SUV",
+  "Comfort has only four airbags",
+  "Low to the ground at 150 mm",
+  "No four-wheel drive on any trim",
+  "No used prices yet to judge resale"
+ ]
+}

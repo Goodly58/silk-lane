@@ -1,0 +1,137 @@
+{
+ "trims": [],
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 1500,
+ "ac_kw": null,
+ "torque_nm": 1210,
+ "boot_l": 495,
+ "frunk_l": null,
+ "ground_mm": null,
+ "tow_kg": null,
+ "uae_status": "announced",
+ "uae_launch": null,
+ "id": "denza-z9gt",
+ "brand": "denza",
+ "name": "Denza Z9 GT",
+ "url": "https://www.denza-uae.ae/en/new-cars/",
+ "body": "Hatch/Wagon",
+ "size": "Large",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "price_aed": {
+  "from": null,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.arabwheels.ae/blog/denza-z9-gt-uae-luxury-ev-market/",
+  "note": "It costs around EUR 115,000 in Europe, and no UAE price has been announced."
+ },
+ "battery_kwh": 122.5,
+ "range_km": {
+  "value": 600,
+  "cycle": "WLTP"
+ },
+ "v800": true,
+ "power_hp": 1140,
+ "accel_0_100": 2.7,
+ "drive": "AWD",
+ "dims": {
+  "l": 5180,
+  "w": 1990,
+  "h": 1490,
+  "wb": 3125
+ },
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "Not yet tested by Euro NCAP (CarExpert, Aug 2026)"
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": true,
+  "massage": null,
+  "vent_seats": true,
+  "air_susp": null,
+  "lidar": null,
+  "noa": null,
+  "v2l": null,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": null,
+  "audio": "Devialet",
+  "awd": true,
+  "diff_lock": null,
+  "offroad_modes": null
+ },
+ "note": "All figures are for the top European electric car. A plug-in hybrid is also sold elsewhere, and nobody has said which one the UAE will get.",
+ "sources": [
+  "https://www.arabwheels.ae/blog/denza-z9-gt-uae-luxury-ev-market/",
+  "https://www.dubicars.com/news/self-drifting-denza-z9-gt-showcased-uae.html",
+  "https://www.carexpert.com.au/car-reviews/2027-denza-z9-gt-review-quick-drive",
+  "https://en.wikipedia.org/wiki/Denza_Z9",
+  "https://www.carmagazine.co.uk/car-reviews/denza/z9-gt-wagon/"
+ ],
+ "added": "2026-12",
+ "refs": {
+  "boot_l": {
+   "url": "https://www.carmagazine.co.uk/car-reviews/denza/z9-gt-wagon/",
+   "note": "This is the European figure for the same 1,140 hp car, and it grows to 1,680 litres with the seats folded."
+  },
+  "torque_nm": {
+   "url": "https://www.dubicars.com/news/self-drifting-denza-z9-gt-showcased-uae.html",
+   "note": "This is for the export car shown in Dubai, as there is no UAE sheet yet."
+  },
+  "f.hud": {
+   "url": "https://www.dubicars.com/news/self-drifting-denza-z9-gt-showcased-uae.html",
+   "note": "This is for the export car shown in Dubai, as there is no UAE sheet yet."
+  },
+  "f.vent_seats": {
+   "url": "https://www.dubicars.com/news/self-drifting-denza-z9-gt-showcased-uae.html",
+   "note": "This is for the export car shown in Dubai, as there is no UAE sheet yet."
+  },
+  "f.pano_roof": {
+   "url": "https://www.dubicars.com/news/self-drifting-denza-z9-gt-showcased-uae.html",
+   "note": "This is for the export car shown in Dubai, as there is no UAE sheet yet."
+  },
+  "dc_kw": {
+   "url": "https://www.carexpert.com.au/car-reviews/2027-denza-z9-gt-review-quick-drive",
+   "note": "This peak is only reached on BYD and Denza Flash Chargers, and ordinary public chargers are far slower."
+  },
+  "f.carplay": {
+   "url": "https://www.carexpert.com.au/car-reviews/2027-denza-z9-gt-review-quick-drive",
+   "note": "This is for the Australian and European car, as there is no UAE sheet yet."
+  },
+  "f.aa": {
+   "url": "https://www.carexpert.com.au/car-reviews/2027-denza-z9-gt-review-quick-drive",
+   "note": "This is for the Australian and European car, as there is no UAE sheet yet."
+  },
+  "f.cam360": {
+   "url": "https://www.carexpert.com.au/car-reviews/2027-denza-z9-gt-review-quick-drive",
+   "note": "This is for the Australian and European car, as there is no UAE sheet yet."
+  }
+ },
+ "summary": "An electric grand tourer with 1,140 hp, for drivers who want supercar pace and room for five. The European car covers about 480 km in summer and reaches 100 km/h in 2.7 seconds. It was shown in Dubai in November 2026, but the UAE price, date and equipment are not known.",
+ "good": [
+  "0 to 100 km/h in 2.7 seconds",
+  "About 480 km of range in summer",
+  "Very quick charging on Denza's own chargers",
+  "5.18 m long with a 495-litre boot",
+  "Rear wheels steer too"
+ ],
+ "bad": [
+  "No UAE price or launch date",
+  "No crash test found",
+  "Full charging speed needs special chargers",
+  "Only one Denza service centre in the UAE",
+  "UAE equipment not confirmed"
+ ]
+}

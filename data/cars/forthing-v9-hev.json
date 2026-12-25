@@ -1,0 +1,144 @@
+{
+ "id": "forthing-v9-hev",
+ "brand": "forthing",
+ "name": "Forthing V9 HEV",
+ "url": "https://www.forthing-uae.com/en/forthing_v9-hev-phev.html",
+ "body": "MPV",
+ "size": "Full-size",
+ "powertrain": "HEV",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025",
+ "price_aed": {
+  "from": 149900,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.forthing-uae.com/",
+  "note": "The dealer's advert says this price includes VAT."
+ },
+ "trims": [
+  "Exclusive"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 60,
+ "fuel_l100": 6.5,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 252,
+ "torque_nm": 300,
+ "accel_0_100": null,
+ "drive": "FWD",
+ "dims": {
+  "l": 5251,
+  "w": 1920,
+  "h": 1820,
+  "wb": 3018
+ },
+ "boot_l": 1416,
+ "frunk_l": null,
+ "ground_mm": 160,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": null,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": false,
+  "audio": "8 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The power and fuel figures come from the Chilean car, because the UAE brochure is unclear. The JAC RF8 costs about the same, and the brand is better established in the UAE.",
+ "sources": [
+  "https://www.forthing-uae.com/en/forthing_v9-hev-phev.html",
+  "https://forthing-uae.com/wp-content/uploads/2025/05/Forthing-V9-Brochure-PDF-V1.pdf",
+  "https://www.forthing-uae.com/",
+  "https://imagecdn.zigwheels.ae/brochures/104/2291/forthing-v9-255718.pdf",
+  "https://www.forthing-uae.com/data/models.json",
+  "https://www.zigwheels.ae/new-cars/forthing/v9",
+  "https://www.forthingmotor.com/v9-product/",
+  "https://motorclash.com/offer/hev-pre-sale-starting-from-aed-149900-vat-included/",
+  "https://www.forthingmotor.com/news/together-for-warmth-forthing-family-carnival-shares-warm-moments-with-users/",
+  "http://web.archive.org/web/20250628095820/https://forthing-uae.com/",
+  "https://forthingindumotora.cl/content/dam/forthing/general/fichas-tecnicas/Ficha%20T%C3%A9cnica%20-%20Forthing%20V9.pdf",
+  "https://www.yiche.com/zhai/1960854/"
+ ],
+ "variants": [
+  {
+   "name": "Exclusive",
+   "price": 149900,
+   "vat_incl": true,
+   "price_source": "https://www.forthing-uae.com/",
+   "f": {},
+   "adds": [],
+   "note": "This is the only trim listed, with front-wheel drive and a 60-litre tank."
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "http://web.archive.org/web/20250628095820/https://forthing-uae.com/",
+   "note": "It was still marked as coming soon in April 2025 and had a UAE price by 22 May 2025."
+  },
+  "ground_mm": {
+   "url": "https://forthingindumotora.cl/content/dam/forthing/general/fichas-tecnicas/Ficha%20T%C3%A9cnica%20-%20Forthing%20V9.pdf",
+   "note": "This comes from the official Chilean sheet for the same hybrid."
+  },
+  "torque_nm": {
+   "url": "https://forthingindumotora.cl/content/dam/forthing/general/fichas-tecnicas/Ficha%20T%C3%A9cnica%20-%20Forthing%20V9.pdf",
+   "note": "This comes from the official Chilean sheet for the same hybrid."
+  },
+  "power_hp": {
+   "url": "https://forthingindumotora.cl/content/dam/forthing/general/fichas-tecnicas/Ficha%20T%C3%A9cnica%20-%20Forthing%20V9.pdf",
+   "note": "This comes from the official Chilean sheet for the same hybrid."
+  },
+  "fuel_l100": {
+   "url": "https://forthingindumotora.cl/content/dam/forthing/general/fichas-tecnicas/Ficha%20T%C3%A9cnica%20-%20Forthing%20V9.pdf",
+   "note": "This is worked out from the Chilean sheet, while the maker's manual says 5.9."
+  },
+  "boot_l": {
+   "url": "https://www.yiche.com/zhai/1960854/",
+   "note": "This is a Chinese figure and probably measured to the roof, and the larger 2,616 litres needs the second row pushed fully forward."
+  },
+  "boot_l_third": {
+   "url": "https://www.yiche.com/zhai/1960854/",
+   "note": "Forthing's global site gives the same figure."
+  }
+ },
+ "boot_l_third": 593,
+ "summary": "A large seven-seat hybrid van that never needs plugging in, for big families and drivers who carry guests. It has sliding doors, massage seats in two rows and 593 litres of boot behind the third row. At AED 149,900 it is cheaper than most, but no crash test was found.",
+ "good": [
+  "593 litres of boot with all seats in use",
+  "Massage seats in two rows",
+  "About 785 km on a tank",
+  "Costs less than most large family vans",
+  "Sliding doors and a flat walk-through floor"
+ ],
+ "bad": [
+  "No crash test found",
+  "UAE power figure is not confirmed",
+  "In the UAE only since 2023, little resale history",
+  "Warranty terms for this car not confirmed"
+ ]
+}

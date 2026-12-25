@@ -1,0 +1,167 @@
+{
+ "id": "geely-cityray",
+ "brand": "geely",
+ "name": "Geely Cityray",
+ "url": "https://www.geely.ae/en/car/cityray",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-04",
+ "price_aed": {
+  "from": 86500,
+  "to": 97900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://uae.yallamotor.com/new-cars/geely/prices",
+  "note": "Two UAE listing sites agree on these prices, which include VAT."
+ },
+ "trims": [
+  "GC",
+  "GK",
+  "GF+"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 51,
+ "fuel_l100": 6.3,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 172,
+ "torque_nm": 290,
+ "accel_0_100": 7.9,
+ "drive": "FWD",
+ "dims": {
+  "l": 4510,
+  "w": 1865,
+  "h": 1650,
+  "wb": 2701
+ },
+ "boot_l": 571,
+ "frunk_l": 0,
+ "ground_mm": 200,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": false,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "4 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "If you use an Android phone, try it in the car first. One listing site claims Android Auto on every trim, but Geely's brochure does not support that.",
+ "sources": [
+  "https://www.geely.ae/en/car/cityray",
+  "https://cdn.sanity.io/files/8aq74th9/production/a38cf90871b30f2f15a2cebcae40f755f2c19d66.pdf",
+  "https://www.dubicars.com/news/new-2025-geely-cityray-launched-in-uae.html",
+  "https://www.dubicars.com/new-cars/geely/cityray",
+  "https://www.drivearabia.com/carprices/uae/geely/geely-cityray/2026/",
+  "https://uae.yallamotor.com/new-cars/geely/prices",
+  "https://geely.com.gh/wp-content/uploads/2025/08/The-Geely-Cityray.pdf",
+  "https://fakti.bg/en/avto/999626-we-tested-the-geely-cityray-can-this-suv-crush-the-sales-of-the-competition",
+  "https://www.geely.ae/en/offers/the-all-new-cityray"
+ ],
+ "variants": [
+  {
+   "name": "GC",
+   "price": 86500,
+   "vat_incl": true,
+   "price_source": "https://uae.yallamotor.com/new-cars/geely/prices",
+   "adds": [],
+   "note": "It has a reversing camera, ordinary cruise control and only two airbags. Apple CarPlay is not confirmed on this trim.",
+   "f": {
+    "carplay": null
+   }
+  },
+  {
+   "name": "GK",
+   "price": 91500,
+   "vat_incl": true,
+   "price_source": "https://uae.yallamotor.com/new-cars/geely/prices",
+   "f": {
+    "pano_roof": true,
+    "cam360": true,
+    "audio": "6 speakers"
+   },
+   "adds": [
+    "Six airbags",
+    "Automatic emergency braking",
+    "Adaptive cruise control",
+    "Blind-spot detection",
+    "360 degree camera",
+    "Panoramic roof"
+   ],
+   "note": "The best value of the three, because most of the safety kit starts here."
+  },
+  {
+   "name": "GF+",
+   "price": 97900,
+   "vat_incl": true,
+   "price_source": "https://uae.yallamotor.com/new-cars/geely/prices",
+   "f": {
+    "pano_roof": true,
+    "cam360": true,
+    "vent_seats": true,
+    "audio": "8 speakers"
+   },
+   "adds": [
+    "Cooled front seats",
+    "Driver's seat memory",
+    "Power tailgate",
+    "Wireless phone charger"
+   ],
+   "note": "The dealer's brochure calls this trim GF."
+  }
+ ],
+ "refs": {
+  "f.aa": {
+   "url": "https://fakti.bg/en/avto/999626-we-tested-the-geely-cityray-can-this-suv-crush-the-sales-of-the-competition",
+   "note": "Geely's UAE brochure lists only Apple CarPlay, while one listing site claims Android Auto on every trim."
+  },
+  "warranty": {
+   "url": "https://www.geely.ae/en/offers/the-all-new-cityray",
+   "note": "Geely's UAE warranty page gives the same cover for its petrol cars."
+  }
+ },
+ "warranty": {
+  "years": 7,
+  "km": 250000,
+  "text": "7 years or 250,000 km, whichever comes first"
+ },
+ "summary": "A tidy petrol SUV for small families who want a big boot and a long warranty. The boot holds 571 litres and the cover runs for 7 years or 250,000 km. Skip the GC, which has only two airbags, and pay AED 5,000 more for the GK with six and emergency braking.",
+ "good": [
+  "Boot of 571 litres, large for its size",
+  "Warranty of 7 years or 250,000 km",
+  "Six airbags on the GK for AED 5,000 more",
+  "200 mm off the ground, above average"
+ ],
+ "bad": [
+  "No crash test found",
+  "Only two airbags on the GC",
+  "Android Auto not in the UAE brochure",
+  "Cooled seats only on the top trim",
+  "Geely cars lose value fast"
+ ]
+}

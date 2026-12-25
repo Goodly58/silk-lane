@@ -1,0 +1,157 @@
+{
+ "id": "soueast-s09",
+ "brand": "soueast",
+ "name": "Soueast S09",
+ "url": "https://soueastuae.com/s09",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-01",
+ "price_aed": {
+  "from": 109000,
+  "to": 109000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://carswitch.com/uae/new-cars/soueast/s09",
+  "note": "Car sites quote the same starting price for both trims, so ask the dealer what four-wheel drive really costs."
+ },
+ "trims": [
+  "2WD",
+  "AWD"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 57,
+ "fuel_l100": 8.1,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 251,
+ "torque_nm": 390,
+ "accel_0_100": 8,
+ "drive": "FWD",
+ "dims": {
+  "l": 4858,
+  "w": 1925,
+  "h": 1780,
+  "wb": 2850
+ },
+ "boot_l": 723,
+ "frunk_l": null,
+ "ground_mm": 190,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "8 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The size of the fuel tank, and so the distance on a tank, is for the two-wheel-drive trim.",
+ "sources": [
+  "https://soueastuae.com/s09",
+  "https://soueastuae.com/front-asset/brochure/Brochure-S09.pdf",
+  "https://soueastuae.com/faqs/114",
+  "https://soueastuae.com/blog/elite-group-holding-unveils-soueast-motor-in-the-uae-redefining-the-future-of-mobility",
+  "https://www.dubicars.com/new-cars/soueast/s09",
+  "https://www.dubicars.com/new-cars/soueast/s09/2wd",
+  "https://www.zigwheels.ae/new-cars/soueast/s09/awd",
+  "https://carswitch.com/uae/new-cars/soueast/s09",
+  "https://uae.yallamotor.com/new-cars/soueast/s09/2026/2-0t-luxury",
+  "https://www.dubicars.com/new-cars/soueast/s09/specifications",
+  "https://www.arabwheels.ae/new-cars/soueast/s09/",
+  "https://carsizecomparison.com/en/soueast-s09-2024-suv/side"
+ ],
+ "variants": [
+  {
+   "name": "2WD",
+   "price": 109000,
+   "vat_incl": null,
+   "price_source": "https://www.dubicars.com/new-cars/soueast/s09/2wd",
+   "f": {},
+   "adds": [],
+   "note": "It has a seven-speed automatic gearbox with two clutches and three drive modes."
+  },
+  {
+   "name": "AWD",
+   "price": 109000,
+   "vat_incl": null,
+   "price_source": "https://www.zigwheels.ae/new-cars/soueast/s09/awd",
+   "drive": "AWD",
+   "f": {
+    "awd": true,
+    "offroad_modes": true,
+    "audio": "Sony, 8 speakers"
+   },
+   "adds": [
+    "Four-wheel drive",
+    "Eight-speed automatic gearbox",
+    "Six drive modes",
+    "Tailgate that opens with a gesture",
+    "Sony sound system"
+   ],
+   "unknown": [
+    "accel_0_100",
+    "fuel_tank_l"
+   ]
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://uae.yallamotor.com/new-cars/soueast/s09/2026/2-0t-luxury",
+   "note": "One UAE car site says 8.1 litres and another 7.6, and neither names the test."
+  },
+  "ground_mm": {
+   "url": "https://www.dubicars.com/new-cars/soueast/s09/specifications",
+   "note": "A UAE car site gives the same figure for both trims."
+  },
+  "boot_l": {
+   "url": "https://carsizecomparison.com/en/soueast-s09-2024-suv/side",
+   "note": "An owners' club gives the same boot figures."
+  },
+  "boot_l_third": {
+   "url": "https://carswitch.com/uae/new-cars/soueast/s09",
+   "note": "Several car sites and an owners' club give the same figure."
+  }
+ },
+ "boot_l_third": 136,
+ "summary": "A seven-seat petrol SUV for big families on a modest budget. The boot holds 723 litres with the third row folded, well above average. Four-wheel drive is listed at the same AED 109,000, but ask the dealer to confirm it, and note that we found no crash test.",
+ "good": [
+  "Boot of 723 litres with five seats in use",
+  "Air conditioning for the third row",
+  "Heated and cooled front seats",
+  "Four-wheel drive available",
+  "Camera view all round the car"
+ ],
+ "bad": [
+  "No crash test found",
+  "About 600 km on a tank",
+  "Boot of 136 litres with seven aboard",
+  "Sony sound only with four-wheel drive",
+  "Warranty terms for this model are unconfirmed"
+ ]
+}

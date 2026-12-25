@@ -1,0 +1,116 @@
+{
+  "home": {
+    "title": "Welcome to Silk Lane",
+    "voice": "Sulafat",
+    "lines": [
+      { "scene": "hello", "text": "Welcome to Silk Lane. It helps you choose a Chinese car in the UAE." },
+      { "scene": "answers", "text": "Tell us your budget, how many seats you need, and what it should run on. We'll rank every car for you." },
+      { "scene": "search", "text": "Or search for a name you've already heard." },
+      { "scene": "score", "text": "Every score is out of a hundred, and every price is in dirhams." },
+      { "scene": "angles", "text": "Found one you like? Open it, and look at it from every angle." }
+    ]
+  },
+  "find": {
+    "title": "Find my car",
+    "voice": "Aoede",
+    "lines": [
+      { "scene": "question", "text": "A few quick questions, one at a time." },
+      { "scene": "topics", "text": "How much, how many seats, where you'll charge, and what matters most to you." },
+      { "scene": "reorder", "text": "Each answer moves the cars up or down while you watch." },
+      { "scene": "podium", "text": "At the end you'll see your best three, and exactly why they won." },
+      { "scene": "back", "text": "Changed your mind? Go back to any answer." }
+    ]
+  },
+  "cars": {
+    "title": "All the cars",
+    "voice": "Kore",
+    "lines": [
+      { "scene": "list", "text": "This is every car, with the best match first." },
+      { "scene": "filter", "text": "Filter by price, seats, shape or fuel. Then sort by the newest, the cheapest, or the longest range." },
+      { "scene": "score", "text": "The number on each car is its score out of a hundred." },
+      { "scene": "save", "text": "Tap the heart to save one, or the plus sign to compare up to four." },
+      { "scene": "table", "text": "Prefer numbers? Switch to the table." }
+    ]
+  },
+  "car": {
+    "title": "One car, up close",
+    "voice": "Despina",
+    "lines": [
+      { "scene": "angles", "text": "Here's one car, up close. Pick an angle to look around it, inside and out." },
+      { "scene": "trim", "text": "Choose a trim, and the price and the numbers change with it." },
+      { "scene": "verdict", "text": "Below that: what's good, what isn't, and why it scored the way it did." },
+      { "scene": "quote", "text": "Got a quote from a dealer? Type it in, and we'll tell you if it's fair." }
+    ]
+  },
+  "compare": {
+    "title": "Compare cars",
+    "voice": "Erinome",
+    "lines": [
+      { "scene": "line-up", "text": "Put up to four cars next to each other." },
+      { "scene": "angle", "text": "See them all from the same angle, so it's a fair look." },
+      { "scene": "scale", "text": "The side view is drawn to scale, so you can tell which one is really longer." },
+      { "scene": "table", "text": "In the table, the best number in each row is marked. Hide the rows that match, and only the differences stay." }
+    ]
+  },
+  "price-check": {
+    "title": "Is it a fair price?",
+    "voice": "Gacrux",
+    "lines": [
+      { "scene": "ask", "text": "Is the dealer's price any good?" },
+      { "scene": "type", "text": "Choose the car and the trim, then type the price they gave you." },
+      { "scene": "bar", "text": "We hold it up against the list price and, for some brands, against nearly new cars on Dubizzle." },
+      { "scene": "verdict", "text": "You'll see if it's a good price, if you should push for more, or if it's simply too high." },
+      { "scene": "aim", "text": "And you'll get a number to aim for." }
+    ]
+  },
+  "costs": {
+    "title": "What a car really costs",
+    "voice": "Achernar",
+    "lines": [
+      { "scene": "price", "text": "The price is only the start." },
+      { "scene": "stack", "text": "This page adds up what a car really costs: the value it loses, fuel or charging, insurance, and servicing." },
+      { "scene": "sliders", "text": "Move the sliders to match how much you drive, and how long you'll keep it." },
+      { "scene": "month", "text": "Then see the total per month, and what you pay on day one to get it on the road." }
+    ]
+  },
+  "brands": {
+    "title": "Who makes them",
+    "voice": "Leda",
+    "lines": [
+      { "scene": "names", "text": "Never heard of half these brands? Start here." },
+      { "scene": "facts", "text": "See who owns each one, how many service centres it has in the UAE, and how long the warranty lasts." },
+      { "scene": "strength", "text": "The strength score shows how likely the brand is to stay." },
+      { "scene": "open", "text": "Tap a brand to see all of its cars, and what owners say." }
+    ]
+  },
+  "guide": {
+    "title": "The buying guide",
+    "voice": "Vindemiatrix",
+    "lines": [
+      { "scene": "stack", "text": "Short answers to the questions that cost people money." },
+      { "scene": "topics", "text": "What a warranty really covers. When a service contract pays off. Why the range on the poster is too high." },
+      { "scene": "checklist", "text": "Each one takes a few minutes, and you can tick off the checklists at the dealer." },
+      { "scene": "word", "text": "Don't know a word? Look it up in the glossary." }
+    ]
+  },
+  "new": {
+    "title": "What's new",
+    "voice": "Autonoe",
+    "lines": [
+      { "scene": "arrivals", "text": "The latest cars to reach the UAE are at the top, newest first." },
+      { "scene": "feed", "text": "Below them are price changes, new brands, and cars that are no longer sold." },
+      { "scene": "date", "text": "Every line has a date and a link, so you can see what changed since you last looked." }
+    ]
+  },
+  "scores": {
+    "title": "How the scores work",
+    "voice": "Callirrhoe",
+    "lines": [
+      { "scene": "twelve", "text": "How do we score a car? On twelve things, from crash safety to how well it holds its value." },
+      { "scene": "marks", "text": "Each one gets a mark out of ten, and some count more than others." },
+      { "scene": "weights", "text": "You can change how much each one counts." },
+      { "scene": "unknown", "text": "When we don't know something, we say so." },
+      { "scene": "independent", "text": "And no brand pays to be here." }
+    ]
+  }
+}

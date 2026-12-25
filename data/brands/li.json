@@ -1,0 +1,114 @@
+{
+ "id": "li",
+ "name": "Li Auto",
+ "group": "A Chinese carmaker led by its founder, Li Xiang, and listed in the United States and Hong Kong",
+ "ownership": "private",
+ "founded": 2015,
+ "global_sales_2025": 406343,
+ "sales_2026_ytd": "It delivered about 367,000 cars from January to November 2026. November was its best month in two years, with 45,250 cars, 36% more than a year earlier.",
+ "countries": null,
+ "markets_note": "It sells in China, Kazakhstan, Uzbekistan, Southeast Asia and, since September 2026, the UAE, and some cars are assembled in Kazakhstan. It has signed a partner for Saudi Arabia and first showed its cars in Europe in Paris in 2026.",
+ "financial_health": [
+  "2026-11: It lost 310 million yuan in the third quarter, much less than in the second, and held 88 billion yuan in cash.",
+  "2026-11: Its first showroom in Dubai opened on 4 November, on Sheikh Zayed Road.",
+  "2026-10: It delivered 31,817 cars in September, again fewer than a year earlier.",
+  "2026-08: It lost 1.7 billion yuan in the second quarter, after 2.3 billion in the first, while deliveries fell 11.5% and revenue 15%.",
+  "2026-03: It earned 20 million yuan in the last quarter of 2025, after losing 624 million in the quarter before.",
+  "2025: It delivered 406,343 cars, down from 500,508 in 2024."
+ ],
+ "exit_risk": 3,
+ "exit_risk_why": [
+  "It is large, with about 400,000 cars sold a year.",
+  "It is losing money again in 2026.",
+  "Its UAE partner, Al Fahim of Abu Dhabi, is strong.",
+  "It has been sold officially in the UAE only since September 2026.",
+  "A fire and a recall of its MEGA people carrier hurt trust in the brand."
+ ],
+ "uae": {
+  "distributor": "Al Fahim Motors, part of Al Fahim Group. It is the only official dealer",
+  "since": "2026-09",
+  "showrooms": 1,
+  "service_centres": null,
+  "emirates": [
+   "Dubai"
+  ],
+  "warranty_vehicle": {
+   "years": null,
+   "km": null,
+   "text": "Al Fahim promises an official warranty, but has not published how many years or km it lasts."
+  },
+  "warranty_battery": {
+   "years": null,
+   "km": null,
+   "text": "The cover for the battery is not published."
+  },
+  "service_plan": null,
+  "roadside": null,
+  "home_charger": null,
+  "offers": null,
+  "ota_updates": "yes",
+  "ota_note": "Cars bought from the official dealer get software updates over the air, according to the launch announcement.",
+  "carplay": "some",
+  "android_auto": "no",
+  "arabic_ui": "yes",
+  "app": null,
+  "website": null
+ },
+ "resale_evidence": [
+  "2026-10: A 2023 L9 made for China, with 40,000 km, was advertised at AED 165,000 on Dubizzle.",
+  "2026-10: A 2025 L9 made for China, with 34,000 km, was advertised at AED 209,000 on Dubizzle.",
+  "2026-10: A 2024 L6 Max, a private import with 29,500 km, was advertised at AED 145,000 on Dubizzle.",
+  "All 13 used Li Auto cars advertised in the UAE were private imports.",
+  "Official sales began only in September 2026, so there are no used prices yet for cars made for the Gulf."
+ ],
+ "reliability_evidence": [
+  "2026-12: UAE owners report that the official L9 has CarPlay, Arabic menus and official software updates, but no Android Auto.",
+  "2026-12: The official dealer has no service record to judge yet.",
+  "2026-12: Private imports depend on an account with a Chinese phone number, and owners warn that it can be hijacked or lock them out.",
+  "2025-10: Li Auto recalled 11,411 MEGA people carriers after a fire in Shanghai.",
+  "2024: The L6 scored five stars in the Chinese crash test C-NCAP, as the previous L9 did in 2023.",
+  "Li Auto says the UAE version is adjusted for heat and dust."
+ ],
+ "pros": [
+  "Long range with battery and petrol together",
+  "Menus in Arabic",
+  "Strong dealer group from Abu Dhabi",
+  "Luxurious cabins for families"
+ ],
+ "cons": [
+  "Only the L9 is on sale",
+  "Warranty terms are not published",
+  "The company is losing money in 2026",
+  "Only one showroom so far"
+ ],
+ "sources": [
+  "https://cnevpost.com/2026/09/04/li-auto-launches-new-l9-uae/",
+  "https://evlife.world/mena/ev-news/li-auto-l9-l8-l6-gulf-launch/",
+  "https://www.drivearabia.com/news/2026/05/01/li-auto-uae-saudi-ksa/",
+  "https://www.khaleejtimes.com/business/al-fahim-motors-partners-with-li-auto-inc-to-launch-premium-energy-vehicles-in-the-uae",
+  "https://www.khaleejtimes.com/al-fahim-group-member-al-fahim-motors-launches-li-auto-in-the-uae-with-the-all-new-li-l9-livis-advancing-smart-electrified-mobility",
+  "https://www.zigwheels.ae/car-news/li-auto-l9-launched-in-uae-price-563hp-erev-420km-range-and-features",
+  "https://www.yallamotor.com/news/li-auto-l9-uae-launch-price-specs-range-55669",
+  "https://www.dubicars.com/news/?p=92585",
+  "https://ir.lixiang.com/news-releases/news-release-details/li-auto-inc-announces-unaudited-fourth-quarter-and-full-year-4",
+  "https://www.automotiveworld.com/news/li-auto-posts-cn¥1-7bn-loss-as-q2-deliveries-fall-year-on-year/",
+  "https://cnevpost.com/2026/10/01/roundup-sept-2026-deliveries-china-automakers/",
+  "https://cnevpost.com/2025/10/31/li-auto-recalls-mega-mpvs-battery-risk/",
+  "https://carnewschina.com/2023/04/22/li-auto-l9-scores-five-stars-in-c-ncap-crash-test/",
+  "https://uae.dubizzle.com/motors/used-cars/li-auto/",
+  "https://autonews.gasgoo.com/articles/news/li-auto-launches-new-gen-cockpit-platform-powered-by-proprietary-os-qualcomms-latest-chip-2066711041814409217",
+  "https://www.liauto.com/news/13.html",
+  "https://www.reddit.com/r/chinesecarsuae/comments/1xrwu16/li_auto_owners_in_russia_are_having_their_app/"
+ ],
+ "calib": {
+  "name": "Li Auto",
+  "flagship": "li-l9",
+  "group_short": "Listed company led by its founder",
+  "dealer_short": "Al Fahim Motors",
+  "resale": 4.0,
+  "resale_why": "It has been sold officially here only since September 2026, and privately imported L9s sell for far less than the official car.",
+  "reliability": 5.5,
+  "reliability_why": "The L9 won its class in J.D. Power's 2025 quality study in China, but the MEGA was recalled in 2025 after a fire.",
+  "bottom_line": "The L9 suits families who want six seats and a long range. It has been sold officially here only since September 2026, and the warranty terms are not published yet."
+ }
+}

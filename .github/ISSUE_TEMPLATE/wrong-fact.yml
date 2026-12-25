@@ -1,0 +1,25 @@
+name: A number or fact is wrong
+description: A price, a trim, a warranty, a photo of the wrong car, or anything else that is not right
+labels: ["facts"]
+body:
+  - type: input
+    id: car
+    attributes:
+      label: "Which car or brand?"
+      placeholder: "Jetour T2"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: "What is wrong, and what should it say?"
+      placeholder: "The site says AED 129,000. The dealer now asks AED 134,000."
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: "Where can we check it?"
+      description: "A link to the dealer's page, a brochure or a news report"
+    validations:
+      required: true

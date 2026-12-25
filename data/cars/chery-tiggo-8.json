@@ -1,0 +1,170 @@
+{
+ "id": "chery-tiggo-8",
+ "brand": "chery",
+ "name": "Chery Tiggo 8 (petrol)",
+ "url": "https://www.cheryuae.com/en/models/tiggo-8",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025",
+ "price_aed": {
+  "from": 113900,
+  "to": 114900,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.cheryuae.com/en/models/tiggo-8",
+  "note": "The dealer publishes only a starting price, and the Premium price comes from a listing site, so ask for a quote on both."
+ },
+ "trims": [
+  "1.6T Luxury",
+  "2.0T Premium"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 57,
+ "fuel_l100": 6.6,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 197,
+ "torque_nm": 290,
+ "accel_0_100": null,
+ "drive": "FWD",
+ "dims": {
+  "l": 4725,
+  "w": 1860,
+  "h": 1705,
+  "wb": 2710
+ },
+ "boot_l": 494,
+ "frunk_l": 0,
+ "ground_mm": 169,
+ "tow_kg": null,
+ "ncap": {
+  "body": "Euro NCAP",
+  "stars": 5,
+  "year": 2025,
+  "note": "October reassessment after curtain airbag fix. European specification, including data from the related Tiggo 7.",
+  "tested": "Europe tested the plug-in hybrid, not this petrol car, partly with results of the smaller Tiggo 7.",
+  "other": true
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": true,
+  "massage": false,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "Sony, 8 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The five stars belong to the European car, and safety equipment here can differ. The Luxury goes about 730 km on a tank and the thirstier Premium only about 490 km, using a tank size from cars sold abroad.",
+ "sources": [
+  "https://www.cheryuae.com/en/models/tiggo-8",
+  "https://www.cheryuae.com/en/compare-model",
+  "https://www.cheryuae.com/en/fleet",
+  "https://www.suparide.ae/Chery/Tiggo-8",
+  "https://www.suparide.ae/Chery/Tiggo-8/Premium/HYP001931",
+  "https://www.cheryinternational.com/global/models/tiggo/tiggo8_new/index.html",
+  "https://www.euroncap.com/assessments/chery/tiggo%208/1223ra/",
+  "https://motorworldgroupsxm.com/wp-content/uploads/chery-tiggo-8-brochure.pdf",
+  "https://carplus.my/wp-content/uploads/2026/01/CHERY-TIGGO-8_BROCHURE.pdf",
+  "https://www.cherycar.co.uk/models/tiggo-8",
+  "https://motorclash.com/cars/chery-tiggo-8/",
+  "https://dhteemohy7ejo.cloudfront.net/web/modelos/new-tiggo-8/productos/fichaTecnica/47601-New-Tiggo-8-Gasoline.pdf",
+  "https://www.chery.co.za/brochures/Tiggo-8-Apex-Specsheet.pdf",
+  "https://web.archive.org/web/20251110134257/https://cheryuae.com/"
+ ],
+ "variants": [
+  {
+   "name": "1.6T Luxury",
+   "price": 113900,
+   "vat_incl": null,
+   "price_source": "https://www.cheryuae.com/en/models/tiggo-8",
+   "f": {},
+   "adds": [],
+   "note": "It has a seven-speed automatic gearbox, six airbags and 18-inch wheels."
+  },
+  {
+   "name": "2.0T Premium",
+   "price": 114900,
+   "vat_incl": null,
+   "price_source": "https://www.suparide.ae/Chery/Tiggo-8/Premium/HYP001931",
+   "power_hp": 254,
+   "drive": "AWD",
+   "torque_nm": 390,
+   "f": {
+    "awd": true,
+    "offroad_modes": null
+   },
+   "adds": [
+    "Four-wheel drive",
+    "Stronger 254 hp engine",
+    "19-inch wheels"
+   ],
+   "note": "The gearbox and the six airbags are the same as in the Luxury.",
+   "fuel_l100": 9.8
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://www.cherycar.co.uk/models/tiggo-8",
+   "note": "This is the space behind the second row up to the window line, while the 889 litres quoted elsewhere is measured to the roof."
+  },
+  "boot_l_third": {
+   "url": "https://www.chery.co.za/brochures/Tiggo-8-Apex-Specsheet.pdf",
+   "note": "This is the space with all seven seats in use, from Chery's sheet for South Africa."
+  },
+  "f.vent_seats": {
+   "url": "https://motorclash.com/cars/chery-tiggo-8/",
+   "note": "Only one listing site mentions cooled seats, and the official UAE list does not, so check in the showroom."
+  },
+  "ground_mm": {
+   "url": "https://dhteemohy7ejo.cloudfront.net/web/modelos/new-tiggo-8/productos/fichaTecnica/47601-New-Tiggo-8-Gasoline.pdf",
+   "note": "This comes from Chery's sheet for Peru, because no UAE figure is published."
+  },
+  "uae_launch": {
+   "url": "https://web.archive.org/web/20251110134257/https://cheryuae.com/",
+   "note": "The new shape appeared on the dealer's website between October and November 2025."
+  },
+  "fuel_l100": {
+   "url": "https://motorclash.com/cars/chery-tiggo-8/",
+   "note": "This is for the 1.6 with two-wheel drive, while the 2.0 with four-wheel drive uses 9.8 litres. Expect higher figures in real driving."
+  }
+ },
+ "boot_l_third": 117,
+ "summary": "A seven-seat petrol SUV for families who use the third row now and then. It has five stars from Euro NCAP, and the Premium adds four-wheel drive and a stronger engine for AED 1,000 more on the listed prices. With all seats up, the boot is only 117 litres.",
+ "good": [
+  "Five stars from Euro NCAP in 2025",
+  "Seven seats, cheaper than the average SUV",
+  "Four-wheel drive on the Premium",
+  "Head-up display on both trims",
+  "Panoramic roof and 360 degree camera"
+ ],
+ "bad": [
+  "Boot of 117 litres with all seats up",
+  "Premium uses 9.8 litres per 100 km",
+  "Cooled seats missing from the official list",
+  "Acceleration figure not published"
+ ]
+}

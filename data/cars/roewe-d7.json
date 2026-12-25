@@ -1,0 +1,140 @@
+{
+ "id": "roewe-d7",
+ "brand": "roewe",
+ "name": "ROEWE D7",
+ "url": "https://roewe.ae/vehicles/roewe-d7",
+ "body": "Sedan",
+ "size": "Mid",
+ "powertrain": "PHEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-02",
+ "price_aed": {
+  "from": 100000,
+  "to": 107000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.arabwheels.ae/new-cars/roewe/d7/",
+  "note": "The trim prices come from a UAE car site, while the dealer advertises a lower starting price without naming the trim, and VAT is unclear."
+ },
+ "trims": [
+  "1.5 Comfort",
+  "1.5 Grand Deluxe"
+ ],
+ "battery_kwh": [
+  21
+ ],
+ "range_km": {
+  "value": 125,
+  "cycle": "UAE-claimed"
+ },
+ "ev_range_km": 125,
+ "total_range_km": 1400,
+ "fuel_tank_l": 55,
+ "fuel_l100": 4.8,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": null,
+ "torque_nm": null,
+ "accel_0_100": 7.9,
+ "drive": "FWD",
+ "dims": {
+  "l": 4890,
+  "w": 1890,
+  "h": 1510,
+  "wb": 2810
+ },
+ "boot_l": 450,
+ "frunk_l": 0,
+ "ground_mm": 130,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": null,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "Roewe lists a 101 hp engine and a 201 hp motor separately and gives no combined power. The acceleration time comes from China, for a car with the same motor and battery size.",
+ "sources": [
+  "https://roewe.ae/vehicles/roewe-d7",
+  "https://api.roewe.ae/storage/media/1B7eGSd4qRtT7wWci2aKn2F1uOB7F5Ku55lzShDr.pdf",
+  "https://roewe.ae/roewed7",
+  "https://roewe.ae/vehicles",
+  "https://www.arabwheels.ae/new-cars/roewe/d7/",
+  "https://uae.icartea.com/en/newcars/roewe/d7/specifications-comparison",
+  "https://autozone-mag.com/news/11378/roy-roewe-d7-algdyd-fy-alamarat-almoasfat-alkaml",
+  "https://motorclash.com/offer/roewe-d7-from-aed-75000-with-20-down-payment-and-up-to-5-years-financing/",
+  "https://data.carnewschina.com/database/roewe/roewe-d7-dmh/2024"
+ ],
+ "variants": [
+  {
+   "name": "1.5 Comfort",
+   "price": 100000,
+   "vat_incl": null,
+   "price_source": "https://www.arabwheels.ae/new-cars/roewe/d7/",
+   "adds": [],
+   "note": "It has leather trim, four airbags, 17-inch alloy wheels and a 10.25-inch driver's display. There is no wireless phone charger."
+  },
+  {
+   "name": "1.5 Grand Deluxe",
+   "price": 107000,
+   "vat_incl": null,
+   "price_source": "https://www.arabwheels.ae/new-cars/roewe/d7/",
+   "f": {
+    "vent_seats": true
+   },
+   "adds": [
+    "Cooled seats",
+    "Curtain airbags",
+    "Memory for the driver's seat",
+    "18-inch wheels",
+    "12.3-inch driver's display",
+    "Folding mirrors"
+   ],
+   "note": "People in the back can also move the powered front passenger seat."
+  }
+ ],
+ "ev_cycle": "UAE-claimed",
+ "refs": {
+  "fuel_l100": {
+   "url": "https://roewe.ae/roewed7",
+   "note": "The test is not named, but the figure is too high to assume a full battery."
+  },
+  "accel_0_100": {
+   "url": "https://data.carnewschina.com/database/roewe/roewe-d7-dmh/2024",
+   "note": "This is the Chinese figure for the same motor and battery size, as Roewe UAE gives none."
+  }
+ },
+ "summary": "A long plug-in hybrid sedan for commuters who want electric weekdays without planning long trips around chargers. Both trims include a panoramic roof and a surround camera. The brand is new and unproven here, and the Dongfeng 007 costs little more but has a crash test, a larger boot and more electric range.",
+ "good": [
+  "About 85 km on electricity in summer",
+  "About 1,070 km with battery and tank full",
+  "Panoramic roof and surround camera on both trims",
+  "Advertised battery cover of 8 years or 200,000 km"
+ ],
+ "bad": [
+  "No crash test found",
+  "No adaptive cruise control listed",
+  "Charging speed is not published",
+  "New brand here with two service centres",
+  "Likely to lose value quickly"
+ ]
+}

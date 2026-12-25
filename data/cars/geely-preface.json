@@ -1,0 +1,154 @@
+{
+ "id": "geely-preface",
+ "brand": "geely",
+ "name": "Geely Preface",
+ "url": "https://www.geely.ae/en/car/preface",
+ "body": "Sedan",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-06",
+ "price_aed": {
+  "from": 88700,
+  "to": 98000,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://uae.yallamotor.com/new-cars/geely/prices",
+  "note": "Prices come from a UAE listing site and include VAT."
+ },
+ "trims": [
+  "GL",
+  "GF"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 50,
+ "fuel_l100": 6.79,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 215,
+ "torque_nm": 325,
+ "accel_0_100": 6.9,
+ "drive": "FWD",
+ "dims": {
+  "l": 4825,
+  "w": 1880,
+  "h": 1469,
+  "wb": 2800
+ },
+ "boot_l": 500,
+ "frunk_l": 0,
+ "ground_mm": 140,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2021,
+  "note": "China-market Xingrui 2.0T Luxury scored 89.4% under the 2018 protocol, before the UAE update.",
+  "tested": "China tested the car before its update.",
+  "other": true
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "8 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The BYD Seal 6 plug-in hybrid costs about the same and did better in crash tests, but it is slower. Look at both before you decide.",
+ "sources": [
+  "https://www.geely.ae/en/car/preface",
+  "https://cdn.sanity.io/files/8aq74th9/production/e2ca0e3fe316d57cb5ecc75da03902ecdc40dc64.pdf",
+  "https://www.geely.ae/en/fleet-sales",
+  "https://uae.yallamotor.com/new-cars/geely/prices",
+  "https://www.yallamotor.com/news/2026-geely-preface-review-56017",
+  "https://carswitch.com/uae/new-cars/geely/preface",
+  "https://www.suparide.ae/Geely/Preface",
+  "https://www.dubicars.com/new-cars/geely/preface/gl-20t",
+  "https://www.dubicars.com/news/new-geely-preface-launch-price-trims-specs-uae-details.html",
+  "https://www.c-ncap.org.cn/evaluation/e0c381d974664484a7162d6dab81e6c6",
+  "https://www.autohome.com.cn/news/202106/1172223.html",
+  "https://geelyksa.com/wp-content/uploads/2024/03/V9-Preface-Leaflet.pdf",
+  "https://www.geely.ae/en/offers/Preface-summer-offer"
+ ],
+ "variants": [
+  {
+   "name": "GL",
+   "price": 88700,
+   "vat_incl": true,
+   "price_source": "https://uae.yallamotor.com/new-cars/geely/prices",
+   "adds": [],
+   "note": "It has 17-inch wheels, a 13.2-inch screen, parking sensors front and rear, and ordinary cruise control that does not follow the car ahead."
+  },
+  {
+   "name": "GF",
+   "price": 98000,
+   "vat_incl": true,
+   "price_source": "https://uae.yallamotor.com/new-cars/geely/prices",
+   "f": {
+    "audio": "Infinity, 12 speakers",
+    "vent_seats": true
+   },
+   "adds": [
+    "Six airbags instead of four",
+    "Adaptive cruise control",
+    "Cooled front seats",
+    "Infinity sound with 12 speakers",
+    "18-inch wheels"
+   ],
+   "note": "The sound system includes speakers in the headrests."
+  }
+ ],
+ "refs": {
+  "f.aa": {
+   "url": "https://www.yallamotor.com/news/2026-geely-preface-review-56017",
+   "note": "Early 2024 cars had neither Apple CarPlay nor Android Auto, and Geely's own site names only CarPlay, so try your phone in the car."
+  },
+  "warranty": {
+   "url": "https://www.geely.ae/en/offers/Preface-summer-offer",
+   "note": "Geely's UAE warranty page gives the same cover for its petrol cars."
+  }
+ },
+ "warranty": {
+  "years": 7,
+  "km": 250000,
+  "text": "7 years or 250,000 km, whichever comes first"
+ },
+ "summary": "A low-priced petrol sedan for someone who wants a big boot and a brand likely to stay. It undercuts most sedans of its size and holds 500 litres. Take the GF, because the cheaper GL has only four airbags and plain cruise control.",
+ "good": [
+  "Costs well below the average Chinese sedan",
+  "Boot of 500 litres, larger than most rivals",
+  "Four service centres and a well-established dealer",
+  "Panoramic roof and 360 degree camera on both trims",
+  "Warranty of 7 years or 250,000 km"
+ ],
+ "bad": [
+  "Only four airbags on the GL",
+  "Adaptive cruise control only on the GF",
+  "Crash test is Chinese and dates from 2021",
+  "Expect a quick drop in value",
+  "No head-up display on either trim"
+ ]
+}

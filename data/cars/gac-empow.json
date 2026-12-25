@@ -1,0 +1,169 @@
+{
+ "id": "gac-empow",
+ "brand": "gac",
+ "name": "GAC Empow",
+ "url": "https://www.gargashgacmotor.com/new-vehicles/empow/",
+ "body": "Sedan",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2022-12",
+ "price_aed": {
+  "from": 79900,
+  "to": 122900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.gargashgacmotor.com/new-stock/21430382-gac-empow-1.5-ge/",
+  "note": "The price is for the GE cars the dealer has in stock, with VAT paid by the dealer. The GL price is only a car site's estimate."
+ },
+ "trims": [
+  "1.5T GS AT",
+  "1.5T GE AT",
+  "1.5T GL AT"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 47,
+ "fuel_l100": 5.7,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 168,
+ "torque_nm": 250,
+ "accel_0_100": 7,
+ "drive": "FWD",
+ "dims": {
+  "l": 4700,
+  "w": 1850,
+  "h": 1432,
+  "wb": 2730
+ },
+ "boot_l": 400,
+ "frunk_l": 0,
+ "ground_mm": 120,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": false,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "2 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The acceleration time is a car site's estimate. The dealer's brochure gives slightly less power than GAC's own UAE advertising, and we use the lower figure.",
+ "sources": [
+  "https://www.gargashgacmotor.com/new-vehicles/empow/",
+  "https://www.gargashgacmotor.com/static/pdf/EMPOW-Middle-East-Version-Catalogue.pdf",
+  "https://www.gacgroup.com/en-ae/sedan/gac-empow",
+  "https://www.zigwheels.ae/new-cars/gac/empow",
+  "https://www.drivearabia.com/carprices/uae/gac/gac-empow/2027/",
+  "https://www.godubai.com/citylife/press_release_page.asp?pr=167564",
+  "https://www.gargashgacmotor.com/new-stock/21430382-gac-empow-1.5-ge/",
+  "https://www.dubicars.com/new-cars/gac/empow/specifications"
+ ],
+ "variants": [
+  {
+   "name": "1.5T GS AT",
+   "price": null,
+   "vat_incl": null,
+   "price_source": null,
+   "f": {},
+   "adds": [],
+   "note": "This is a very basic car, with 16-inch wheels, manual air conditioning and no reversing camera. The dealer had none in stock in December 2026."
+  },
+  {
+   "name": "1.5T GE AT",
+   "price": 79900,
+   "vat_incl": null,
+   "price_source": "https://www.gargashgacmotor.com/new-stock/21430382-gac-empow-1.5-ge/",
+   "f": {
+    "audio": "8 speakers"
+   },
+   "adds": [
+    "Reversing camera",
+    "Eight speakers",
+    "Automatic climate control",
+    "Power driver's seat",
+    "Sunroof",
+    "18-inch wheels"
+   ],
+   "note": "This is the trim to look for, as the dealer has had it in stock at AED 79,900."
+  },
+  {
+   "name": "1.5T GL AT",
+   "price": 122900,
+   "vat_incl": "unclear",
+   "price_source": "https://www.zigwheels.ae/new-cars/gac/empow",
+   "f": {
+    "audio": "8 speakers",
+    "vent_seats": true
+   },
+   "adds": [
+    "Cooled front seats",
+    "Blind-spot warning",
+    "Wireless phone charging"
+   ],
+   "note": "A glass roof is optional. At the expected price it costs more than the starting price of the faster Empow R."
+  }
+ ],
+ "refs": {
+  "price_vat": {
+   "url": "https://www.gargashgacmotor.com/new-stock/21430382-gac-empow-1.5-ge/",
+   "note": "The dealer pays the VAT as part of an offer, so the listed price only holds while that offer runs."
+  },
+  "fuel_l100": {
+   "url": "https://www.gargashgacmotor.com/static/pdf/EMPOW-Middle-East-Version-Catalogue.pdf",
+   "note": "The source does not name the test, and a second car site repeats the figure."
+  },
+  "f.aa": {
+   "url": "https://www.gargashgacmotor.com/static/pdf/EMPOW-Middle-East-Version-Catalogue.pdf",
+   "note": "Android phones connect through GAC's own app, while the faster Empow R does list Android Auto."
+  },
+  "ground_mm": {
+   "url": "https://www.dubicars.com/new-cars/gac/empow/specifications",
+   "note": "GAC does not publish this, and it was probably measured with a load."
+  },
+  "price.from": {
+   "url": "https://www.gargashgacmotor.com/new-stock/21430382-gac-empow-1.5-ge/",
+   "note": "The model page says from AED 84,900, but three GE cars were on sale at AED 79,900."
+  },
+  "trims.1.5T GE AT": {
+   "url": "https://www.gargashgacmotor.com/new-stock/21430382-gac-empow-1.5-ge/"
+  }
+ },
+ "summary": "A petrol sedan that uses little fuel, for buyers on a modest budget. It starts at AED 79,900, needs about 5.7 litres per 100 km and goes about 701 km on a tank. The Geely Preface starts at AED 88,700 but is the better buy, with a stronger crash-test record, a longer warranty and more space.",
+ "good": [
+  "About 5.7 litres per 100 km",
+  "About 701 km on a tank",
+  "Four GAC service centres in the UAE",
+  "Seven-speed dual-clutch gearbox"
+ ],
+ "bad": [
+  "No crash test found",
+  "No Android Auto on these trims",
+  "The basic GS has no reversing camera",
+  "400-litre boot, small for a sedan",
+  "168 hp, less than most similar sedans"
+ ]
+}

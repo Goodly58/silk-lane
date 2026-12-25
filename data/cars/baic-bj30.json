@@ -1,0 +1,153 @@
+{
+ "id": "baic-bj30",
+ "brand": "baic",
+ "name": "BAIC BJ30",
+ "url": "https://baicuae.com/model/BJ30",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-12",
+ "price_aed": {
+  "from": 97800,
+  "to": 116900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.drivearabia.com/carprices/uae/baic/baic-bj30/2026/",
+  "note": "UAE car sites disagree: one lists AED 97,800 and AED 116,900, another AED 98,700 and AED 102,000. Ask for a quote with VAT."
+ },
+ "trims": [
+  "LV2 2WD",
+  "LV3 2WD"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 60,
+ "fuel_l100": 8.06,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 185,
+ "torque_nm": 305,
+ "accel_0_100": 7.6,
+ "drive": "FWD",
+ "dims": {
+  "l": 4730,
+  "w": 1910,
+  "h": 1790,
+  "wb": 2820
+ },
+ "boot_l": null,
+ "frunk_l": 0,
+ "ground_mm": 215,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": false,
+  "massage": null,
+  "vent_seats": "some",
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": null,
+  "pano_roof": null,
+  "cam360": true,
+  "rear_screen": null,
+  "heat_pump": false,
+  "audio": "8 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "BAIC UAE quotes more pulling power than the launch reports did. The tank size, the ground clearance and part of the equipment come from export sheets for the region.",
+ "sources": [
+  "https://baicuae.com/model/BJ30",
+  "https://baicserver.baicuae.com/model",
+  "https://www.drivearabia.com/carprices/uae/baic/baic-bj30/2026/",
+  "https://uae.yallamotor.com/new-cars/baic/prices",
+  "https://www.dubicars.com/news/new-2025-baic-bj30-launched-in-uae.html",
+  "https://www.zigwheels.ae/new-cars/baic/bj30",
+  "https://www.dubicars.com/new-cars/baic/bj30",
+  "https://www.baicglobal.com/models/43",
+  "https://autocatalogarchive.com/wp-content/uploads/2025/02/Baic-BJ30-2025-LB.pdf",
+  "https://www.baicglobal.com/news/newsRelease/detail/232",
+  "https://www.petromin-baic.com/en/models/bj30/specs",
+  "https://www.arabwheels.ae/new-cars/baic/bj30/"
+ ],
+ "variants": [
+  {
+   "name": "LV2 2WD",
+   "price": 97800,
+   "vat_incl": "unclear",
+   "price_source": "https://www.drivearabia.com/carprices/uae/baic/baic-bj30/2026/",
+   "adds": [],
+   "note": "It has a 1.5 litre turbo engine and a seven-speed automatic gearbox.",
+   "f": {
+    "vent_seats": false
+   }
+  },
+  {
+   "name": "LV3 2WD",
+   "price": 116900,
+   "vat_incl": "unclear",
+   "price_source": "https://www.drivearabia.com/carprices/uae/baic/baic-bj30/2026/",
+   "f": {
+    "carplay": true,
+    "aa": true,
+    "pano_roof": true,
+    "vent_seats": true
+   },
+   "adds": [
+    "Panoramic roof",
+    "Apple CarPlay and Android Auto",
+    "Cooled seats",
+    "Rain sensor",
+    "19-inch wheels"
+   ],
+   "note": "The equipment comes from a UAE car site and a regional brochure, so check it on the car."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.petromin-baic.com/en/models/bj30/specs",
+   "note": "Official Saudi figure without the name of the test. UAE car guides list 6.3 litres, which looks too good."
+  },
+  "f.vent_seats": {
+   "url": "https://www.arabwheels.ae/new-cars/baic/bj30/",
+   "note": "Only on the LV3, according to a BAIC brochure for Brunei with the same trims."
+  },
+  "f.hud": {
+   "url": "https://www.petromin-baic.com/en/models/bj30/specs",
+   "note": "Taken from the official Saudi list, as no UAE equipment list is published."
+  },
+  "price_vat": {
+   "url": "https://uae.yallamotor.com/new-cars/baic/prices",
+   "note": "The launch price of AED 94,000 before VAT becomes AED 98,700 with it. One UAE car site says the LV3 price it saw is before VAT."
+  }
+ },
+ "summary": "A boxy petrol SUV that looks like an off-roader but drives only its front wheels, for families in the city. It sits 215 mm off the ground, which helps on rough tracks. It has little power and no crash test, while the Jetour T1 has 251 hp and five stars in a regional test for similar money.",
+ "good": [
+  "215 mm off the ground, higher than most",
+  "Four service centres in the UAE",
+  "360 degree camera on both trims",
+  "Back seats fold flat"
+ ],
+ "bad": [
+  "No crash test found",
+  "No four-wheel drive with this engine",
+  "Weak engine for its size, 185 hp",
+  "Phone connection unclear on the cheaper trim",
+  "Boot size not published"
+ ]
+}

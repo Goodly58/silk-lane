@@ -1,0 +1,273 @@
+{
+ "id": "hongqi-ehs9",
+ "brand": "hongqi",
+ "name": "Hongqi E-HS9",
+ "url": "https://www.hongqi-ae.com/en/car/ehs9",
+ "body": "SUV",
+ "size": "Full",
+ "powertrain": "BEV",
+ "seats": [
+  6,
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2021-09",
+ "price_aed": {
+  "from": 190900,
+  "to": 269900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.hongqi-ae.com/en/car/ehs9",
+  "note": "These are the official site's prices for 2023 and 2024 cars, with VAT, while listing sites still show AED 322,900 and up."
+ },
+ "trims": [
+  "Comfort 7-seat 84 kWh MY2023 AED 190,900",
+  "Executive 7-seat 99 kWh MY2023 AED 214,900",
+  "Luxury 6-seat 99 kWh MY2023 AED 229,900",
+  "Luxury 6-seat 99 kWh MY2024 AED 269,900"
+ ],
+ "battery_kwh": [
+  84,
+  99
+ ],
+ "range_km": {
+  "value": 441,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 140,
+ "v800": false,
+ "ac_kw": 11,
+ "power_hp": 543,
+ "torque_nm": 750,
+ "accel_0_100": 4.9,
+ "drive": "AWD",
+ "dims": {
+  "l": 5209,
+  "w": 2010,
+  "h": 1713,
+  "wb": 3110
+ },
+ "boot_l": 622,
+ "frunk_l": null,
+ "ground_mm": 200,
+ "tow_kg": null,
+ "ncap": {
+  "body": "Euro NCAP",
+  "stars": 5,
+  "year": 2025,
+  "note": "E-HS9 Deluxe LHD, published 2025-03; AOP 82%, COP 87%, VRU 73%, SA 82%; airbag-tear penalty"
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": null,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": true,
+  "lidar": false,
+  "noa": false,
+  "v2l": null,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": true,
+  "heat_pump": null,
+  "audio": "12 speakers, or 8 on the Comfort",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "With all seats up the boot shrinks to 225 litres. The design dates from 2020, and an Xpeng G9 goes about 115 km further in summer but seats only five.",
+ "sources": [
+  "https://www.hongqi-ae.com/en/car/ehs9",
+  "https://www.hongqi-ae.com/assets/ehs9/ehs9.pdf",
+  "https://www.hongqi-ae.com/en/warranty",
+  "https://www.euroncap.com/en/results/hongqi/e-hs9/54344",
+  "https://www.drivearabia.com/carprices/uae/hongqi/hongqi-e-hs9/2026/",
+  "https://uae.yallamotor.com/new-cars/hongqi/e-hs9",
+  "https://www.dubicars.com/uae/new/hongqi",
+  "https://gulfnews.com/business/corporate-news/hongqi-motors-flagship-showroom-in-dubai-is-now-officially-open-1.1633362369853",
+  "https://www.thenationalnews.com/lifestyle/motoring/2023/02/09/hongqi-showcases-car-range-in-abu-dhabi",
+  "https://en.wikipedia.org/wiki/Hongqi_E-HS9",
+  "https://hongqi.no/biler/e-hs9/interior/",
+  "https://hongqi.no/biler/e-hs9/batteri/",
+  "https://downloads.ctfassets.net/mt8w0y3iajsh/GfRrnUAu7nlCtdG3Bo8LT/c864f6752c113cb060e1bdd3657d68e5/Hongqi_brosjyre_07.06.2023.pdf",
+  "https://www.hongqi-ae.com/assets/ownermanual/EHS9/en.pdf"
+ ],
+ "variants": [
+  {
+   "name": "Comfort 7 Seaters 2023",
+   "price": 190900,
+   "vat_incl": true,
+   "price_source": "https://www.hongqi-ae.com/en/car/ehs9",
+   "battery_kwh": 84,
+   "range_km": {
+    "value": 380,
+    "cycle": "WLTP"
+   },
+   "power_hp": 429,
+   "torque_nm": 600,
+   "accel_0_100": 6.5,
+   "drive": "AWD",
+   "seats": [
+    7
+   ],
+   "f": {
+    "air_susp": false,
+    "massage": false,
+    "vent_seats": false,
+    "audio": "8 speakers"
+   },
+   "note": "It has the smaller 84 kWh battery and normal springs. The front and second-row seats are heated but not cooled.",
+   "adds": []
+  },
+  {
+   "name": "Executive 7 Seaters 2023",
+   "price": 214900,
+   "vat_incl": true,
+   "price_source": "https://www.hongqi-ae.com/en/car/ehs9",
+   "battery_kwh": 99,
+   "range_km": {
+    "value": 441,
+    "cycle": "WLTP"
+   },
+   "power_hp": 543,
+   "torque_nm": 750,
+   "accel_0_100": 4.9,
+   "drive": "AWD",
+   "seats": [
+    7
+   ],
+   "f": {
+    "air_susp": false,
+    "massage": false,
+    "vent_seats": false,
+    "audio": "12 speakers"
+   },
+   "adds": [
+    "Larger 99 kWh battery",
+    "543 hp instead of 429 hp",
+    "About 50 km more summer range",
+    "12 speakers and ambient lighting",
+    "Soft-close doors",
+    "Powered second-row seats"
+   ],
+   "note": "It still has normal springs and no cooled seats."
+  },
+  {
+   "name": "Luxury 6 Seaters 2023",
+   "price": 229900,
+   "vat_incl": true,
+   "price_source": "https://www.hongqi-ae.com/en/car/ehs9",
+   "battery_kwh": 99,
+   "range_km": {
+    "value": 441,
+    "cycle": "WLTP"
+   },
+   "power_hp": 543,
+   "torque_nm": 750,
+   "accel_0_100": 4.9,
+   "drive": "AWD",
+   "seats": [
+    6
+   ],
+   "f": {
+    "air_susp": true,
+    "massage": true,
+    "vent_seats": true,
+    "audio": "12 speakers"
+   },
+   "adds": [
+    "Air suspension",
+    "Six separate seats in three rows",
+    "Cooled and massaging front seats",
+    "Cooled second-row seats",
+    "Powered third-row seats",
+    "Rear side airbags"
+   ],
+   "note": "This is the cheapest trim with air suspension and cooled seats."
+  },
+  {
+   "name": "Luxury 6 Seaters 2024",
+   "price": 269900,
+   "vat_incl": true,
+   "price_source": "https://www.hongqi-ae.com/en/car/ehs9",
+   "battery_kwh": 99,
+   "range_km": {
+    "value": 441,
+    "cycle": "WLTP"
+   },
+   "power_hp": 543,
+   "torque_nm": 750,
+   "accel_0_100": 4.9,
+   "drive": "AWD",
+   "seats": [
+    6
+   ],
+   "f": {
+    "air_susp": true,
+    "massage": true,
+    "vent_seats": true,
+    "audio": "12 speakers"
+   },
+   "adds": [
+    "Built for the 2024 model year"
+   ],
+   "note": "It has the same equipment as the 2023 Luxury for AED 40,000 more."
+  }
+ ],
+ "refs": {
+  "boot_l": {
+   "url": "https://hongqi.no/biler/e-hs9/interior/",
+   "note": "Hongqi's Norwegian site gives this figure, not measured up to the roof."
+  },
+  "boot_l_third": {
+   "url": "https://hongqi.no/biler/e-hs9/interior/",
+   "note": "This is the space with all seats in use, from Hongqi's Norwegian site."
+  },
+  "dc_kw": {
+   "url": "https://hongqi.no/biler/e-hs9/batteri/",
+   "note": "This comes from Hongqi's Norwegian site."
+  },
+  "ac_kw": {
+   "url": "https://hongqi.no/biler/e-hs9/batteri/",
+   "note": "This comes from Hongqi's Norwegian site and is not confirmed for the UAE car."
+  },
+  "ground_mm": {
+   "url": "https://downloads.ctfassets.net/mt8w0y3iajsh/GfRrnUAu7nlCtdG3Bo8LT/c864f6752c113cb060e1bdd3657d68e5/Hongqi_brosjyre_07.06.2023.pdf",
+   "note": "This is a rounded figure, and air suspension can change it."
+  },
+  "f.carplay": {
+   "url": "https://www.hongqi-ae.com/assets/ownermanual/EHS9/en.pdf",
+   "note": "The manual does not say whether it is wireless."
+  },
+  "f.aa": {
+   "url": "https://www.hongqi-ae.com/assets/ownermanual/EHS9/en.pdf",
+   "note": "It needs a cable."
+  },
+  "f.cam360": {
+   "url": "https://www.hongqi-ae.com/assets/ownermanual/EHS9/en.pdf",
+   "note": "The manual covers all trims, so check that the cheapest car really has it."
+  }
+ },
+ "boot_l_third": 225,
+ "summary": "A very large electric SUV with six or seven seats, for families who want space and comfort. It earned five stars from Euro NCAP in 2025, and the Luxury trims add air suspension and massage seats. There is one official service centre, in Abu Dhabi.",
+ "good": [
+  "Five stars from Euro NCAP in 2025",
+  "Over 5.2 metres long, with six or seven seats",
+  "Boot of 622 litres with the third row folded",
+  "Air suspension and massage seats on Luxury",
+  "Between 429 and 543 hp with four-wheel drive"
+ ],
+ "bad": [
+  "Only one service centre, in Abu Dhabi",
+  "Front air suspension failures reported in Norway",
+  "Only about 300 to 350 km in summer",
+  "Loses value fast, and new stock is from 2023 and 2024",
+  "No Arabic menus or updates over the air"
+ ]
+}

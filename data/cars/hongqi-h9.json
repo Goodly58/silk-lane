@@ -1,0 +1,268 @@
+{
+ "id": "hongqi-h9",
+ "brand": "hongqi",
+ "name": "Hongqi H9",
+ "url": "https://www.hongqi-ae.com/en/car/h9-2025",
+ "body": "Sedan",
+ "size": "Full-size",
+ "powertrain": "ICE",
+ "seats": [
+  5,
+  4
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2020-12",
+ "price_aed": {
+  "from": 214900,
+  "to": 324900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://www.hongqi-ae.com/en/car/h9-2025",
+  "note": "Two-tone paint adds AED 15,000 to AED 18,000, and all six prices include VAT."
+ },
+ "trims": [
+  "2.0T Luxury",
+  "2.0T Luxury Two Tone",
+  "3.0T Flagship",
+  "3.0T Flagship Two Tone",
+  "3.0T Executive 4WD",
+  "3.0T Executive 4WD Two Tone"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 62,
+ "fuel_l100": 6.5,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 241,
+ "torque_nm": 380,
+ "accel_0_100": 7.3,
+ "drive": "RWD",
+ "dims": {
+  "l": 5137,
+  "w": 1904,
+  "h": 1493,
+  "wb": 3060
+ },
+ "boot_l": 370,
+ "frunk_l": 0,
+ "ground_mm": 150,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2021,
+  "note": "Chinese 2.0T before the facelift, 90.7%. No separate V6 result found.",
+  "tested": "China tested the car before its update, and we found no test of the V6.",
+  "other": true
+ },
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "Bose, 14 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The UAE brochure promises only a phone connection and does not name Apple CarPlay or Android Auto, so try your phone in the car. The boot figure comes from a regional brochure.",
+ "sources": [
+  "https://www.hongqi-ae.com/en/car/h9",
+  "https://www.hongqi-ae.com/en/car/h9-2025",
+  "https://www.hongqi-ae.com/assets/h9-2025/H9-catalogue-UAE-EN.pdf",
+  "https://www.godubai.com/citylife/press_release_page.asp?pr=150152",
+  "https://www.hongqi-auto.com/pages/cartype/cartype_h9.html",
+  "https://www.bitauto.com/en-ae/hongqi/h9-2/config-1028/",
+  "https://autocatalogarchive.com/wp-content/uploads/2025/04/Hongqi-H9-2025-JO.pdf#page=18",
+  "https://www.c-ncap.org.cn/article-detail/a923acf7426245ac89bc503fee53cae3?type=2",
+  "https://hongqi.ru/models/h9",
+  "https://www.arabwheels.ae/new-cars/hongqi/h9-1/",
+  "https://www.hongqi-ae.com/en/warranty"
+ ],
+ "variants": [
+  {
+   "name": "2.0T Luxury",
+   "price": 214900,
+   "vat_incl": true,
+   "price_source": "https://www.hongqi-ae.com/en/car/h9-2025",
+   "seats": [
+    5
+   ],
+   "f": {},
+   "adds": [],
+   "note": "It has a 241 hp engine with light electric help, a seven-speed automatic and five seats."
+  },
+  {
+   "name": "2.0T Luxury Two Tone",
+   "price": 229900,
+   "vat_incl": true,
+   "price_source": "https://www.hongqi-ae.com/en/car/h9-2025",
+   "seats": [
+    5
+   ],
+   "f": {},
+   "adds": [
+    "Two-tone paint"
+   ],
+   "note": "Everything else is the same as the Luxury."
+  },
+  {
+   "name": "3.0T Flagship",
+   "price": 254900,
+   "vat_incl": true,
+   "price_source": "https://www.hongqi-ae.com/en/car/h9-2025",
+   "accel_0_100": 6.4,
+   "power_hp": 322,
+   "torque_nm": 445,
+   "powertrain": "ICE",
+   "fuel_l100": 8.0,
+   "seats": [
+    5
+   ],
+   "f": {
+    "air_susp": true
+   },
+   "adds": [
+    "Supercharged V6 with 322 hp",
+    "Air suspension",
+    "Eight-speed automatic"
+   ],
+   "note": "It reaches 100 km/h in 6.4 seconds, against 7.3 for the smaller engine."
+  },
+  {
+   "name": "3.0T Flagship Two Tone",
+   "price": 270900,
+   "vat_incl": true,
+   "price_source": "https://www.hongqi-ae.com/en/car/h9-2025",
+   "accel_0_100": 6.4,
+   "power_hp": 322,
+   "torque_nm": 445,
+   "powertrain": "ICE",
+   "fuel_l100": 8.0,
+   "seats": [
+    5
+   ],
+   "f": {
+    "air_susp": true
+   },
+   "adds": [
+    "Two-tone paint"
+   ],
+   "note": "Everything else is the same as the Flagship."
+  },
+  {
+   "name": "3.0T Executive 4WD",
+   "price": 306900,
+   "vat_incl": true,
+   "price_source": "https://www.hongqi-ae.com/en/car/h9-2025",
+   "accel_0_100": 6.5,
+   "power_hp": 322,
+   "torque_nm": 445,
+   "powertrain": "ICE",
+   "fuel_l100": 8.0,
+   "drive": "AWD",
+   "seats": [
+    4
+   ],
+   "f": {
+    "air_susp": true,
+    "awd": true,
+    "rear_screen": true
+   },
+   "adds": [
+    "Four-wheel drive",
+    "Four separate seats instead of five",
+    "Two 10.1-inch rear screens"
+   ],
+   "note": "This one is for owners with a driver, as it seats only four."
+  },
+  {
+   "name": "3.0T Executive 4WD Two Tone",
+   "price": 324900,
+   "vat_incl": true,
+   "price_source": "https://www.hongqi-ae.com/en/car/h9-2025",
+   "accel_0_100": 6.5,
+   "power_hp": 322,
+   "torque_nm": 445,
+   "powertrain": "ICE",
+   "fuel_l100": 8.0,
+   "drive": "AWD",
+   "seats": [
+    4
+   ],
+   "f": {
+    "air_susp": true,
+    "awd": true,
+    "rear_screen": true
+   },
+   "adds": [
+    "Two-tone paint"
+   ],
+   "note": "Everything else is the same as the Executive."
+  }
+ ],
+ "refs": {
+  "ground_mm": {
+   "url": "https://hongqi.ru/models/h9",
+   "note": "This is for the 2.0-litre car on Hongqi's Russian site, which does not list the V6."
+  },
+  "f.carplay": {
+   "url": "https://www.arabwheels.ae/new-cars/hongqi/h9-1/",
+   "note": "The UAE brochure mentions only a phone connection on all trims."
+  },
+  "f.aa": {
+   "url": "https://www.arabwheels.ae/new-cars/hongqi/h9-1/",
+   "note": "The UAE brochure mentions only a phone connection on all trims."
+  },
+  "warranty": {
+   "url": "https://www.hongqi-ae.com/en/warranty"
+  },
+  "fuel_l100": {
+   "url": "https://www.hongqi-ae.com/en/car/h9",
+   "note": "This is for the 2.0 engine, from Hongqi's older UAE page, which gives 8.0 litres for the V6. The current page shows lower figures from another method, so expect at least this much."
+  }
+ },
+ "warranty": {
+  "years": 7,
+  "km": null,
+  "text": "7 years with unlimited km",
+  "unlimited": true
+ },
+ "warranty_battery": {
+  "years": null,
+  "km": null,
+  "text": ""
+ },
+ "summary": "A big, formal petrol sedan made for people who sit in the back. It has massage front and rear, cooled rear seats and Bose sound from AED 214,900. The boot is only 370 litres, and four-wheel drive comes only on the four-seat Executive.",
+ "good": [
+  "Massage seats front and rear",
+  "Cooled rear seats",
+  "Over 5.1 metres long",
+  "Air suspension with the V6 engine",
+  "Bose sound with 14 speakers"
+ ],
+ "bad": [
+  "Only one service centre, in Abu Dhabi",
+  "Hongqi cars lose value fast",
+  "Boot of 370 litres, small for its size",
+  "Crash test is Chinese and dates from 2021",
+  "Four-wheel drive only with four seats"
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "id": "omoda-jaecoo",
+ "name": "Omoda & Jaecoo",
+ "group": "Chery, which set up Omoda and Jaecoo for sale outside China",
+ "ownership": "mixed",
+ "founded": 2023,
+ "global_sales_2025": 380000,
+ "sales_2026_ytd": "The two brands had sold 1 million cars in total by April 2026. March 2026 was a record month, with 61,254 cars.",
+ "countries": 64,
+ "markets_note": "Sold in 64 countries, in Europe, Southeast Asia, Australia, Latin America, Africa and the Middle East.",
+ "financial_health": [
+  "2026-11: More than 7,000 cars have been delivered in the UAE.",
+  "2026-11: A new service centre of 2,000 square metres in Al Quoz in Dubai is due to open in January 2027.",
+  "2026-03: Of the 61,254 cars sold in this record month, 39,716 were electric cars or plug-in hybrids.",
+  "2026-02: The brands sold more than 3,000 cars in their first year in the UAE.",
+  "2025: The brands say they sold about 380,000 cars and entered 22 new markets.",
+  "2025: Their parent, Chery Group, sold 2.81 million vehicles, up 7.8%."
+ ],
+ "exit_risk": 2,
+ "exit_risk_why": [
+  "Chery stands behind the brands, which have sold 1 million cars in total.",
+  "They are growing fast, with about 380,000 sales in 2025.",
+  "They only came to the UAE in 2025.",
+  "Three different dealer groups share the UAE."
+ ],
+ "uae": {
+  "distributor": "Autorun in Dubai, MAHY Khoory in Abu Dhabi and Al Ain, and Galadari in Sharjah, Ras Al Khaimah and Fujairah",
+  "since": "2025-01",
+  "showrooms": 7,
+  "service_centres": null,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "warranty_vehicle": {
+   "years": 7,
+   "km": 200000,
+   "text": "The car is covered for 7 years or 200,000 km, as announced for the Jaecoo J7 SHS in October 2025. Ask the dealer to confirm this for other models.",
+   "headline": {
+    "years": 10,
+    "km": 1000000,
+    "covers": "the engine",
+    "only": "Jaecoo J7 SHS"
+   }
+  },
+  "warranty_battery": {
+   "years": 10,
+   "km": null,
+   "text": "The battery of the Jaecoo J7 SHS is covered for 10 years with no km limit. Ask the dealer to confirm this for other models.",
+   "unlimited": true
+  },
+  "service_plan": "The Jaecoo J7 SHS was launched with 5 years or 75,000 km of servicing.",
+  "roadside": "The Jaecoo J7 SHS was launched with 5 years of roadside help and no km limit.",
+  "home_charger": null,
+  "offers": null,
+  "ota_updates": "unknown",
+  "ota_note": "The UAE dealers do not mention updates over the air, and owners report that the workshop installs software fixes.",
+  "carplay": "yes",
+  "android_auto": "yes",
+  "arabic_ui": "yes",
+  "app": "Not confirmed. A UAE owner of a Jaecoo J8 reports that the phone app is not available here.",
+  "website": null
+ },
+ "resale_evidence": [
+  "The brands only came to the UAE in 2025, so there is no history of used prices here.",
+  "YallaMotor estimated in 2026 that Chinese brands keep about 50% to 55% of their price after three years."
+ ],
+ "reliability_evidence": [
+  "2026-12: Owners of the Jaecoo J7 SHS report that the unit connecting the car to the internet fails, and that dealers have no spare ones.",
+  "2026-12: J7 SHS owners say that faults in the driver aids had to be fixed at the workshop, not by an update over the air.",
+  "2026-12: Jaecoo J8 owners praise the air conditioning, but CarPlay directions do not show on the windscreen display.",
+  "2026-11: China recalled 53,882 Omoda and Tiggo 5x cars, built in 2022 and 2023, because of faulty welds on the rear axle.",
+  "2026-08: Australia recalled 171 Jaecoo J7 cars over their seat wiring, after recalling 1,028 petrol J7 cars in January.",
+  "2025: The Jaecoo J7 plug-in hybrid got five stars in the European and the Australian crash tests."
+ ],
+ "pros": [
+  "10-year battery warranty on the J7 SHS",
+  "Low price for the J7 plug-in hybrid",
+  "Brands that are growing fast",
+  "Five crash-test stars for the J7 plug-in hybrid"
+ ],
+ "cons": [
+  "New in the UAE",
+  "Three dealers, depending on the emirate",
+  "Jaecoo J7 recalled twice in Australia",
+  "No official brand website for the UAE"
+ ],
+ "sources": [
+  "https://zigwheels.ae/car-news/galadari-becomes-the-first-distributor-for-omoda-jaecoo-in-the-uae",
+  "https://www.zawya.com/en/economy/gcc/omoda-jaecoo-signs-up-uaes-galadari-as-first-distributor-khbgvpu9",
+  "https://www.khaleejtimes.com/business/omodajaecoo-expands-uae-presence-with-new-showroom-opening-in-abu-dhabi",
+  "https://www.khaleejtimes.com/kt-network/omoda-jaecoo-near-one-million-global-sales-as-uae-operations-scale-up",
+  "https://www.drivearabia.com/carprices/uae/jaecoo/",
+  "https://omoda-jaecoo.fr/cdn/shop/files/RP_2026_OMODA_JAECOO_Global_sales_2025_15012026.pdf",
+  "https://www.yallamotor.com/news/jaecoo-j7-shs-hybrid-launched-in-the-uae-54644",
+  "https://meatechwatch.com/2026/02/09/omoda-jaecoo-uae-celebrates-3000-sales-milestone-with-0-finance-up-to-5-years-and-exclusive-ramadan-offers/",
+  "https://www.vehiclerecalls.gov.au/recalls/rec-006694",
+  "https://www.carexpert.com.au/car-news/jaecoo-j7-recalled",
+  "https://www.yallamotor.com/news/how-do-chinese-cars-perform-in-resale-value-55049",
+  "https://omodajaecoo-dubai.ae/en/product/jaecoo/j8-shs/",
+  "https://omodajaecoo-dubai.ae/wp-content/uploads/2026/10/OMODA-O7-SHS.pdf",
+  "https://www.reddit.com/r/chinesecarsuae/comments/1vbobnm/jaecoo_j7_shs_review_update/",
+  "https://www.reddit.com/r/chinesecarsuae/comments/1qun8rb/jaecoo_j8_flagship_an_honest_review_from_someone/",
+  "https://www.cars24.ae/news/en/car-news/omoda-and-jaecoo-cross-7000-uae-deliveries-new-al-quoz-service-centre-planned/"
+ ],
+ "calib": {
+  "name": "Omoda & Jaecoo",
+  "flagship": "jaecoo-j7",
+  "group_short": "Two of Chery's export brands",
+  "dealer_short": "Galadari, MAHY Khoory and Autorun",
+  "resale": 4.0,
+  "resale_why": "The brands only came to the UAE in 2025, so there are no used prices to judge them by yet.",
+  "reliability": 5.0,
+  "reliability_why": "The J7 plug-in hybrid has five stars in the European crash test, but Australia recalled the J7 twice in 2026.",
+  "bottom_line": "Good for buyers who want a low-priced plug-in hybrid SUV with a 10-year battery warranty. The main worry is that the brands are very new to the UAE."
+ }
+}

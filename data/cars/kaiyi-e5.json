@@ -1,0 +1,141 @@
+{
+ "id": "kaiyi-e5",
+ "brand": "kaiyi",
+ "name": "Kaiyi E5",
+ "url": "https://www.kaiyi.ae/models/e5",
+ "body": "Sedan",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-02",
+ "price_aed": {
+  "from": 58000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://arion.ae/kaiyi/",
+  "note": "The price is the dealer's starting price. We found no confirmed price for the Limited."
+ },
+ "trims": [
+  "1.5T Luxury",
+  "1.5T Limited"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 50,
+ "fuel_l100": 7.1,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 154,
+ "torque_nm": 230,
+ "accel_0_100": 9.8,
+ "drive": "FWD",
+ "dims": {
+  "l": 4666,
+  "w": 1825,
+  "h": 1483,
+  "wb": 2700
+ },
+ "boot_l": 610,
+ "frunk_l": 0,
+ "ground_mm": 121,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": true,
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "4 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The website mentions a manual gearbox in one place, but the UAE brochure gives both trims an automatic.",
+ "sources": [
+  "https://www.kaiyi.ae/models/e5",
+  "https://www.kaiyi.ae/downloads/KAIYI%20E5%20Specs.pdf",
+  "https://www.prnewswire.co.uk/news-releases/kaiyi-auto-brand-is-launched-in-the-uae-under-the-burj-khalifa-302054767.html",
+  "https://arion.ae/kaiyi/",
+  "https://www.zigwheels.ae/car-news/kaiyi-e5-limited-led-lights-faux-leather-and-sunroof-justify-the-premium-over-luxury",
+  "https://www.zigwheels.ae/car-news/kaiyi-e5-overview-what-does-this-156-hp-turbo-sedan-offer-for-aed-58000",
+  "https://www.zigwheels.ae/car-news/kaiyi-e5-vs-mg-5-156-hp-turbo-punch-or-six-year-peace-of-mind",
+  "https://www.bitauto.com/global/kaiyi/xuandu/config/",
+  "https://uae.yallamotor.com/new-cars/kaiyi/e5/2024/1-5t"
+ ],
+ "variants": [
+  {
+   "name": "1.5T Luxury",
+   "price": 58000,
+   "vat_incl": null,
+   "price_source": "https://arion.ae/kaiyi/",
+   "f": {},
+   "adds": [],
+   "note": "It has fabric seats, 16-inch wheels, simple halogen headlights and rear parking sensors."
+  },
+  {
+   "name": "1.5T Limited",
+   "price": null,
+   "vat_incl": null,
+   "price_source": null,
+   "f": {
+    "audio": "6 speakers"
+   },
+   "adds": [
+    "Side airbags",
+    "LED headlights",
+    "17-inch wheels",
+    "Imitation leather seats",
+    "Wireless phone charger"
+   ],
+   "note": "The side airbags are a good reason to ask for this trim. One site reported the same AED 58,000 for both."
+  }
+ ],
+ "refs": {
+  "ground_mm": {
+   "url": "https://www.bitauto.com/global/kaiyi/xuandu/config/",
+   "note": "Figure for the fully loaded Chinese car with the same body. A Russian catalogue lists 165 mm, probably empty."
+  },
+  "accel_0_100": {
+   "url": "https://uae.yallamotor.com/new-cars/kaiyi/e5/2024/1-5t",
+   "note": "Another UAE car site lists 8.0 seconds, but shows the same numbers for a different Kaiyi."
+  },
+  "fuel_l100": {
+   "url": "https://uae.yallamotor.com/new-cars/kaiyi/e5/2024/1-5t",
+   "note": "The test is not named. Another UAE car site lists 6.7 litres, and the Russian car is rated at 7.5."
+  }
+ },
+ "summary": "A cheap petrol sedan with an unusually big boot, for drivers who carry a lot on a small budget. The boot holds 610 litres, and a surround camera is standard for AED 58,000. We found no crash test, and Kaiyi has one service centre here. A Geely Emgrand or MG GT has a longer warranty and more service centres.",
+ "good": [
+  "Boot of 610 litres, far above average",
+  "360 degree camera as standard",
+  "Apple CarPlay as standard",
+  "Low price for a new sedan"
+ ],
+ "bad": [
+  "No crash test found",
+  "No side airbags on the cheaper trim",
+  "Only one service centre in the UAE",
+  "Sits low, 121 mm off the ground when loaded",
+  "Likely to lose value quickly"
+ ]
+}

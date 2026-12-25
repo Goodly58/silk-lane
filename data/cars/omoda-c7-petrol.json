@@ -1,0 +1,158 @@
+{
+ "id": "omoda-c7-petrol",
+ "brand": "omoda-jaecoo",
+ "name": "Omoda O7 (petrol)",
+ "url": "https://omodajaecoo-dubai.ae/en/product/omoda/o7/",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-02",
+ "price_aed": {
+  "from": 88900,
+  "to": 104900,
+  "as_of": "2026-12",
+  "vat_incl": true,
+  "source": "https://omodajaecoo-dubai.ae/en/product/omoda/o7/",
+  "note": "The Comfort price comes from the older C7 listing and only the Luxury is in the dealer's price calculator, so ask if the Comfort is in stock."
+ },
+ "trims": [
+  "Comfort",
+  "Luxury"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 51,
+ "fuel_l100": 6.9,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 197,
+ "torque_nm": 290,
+ "accel_0_100": 8.2,
+ "drive": "FWD",
+ "dims": {
+  "l": 4660,
+  "w": 1875,
+  "h": 1670,
+  "wb": 2720
+ },
+ "boot_l": 614,
+ "frunk_l": 0,
+ "ground_mm": 171,
+ "tow_kg": null,
+ "ncap": {
+  "body": null,
+  "stars": null,
+  "year": null,
+  "note": "Not counted: Euro NCAP 5 stars 2026 covers the plug-in Omoda 7 only, not the petrol car."
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "It was sold as the Omoda C7 before, and some listings still use that name. The acceleration time comes from the car site DriveArabia. The five-star European crash test was done on the plug-in hybrid, not on this car.",
+ "sources": [
+  "https://omodajaecoo-dubai.ae/en/product/omoda/o7/",
+  "https://omodajaecoo-dubai.ae/en/catalogs/omoda/o7/",
+  "https://omodajaecoo-dubai.ae/wp-content/themes/hello-elementor-child/assets/js/product-calculator.js",
+  "https://omodajaecoo-auh.com/omoda-c7/",
+  "https://www.drivearabia.com/carprices/uae/omoda/omoda-07/2026/",
+  "https://www.zigwheels.ae/car-news/omoda-redefines-mobility-in-the-uae-with-fashion-night-and-the-debut-of-the-all-new-omoda-c7",
+  "https://www.euroncap.com/assessments/omoda/7/1278/",
+  "https://omodajaecoo-dubai.ae/en/terms-and-conditions/",
+  "https://www.omodajaecoo.cl/wp-content/uploads/2025/11/NUEVA_FICHATeCNICA_C707.pdf",
+  "https://omodaauto.co.uk/omoda-7/"
+ ],
+ "variants": [
+  {
+   "name": "Comfort",
+   "price": 88900,
+   "vat_incl": null,
+   "price_source": "https://omodajaecoo-dubai.ae/en/product/omoda/o7/",
+   "f": {},
+   "adds": [],
+   "note": "It has four airbags, 18-inch wheels and front seats you adjust by hand."
+  },
+  {
+   "name": "Luxury",
+   "price": 104900,
+   "vat_incl": null,
+   "price_source": "https://omodajaecoo-dubai.ae/wp-content/themes/hello-elementor-child/assets/js/product-calculator.js",
+   "f": {
+    "pano_roof": true,
+    "vent_seats": true,
+    "audio": "Sony, 8 speakers"
+   },
+   "adds": [
+    "Six airbags instead of four",
+    "Cooled seats",
+    "Panoramic roof",
+    "Adaptive cruise control",
+    "Electric tailgate"
+   ],
+   "note": "The same trim was listed at AED 99,900 under the C7 name. Matte grey paint adds AED 2,000."
+  }
+ ],
+ "refs": {
+  "price_vat": {
+   "url": "https://omodajaecoo-dubai.ae/en/terms-and-conditions/",
+   "note": "The price comes from the website of AutoRun, the Dubai dealer."
+  },
+  "boot_l": {
+   "url": "https://www.omodajaecoo.cl/wp-content/uploads/2025/11/NUEVA_FICHATeCNICA_C707.pdf",
+   "note": "This comes from the official sheet for Chile and MotorClash UAE agrees, while Omoda in the UK gives 639 litres."
+  },
+  "fuel_l100": {
+   "url": "https://omodajaecoo-auh.com/omoda-c7/",
+   "note": "This comes from the Abu Dhabi dealer, who does not name the test, and DriveArabia lists a higher 8.0 litres."
+  },
+  "ground_mm": {
+   "url": "https://omodaauto.co.uk/omoda-7/",
+   "note": "This comes from the official UK page, while the sheets for Chile and Russia give 182 and 176 mm."
+  },
+  "ncap": {
+   "url": "https://www.euroncap.com/assessments/omoda/7/1278/"
+  }
+ },
+ "summary": "A five-seat petrol SUV with a big boot, for families who do not want to plug in. It holds 614 litres and has a surround camera even on the AED 88,900 Comfort. No crash test of the petrol car was found, and the JAC JS6 Pro is cheaper, roomier in the boot and stronger on safety.",
+ "good": [
+  "Boot of 614 litres, larger than average",
+  "Surround camera on both trims",
+  "15.6-inch main screen",
+  "Luxury has cooled seats and panoramic roof",
+  "Arabic menus"
+ ],
+ "bad": [
+  "No crash test found for the petrol car",
+  "Comfort has only four airbags",
+  "No four-wheel drive on either trim",
+  "Less powerful than the average SUV at this price",
+  "No used prices yet to judge resale"
+ ]
+}

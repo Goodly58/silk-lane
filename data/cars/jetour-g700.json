@@ -1,0 +1,215 @@
+{
+ "id": "jetour-g700",
+ "brand": "jetour",
+ "name": "Jetour G700",
+ "url": "https://www.jetouruae.com/en/new-models/jetour-g700/",
+ "body": "Off-roader",
+ "size": "Full",
+ "powertrain": "PHEV",
+ "seats": [
+  5,
+  6
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-09",
+ "price_aed": {
+  "from": 169000,
+  "to": 229000,
+  "as_of": "2026-12",
+  "vat_incl": false,
+  "source": "https://www.drivearabia.com/carprices/uae/jetour/jetour-g700/2027/",
+  "note": "Jetour quotes prices without VAT, so we added it, and some sites also list a Comfort Plus that is not in the 2027 brochure."
+ },
+ "trims": [
+  "Comfort (5-seat)",
+  "Comfort Plus",
+  "Luxury (6-seat)",
+  "Flagship (6-seat)"
+ ],
+ "battery_kwh": [
+  34.13
+ ],
+ "range_km": {
+  "value": 100,
+  "cycle": "WLTC"
+ },
+ "ev_range_km": 100,
+ "total_range_km": 1000,
+ "fuel_tank_l": 100,
+ "fuel_l100": 8.8,
+ "dc_kw": 170,
+ "v800": true,
+ "ac_kw": null,
+ "power_hp": 892,
+ "torque_nm": 1135,
+ "accel_0_100": 4.6,
+ "drive": "AWD",
+ "dims": {
+  "l": 5198,
+  "w": 2050,
+  "h": 1956,
+  "wb": 2870
+ },
+ "boot_l": 966,
+ "frunk_l": 0,
+ "ground_mm": 230,
+ "tow_kg": 2500,
+ "ncap": {
+  "body": "none",
+  "stars": null,
+  "year": null,
+  "note": "No NCAP test found (2026-10); DriveArabia 'Euro NCAP 5' tag unsupported"
+ },
+ "f": {
+  "carplay": "listed",
+  "aa": "listed",
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": true,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": true,
+  "heat_pump": null,
+  "audio": "Lexicon with 18 speakers, or 12 speakers on the Comfort",
+  "awd": true,
+  "diff_lock": true,
+  "offroad_modes": true
+ },
+ "note": "The Tank 500 Hybrid is slower but has a crash test result and seven seats. Folding the G700's third row gives 719 litres.",
+ "sources": [
+  "https://www.jetouruae.com/en/new-models/jetour-g700/",
+  "https://www.jetouruae.com/static/pdfs/g700-compressed.pdf",
+  "https://www.drivearabia.com/carprices/uae/jetour/jetour-g700/2027/",
+  "https://www.cars24.ae/news/en/car-news/jetour-g700-launched-in-dubai-at-aed-179000-gets-1400-km-range/",
+  "https://www.drivearabia.com/news/2025/09/10/jetour-g700-makes-global-debut-in-dubai/",
+  "https://gulfnews.com/auto/elite-group-holding-expands-uae-footprint-with-multi-brand-showrooms-service-centres-in-al-ain-and-ajman-1.500453830",
+  "https://www.jetouruae.com/static/pdfs/g700-updated-eng.pdf"
+ ],
+ "variants": [
+  {
+   "name": "Comfort",
+   "price": 169000,
+   "vat_incl": false,
+   "price_source": "https://www.zigwheels.ae/new-cars/jetour/g700",
+   "seats": [
+    5
+   ],
+   "boot_l": 966,
+   "f": {
+    "carplay": "listed",
+    "aa": "listed",
+    "hud": false,
+    "massage": false,
+    "air_susp": false,
+    "fridge": false,
+    "rear_screen": false,
+    "audio": "12 speakers",
+    "diff_lock": false
+   },
+   "note": "It has five seats, artificial leather and a 966-litre boot. It has no locking axles.",
+   "adds": []
+  },
+  {
+   "name": "Luxury",
+   "price": 199000,
+   "vat_incl": false,
+   "price_source": "https://www.zigwheels.ae/new-cars/jetour/g700",
+   "seats": [
+    6
+   ],
+   "boot_l": 719,
+   "f": {
+    "carplay": "listed",
+    "aa": "listed",
+    "hud": false,
+    "massage": true,
+    "air_susp": false,
+    "fridge": false,
+    "rear_screen": false,
+    "audio": "Lexicon, 18 speakers",
+    "diff_lock": true
+   },
+   "adds": [
+    "Six separate seats in three rows",
+    "Locking front and rear axles",
+    "Driver assistance features",
+    "Leather and front massage seats",
+    "Lexicon sound with 18 speakers",
+    "Extra airbags in the front"
+   ],
+   "note": "The third row cuts the boot to 224 litres when it is in use.",
+   "boot_l_third": 224
+  },
+  {
+   "name": "Flagship",
+   "price": 229000,
+   "vat_incl": false,
+   "price_source": "https://www.zigwheels.ae/new-cars/jetour/g700",
+   "seats": [
+    6
+   ],
+   "boot_l": 719,
+   "f": {
+    "carplay": "listed",
+    "aa": "listed",
+    "hud": false,
+    "massage": true,
+    "air_susp": true,
+    "fridge": false,
+    "rear_screen": true,
+    "audio": "Lexicon, 18 speakers",
+    "diff_lock": true
+   },
+   "adds": [
+    "Air suspension that adapts to the road",
+    "17.3-inch rear screen",
+    "Massage for the rear seats",
+    "Electric side steps",
+    "Automatic parking",
+    "Rear side airbags"
+   ],
+   "note": "This is the only trim with air suspension.",
+   "boot_l_third": 224
+  }
+ ],
+ "refs": {
+  "f.hud": {
+   "url": "https://www.jetouruae.com/static/pdfs/g700-updated-eng.pdf",
+   "note": "The full UAE equipment table does not list one."
+  },
+  "boot_l_third": {
+   "url": "https://www.jetouruae.com/static/pdfs/g700-updated-eng.pdf",
+   "note": "This is behind the third row in six-seat cars, and folding that row gives 719 litres."
+  },
+  "warranty": {
+   "url": "https://www.jetouruae.com/static/pdfs/g700-updated-eng.pdf",
+   "note": "The advertised 10 years or 1 million km covers only the engine."
+  }
+ },
+ "boot_l_third": 224,
+ "warranty": {
+  "years": 8,
+  "km": 300000,
+  "text": "8 years or 300,000 km, whichever comes first"
+ },
+ "summary": "A huge plug-in hybrid off-roader for families who want desert ability and enormous power. The Comfort has 892 hp for AED 177,450, less than the average off-roader, with a car warranty of 8 years or 300,000 km. Choose the Luxury if you go off-road, because the Comfort has no locking axles.",
+ "good": [
+  "892 hp and 4.6 seconds to 100 km/h",
+  "Warranty of 8 years or 300,000 km",
+  "Comfort costs less than the average off-roader",
+  "Locking front and rear axles from the Luxury",
+  "Powers tools and appliances from its battery"
+ ],
+ "bad": [
+  "No crash test found",
+  "No locking axles or driver assistance on Comfort",
+  "Only about 80 km on battery in summer",
+  "Boot of 224 litres with six seats up",
+  "Very heavy, at over 3 tonnes"
+ ]
+}

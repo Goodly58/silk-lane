@@ -1,0 +1,141 @@
+{
+ "id": "geely-monjaro",
+ "brand": "geely",
+ "name": "Geely Monjaro (petrol)",
+ "url": "https://www.geely.ae/en/car/monjaro",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2026-11",
+ "price_aed": {
+  "from": 138400,
+  "to": 140900,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.suparide.ae/Geely/Monjaro",
+  "note": "The prices come from a UAE listing site that does not say if VAT is included."
+ },
+ "trims": [
+  "GF 4WD",
+  "GF+ 4WD"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 62,
+ "fuel_l100": 8.9,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 241,
+ "torque_nm": 380,
+ "accel_0_100": 7.6,
+ "drive": "AWD",
+ "dims": {
+  "l": 4790,
+  "w": 1895,
+  "h": 1689,
+  "wb": 2845
+ },
+ "boot_l": 562,
+ "frunk_l": 0,
+ "ground_mm": 210,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2022,
+  "note": "Xingyue L 2.0T DCT EVO scored 85.7% under the 2021 protocol. Earlier Chinese version with different powertrain and equipment.",
+  "tested": "China tested an earlier car with another engine and other equipment.",
+  "other": true
+ },
+ "f": {
+  "carplay": "wireless",
+  "aa": "wireless",
+  "hud": true,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "Flyme Sound, 16 speakers",
+  "awd": true,
+  "diff_lock": false,
+  "offroad_modes": true
+ },
+ "note": "The power, tank and boot figures come from the export car, because the UAE page still shows an older engine in one place. The Chinese crash test from 2022 was on an earlier car with a different engine and equipment.",
+ "sources": [
+  "https://www.geely.ae/en/car/monjaro",
+  "https://cdn.sanity.io/files/8aq74th9/production/8776604efa6d59df64cb94b5a33a69255de699af.pdf",
+  "https://www.geely.ae/en/brochure-download",
+  "https://www.geely.ae/en/offers/new-monjaro-launch",
+  "https://www.suparide.ae/Geely/Monjaro",
+  "https://www.suparide.ae/Geely/Monjaro/GF-4WD/HYP000450",
+  "https://www.suparide.ae/Geely/Monjaro/GF+-4WD/HYP000451",
+  "https://www.zigwheels.ae/car-news/geely-monjaro-arrives-in-the-uae-with-245-hp-ccd-suspension-and-a-lie-flat-passenger-seat",
+  "https://www.c-ncap.org.cn/evaluation/4c65a14db7cba02db7719bcff9ad251d",
+  "https://www.autohome.com.cn/news/202210/1268393.html",
+  "https://www.turkmenportal.com/en/auto-centers/bereket-gozbasy/geely-monjaro",
+  "https://geely.kz/userdata/cars/cars_51/file_ru.pdf?1792472155"
+ ],
+ "variants": [
+  {
+   "name": "GF 4WD",
+   "price": 138400,
+   "vat_incl": null,
+   "price_source": "https://www.suparide.ae/Geely/Monjaro",
+   "adds": [],
+   "note": "It already has everything that matters, including a head-up display and three-zone climate control."
+  },
+  {
+   "name": "GF+ 4WD",
+   "price": 140900,
+   "vat_incl": null,
+   "price_source": "https://www.suparide.ae/Geely/Monjaro",
+   "adds": [
+    "Green, Matte Grey and Grand Azure paint",
+    "Optional grey suede interior"
+   ],
+   "note": "You pay AED 2,500 more for colours only, so most people can skip it."
+  }
+ ],
+ "warranty": {
+  "years": 7,
+  "km": 250000,
+  "text": "7 years or 250,000 km, whichever comes first"
+ },
+ "refs": {
+  "warranty": {
+   "url": "https://www.geely.ae/en/offers/new-monjaro-launch",
+   "note": "Geely's UAE warranty page gives the same cover for its petrol cars."
+  }
+ },
+ "summary": "A well-equipped five-seat petrol SUV for people who want comfort without plugging in. Even the AED 138,400 GF has four-wheel drive, massage and cooled seats and 16 speakers. It uses 8.9 litres per 100 km and lost 38% of its value in 18 months, so plan to keep it.",
+ "good": [
+  "Massage and cooled seats on every trim",
+  "Four-wheel drive and 210 mm of clearance",
+  "Warranty of 7 years or 250,000 km",
+  "Wireless Apple CarPlay and Android Auto",
+  "Boot of 562 litres, larger than average"
+ ],
+ "bad": [
+  "Loses 38% of its value in 18 months",
+  "Only about 590 km on a tank",
+  "Crash tested only in China, an easier test",
+  "Less power than most similar SUVs, 241 hp"
+ ]
+}

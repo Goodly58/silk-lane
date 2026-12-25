@@ -1,0 +1,124 @@
+{
+ "id": "forthing-t5-hev",
+ "brand": "forthing",
+ "name": "Forthing T5 HEV",
+ "url": "https://www.forthing-uae.com/en/forthing_t5-hev.html",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "HEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2023-11",
+ "price_aed": {
+  "from": 115000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.forthing-uae.com/",
+  "note": "This is the dealer's starting price, and it does not say whether VAT is included."
+ },
+ "trims": [
+  "Exclusive"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 55,
+ "fuel_l100": 5.3,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 194,
+ "torque_nm": 300,
+ "accel_0_100": 8.2,
+ "drive": "FWD",
+ "dims": {
+  "l": 4565,
+  "w": 1860,
+  "h": 1680,
+  "wb": 2715
+ },
+ "boot_l": 430,
+ "frunk_l": null,
+ "ground_mm": 195,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": false,
+  "aa": false,
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": null,
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The missing phone connection is reported by a car site, so try your own phone in the car. The same goes for the warranty, which you should see in writing.",
+ "sources": [
+  "https://www.forthing-uae.com/en/forthing_t5-hev.html",
+  "https://www.forthing-uae.com/",
+  "https://forthing-uae.com/wp-content/uploads/2025/01/HEV-2025.pdf",
+  "https://www.drivearabia.com/carprices/uae/forthing/forthing-t5-hev/2026/",
+  "https://www.forthingmotor.com/t5-hev-product/",
+  "https://www.suparide.ae/Forthing/T5-HEV",
+  "https://www.dubicars.com/new-cars/forthing/t5-hev/exclusive-1",
+  "https://www.zigwheels.ae/new-cars/forthing/t5-hev/exclusive",
+  "https://www.youtube.com/watch?v=Wtc9qFIOicQ"
+ ],
+ "variants": [
+  {
+   "name": "Exclusive",
+   "price": 115000,
+   "vat_incl": null,
+   "price_source": "https://www.forthing-uae.com/",
+   "f": {},
+   "adds": [],
+   "note": "This is the only trim listed, with a hands-free tailgate and a 360 degree camera."
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://www.youtube.com/watch?v=Wtc9qFIOicQ",
+   "note": "The dealer first showed the car on video in November 2023, and it was priced at AED 115,000 by April 2024."
+  },
+  "ground_mm": {
+   "url": "https://www.zigwheels.ae/new-cars/forthing/t5-hev/exclusive",
+   "note": "A second UAE listing site agrees, while another says 180 mm."
+  },
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/forthing/forthing-t5-hev/2026/",
+   "note": "The source does not name the test, and another listing site says 5.5."
+  }
+ },
+ "summary": "A hybrid SUV you never plug in, for city drivers whose first concern is fuel. It uses about 5.3 litres per 100 km and covers about 882 km on a tank. There is no Apple CarPlay, no crash test was found, and the Geely Starray Plus has far more boot space for the same price.",
+ "good": [
+  "About 5.3 litres per 100 km without plugging in",
+  "About 882 km on a tank",
+  "Massage and cooled seats included",
+  "Blind-spot and rear cross-traffic warnings"
+ ],
+ "bad": [
+  "No Apple CarPlay or Android Auto",
+  "No crash test found",
+  "Boot of 430 litres, small for its class",
+  "194 hp, less than most similar SUVs",
+  "In the UAE only since 2023, little resale history"
+ ]
+}

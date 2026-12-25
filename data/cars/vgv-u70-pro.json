@@ -1,0 +1,131 @@
+{
+ "id": "vgv-u70-pro",
+ "brand": "vgv",
+ "name": "VGV U70 Pro",
+ "url": "https://www.vgvuae.com/U70PRO.html",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "ICE",
+ "seats": [
+  5,
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2024-10",
+ "price_aed": {
+  "from": 73000,
+  "to": 83000,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/vgv/vgv-u70-pro/2026/",
+  "note": "These are starting prices from the car site DriveArabia, which calls the Elite the Standard."
+ },
+ "trims": [
+  "Elite AT",
+  "Luxury AT"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 55,
+ "fuel_l100": 8.5,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 154,
+ "torque_nm": 215,
+ "accel_0_100": 10.5,
+ "drive": "FWD",
+ "dims": {
+  "l": 4825,
+  "w": 1870,
+  "h": 1691,
+  "wb": 2800
+ },
+ "boot_l": null,
+ "frunk_l": null,
+ "ground_mm": 200,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": null,
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "It comes with five or seven seats, so check which one you are being quoted. The boot size is not published, and the acceleration time comes from the car site DriveArabia. Ask who does the servicing, because we could confirm only one showroom.",
+ "sources": [
+  "https://www.vgvuae.com/U70PRO.html",
+  "https://www.vgvuae.com/static/pc/static/pdf/SUV-U70PRO.png",
+  "https://www.drivearabia.com/carprices/uae/vgv/vgv-u70-pro/2026/",
+  "https://truckandfleetme.com/magazines/sinotruk-enters-uae-lcv-and-car-market-via-vgv/",
+  "https://www.yallamotor.com/news/vgv-u70-pro-price-and-specs-a-stylish-and-intelligent-7-seater-suv-9512"
+ ],
+ "variants": [
+  {
+   "name": "Elite AT",
+   "price": 73000,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/vgv/vgv-u70-pro/2026/",
+   "f": {},
+   "adds": [],
+   "note": "Has an electric driver's seat, a reversing camera and cruise control. You may also see it called Standard."
+  },
+  {
+   "name": "Luxury AT",
+   "price": 83000,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/vgv/vgv-u70-pro/2026/",
+   "f": {},
+   "adds": [
+    "LED headlights",
+    "Electric tailgate",
+    "Mirrors that fold electrically"
+   ],
+   "note": "The headlights and tailgate can also be ordered as options on the Elite, so compare the cost first."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/vgv/vgv-u70-pro/2026/",
+   "note": "The test behind this figure is not named, and a dealer news page claims as little as 7.5 litres."
+  }
+ },
+ "summary": "A simple petrol SUV with up to seven seats, for big families on a tight budget. It costs AED 73,000 and has a six-year warranty offer, but only two airbags are listed. For AED 6,000 more, the Jetour X70 is better equipped and comes from a brand more likely to stay.",
+ "good": [
+  "Up to seven seats for AED 73,000",
+  "Warranty offer of 6 years or 200,000 km",
+  "Panoramic roof on both trims",
+  "4.83 metres long, more than the average SUV",
+  "Good ground clearance of 200 mm when empty"
+ ],
+ "bad": [
+  "Only two airbags listed",
+  "No crash test found",
+  "High risk of the brand leaving the UAE",
+  "Slow, 10.5 seconds to 100 km/h",
+  "Apple CarPlay and Android Auto not confirmed"
+ ],
+ "brand_uae": {
+  "ota_updates": "unknown"
+ }
+}

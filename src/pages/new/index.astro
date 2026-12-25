@@ -1,0 +1,71 @@
+---
+import '@/features/news/news.css';
+import { factsText, priceText } from '@/components/CarCard';
+import { CarPic, pickPic, shapeOf } from '@/components/Pictures';
+import { byMonth, checked, feed, newest, soon, waiting } from '@/features/news/items';
+import NewsFeed from '@/features/news/NewsFeed';
+import { longDate } from '@/features/brands/facts';
+import Page from '@/layouts/Page.astro';
+import { photos } from '@/lib/data';
+import { STATUS_LABEL } from '@/lib/engine';
+import { nb } from '@/lib/format';
+import { PAINT, paintCss } from '@/lib/paint';
+import { carPics, carUrl, type CarPics } from '@/lib/pictures';
+
+const tint = (p?: CarPics) => paintCss(pickPic(p)?.paint ?? p?.photo?.paint ?? PAINT.mist);
+/** Things with a first day leave this list on that day, because the news below takes them over. */
+const dayBefore = (d: string) => new Date(Date.parse(d) - 86400_000).toISOString().slice(0, 10);
+const recent = byMonth.filter((m) => m.month >= `${Number(checked.slice(0, 4)) - 1}-01`), older = byMonth.filter((m) => !recent.includes(m));
+---
+<Page title="What’s new in Chinese cars in the UAE" page="new" paint={PAINT.sky} description="New Chinese cars in the UAE, price changes, cars that are no longer sold, brand news and what is coming next. Every line has a date.">
+  <div slot="hero" class="hero-text">
+    <h1>What’s new</h1>
+    <p class="lead">Chinese brands move fast here. This page keeps up with new cars, prices, dealers and rules. Last checked on {longDate(checked)}.</p>
+  </div>
+  <div class="wrap">
+    <section style="margin-top: var(--s-7)">
+      <h2>Just arrived</h2>
+      <ul class="n-strip" tabindex="0" aria-label="The newest cars, newest first">
+        {newest.map((c, i) => {
+          const p = carPics(photos[c.id]);
+          return (
+            <li class="n-new paint" style={tint(p)}>
+              <time datetime={c.raw.uae_launch!}>{longDate(c.raw.uae_launch!)}</time>
+              <div class="n-stand"><CarPic pics={p} name={c.name} shape={shapeOf(c)} eager={i < 4} decorative /></div>
+              <div><h3><a href={carUrl(c.id)}>{nb(c.name)}</a></h3><p>{factsText(c)}</p><p>{priceText(c)}{c.status === 'pre' && `. ${STATUS_LABEL.pre}`}</p></div>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+
+    {(soon.length > 0 || waiting.length > 0) && (
+      <section class="section">
+        <div class="section-head"><h2>Coming soon</h2><p>Dates come from dealers and the press, and they can slip. Do not pay a deposit you cannot get back.</p></div>
+        <ul class="n-soon">
+          {soon.map((s) => (
+            <li class:list={['paint', !s.shape && 'plain-note']} data-until={s.from && dayBefore(s.from)} style={s.pics ? tint(s.pics) : undefined}>
+              <time data-until={s.until} data-after="Expected by now">{s.when}</time>
+              <h3><a href={s.href}>{s.title}</a></h3>
+              {s.text && <p>{s.text}</p>}
+              {s.shape && <div class="n-stand"><CarPic pics={s.pics} name={s.name ?? ''} shape={s.shape} sameSize decorative /></div>}
+            </li>
+          ))}
+        </ul>
+        {waiting.length > 0 && <p class="n-waiting">Also shown or open for orders: {waiting.map((c, i) => <>{i > 0 && (i === waiting.length - 1 ? ' and ' : ', ')}<a href={carUrl(c.id)}>{c.name}</a></>)}.</p>}
+      </section>
+    )}
+
+    <section class="section">
+      <div class="section-head"><h2>Everything that changed</h2></div>
+      <NewsFeed client:load items={feed} built={checked} />
+    </section>
+
+    <section class="section">
+      <div class="section-head"><h2>Every arrival, by month</h2><p>The month a car first went on sale here, for the cars where we know it.</p></div>
+      <ul class="n-all">{recent.map((m) => <li><h3>{m.name}</h3>{m.cars.map((c) => <a href={carUrl(c.id)}>{nb(c.name)}</a>)}</li>)}</ul>
+      {older.length > 0 && <details class="n-more"><summary>Before {recent.at(-1)?.month.slice(0, 4)}</summary><ul class="n-all">{older.map((m) => <li><h3>{m.name}</h3>{m.cars.map((c) => <a href={carUrl(c.id)}>{nb(c.name)}</a>)}</li>)}</ul></details>}
+    </section>
+  </div>
+</Page>
+<script>import { expire } from '@/lib/expiry'; expire();</script>

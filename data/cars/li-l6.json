@@ -1,0 +1,146 @@
+{
+ "id": "li-l6",
+ "brand": "li",
+ "name": "Li Auto L6",
+ "url": null,
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "EREV",
+ "seats": [
+  5
+ ],
+ "uae_status": "announced",
+ "uae_launch": null,
+ "price_aed": {
+  "from": null,
+  "to": null,
+  "as_of": "2026-09",
+  "vat_incl": null,
+  "source": "https://evlife.world/mena/ev-news/li-auto-l9-l8-l6-gulf-launch/",
+  "note": "The dealer has not announced a UAE price."
+ },
+ "trims": [],
+ "battery_kwh": [
+  51
+ ],
+ "range_km": {
+  "value": 245,
+  "cycle": "WLTP"
+ },
+ "ev_range_km": 245,
+ "total_range_km": null,
+ "fuel_tank_l": 50,
+ "fuel_l100": 7.1,
+ "dc_kw": 260,
+ "v800": null,
+ "ac_kw": null,
+ "power_hp": 402,
+ "torque_nm": 529,
+ "accel_0_100": 5.4,
+ "drive": "AWD",
+ "dims": {
+  "l": 4935,
+  "w": 1960,
+  "h": 1735,
+  "wb": 2920
+ },
+ "boot_l": null,
+ "frunk_l": null,
+ "ground_mm": 181,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2024,
+  "note": "First 5-star under C-NCAP 2024 protocol (90.5%)"
+ },
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": null,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": null,
+  "lidar": null,
+  "noa": null,
+  "v2l": null,
+  "fridge": null,
+  "pano_roof": true,
+  "cam360": null,
+  "rear_screen": null,
+  "heat_pump": null,
+  "audio": "21 speakers",
+  "awd": true,
+  "diff_lock": null,
+  "offroad_modes": null
+ },
+ "note": "Size, battery, range and charging speed come from Li Auto's UAE website, while power, petrol use and cooled seats are from the Chinese car. Its five stars come from the Chinese crash test, which is easier than the European one.",
+ "sources": [
+  "https://evlife.world/mena/ev-news/li-auto-l9-l8-l6-gulf-launch/",
+  "https://en.wikipedia.org/wiki/Li_L6",
+  "https://uae.dubizzle.com/motors/used-cars/li-auto/",
+  "https://www.liauto.com/en_ae/l6",
+  "https://chinaevpro.com/models/li-auto-l6"
+ ],
+ "refs": {
+  "dims": {
+   "url": "https://www.liauto.com/en_ae/l6"
+  },
+  "battery_kwh": {
+   "url": "https://www.liauto.com/en_ae/l6"
+  },
+  "ev_range_km": {
+   "url": "https://www.liauto.com/en_ae/l6"
+  },
+  "range_km": {
+   "url": "https://www.liauto.com/en_ae/l6",
+   "note": "This is the distance on electricity alone."
+  },
+  "ground_mm": {
+   "url": "https://www.liauto.com/en_ae/l6"
+  },
+  "accel_0_100": {
+   "url": "https://www.liauto.com/en_ae/l6"
+  },
+  "fuel_tank_l": {
+   "url": "https://www.liauto.com/en_ae/l6"
+  },
+  "dc_kw": {
+   "url": "https://www.liauto.com/en_ae/l6"
+  },
+  "f.pano_roof": {
+   "url": "https://www.liauto.com/en_ae/l6"
+  },
+  "power_hp": {
+   "url": "https://en.wikipedia.org/wiki/Li_L6",
+   "note": "This is the figure for the Chinese car."
+  },
+  "torque_nm": {
+   "url": "https://en.wikipedia.org/wiki/Li_L6",
+   "note": "This is the figure for the Chinese car."
+  },
+  "fuel_l100": {
+   "url": "https://chinaevpro.com/models/li-auto-l6",
+   "note": "This is the figure for the Chinese car, because the UAE page gives none."
+  },
+  "f.vent_seats": {
+   "url": "https://en.wikipedia.org/wiki/Li_L6",
+   "note": "The Chinese car has cooled seats, but the UAE equipment list is not published."
+  }
+ },
+ "summary": "A five-seat family SUV that drives on electricity and carries a petrol engine to recharge itself on long trips. We expect about 196 electric km in a UAE summer, enough for days of commuting. It is not on sale yet, and the price, warranty and Gulf equipment are all unpublished.",
+ "good": [
+  "About 196 electric km in a UAE summer",
+  "Four-wheel drive as standard",
+  "Quick, 5.4 seconds to 100 km/h",
+  "Very fast charging, up to 260 kW",
+  "Five stars in the 2024 Chinese crash test"
+ ],
+ "bad": [
+  "No UAE price or firm date",
+  "Length of the warranty not published",
+  "Apple CarPlay and Android Auto not confirmed",
+  "Service centres not published",
+  "Boot size not published"
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "id": "forthing",
+ "name": "Forthing",
+ "group": "Dongfeng Liuzhou Motor, part of the state-owned Dongfeng Motor Corporation",
+ "ownership": "state",
+ "founded": 2001,
+ "global_sales_2025": 96534,
+ "sales_2026_ytd": "Forthing supplied 57,189 passenger cars to dealers from January to October 2026, according to the news site Gasgoo.",
+ "countries": null,
+ "markets_note": "Its maker says it exports to more than 40 countries in Asia, the Middle East, Africa and South America.",
+ "financial_health": [
+  "2026-10: Forthing supplied 3,269 passenger cars to dealers in October, 64.1% fewer than a year earlier.",
+  "2026-07: Its owner Dongfeng sold 1.021 million vehicles in the first half of the year, with its own brands up 13.6% and exports up 97%.",
+  "2025: Dongfeng reported 96,534 Forthing sales, up 13.5%.",
+  "2025: Its state-owned parent Dongfeng had 467.46 billion yuan in total assets at the end of the year."
+ ],
+ "exit_risk": 3,
+ "exit_risk_why": [
+  "The state-owned Dongfeng group stands behind it.",
+  "OneRoad has been its UAE partner since 2023.",
+  "Sales fell sharply in October 2026, and its plug-in cars are still new."
+ ],
+ "uae": {
+  "distributor": "OneRoad Automotive, part of OneRoad Group",
+  "since": "2023",
+  "showrooms": 3,
+  "service_centres": 3,
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "warranty_vehicle": {
+   "years": 5,
+   "km": 150000,
+   "text": "One car site reports 5 years or 150,000 km for the T5 hybrid. Confirm the terms for the other models."
+  },
+  "warranty_battery": {
+   "years": 8,
+   "km": 160000,
+   "text": "One car site reports 8 years or 160,000 km for the electric and range-extender S7. An older UAE sheet for the T5 hybrid says 7 years or 160,000 km, so check the contract for your model."
+  },
+  "service_plan": "The offer on the T5 L includes four services.",
+  "roadside": null,
+  "home_charger": null,
+  "offers": "In the December 2026 offers, the price of selected models includes VAT, and the V9 plug-in hybrid comes with a roof screen.",
+  "ota_updates": "unknown",
+  "ota_note": null,
+  "carplay": "some",
+  "android_auto": "some",
+  "arabic_ui": "yes",
+  "app": null,
+  "website": "https://www.forthing-uae.com/"
+ },
+ "resale_evidence": [
+  "A 2024 T5 EVO, built for the Gulf, with 33,000 km was last advertised on the car site DubiCars for AED 68,999.",
+  "The car guide DriveArabia rates the resale value of the T5 EVO at 3 out of 5."
+ ],
+ "reliability_evidence": [
+  "The car guide DriveArabia rates the T5 EVO at 4 out of 5 for reliability and lists no known problems.",
+  "OneRoad lists service stations in Al Quoz, Deira and Al Danah, but ask which of them can work on electric and hybrid cars."
+ ],
+ "pros": [
+  "Three service stations in the UAE",
+  "Several seven-seaters to choose from",
+  "Electric and range-extender cars available",
+  "Backed by the state-owned Dongfeng group"
+ ],
+ "cons": [
+  "Warranty terms differ between models",
+  "Few used electric cars to compare",
+  "No advertised workshop in the northern emirates"
+ ],
+ "sources": [
+  "https://www.forthing-uae.com/",
+  "https://www.forthing-uae.com/en/contact-us.html",
+  "https://www.oneroadgroup.com/en/oneroad-automobile-service-centre/",
+  "https://www.oneroadgroup.com/en/news-en/group-information/1379/",
+  "https://forthing-uae.com/wp-content/uploads/2025/01/HEV-2025.pdf",
+  "https://imagecdn.zigwheels.ae/brochures/104/2133/forthing-s7-256982.pdf",
+  "https://imagecdn.zigwheels.ae/brochures/104/2291/forthing-v9-255718.pdf",
+  "https://www.forthingmotor.com/brand-history/",
+  "https://www.forthingmotor.com/about-us/",
+  "https://www.dfmc.com.cn/dfmc/gywm/qygk/qyjs/index.html",
+  "https://etp.dfmc.com.cn/xydt/002002/20260109/a6ae86b3-d0ff-440b-999d-cf8ea209e2d2.html",
+  "https://app.xinhuanet.com/news/article.html?articleId=20260710bdd3397b84114e04a3f1a563bb940e8f",
+  "https://auto.gasgoo.com/qcxl/article/82161.html",
+  "https://motorclash.com/cars/forthing-t5-hev/",
+  "https://www.drivearabia.com/carprices/uae/forthing/forthing-t5-evo/2026/",
+  "https://www.dubicars.com/2024-forthing-t5-evo-forthing-t5-evo-1351-pm-0-downpayment-agency-warranty-866814.html",
+  "https://motorclash.com/offer/pre-sale-starting-from-aed-79900-with-4-complimentary-services/",
+  "https://motorclash.com/offer/v9-phev-pre-sale-with-roof-screen-included/",
+  "https://www.icartea.com/en/news/forthing-s7-ev-vs-s7-reev-chinese-cars-electric-vs-range-extender-choice",
+  "https://www.khaleejtimes.com/kt-network/forthing-hosts-landmark-gala-showcases-new-models-and-ramadan-offers"
+ ],
+ "calib": {
+  "flagship": "forthing-v9-phev",
+  "group_short": "Part of the state-owned Dongfeng group",
+  "dealer_short": "OneRoad Automotive",
+  "resale": 3.8,
+  "resale_why": "There are asking prices for some used T5 EVO cars, but the newer family vans and electric cars have little resale history.",
+  "reliability": 5,
+  "reliability_why": "OneRoad has several service stations and the petrol T5 is rated well, but there is little long-term evidence for the plug-in cars.",
+  "bottom_line": "Good for families who want a seven-seater or an electric car from a state-owned group. The main worry is the battery warranty, so confirm the terms and the service location for your model."
+ }
+}

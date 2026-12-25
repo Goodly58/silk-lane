@@ -1,0 +1,150 @@
+{
+ "id": "mg-hs-hybrid",
+ "brand": "mg",
+ "name": "MG HS Hybrid+",
+ "url": "https://www.mg-uae.com/models/mg-hs-hybrid/",
+ "body": "SUV",
+ "size": "Mid",
+ "powertrain": "HEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-10",
+ "price_aed": {
+  "from": 92027,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.mg-uae.com/models/mg-hs-hybrid/",
+  "note": "The dealer gives a starting price for the Deluxe only, and does not say whether VAT is included."
+ },
+ "trims": [
+  "Deluxe",
+  "Luxury"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 55,
+ "fuel_l100": 5.2,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 221,
+ "torque_nm": 340,
+ "accel_0_100": 7.9,
+ "drive": "FWD",
+ "dims": {
+  "l": 4670,
+  "w": 1890,
+  "h": 1663,
+  "wb": 2765
+ },
+ "boot_l": 441,
+ "frunk_l": 0,
+ "ground_mm": 167,
+ "tow_kg": null,
+ "ncap": {
+  "body": "ANCAP",
+  "stars": 5,
+  "year": 2024,
+  "note": "Australian AS33. Additional tests covered the hybrid and PHEV. Standard Australian airbags and AEB vary by grade in the UAE.",
+  "tested": "Tested in Australia, and not every trim here has the same airbags and automatic braking."
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "6 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The dealer advertises 4.2 litres per 100 km and 1,287 km on a tank. The first matches a city-only test, so do not expect either in mixed driving.",
+ "sources": [
+  "https://www.mg-uae.com/models/mg-hs-hybrid/",
+  "https://media-hub-prod.mgmotor.me/brochures/en/mg_hs_brochure_eng_v1.3.pdf",
+  "https://www.mg-uae.com/compare/",
+  "https://www.mg-uae.com/news/mg-motor-expands-its-globally-successful-hs-line-up-with-the-middle-east-launch-of-the-all-new-mg-hs-hybrid",
+  "https://www.mg-uae.com/lp/own-your-role",
+  "https://www.zawya.com/en/press-release/companies-news/mg-motor-introduces-its-upgraded-2027-suv-family-to-the-middle-east-2339038",
+  "https://www.drivearabia.com/news/2025/10/13/2025-mg-hs-hybrid-launches-in-the-middle-east-with-1287-km-range/",
+  "https://www.zigwheels.ae/new-cars/mg/hs-hybrid",
+  "https://www.ancap.com.au/safety-ratings/mg/hs/81e6eb",
+  "https://mgmotor.com.au/brochures/MG_HS_HYBRID_2026.pdf",
+  "https://media-hub-prod.mgmotor.me/manuals/MG_HS_Hybrid_English.pdf"
+ ],
+ "variants": [
+  {
+   "name": "Deluxe",
+   "price": 92027,
+   "vat_incl": null,
+   "price_source": "https://www.mg-uae.com/models/mg-hs-hybrid/",
+   "adds": [],
+   "note": "It has fabric seats, 18-inch alloy wheels and two 12.3-inch displays. The dealer's sources disagree on the 360 degree camera, so check the car itself."
+  },
+  {
+   "name": "Luxury",
+   "price": null,
+   "vat_incl": null,
+   "price_source": null,
+   "f": {
+    "audio": "8 speakers",
+    "pano_roof": true
+   },
+   "adds": [
+    "Automatic emergency braking and adaptive cruise control",
+    "Panoramic roof",
+    "Heated front seats",
+    "Driver's seat memory",
+    "Wireless phone charging",
+    "Automatic tailgate"
+   ],
+   "note": "This is the one to ask for because of the emergency braking, but you need to get a quote."
+  }
+ ],
+ "refs": {
+  "ground_mm": {
+   "url": "https://mgmotor.com.au/brochures/MG_HS_HYBRID_2026.pdf",
+   "note": "This is for an empty car, from the Australian figures for the same hybrid."
+  },
+  "fuel_l100": {
+   "url": "https://mgmotor.com.au/brochures/MG_HS_HYBRID_2026.pdf",
+   "note": "This is the mixed-driving figure for the same hybrid abroad. The 4.2 litres that MG advertises here matches city driving only."
+  },
+  "dims.wb": {
+   "url": "https://media-hub-prod.mgmotor.me/manuals/MG_HS_Hybrid_English.pdf"
+  }
+ },
+ "summary": "A petrol hybrid family SUV for people who drive a lot and cannot plug in at home. At 5.2 litres per 100 km it goes about 900 km on a tank, and it has five stars in the Australian crash test. Check the safety equipment, because the brochure leaves automatic emergency braking off the cheaper trim.",
+ "good": [
+  "Low petrol use, 5.2 litres per 100 km",
+  "About 900 km on a tank",
+  "Five stars in the 2024 Australian crash test",
+  "Car covered for 6 years or 200,000 km",
+  "Starts at AED 92,027"
+ ],
+ "bad": [
+  "No automatic emergency braking listed on the Deluxe",
+  "No published price for the Luxury",
+  "Boot of 441 litres, small for its class",
+  "Two-wheel drive only",
+  "No cooled seats on either trim"
+ ]
+}

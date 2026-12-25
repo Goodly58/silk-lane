@@ -1,0 +1,134 @@
+{
+ "id": "forthing-friday-ev",
+ "brand": "forthing",
+ "name": "Forthing Friday EV",
+ "url": "https://www.forthing-uae.com/en/forthing_friday-ev.html",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "BEV",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2023-11",
+ "price_aed": {
+  "from": 145000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.forthing-uae.com/",
+  "note": "This is the dealer's starting price, and it does not say whether VAT is included."
+ },
+ "trims": [
+  "85.9 kWh"
+ ],
+ "battery_kwh": [
+  85.9
+ ],
+ "range_km": {
+  "value": 630,
+  "cycle": "CLTC"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": null,
+ "fuel_l100": null,
+ "dc_kw": 80,
+ "v800": null,
+ "ac_kw": 6.6,
+ "power_hp": 201,
+ "torque_nm": 340,
+ "accel_0_100": 9,
+ "drive": "FWD",
+ "dims": {
+  "l": 4565,
+  "w": 1860,
+  "h": 1680,
+  "wb": 2715
+ },
+ "boot_l": 480,
+ "frunk_l": null,
+ "ground_mm": 180,
+ "tow_kg": null,
+ "ncap": {
+  "body": "ASEAN NCAP",
+  "stars": 5,
+  "year": 2025,
+  "note": "87.18 points. The ASEAN assessment covers both BEV and REEV versions, with market-specific equipment."
+ },
+ "f": {
+  "carplay": true,
+  "aa": true,
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": true,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": null,
+  "audio": null,
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "The advertised 630 km appears to come from the generous Chinese test, so do not plan around it. The Southeast Asian crash test is easier than the European one.",
+ "sources": [
+  "https://www.forthing-uae.com/en/forthing_friday-ev.html",
+  "https://www.forthing-uae.com/",
+  "https://www.drivearabia.com/carprices/uae/forthing/forthing-friday/2026/",
+  "https://www.zigwheels.ae/new-cars/forthing/friday-ev",
+  "https://drive-ev.ae/cars/forthing-friday-ev/",
+  "https://dongfengmotorsph.com/wp-content/uploads/2025/03/dongfeng-forthing-friday.pdf",
+  "https://aseancap.org/x/result.php?slug=forthing-friday-bev-reev",
+  "https://carprices.ae/brands/forthing/2026/friday/ev",
+  "https://talebmotorscity.com/wp-content/uploads/2024/09/EV-FRIDDAY.pdf",
+  "https://www.youtube.com/watch?v=Wtc9qFIOicQ",
+  "https://www.forthing.pt/wp-content/uploads/2026/10/Ficha-Tecnica-Friday-EV.pdf"
+ ],
+ "variants": [
+  {
+   "name": "85.9 kWh",
+   "price": 145000,
+   "vat_incl": null,
+   "price_source": "https://www.forthing-uae.com/",
+   "f": {},
+   "adds": [],
+   "note": "This is the only battery size listed for the UAE."
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://www.youtube.com/watch?v=Wtc9qFIOicQ",
+   "note": "The dealer first showed the car on video in November 2023, and it was priced at AED 145,000 by April 2024."
+  },
+  "boot_l": {
+   "url": "https://www.forthing.pt/wp-content/uploads/2026/10/Ficha-Tecnica-Friday-EV.pdf",
+   "note": "This is the official Portuguese figure for the same car, while a UAE listing site says 435 litres."
+  },
+  "dc_kw": {
+   "url": "https://www.forthing.pt/wp-content/uploads/2026/10/Ficha-Tecnica-Friday-EV.pdf",
+   "note": "This is the charger power quoted on the Portuguese sheet, and the car's own peak is not stated."
+  }
+ },
+ "summary": "A fairly small electric SUV with massage and cooled seats, for commuters who can charge at home. It covers about 393 km in summer on its 85.9 kWh battery. Charging is slow at up to 80 kW, and the Geely EX5 costs less with a better crash-test record.",
+ "good": [
+  "About 393 km of range in summer",
+  "Massage and cooled seats included",
+  "Can power camping gear from its battery",
+  "Five stars in the 2025 Southeast Asian crash test",
+  "Three service centres in the UAE"
+ ],
+ "bad": [
+  "45 minutes to charge from 30 to 80%",
+  "201 hp, 9 seconds to 100 km/h",
+  "Shorter than most similar SUVs",
+  "In the UAE only since 2023, little resale history",
+  "Warranty terms for this car not confirmed"
+ ]
+}

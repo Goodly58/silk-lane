@@ -1,0 +1,127 @@
+{
+ "id": "geely-gx3-pro",
+ "brand": "geely",
+ "name": "Geely GX3 Pro",
+ "url": "https://www.geely.ae/en/car/gx3pro",
+ "body": "SUV",
+ "size": "Compact",
+ "powertrain": "ICE",
+ "seats": [
+  5
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2025-10",
+ "price_aed": {
+  "from": 57000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.drivearabia.com/carprices/uae/geely/geely-gx3-pro/2026/",
+  "note": "Two UAE car sites give this price, and it is not clear if VAT is included."
+ },
+ "trims": [
+  "GK"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "total_range_km": null,
+ "fuel_tank_l": 45,
+ "fuel_l100": 6.6,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 102,
+ "torque_nm": 140,
+ "accel_0_100": 9.5,
+ "drive": "FWD",
+ "dims": {
+  "l": 4005,
+  "w": 1760,
+  "h": 1575,
+  "wb": 2480
+ },
+ "boot_l": 400,
+ "frunk_l": 0,
+ "ground_mm": 185,
+ "tow_kg": null,
+ "ncap": null,
+ "f": {
+  "carplay": null,
+  "aa": null,
+  "hud": false,
+  "massage": false,
+  "vent_seats": false,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": false,
+  "cam360": false,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": "2 speakers",
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "Sources disagree on the warranty. Get the years and km in writing before you sign.",
+ "sources": [
+  "https://www.geely.ae/en/car/gx3pro",
+  "https://cdn.sanity.io/files/8aq74th9/production/d356dbac4af33b3fcbe02b733412622412707d7b.pdf",
+  "https://www.geely.ae/en/brochure-download",
+  "https://www.drivearabia.com/carprices/uae/geely/geely-gx3-pro/2026/",
+  "https://www.zigwheels.ae/new-cars/geely/gx3-pro",
+  "https://carprices.ae/brands/geely/2026/gx3-pro/gk",
+  "https://www.cars24.ae/news/en/car-news/2025-geely-gx3-pro-launched-in-the-uae-most-affordable-geely-car/",
+  "https://www.arabwheels.ae/new-cars/geely/gx3-pro/specifications/",
+  "https://www.geely.ae/en/offers/gx3pro-offer"
+ ],
+ "variants": [
+  {
+   "name": "GK",
+   "price": 57000,
+   "vat_incl": null,
+   "price_source": "https://www.drivearabia.com/carprices/uae/geely/geely-gx3-pro/2026/",
+   "adds": [],
+   "note": "The only trim on the UAE sheet. It has an 8-inch screen, rear parking sensors and seats you adjust by hand."
+  }
+ ],
+ "refs": {
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/geely/geely-gx3-pro/2026/",
+   "note": "Geely in Egypt gives a higher 7.5 litres, and the UAE sheet has no combined figure."
+  },
+  "price_vat": {
+   "url": "https://carprices.ae/brands/geely/2026/gx3-pro/gk",
+   "note": "Only one source mentions VAT, and it uses the same note on all its pages."
+  },
+  "warranty": {
+   "url": "https://www.geely.ae/en/offers/gx3pro-offer",
+   "note": "A UAE listing site reports 5 years or 150,000 km, but Geely's own page says 7 years or 250,000 km for petrol cars."
+  }
+ },
+ "warranty": {
+  "years": 5,
+  "km": 150000,
+  "text": "5 years or 150,000 km, whichever comes first"
+ },
+ "summary": "A tiny, very basic petrol SUV for first-time buyers who want a new car for AED 57,000. It is only four metres long, so it is easy to park, and still holds 400 litres. It has just two airbags and no known crash test, and the JAC JS3 costs less with a bigger boot.",
+ "good": [
+  "Low price of AED 57,000",
+  "Easy to park at four metres long",
+  "Boot of 400 litres in a tiny car",
+  "Four Geely service centres in the UAE"
+ ],
+ "bad": [
+  "Only two airbags",
+  "No crash test found",
+  "Apple CarPlay and Android Auto not confirmed",
+  "Only 102 hp and two speakers",
+  "Halogen headlights"
+ ]
+}

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.astro/
+test-results/
+playwright-report/
+.env*
+*.log
+.DS_Store
+# Research notes, downloads and scratch work
+work/

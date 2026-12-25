@@ -1,0 +1,141 @@
+{
+ "id": "forthing-u-tour",
+ "brand": "forthing",
+ "name": "Forthing U-Tour",
+ "url": "https://www.forthing-uae.com/en/forthing_u-tour.html",
+ "body": "MPV",
+ "size": "Large",
+ "powertrain": "ICE",
+ "seats": [
+  7
+ ],
+ "uae_status": "on sale",
+ "uae_launch": "2023-04",
+ "price_aed": {
+  "from": 115000,
+  "to": null,
+  "as_of": "2026-12",
+  "vat_incl": null,
+  "source": "https://www.forthing-uae.com/",
+  "note": "This is the dealer's starting price, and it does not say whether VAT is included."
+ },
+ "trims": [
+  "Exclusive"
+ ],
+ "battery_kwh": null,
+ "range_km": {
+  "value": null,
+  "cycle": "unknown"
+ },
+ "ev_range_km": null,
+ "ev_cycle": null,
+ "total_range_km": null,
+ "fuel_tank_l": 55,
+ "fuel_l100": 6.8,
+ "dc_kw": null,
+ "v800": false,
+ "ac_kw": null,
+ "power_hp": 194,
+ "torque_nm": 285,
+ "accel_0_100": 11,
+ "drive": "FWD",
+ "dims": {
+  "l": 4850,
+  "w": 1900,
+  "h": 1715,
+  "wb": 2900
+ },
+ "boot_l": 1086,
+ "frunk_l": null,
+ "ground_mm": 155,
+ "tow_kg": null,
+ "ncap": {
+  "body": "C-NCAP",
+  "stars": 5,
+  "year": 2022,
+  "note": "China-market Yacht 1.5T DCT, 83.3% under the 2021 protocol.",
+  "tested": "China tested its own car, sold there as the Yacht."
+ },
+ "f": {
+  "carplay": false,
+  "aa": false,
+  "hud": false,
+  "massage": true,
+  "vent_seats": true,
+  "air_susp": false,
+  "lidar": false,
+  "noa": false,
+  "v2l": false,
+  "fridge": false,
+  "pano_roof": true,
+  "cam360": true,
+  "rear_screen": false,
+  "heat_pump": false,
+  "audio": null,
+  "awd": false,
+  "diff_lock": false,
+  "offroad_modes": false
+ },
+ "note": "It is also listed as the Forthing M4. The Chinese crash test is easier than the European one, and the missing phone connection is reported by a listing site, so try it yourself.",
+ "sources": [
+  "https://www.forthing-uae.com/en/forthing_u-tour.html",
+  "https://www.forthing-uae.com/",
+  "https://forthing-uae.com/wp-content/uploads/2024/10/UTour-Brochure-2024.pdf",
+  "https://www.drivearabia.com/carprices/uae/forthing/forthing-m4-u-tour/2026/",
+  "https://www.c-ncap.org.cn/evaluation/8740ec02d2aa3e657651f651ef2cf126",
+  "https://www.forthingmotor.com/news/forthing-u-tour%EF%BD%9C-the-first-mpv-to-conquer-the-strictest-new-regulations-in-the-history-of-the-2021-edition/",
+  "https://www.zigwheels.ae/new-cars/forthing/u-tour",
+  "https://www.suparide.ae/Forthing/U~Tour",
+  "https://www.youtube.com/watch?v=vSt5FfxP9Cw",
+  "https://forthingindumotora.cl/content/dam/forthing/general/fichas-tecnicas/Ficha%20T%C3%A9cnica%20-%20Forthing%20U-Tour%201.pdf",
+  "https://www.sohu.com/a/553653082_537801"
+ ],
+ "variants": [
+  {
+   "name": "Exclusive",
+   "price": 115000,
+   "vat_incl": null,
+   "price_source": "https://www.forthing-uae.com/",
+   "f": {},
+   "adds": [],
+   "note": "This is the only trim listed, with a 1.5-litre turbo petrol engine and a seven-speed dual-clutch gearbox."
+  }
+ ],
+ "refs": {
+  "uae_launch": {
+   "url": "https://www.youtube.com/watch?v=vSt5FfxP9Cw"
+  },
+  "boot_l": {
+   "url": "https://www.sohu.com/a/553653082_537801",
+   "note": "This is the Chinese figure for the same car and probably measured to the roof, as there is no UAE figure."
+  },
+  "boot_l_third": {
+   "url": "https://www.sohu.com/a/553653082_537801",
+   "note": "This is the Chinese figure for the same car, and a Russian list agrees."
+  },
+  "ground_mm": {
+   "url": "https://forthingindumotora.cl/content/dam/forthing/general/fichas-tecnicas/Ficha%20T%C3%A9cnica%20-%20Forthing%20U-Tour%201.pdf",
+   "note": "This is the official Chilean figure, while UAE listing sites give anything from 160 to 205 mm."
+  },
+  "fuel_l100": {
+   "url": "https://www.drivearabia.com/carprices/uae/forthing/forthing-m4-u-tour/2026/",
+   "note": "The source does not name the test, and the official Chilean sheet works out at 7.6 for the same engine."
+  }
+ },
+ "boot_l_third": 234,
+ "summary": "A compact seven-seat family van for parents who do not want something huge, priced at AED 115,000. The second row has two separate seats with tables, and massage and cooled seats are included. It is slow and reportedly lacks Apple CarPlay, which the much cheaper Maxus G50 has.",
+ "good": [
+  "Seven seats with two separate middle seats",
+  "Massage and cooled seats included",
+  "Five stars in the 2022 Chinese crash test",
+  "Far cheaper than most family vans",
+  "Automatic parking"
+ ],
+ "bad": [
+  "No Apple CarPlay or Android Auto",
+  "11 seconds to 100 km/h",
+  "Only 234 litres of boot behind row three",
+  "Warranty terms for this car not confirmed",
+  "In the UAE only since 2023, little resale history"
+ ]
+}

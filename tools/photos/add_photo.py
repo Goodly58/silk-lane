@@ -7,7 +7,7 @@ It checks the licence, saves the photo in two sizes, cuts the car out, measures 
 and writes the credit into data/photos.json. Needs Python 3.11 or newer and tools/photos/requirements.txt.
 The first cut-out downloads a model of about 470 MB.
 """
-import argparse, html, io, json, re, sys, urllib.parse, urllib.request
+import argparse, html, io, json, re, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 import numpy as np
@@ -18,12 +18,19 @@ ROOT = Path(__file__).resolve().parents[2]
 PHOTOS, CUTS, LIST = ROOT / 'public/photos', ROOT / 'public/cut', ROOT / 'data/photos.json'
 OUTSIDE = ['front34', 'front', 'side', 'rear34', 'rear']
 ANGLES = ['front34', 'side', 'rear34', 'front', 'rear', 'dash', 'front-seats', 'rear-seats', 'third-row', 'boot', 'screen', 'wheel', 'light', 'charge-port', 'engine', 'detail']
-AGENT = {'User-Agent': 'SilkLanePhotos/1.0 (https://github.com/Goodly58/silk-lane)'}
+AGENT = {'User-Agent': 'car-photo-tool/1.0 (python-urllib)'}
 
 
 def fetch(url: str) -> bytes:
-    with urllib.request.urlopen(urllib.request.Request(url, headers=AGENT), timeout=60) as r:
-        return r.read()
+    """Commons sometimes answers "too many requests" and says how long to wait."""
+    for last in (False, False, False, True):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=AGENT), timeout=60) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or last:
+                raise
+            time.sleep(min(int(e.headers.get('Retry-After') or 15), 120) + 1)
 
 
 def commons(title: str) -> dict:
@@ -126,7 +133,7 @@ def main():
     w = min(im.width, im.height * 1.5); h = w / 1.5; x = min(max(0, middle[0] - w / 2), im.width - w); y = min(max(0, middle[1] - h / 2), im.height - h)
     save(im.crop((int(x), int(y), int(x + w), int(y + h))).resize((480, 320), Image.LANCZOS), PHOTOS / f'{name}-s.avif', 50)
     rec |= {'angle': o.angle, 'facing': o.facing, 'author': info['author'], 'license': licence, 'source': info['source']}
-    if info['license_url'] and licence.startswith('CC BY'):
+    if licence.startswith('CC BY') and info['license_url'].startswith('https://creativecommons.org/licenses/'):
         rec['license_url'] = info['license_url']
     if o.note:
         rec['note'] = o.note

@@ -47,13 +47,14 @@ describe('data files', () => {
 });
 
 describe('photos', () => {
-  const photos = json('data/photos.json') as Record<string, { file: string; angle: string; author: string; license: string; source: string; cut?: number[] }[]>;
+  const photos = json('data/photos.json') as Record<string, { file: string; angle: string; author: string; license: string; license_url?: string; source: string; cut?: number[] }[]>;
   it('belong to a car, name their author and licence, and exist', () => {
     const wrong: string[] = [];
     for (const [id, list] of Object.entries(photos)) {
       if (!cars.some(([, c]) => c.id === id)) wrong.push(`${id}: no such car`);
       for (const p of list) {
         if (!p.author || !p.license || !/^https:\/\//.test(p.source)) wrong.push(`${id} ${p.file}: credit is incomplete`);
+        if (p.license_url && !p.license_url.startsWith('https://creativecommons.org/licenses/')) wrong.push(`${id} ${p.file}: the licence link leads somewhere else`);
         if (/\b(NC|ND)\b/.test(p.license)) wrong.push(`${id} ${p.file}: ${p.license} does not allow this use`);
         for (const f of [`public/photos/${p.file}.avif`, `public/photos/${p.file}-s.avif`, ...(p.cut ? [`public/cut/${p.file}.avif`, `public/cut/${p.file}-s.avif`] : [])]) if (!existsSync(f)) wrong.push(`${f} is missing`);
       }

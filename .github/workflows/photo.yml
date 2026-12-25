@@ -1,0 +1,137 @@
+name: Add a photo
+
+# Takes a free photo from Wikimedia Commons, checks its licence, cuts the car out and writes the credit.
+# Actions > Add a photo > Run workflow. Only people who can write to this repository see the button.
+on:
+  workflow_dispatch:
+    inputs:
+      car:
+        description: The car, as its file is called in data/cars (byd-seal)
+        required: true
+      title:
+        description: The file on Wikimedia Commons (File:BYD Seal 001.jpg)
+        required: true
+      angle:
+        description: What the photo shows
+        type: choice
+        required: true
+        options: [front34, side, rear34, front, rear, dash, front-seats, rear-seats, third-row, boot, screen, wheel, light, charge-port, engine, detail]
+      facing:
+        description: Which way the front of the car points
+        type: choice
+        default: does not matter
+        options: [does not matter, left, right]
+      shows:
+        description: Is it another car than the one sold here?
+        type: choice
+        default: 'no'
+        options: ['no', older, newer, sister, trim]
+      note:
+        description: Words shown with the photo (The Chinese model)
+      whole:
+        description: Keep the photo whole, without cutting the car out
+        type: boolean
+      publish:
+        description: Put it online straight away, without looking at it first
+        type: boolean
+
+permissions: {}
+
+jobs:
+  # Runs code from pip and npm, so it may read the repository and nothing else.
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: tools/photos/requirements.txt
+      - run: pip install -r tools/photos/requirements.txt
+      - uses: actions/cache@v6
+        with:
+          path: ~/.cache/huggingface
+          key: car-cutter-1
+      - name: Add the photo
+        env:
+          CAR: ${{ inputs.car }}
+          TITLE: ${{ inputs.title }}
+          ANGLE: ${{ inputs.angle }}
+          FACING: ${{ inputs.facing }}
+          SHOWS: ${{ inputs.shows }}
+          NOTE: ${{ inputs.note }}
+          WHOLE: ${{ inputs.whole }}
+        run: |
+          more=()
+          case "$FACING" in left|right) more+=("--facing=$FACING") ;; esac
+          case "$SHOWS" in older|newer|sister|trim) more+=("--shows=$SHOWS") ;; esac
+          if [ -n "$NOTE" ]; then more+=("--note=$NOTE"); fi
+          if [ "$WHOLE" = true ]; then more+=(--no-cut); fi
+          python tools/photos/add_photo.py "${more[@]}" -- "$CAR" "$ANGLE" "$TITLE"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '>=22.23.4 <23'
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: |
+          git add data/photos.json public/photos public/cut
+          git diff --cached --binary > photo.patch
+      - uses: actions/upload-artifact@v7
+        with:
+          name: photo
+          path: photo.patch
+          retention-days: 7
+
+  # May change the repository, so it installs nothing and takes only the photo and its credit.
+  save:
+    needs: make
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write # saves the photo
+      actions: write # starts Publish
+    env:
+      CAR: ${{ inputs.car }}
+      ANGLE: ${{ inputs.angle }}
+      LIVE: ${{ inputs.publish }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/download-artifact@v8
+        with:
+          name: photo
+          path: ${{ runner.temp }}
+      - shell: bash
+        run: |
+          git apply --index --include='data/photos.json' --include='public/photos/*' --include='public/cut/*' "$RUNNER_TEMP/photo.patch"
+          git config user.name "$GITHUB_ACTOR"
+          git config user.email "$GITHUB_ACTOR_ID+$GITHUB_ACTOR@users.noreply.github.com"
+          git commit -m "Photo of $CAR: $ANGLE"
+          branch="photo/$CAR-$ANGLE-$GITHUB_RUN_ID"
+          if [ "$LIVE" = true ]; then
+            git push origin HEAD:main
+            gh workflow run pages.yml --ref main # a push made by a workflow does not start it
+          else
+            git push origin "HEAD:refs/heads/$branch"
+          fi
+          here="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" raw="https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$(git rev-parse HEAD)"
+          {
+            echo "## $CAR, $ANGLE"
+            git show --name-only --format= HEAD -- public | { grep -v -- '-s\.avif$' || true; } | while read -r file; do echo "<img src=\"$raw/$file\" width=\"560\" alt=\"\">"; done
+            echo
+            if [ "$LIVE" = true ]; then
+              echo "It goes online in a few minutes, when the tests of [Publish]($here/actions/workflows/pages.yml) have passed."
+            else
+              echo "Is the car cut out cleanly? Then [open the pull request]($here/compare/main...$branch?expand=1) and merge it. If something sticks to the car, delete the branch and run this again with the photo kept whole."
+            fi
+          } | tee -a "$GITHUB_STEP_SUMMARY"

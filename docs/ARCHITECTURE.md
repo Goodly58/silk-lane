@@ -17,7 +17,7 @@ There is no server and no tracking. Answers, saved cars and dealer quotes stay i
 | `src/content/guide/` | Guide articles in Markdown |
 | `src/tours/` | The voiced intro of each page |
 | `public/photos`, `public/cut` | Photos and cut-outs as AVIF, each in a large and a small (`-s`) size |
-| `tools/` | Scripts that add photos, line up the captions with the voice, draw the icons and check links |
+| `tools/` | Scripts that add photos, line up the captions with the voice, draw the icons, check links and look for source pages that are gone |
 | `tests/` | Vitest (scores, data, writing rules) and Playwright (pages, accessibility) |
 
 ## Ideas that hold it together
@@ -43,6 +43,14 @@ Add `class="paint"` and those two variables to any element and it gets its own f
 **One search.** `src/lib/search.ts` finds cars and brands everywhere, in English and in Arabic letters.
 
 **Trims.** A trim is the car's record with the trim's own figures laid over it (`overlay` in `engine.ts`). A figure that belongs to another trim is named in the trim's `unknown` list, so it is shown as not published instead of guessed.
+
+## What GitHub does by itself
+
+| Workflow | When | What |
+|---|---|---|
+| Publish | Every change to `main`, every pull request | Tests, build and links, then the browser tests in four parts at once. Only a `main` that passes everything goes online |
+| Add a photo | When you run it | Runs `tools/photos/add_photo.py`, shows the cut-out and keeps the result on its own branch until you merge it |
+| Check the sources | On the 3rd of each month | Lists source pages that are gone and photos that left Wikimedia Commons, on the page of the run. GitHub pauses this one after 60 days without a commit and sends an email first |
 
 ## Writing rules
 

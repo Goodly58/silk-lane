@@ -28,6 +28,7 @@ Corrections are the most useful thing you can send. Prices and trims change ever
 - Only photos you took yourself, or photos under CC0, CC BY or CC BY-SA. Anything that says NC or ND cannot be used, and neither can pictures from a carmaker's website.
 - `data/photos.json` lists each photo with its author, licence, source page and angle. The angles are explained in [src/lib/photos.ts](src/lib/photos.ts).
 - To add a photo from Wikimedia Commons, run `python tools/photos/add_photo.py byd-seal front34 "File:BYD Seal 001.jpg" --facing left`. It checks the licence, cuts the car out, makes the files and writes the credit. Set it up with `pip install -r tools/photos/requirements.txt`.
+- If you can write to this repository, GitHub can do that for you: Actions, Add a photo, Run workflow. It shows you the cut-out before anything goes online.
 
 ### Rules for words
 
